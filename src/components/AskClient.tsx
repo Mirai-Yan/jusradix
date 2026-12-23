@@ -10,11 +10,16 @@ import { EXAMPLES } from "@/lib/examples";
 import { MATCH_THRESHOLD, makeSearcher } from "@/lib/search";
 import { LibraryAskSlot } from "./LibraryAsk";
 import QuestionWorkbench from "./QuestionWorkbench";
+import { BundleGate } from "./useBundle";
 import { LevelBadge, StatusBadge } from "./ui";
 import { IconAlert, IconSparkle } from "./icons";
 
 
-export default function AskClient({ bundle }: { bundle: Bundle }) {
+export default function AskClient({ bundle }: { bundle?: Bundle }) {
+  return <BundleGate initial={bundle}>{(b) => <AskClientInner bundle={b} />}</BundleGate>;
+}
+
+function AskClientInner({ bundle }: { bundle: Bundle }) {
   const params = useSearchParams();
   const router = useRouter();
   const pathname = usePathname();

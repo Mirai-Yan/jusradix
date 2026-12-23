@@ -7,7 +7,7 @@
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v8";
+const VERSION = "v9";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
@@ -126,6 +126,7 @@ self.addEventListener("fetch", (event) => {
   if (url.searchParams.has("_rsc") || request.headers.get("RSC")) return;
 
   if (url.pathname.startsWith("/_next/static/")) event.respondWith(cacheFirst(request, STATIC));
+  else if (url.pathname === "/bundle.json" || url.pathname === "/search-index.json") event.respondWith(staleWhileRevalidate(request, event));
   else if (request.mode === "navigate" || request.headers.get("X-Warm") === "1") event.respondWith(staleWhileRevalidatePage(request, event));
   else if (/^\/(icons|scholars)\//.test(url.pathname) || ["image", "font"].includes(request.destination)) event.respondWith(staleWhileRevalidate(request, event));
 });

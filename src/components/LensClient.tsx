@@ -7,12 +7,18 @@ import type { Bundle } from "@/lib/bundle";
 import { answerLabel, lensRows, theoryAnswer, type Index } from "@/lib/graph";
 import { AREA_LABEL, AREA_ORDER, type Area, type Theory } from "@/lib/schema";
 import { useBundleIndex } from "./QuestionWorkbench";
+import { BundleGate } from "./useBundle";
+import GlassSelect, { type SelectOption } from "./GlassSelect";
 import { InlineRich } from "./RichText";
 import { LevelBadge, StatusBadge } from "./ui";
 
 type Mode = "single" | "compare" | "matrix";
 
-export default function LensClient({ bundle }: { bundle: Bundle }) {
+export default function LensClient({ bundle }: { bundle?: Bundle }) {
+  return <BundleGate initial={bundle}>{(b) => <LensClientInner bundle={b} />}</BundleGate>;
+}
+
+function LensClientInner({ bundle }: { bundle: Bundle }) {
   const ix = useBundleIndex(bundle);
   const params = useSearchParams();
   const router = useRouter();
@@ -45,10 +51,40 @@ export default function LensClient({ bundle }: { bundle: Bundle }) {
       </div>
 
       {mode !== "matrix" && (
-        <div className="flex flex-wrap items-center gap-3">
-          <TheorySelect ix={ix} theories={theories} value={a} onChange={(v) => set({ theory: v })} label={mode === "compare" ? "学说 A" : "选定根据论"} />
-          {mode === "compare" && (
-            <TheorySelect ix={ix} theories={theories} value={b} onChange={(v) => set({ vs: v })} label="学说 B" />
+        <div className="space-y-3">
+          <div className="flex flex-wrap items-center gap-3">
+            <TheorySelect
+              ix={ix}
+              theories={theories}
+              value={a}
+              onChange={(v) => set({ theory: v })}
+              label={mode === "compare" ? "学说 A" : "选定根据论"}
+            />
+            {mode === "compare" && (
+              <TheorySelect ix={ix} theories={theories} value={b} onChange={(v) => set({ vs: v })} label="学说 B" />
+            )}
+          </div>
+          {mode === "single" && (
+            <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs">
+              <span className="mr-1 shrink-0 text-ink-3">常用</span>
+              {theories.slice(0, 6).map((t) => {
+                const active = t.id === a;
+                return (
+                  <button
+                    key={t.id}
+                    type="button"
+                    onClick={() => set({ theory: t.id })}
+                    className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
+                      active
+                        ? "bg-accent font-medium text-[var(--primary-ink)]"
+                        : "glass-pill text-ink-2 hover:text-ink"
+                    }`}
+                  >
+                    {t.name}
+                  </button>
+                );
+              })}
+            </div>
           )}
         </div>
       )}
@@ -73,31 +109,45 @@ function TheorySelect({
   onChange: (v: string) => void;
   label: string;
 }) {
-  const groups = new Map<string, Theory[]>();
-  for (const t of theories) {
-    const g = groups.get(t.question) ?? [];
-    g.push(t);
-    groups.set(t.question, g);
-  }
+  const options = useMemo<SelectOption[]>(() => {
+    const groups = new Map<string, Theory[]>();
+    for (const t of theories) {
+      const g = groups.get(t.question) ?? [];
+      g.push(t);
+      groups.set(t.question, g);
+    }
+    const out: SelectOption[] = [];
+    for (const [qid, ts] of groups) {
+      const groupTitle = ix.question.get(qid)?.text;
+      for (const t of ts) {
+        const names = t.proponents
+          .slice(0, 2)
+          .map((sid) => ix.scholar.get(sid)?.name)
+          .filter(Boolean)
+          .join(" ");
+        out.push({
+          value: t.id,
+          label: t.name,
+          hint: names || undefined,
+          group: groupTitle,
+        });
+      }
+    }
+    return out;
+  }, [ix, theories]);
+
   return (
-    <label className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+    <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
       <span className="shrink-0 text-ink-2">{label}</span>
-      <select
+      <GlassSelect
         value={value}
-        onChange={(e) => onChange(e.target.value)}
-        className="min-w-0 max-w-full rounded-lg border border-border bg-surface px-3 py-1.5"
-      >
-        {[...groups].map(([qid, ts]) => (
-          <optgroup key={qid} label={ix.question.get(qid)?.text}>
-            {ts.map((t) => (
-              <option key={t.id} value={t.id}>
-                {t.name}
-              </option>
-            ))}
-          </optgroup>
-        ))}
-      </select>
-    </label>
+        onChange={onChange}
+        options={options}
+        ariaLabel={label}
+        className="min-w-[12rem]"
+        menuClassName="min-w-[17rem]"
+      />
+    </div>
   );
 }
 
@@ -314,32 +364,35 @@ function Matrix({ ix }: { ix: Index }) {
     ix.db.questions.some((q) => conceptArea(q.id) === a && theories.some((t) => theoryAnswer(ix, t.id, q.id))),
   );
   const det = detail ? theoryAnswer(ix, detail.t, detail.q) : undefined;
-  const sel = "min-w-0 max-w-full rounded-lg border border-border bg-surface px-3 py-1.5 text-sm";
 
   return (
     <div className="space-y-3">
       <div className="flex flex-wrap items-center gap-3">
-        <label className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+        <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
           <span className="shrink-0 text-ink-2">根据论</span>
-          <select className={sel} value={fq} onChange={(e) => { setFq(e.target.value); setDetail(null); }}>
-            {foundationQs.map((q) => (
-              <option key={q} value={q}>
-                {ix.question.get(q)?.text}
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+          <GlassSelect
+            value={fq}
+            onChange={(v) => {
+              setFq(v);
+              setDetail(null);
+            }}
+            ariaLabel="根据论"
+            options={foundationQs.map((q) => ({ value: q, label: ix.question.get(q)?.text ?? q }))}
+            menuClassName="min-w-[18rem]"
+          />
+        </div>
+        <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
           <span className="shrink-0 text-ink-2">体系位置</span>
-          <select className={sel} value={area} onChange={(e) => setArea(e.target.value as Area | "all")}>
-            <option value="all">全部</option>
-            {areasPresent.map((a) => (
-              <option key={a} value={a}>
-                {AREA_LABEL[a]}
-              </option>
-            ))}
-          </select>
-        </label>
+          <GlassSelect
+            value={area}
+            onChange={(v) => setArea(v as Area | "all")}
+            ariaLabel="体系位置"
+            options={[
+              { value: "all", label: "全部" },
+              ...areasPresent.map((a) => ({ value: a, label: AREA_LABEL[a] })),
+            ]}
+          />
+        </div>
         <label className="flex items-center gap-1.5 text-sm">
           <input type="checkbox" checked={onlySplit} onChange={(e) => setOnlySplit(e.target.checked)} />
           只看学说间有分歧的问题

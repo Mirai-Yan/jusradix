@@ -10,6 +10,7 @@ import { LINK_DASH, skyCss, STAR_STYLES, type StarStyle } from "@/lib/star-theme
 import { THEME_EVENT, type ResolvedTheme } from "@/lib/theme";
 import { LINK_LABEL, LINK_ORDER, stripWiki, type FlyRef, type SL, type SN } from "./starmap-shared";
 import { createPainter, drawConstellationName, drawHaze, drawLabels, drawLink, drawStar, hexA, paintSky, setPainterTheme, updateFocus } from "./starfield/paint";
+import GlassSelect from "./GlassSelect";
 import { IconX } from "./icons";
 
 const preload3D = () => {
@@ -153,31 +154,32 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
           ))}
         </div>
 
-        <select
-          className="rounded-lg border border-border bg-surface px-2.5 py-1.5 text-xs"
+        <GlassSelect
+          size="xs"
+          ariaLabel="按体系筛选"
           value={area}
-          onChange={(e) => setArea(e.target.value as Area | "all")}
-          aria-label="按体系筛选"
-        >
-          <option value="all">全部星群</option>
-          {AREA_ORDER.filter((a) => nodes.some((n) => n.area === a)).map((a) => (
-            <option key={a} value={a}>
-              {AREA_LABEL[a]}
-            </option>
-          ))}
-        </select>
+          onChange={(v) => setArea(v as Area | "all")}
+          options={[
+            { value: "all", label: "全部星群", hint: `${nodes.length} 概念` },
+            ...AREA_ORDER.filter((a) => nodes.some((n) => n.area === a)).map((a) => ({
+              value: a,
+              label: AREA_LABEL[a],
+              hint: `${nodes.filter((n) => n.area === a).length} 概念`,
+            })),
+          ]}
+        />
 
         <div ref={filterRef} className="relative">
           <button
             type="button"
-            className="btn !px-2.5 !py-1 !text-xs text-ink-2"
+            className="glass-pill inline-flex items-center gap-1.5 rounded-xl px-3 py-1.5 text-xs text-ink-2 hover:text-ink"
             aria-expanded={filterOpen}
             onClick={() => setFilterOpen((o) => !o)}
           >
             连线筛选 {on.size < types.length ? `(${on.size})` : ""}
           </button>
           {filterOpen && (
-            <div className="card absolute left-0 top-full z-30 mt-1.5 w-48 space-y-1.5 p-3 text-xs" style={{ boxShadow: "var(--elev-3)" }}>
+            <div className="glass-modal absolute left-0 top-full z-30 mt-2 w-48 space-y-1.5 !rounded-xl p-3 text-xs">
               {types.map((t) => (
                 <label key={t} className="flex cursor-pointer items-center gap-2 text-ink-2 hover:text-ink">
                   <input
@@ -201,26 +203,33 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
         </div>
 
         <div className="relative ml-auto">
-          <input
-            type="search"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            onKeyDown={(e) => {
-              if (e.key === "Enter" && matches[0]) {
-                select(matches[0].id);
-                setQuery("");
-              }
-            }}
-            placeholder="找一颗星"
-            aria-label="搜索概念"
-            className="w-36 rounded-lg border border-border bg-surface px-3 py-1.5 text-xs outline-none sm:w-48"
-          />
+          <div className="glass-search flex w-40 items-center gap-2 rounded-xl px-3 py-1.5 sm:w-52">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+              <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+              <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+            </svg>
+            <input
+              type="text"
+              autoComplete="off"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              onKeyDown={(e) => {
+                if (e.key === "Enter" && matches[0]) {
+                  select(matches[0].id);
+                  setQuery("");
+                }
+              }}
+              placeholder="找一颗星"
+              aria-label="搜索概念"
+              className="bare-input min-w-0 flex-1 text-xs text-ink placeholder:text-ink-3"
+            />
+          </div>
           {matches.length > 0 && (
-            <ul className="card absolute right-0 top-full z-30 mt-1 w-52 p-1 text-xs" style={{ boxShadow: "var(--elev-2)" }}>
+            <ul className="glass-modal absolute right-0 top-full z-30 mt-2 w-56 overflow-hidden !rounded-xl py-1 text-xs">
               {matches.map((m) => (
                 <li key={m.id}>
                   <button
-                    className="flex w-full items-center justify-between gap-2 rounded-md px-2.5 py-1.5 text-left hover:bg-surface-2"
+                    className="flex w-full items-center justify-between gap-2 px-3 py-2 text-left transition-colors hover:bg-accent-soft"
                     onClick={() => {
                       select(m.id);
                       setQuery("");

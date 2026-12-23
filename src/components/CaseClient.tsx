@@ -9,6 +9,7 @@ import { answerLabel, theoryAnswer, type Index } from "@/lib/graph";
 import CaseBrief, { type BriefTurn, type EditableFact } from "./CaseBrief";
 import PageToc from "./PageToc";
 import QuestionWorkbench, { useBundleIndex } from "./QuestionWorkbench";
+import { BundleGate } from "./useBundle";
 import { InlineRich } from "./RichText";
 import { LevelBadge, StatusBadge } from "./ui";
 import { IconAlert, IconCheck, IconChevron, IconSparkle } from "./icons";
@@ -37,7 +38,11 @@ type Saved = { stage: Stage; text: string; turns: BriefTurn[]; brief: Brief | nu
 const briefForHistory = (b: Brief) =>
   JSON.stringify({ restated: b.restated, facts: b.facts.map((f) => ({ text: f.text, source: f.source })), questions: b.questions.map((q) => ({ ask: q.ask, options: q.options })), ready: b.ready });
 
-export default function CaseClient({ bundle, demos, sample }: { bundle: Bundle; demos: Demo[]; sample?: Demo }) {
+export default function CaseClient({ bundle, demos, sample }: { bundle?: Bundle; demos: Demo[]; sample?: Demo }) {
+  return <BundleGate initial={bundle}>{(b) => <CaseClientInner bundle={b} demos={demos} sample={sample} />}</BundleGate>;
+}
+
+function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Demo[]; sample?: Demo }) {
   const ix = useBundleIndex(bundle);
   const [stage, setStage] = useState<Stage>("input");
   const [text, setText] = useState("");

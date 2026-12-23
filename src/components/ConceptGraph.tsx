@@ -4,6 +4,7 @@ import { useRouter } from "next/navigation";
 import { useMemo, useState } from "react";
 import type { ElementDefinition, LayoutOptions, Stylesheet } from "cytoscape";
 import CyGraph, { type CssVars } from "./CyGraph";
+import GlassSelect from "./GlassSelect";
 import { AREA_LABEL, AREA_ORDER, type Area } from "@/lib/schema";
 
 export type GNode = { id: string; label: string; kind: "foundation" | "problem"; tradition: "civil" | "common" | "both"; area: Area };
@@ -129,19 +130,18 @@ export default function ConceptGraph({
           ))}
         </div>
         {nodes.length > 15 && (
-          <select
-            className="rounded-lg border border-border bg-surface px-3 py-1.5"
+          <GlassSelect
             value={area}
-            onChange={(e) => setArea(e.target.value as Area | "all")}
-            aria-label="体系位置"
-          >
-            <option value="all">全部体系位置</option>
-            {AREA_ORDER.filter((a) => nodes.some((n) => n.area === a)).map((a) => (
-              <option key={a} value={a}>
-                {AREA_LABEL[a]}
-              </option>
-            ))}
-          </select>
+            onChange={(v) => setArea(v as Area | "all")}
+            ariaLabel="体系位置"
+            options={[
+              { value: "all", label: "全部体系位置" },
+              ...AREA_ORDER.filter((a) => nodes.some((n) => n.area === a)).map((a) => ({
+                value: a,
+                label: AREA_LABEL[a],
+              })),
+            ]}
+          />
         )}
         {types.map((t) => (
           <label key={t} className="flex items-center gap-1.5">

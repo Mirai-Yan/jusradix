@@ -1,6 +1,7 @@
 "use client";
 
 import { useMemo, useState } from "react";
+import GlassSelect from "./GlassSelect";
 import { IconAlert, IconCheckCircle, IconClock } from "./icons";
 
 export type ReviewItem = {
@@ -86,68 +87,61 @@ export default function ReviewList({
     return m;
   }, [slice]);
 
-  const sel = "rounded-lg border border-border bg-surface px-3 py-1.5 text-sm";
-
   return (
     <div>
       <div className="mb-5 flex flex-wrap items-center gap-2">
-        <select
-          className={sel}
+        <GlassSelect
           value={flag}
-          onChange={(e) => {
-            setFlag(e.target.value as typeof flag);
+          onChange={(v) => {
+            setFlag(v as typeof flag);
             setPage(1);
           }}
-          aria-label="审核状态"
-        >
-          <option value="pending">待核实</option>
-          <option value="needsSource">缺出处</option>
-          <option value="verified">已核实</option>
-          <option value="all">全部</option>
-        </select>
-        <select
-          className={sel}
-          value={kind}
-          onChange={(e) => {
-            setKind(e.target.value);
-            setPage(1);
-          }}
-          aria-label="实体类型"
-        >
-          <option value="all">全部类型</option>
-          {kinds.map(([k, l]) => (
-            <option key={k} value={k}>
-              {l || k}
-            </option>
-          ))}
-        </select>
-        <select
-          className={sel}
-          value={jur}
-          onChange={(e) => {
-            setJur(e.target.value);
-            setPage(1);
-          }}
-          aria-label="法域"
-        >
-          <option value="all">全部法域</option>
-          {jurisdictions.map((j) => (
-            <option key={j.id} value={j.id}>
-              {j.name}
-            </option>
-          ))}
-        </select>
-        <input
-          type="search"
-          value={query}
-          onChange={(e) => {
-            setQuery(e.target.value);
-            setPage(1);
-          }}
-          placeholder="筛选词条、文件名或编号"
-          aria-label="筛选审核项"
-          className="w-48 rounded-lg border border-border bg-surface px-3 py-1.5 text-sm outline-none sm:w-56"
+          ariaLabel="审核状态"
+          options={[
+            { value: "pending", label: "待核实" },
+            { value: "needsSource", label: "缺出处" },
+            { value: "verified", label: "已核实" },
+            { value: "all", label: "全部" },
+          ]}
         />
+        <GlassSelect
+          value={kind}
+          onChange={(v) => {
+            setKind(v);
+            setPage(1);
+          }}
+          ariaLabel="实体类型"
+          options={[
+            { value: "all", label: "全部类型" },
+            ...kinds.map(([k, l]) => ({ value: k, label: l || k })),
+          ]}
+        />
+        <GlassSelect
+          value={jur}
+          onChange={(v) => {
+            setJur(v);
+            setPage(1);
+          }}
+          ariaLabel="法域"
+          options={[
+            { value: "all", label: "全部法域" },
+            ...jurisdictions.map((j) => ({ value: j.id, label: j.name })),
+          ]}
+        />
+        <div className="glass-search flex w-48 items-center gap-2 rounded-xl px-3 py-1.5 sm:w-56">
+          <input
+            type="text"
+            autoComplete="off"
+            value={query}
+            onChange={(e) => {
+              setQuery(e.target.value);
+              setPage(1);
+            }}
+            placeholder="筛选词条、文件名或编号"
+            aria-label="筛选审核项"
+            className="bare-input min-w-0 flex-1 text-sm text-ink placeholder:text-ink-3"
+          />
+        </div>
         <span className="ml-auto font-mono text-xs tabular-nums text-ink-3">
           {shown.length} 条 第 {safePage} / {totalPages} 页
         </span>

@@ -1,13 +1,10 @@
 import { Suspense } from "react";
 import AskClient from "@/components/AskClient";
 import { PageHeader } from "@/components/ui";
-import { makeBundle } from "@/lib/bundle";
-import { getIndex } from "@/lib/content";
 
 export const metadata = { title: "提问" };
 
 export default function AskPage() {
-  const bundle = makeBundle(getIndex());
   return (
     <>
       <PageHeader eyebrow="提问台" title="提出一个问题，看它的先决问题">
@@ -16,7 +13,7 @@ export default function AskPage() {
         </p>
       </PageHeader>
       <Suspense fallback={<p className="text-ink-3">加载中…</p>}>
-        <AskClient bundle={bundle} />
+        <AskClient />
       </Suspense>
     </>
   );

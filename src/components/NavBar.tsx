@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { GlobalSearchEntry } from "@/app/search-index.json/route";
+import { warmSharedBundle } from "./useBundle";
 
 const PRIMARY = [
   { href: "/ask/", label: "提问" },
@@ -145,6 +146,9 @@ export default function NavBar() {
                 key={n.href}
                 href={n.href}
                 aria-current={active ? "page" : undefined}
+                onPointerEnter={() => {
+                  if (n.href === "/ask/" || n.href === "/case/" || n.href === "/practice/") warmSharedBundle();
+                }}
                 onClick={() => {
                   if (!active) setNavigating(true);
                 }}

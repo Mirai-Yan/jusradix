@@ -1,13 +1,10 @@
 import { Suspense } from "react";
 import LensClient from "@/components/LensClient";
 import { PageHeader } from "@/components/ui";
-import { makeBundle } from "@/lib/bundle";
-import { getIndex } from "@/lib/content";
 
 export const metadata = { title: "根据论透镜" };
 
 export default function LensPage() {
-  const bundle = makeBundle(getIndex());
   return (
     <>
       <PageHeader eyebrow="根据论透镜" title="选定一个根据论，看它在不同问题上如何展开">
@@ -16,7 +13,7 @@ export default function LensPage() {
         </p>
       </PageHeader>
       <Suspense fallback={<p className="text-ink-3">加载中…</p>}>
-        <LensClient bundle={bundle} />
+        <LensClient />
       </Suspense>
     </>
   );

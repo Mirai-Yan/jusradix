@@ -8,6 +8,8 @@ import { AREA_LABEL, AREA_ORDER, type Area } from "@/lib/schema";
 import { readLocal, setSynced, SYNC_EVENT } from "@/lib/account";
 import { ONLINE_DEMO } from "@/lib/deploy";
 import { useBundleIndex } from "./QuestionWorkbench";
+import { BundleGate } from "./useBundle";
+import GlassSelect from "./GlassSelect";
 import { InlineRich } from "./RichText";
 import { IconCheck, IconClock, IconX } from "./icons";
 
@@ -43,7 +45,11 @@ function record(item: QuizItem, ok: boolean) {
   }
 }
 
-export default function PracticeClient({ bundle }: { bundle: Bundle }) {
+export default function PracticeClient({ bundle }: { bundle?: Bundle }) {
+  return <BundleGate initial={bundle}>{(b) => <PracticeClientInner bundle={b} />}</BundleGate>;
+}
+
+function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const ix = useBundleIndex(bundle);
   const all = useMemo(() => allQuizItems(ix), [ix]);
   const [area, setArea] = useState<Area | "all">("all");
@@ -65,7 +71,6 @@ export default function PracticeClient({ bundle }: { bundle: Bundle }) {
 
   const pool = filterQuiz(all, { area, foundation, verifiedOnly });
   const foundations = [...new Set(ix.db.theories.map((t) => t.question))];
-  const sel = "min-w-0 max-w-full rounded-lg border border-border bg-surface px-3 py-1.5 text-sm";
 
   const start = () => {
     setRound(pickQuiz(pool, 10, Date.now() & 0xffffffff));
@@ -78,28 +83,31 @@ export default function PracticeClient({ bundle }: { bundle: Bundle }) {
     return (
       <div className="space-y-6">
         <div className="flex flex-wrap items-center gap-3">
-          <label className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+          <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
             <span className="shrink-0 text-ink-2">体系位置</span>
-            <select className={sel} value={area} onChange={(e) => setArea(e.target.value as Area | "all")}>
-              <option value="all">全部</option>
-              {AREA_ORDER.map((a) => (
-                <option key={a} value={a}>
-                  {AREA_LABEL[a]}
-                </option>
-              ))}
-            </select>
-          </label>
-          <label className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+            <GlassSelect
+              value={area}
+              onChange={(v) => setArea(v as Area | "all")}
+              ariaLabel="体系位置"
+              options={[
+                { value: "all", label: "全部" },
+                ...AREA_ORDER.map((a) => ({ value: a, label: AREA_LABEL[a] })),
+              ]}
+            />
+          </div>
+          <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
             <span className="shrink-0 text-ink-2">根据论</span>
-            <select className={sel} value={foundation} onChange={(e) => setFoundation(e.target.value)}>
-              <option value="all">不限</option>
-              {foundations.map((q) => (
-                <option key={q} value={q}>
-                  {ix.question.get(q)?.text}
-                </option>
-              ))}
-            </select>
-          </label>
+            <GlassSelect
+              value={foundation}
+              onChange={(v) => setFoundation(v)}
+              ariaLabel="根据论"
+              options={[
+                { value: "all", label: "不限" },
+                ...foundations.map((q) => ({ value: q, label: ix.question.get(q)?.text ?? q })),
+              ]}
+              menuClassName="min-w-[18rem]"
+            />
+          </div>
           <label className="flex items-center gap-1.5 text-sm">
             <input type="checkbox" checked={verifiedOnly} onChange={(e) => setVerifiedOnly(e.target.checked)} />
             只用已核实的内容出题

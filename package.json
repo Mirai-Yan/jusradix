@@ -9,6 +9,7 @@
     "dev": "next dev",
     "prebuild": "tsx scripts/validate.ts",
     "build": "next build",
+    "build:cf": "FM_ONLINE_DEMO=1 npm run build && node scripts/build-cf-assets.mjs",
     "start": "next start -p 4000",
     "lint": "eslint",
     "validate": "tsx scripts/validate.ts",
