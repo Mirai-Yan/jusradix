@@ -2,7 +2,16 @@ import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { buildIndex, prereqTree } from "../src/lib/graph";
 import { loadContent } from "../src/lib/load";
-import { layoutRootTree, seeded, strandWidth, taperedStrand } from "../src/lib/roottree";
+import {
+  layoutRootTree,
+  rootMainPath,
+  rootStrokeWidth,
+  rootTendrils,
+  rootTipWisps,
+  seeded,
+  strandWidth,
+  taperedStrand,
+} from "../src/lib/roottree";
 
 const ix = buildIndex(loadContent(path.resolve("content")).db);
 
@@ -56,5 +65,16 @@ describe("根系图布局", () => {
     const a = seeded("x");
     const b = seeded("x");
     expect([a(), a()]).toEqual([b(), b()]);
+  });
+
+  it("极简细线根须与伴生微丝克制纤细且可复现", () => {
+    expect(rootStrokeWidth(1, "logical")).toBeLessThan(2);
+    expect(rootStrokeWidth(4, "foundational")).toBeGreaterThan(rootStrokeWidth(4, "logical"));
+    expect(rootMainPath(100, 100, 160, 220)).toMatch(/^M100\.0,100\.0 C.*160\.0,220\.0$/);
+    const t1 = rootTendrils(100, 100, 180, 220, "q-a>q-b");
+    const t2 = rootTendrils(100, 100, 180, 220, "q-a>q-b");
+    expect(t1).toEqual(t2);
+    expect(t1.length).toBe(2);
+    expect(rootTipWisps(120, 300, "leaf-1")).toHaveLength(2);
   });
 });

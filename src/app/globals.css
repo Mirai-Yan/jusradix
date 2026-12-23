@@ -23,64 +23,64 @@
 }
 
 /* ------------------------------------------------------------------ */
-/*  三套高质感学术主题：素纸（默认浅色）、松烟（护眼淡青）、砚墨（深夜）    */
-/*  全站克制平面化，去渐变、去纸纹噪声，所有文字与状态色通过对比度测试。   */
+/*  三套克制学术主题：素纸（纯黑白浅色）、松烟（淡青护眼）、砚墨（纯黑白深色） */
+/*  素纸与砚墨全面去红，以明暗度、字重与细线建立层级；六法域保留低饱和淡点。 */
 /* ------------------------------------------------------------------ */
-/* 素纸（默认浅色）：极净微暖宣白底、墨黑文字、唯一朱砂点缀 */
+/* 素纸（默认浅色）：微暖宣白底、墨黑文字、纯黑白灰明暗层次 */
 :root {
   color-scheme: light;
   --bg: #faf9f6;
   --surface: #ffffff;
-  --surface-2: #f3f1ec;
-  --surface-3: #eae7e0;
-  --border: #e5e2da;
-  --border-2: #ccc7bc;
-  --ink: #18181b;
-  --ink-2: #44444c;
-  --ink-3: #63636d;
-  --accent: #8e2c28;
-  --accent-soft: #f6ebe9;
-  --accent-ink: #822522;
-  --accent-2: #3d5266;
-  --accent-2-soft: #ecf0f4;
-  --accent-2-ink: #34475a;
-  --highlight: #f5eae6;
-  --grid: #ebe8e1;
-  --jur-de: #3b5e86;
-  --jur-jp: #9b4a32;
-  --jur-tw: #2f6c5c;
-  --jur-cn: #886b2f;
-  --jur-uk-ew: #794464;
-  --jur-us: #3d694a;
-  --status-good: #1e6238;
-  --status-warning: #7d520b;
-  --status-serious: #992c24;
-  --status-good-soft: #e6f0ea;
-  --status-warning-soft: #f5eedf;
-  --status-serious-soft: #f7e7e5;
-  --shadow-rgb: 24 24 27;
+  --surface-2: #f2f1ed;
+  --surface-3: #e7e6e1;
+  --border: #e3e2dd;
+  --border-2: #c5c4be;
+  --ink: #141416;
+  --ink-2: #414146;
+  --ink-3: #606067;
+  --accent: #18181b;
+  --accent-soft: #ecebe7;
+  --accent-ink: #141416;
+  --accent-2: #4b4b52;
+  --accent-2-soft: #efeee9;
+  --accent-2-ink: #35353b;
+  --highlight: #efeee9;
+  --grid: #eae9e4;
+  --jur-de: #556b82;
+  --jur-jp: #82655d;
+  --jur-tw: #4e7068;
+  --jur-cn: #7e7356;
+  --jur-uk-ew: #6f5e70;
+  --jur-us: #566e5d;
+  --status-good: #242429;
+  --status-warning: #4b4b52;
+  --status-serious: #141416;
+  --status-good-soft: #efeee9;
+  --status-warning-soft: #f2f1ec;
+  --status-serious-soft: #e4e3dd;
+  --shadow-rgb: 20 20 22;
   --btn-top: #ffffff;
   --btn-bottom: #ffffff;
-  --btn-border: #dcd8ce;
+  --btn-border: #dad8d1;
   --btn-highlight: transparent;
-  --track: #f1efe9;
-  --primary-top: #1c1d21;
-  --primary-bottom: #18181b;
-  --primary-border: #18181b;
+  --track: #f0efe9;
+  --primary-top: #222226;
+  --primary-bottom: #141416;
+  --primary-border: #141416;
   --primary-text-shadow: none;
   --primary-ink: #faf9f6;
-  --pressed-top: #18181b;
-  --pressed-bottom: #18181b;
+  --pressed-top: #141416;
+  --pressed-bottom: #141416;
   --pressed-ink: #faf9f6;
-  --soil-top: #f3f1ec;
-  --soil-bottom: #eae7e0;
-  --root: #6b6862;
-  --root-hi: #8c8880;
-  --leaf: #3d5e4c;
-  --leaf-soft: #e9efe9;
-  --elev-1: 0 1px 2px rgb(24 24 27 / 0.04);
-  --elev-2: 0 6px 18px -6px rgb(24 24 27 / 0.09);
-  --elev-3: 0 18px 40px -14px rgb(24 24 27 / 0.14);
+  --soil-top: #f4f3ef;
+  --soil-bottom: #ecebe6;
+  --root: #242429;
+  --root-hi: #7c7c85;
+  --leaf: #3a3a42;
+  --leaf-soft: #f5f4f0;
+  --elev-1: 0 1px 2px rgb(20 20 22 / 0.04);
+  --elev-2: 0 6px 18px -6px rgb(20 20 22 / 0.09);
+  --elev-3: 0 18px 40px -14px rgb(20 20 22 / 0.14);
   --paper: none;
 }
 
@@ -88,55 +88,55 @@
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme]) {
     color-scheme: dark;
-    --bg: #101215;
-    --surface: #16181c;
-    --surface-2: #1c1f24;
-    --surface-3: #23272e;
-    --border: #272b33;
-    --border-2: #3b404c;
-    --ink: #ecece8;
-    --ink-2: #bebfc7;
-    --ink-3: #9698a2;
-    --accent: #d2766b;
-    --accent-soft: #291c1b;
-    --accent-ink: #e29288;
-    --accent-2: #8fa6bf;
-    --accent-2-soft: #1c242e;
-    --accent-2-ink: #a6bbd2;
-    --highlight: #21242b;
-    --grid: #1e2127;
-    --jur-de: #6e97c9;
-    --jur-jp: #cf8066;
-    --jur-tw: #61a895;
-    --jur-cn: #c2a562;
-    --jur-uk-ew: #b57fa0;
-    --jur-us: #70a57f;
-    --status-good: #85c994;
-    --status-warning: #dfb36f;
-    --status-serious: #f2968c;
-    --status-good-soft: #152b1f;
-    --status-warning-soft: #2b2416;
-    --status-serious-soft: #2e1b1b;
+    --bg: #0f1012;
+    --surface: #151619;
+    --surface-2: #1c1e22;
+    --surface-3: #24262c;
+    --border: #262930;
+    --border-2: #3b3f4a;
+    --ink: #f0f0ec;
+    --ink-2: #c2c3ca;
+    --ink-3: #92949d;
+    --accent: #e8e8e4;
+    --accent-soft: #22242a;
+    --accent-ink: #f5f5f2;
+    --accent-2: #a3a5ae;
+    --accent-2-soft: #1d1f25;
+    --accent-2-ink: #d4d5dc;
+    --highlight: #1f2127;
+    --grid: #1c1e23;
+    --jur-de: #7c93ab;
+    --jur-jp: #a68a82;
+    --jur-tw: #749990;
+    --jur-cn: #a89c7c;
+    --jur-uk-ew: #978699;
+    --jur-us: #7d9685;
+    --status-good: #e4e4e0;
+    --status-warning: #b8bac2;
+    --status-serious: #f5f5f2;
+    --status-good-soft: #202227;
+    --status-warning-soft: #1c1e24;
+    --status-serious-soft: #2b2e36;
     --shadow-rgb: 0 0 0;
-    --btn-top: #1c1f24;
-    --btn-bottom: #1c1f24;
-    --btn-border: #2d323b;
+    --btn-top: #1c1e22;
+    --btn-bottom: #1c1e22;
+    --btn-border: #2d3039;
     --btn-highlight: transparent;
-    --track: #1b1e23;
-    --primary-top: #ecece8;
-    --primary-bottom: #e2e2dd;
-    --primary-border: #e2e2dd;
+    --track: #1a1c21;
+    --primary-top: #f0f0ec;
+    --primary-bottom: #e4e4df;
+    --primary-border: #e4e4df;
     --primary-text-shadow: none;
-    --primary-ink: #101215;
-    --pressed-top: #ecece8;
-    --pressed-bottom: #ecece8;
-    --pressed-ink: #101215;
-    --soil-top: #1c1f24;
-    --soil-bottom: #23272e;
-    --root: #8e929c;
-    --root-hi: #6d727c;
-    --leaf: #7ea38e;
-    --leaf-soft: #1b2822;
+    --primary-ink: #0f1012;
+    --pressed-top: #f0f0ec;
+    --pressed-bottom: #f0f0ec;
+    --pressed-ink: #0f1012;
+    --soil-top: #151619;
+    --soil-bottom: #1c1e22;
+    --root: #e2e3e8;
+    --root-hi: #7c7f8a;
+    --leaf: #b8bac2;
+    --leaf-soft: #181a1f;
     --elev-1: none;
     --elev-2: 0 10px 24px -10px rgb(0 0 0 / 0.5);
     --elev-3: 0 22px 48px -16px rgb(0 0 0 / 0.62);
@@ -164,18 +164,18 @@
   --accent-2-ink: #394e60;
   --highlight: #e4ece6;
   --grid: #e0e6df;
-  --jur-de: #375b82;
-  --jur-jp: #964b34;
-  --jur-tw: #2d6a59;
-  --jur-cn: #856b31;
-  --jur-uk-ew: #754663;
-  --jur-us: #3c6749;
+  --jur-de: #50687e;
+  --jur-jp: #7c635c;
+  --jur-tw: #496d64;
+  --jur-cn: #797055;
+  --jur-uk-ew: #6b5c6c;
+  --jur-us: #506b59;
   --status-good: #1d6037;
   --status-warning: #794f0a;
-  --status-serious: #962b24;
+  --status-serious: #6d3a35;
   --status-good-soft: #e2eee5;
   --status-warning-soft: #f2ebdc;
-  --status-serious-soft: #f3e4e2;
+  --status-serious-soft: #efe5e3;
   --shadow-rgb: 21 30 26;
   --btn-top: #fafbfa;
   --btn-bottom: #fafbfa;
@@ -192,68 +192,68 @@
   --pressed-ink: #f3f5f2;
   --soil-top: #e9ede8;
   --soil-bottom: #dfe5de;
-  --root: #53665d;
-  --root-hi: #778a81;
+  --root: #2c4a3d;
+  --root-hi: #778d83;
   --leaf: #2c5a48;
-  --leaf-soft: #e1ebe4;
+  --leaf-soft: #eef2ee;
   --elev-1: 0 1px 2px rgb(21 30 26 / 0.04);
   --elev-2: 0 6px 18px -6px rgb(21 30 26 / 0.09);
   --elev-3: 0 18px 40px -14px rgb(21 30 26 / 0.14);
   --paper: none;
 }
 
-/* 砚墨：静谧深底、象牙白字、柔和朱砂 */
+/* 砚墨：静谧深墨底、月白文字、纯黑白灰明暗层次 */
 :root[data-theme="dark"] {
   color-scheme: dark;
-  --bg: #101215;
-  --surface: #16181c;
-  --surface-2: #1c1f24;
-  --surface-3: #23272e;
-  --border: #272b33;
-  --border-2: #3b404c;
-  --ink: #ecece8;
-  --ink-2: #bebfc7;
-  --ink-3: #9698a2;
-  --accent: #d2766b;
-  --accent-soft: #291c1b;
-  --accent-ink: #e29288;
-  --accent-2: #8fa6bf;
-  --accent-2-soft: #1c242e;
-  --accent-2-ink: #a6bbd2;
-  --highlight: #21242b;
-  --grid: #1e2127;
-  --jur-de: #6e97c9;
-  --jur-jp: #cf8066;
-  --jur-tw: #61a895;
-  --jur-cn: #c2a562;
-  --jur-uk-ew: #b57fa0;
-  --jur-us: #70a57f;
-  --status-good: #85c994;
-  --status-warning: #dfb36f;
-  --status-serious: #f2968c;
-  --status-good-soft: #152b1f;
-  --status-warning-soft: #2b2416;
-  --status-serious-soft: #2e1b1b;
+  --bg: #0f1012;
+  --surface: #151619;
+  --surface-2: #1c1e22;
+  --surface-3: #24262c;
+  --border: #262930;
+  --border-2: #3b3f4a;
+  --ink: #f0f0ec;
+  --ink-2: #c2c3ca;
+  --ink-3: #92949d;
+  --accent: #e8e8e4;
+  --accent-soft: #22242a;
+  --accent-ink: #f5f5f2;
+  --accent-2: #a3a5ae;
+  --accent-2-soft: #1d1f25;
+  --accent-2-ink: #d4d5dc;
+  --highlight: #1f2127;
+  --grid: #1c1e23;
+  --jur-de: #7c93ab;
+  --jur-jp: #a68a82;
+  --jur-tw: #749990;
+  --jur-cn: #a89c7c;
+  --jur-uk-ew: #978699;
+  --jur-us: #7d9685;
+  --status-good: #e4e4e0;
+  --status-warning: #b8bac2;
+  --status-serious: #f5f5f2;
+  --status-good-soft: #202227;
+  --status-warning-soft: #1c1e24;
+  --status-serious-soft: #2b2e36;
   --shadow-rgb: 0 0 0;
-  --btn-top: #1c1f24;
-  --btn-bottom: #1c1f24;
-  --btn-border: #2d323b;
+  --btn-top: #1c1e22;
+  --btn-bottom: #1c1e22;
+  --btn-border: #2d3039;
   --btn-highlight: transparent;
-  --track: #1b1e23;
-  --primary-top: #ecece8;
-  --primary-bottom: #e2e2dd;
-  --primary-border: #e2e2dd;
+  --track: #1a1c21;
+  --primary-top: #f0f0ec;
+  --primary-bottom: #e4e4df;
+  --primary-border: #e4e4df;
   --primary-text-shadow: none;
-  --primary-ink: #101215;
-  --pressed-top: #ecece8;
-  --pressed-bottom: #ecece8;
-  --pressed-ink: #101215;
-  --soil-top: #1c1f24;
-  --soil-bottom: #23272e;
-  --root: #8e929c;
-  --root-hi: #6d727c;
-  --leaf: #7ea38e;
-  --leaf-soft: #1b2822;
+  --primary-ink: #0f1012;
+  --pressed-top: #f0f0ec;
+  --pressed-bottom: #f0f0ec;
+  --pressed-ink: #0f1012;
+  --soil-top: #151619;
+  --soil-bottom: #1c1e22;
+  --root: #e2e3e8;
+  --root-hi: #7c7f8a;
+  --leaf: #b8bac2;
+  --leaf-soft: #181a1f;
   --elev-1: none;
   --elev-2: 0 10px 24px -10px rgb(0 0 0 / 0.5);
   --elev-3: 0 22px 48px -16px rgb(0 0 0 / 0.62);
@@ -313,8 +313,9 @@ a {
 }
 .link {
   color: var(--accent-ink);
+  font-weight: 500;
   text-decoration: underline;
-  text-decoration-color: color-mix(in oklab, var(--accent) 35%, transparent);
+  text-decoration-color: color-mix(in oklab, var(--accent) 42%, transparent);
   text-underline-offset: 3px;
 }
 .link:hover {
@@ -1102,12 +1103,12 @@ section[id],
 /* ---------------- 根系图 ---------------- */
 @keyframes sap-flow {
   to {
-    stroke-dashoffset: -28;
+    stroke-dashoffset: -36;
   }
 }
 .sap-flow {
-  stroke-dasharray: 3 11;
-  animation: sap-flow 0.9s linear infinite;
+  stroke-dasharray: 4 14;
+  animation: sap-flow 1.25s linear infinite;
 }
 @keyframes node-flash {
   0%,
@@ -1115,7 +1116,7 @@ section[id],
     box-shadow: 0 0 0 0 transparent;
   }
   40% {
-    box-shadow: 0 0 0 6px color-mix(in oklab, var(--accent) 35%, transparent);
+    box-shadow: 0 0 0 5px color-mix(in oklab, var(--accent) 26%, transparent);
   }
 }
 .node-flash {

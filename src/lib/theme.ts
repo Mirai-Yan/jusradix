@@ -2,10 +2,10 @@
 
 /** 每套主题的色阶条（页面底、次底、主强调、次强调、主文字） */
 export const THEMES = [
-  { id: "system", label: "跟随系统", tone: "auto", ramp: ["#faf9f6", "#8e2c28", "#1c1f24", "#d2766b", "#101215"] },
-  { id: "light", label: "素纸", tone: "light", ramp: ["#faf9f6", "#f3f1ec", "#8e2c28", "#3d5266", "#18181b"] },
+  { id: "system", label: "跟随系统", tone: "auto", ramp: ["#faf9f6", "#e3e2dd", "#7c7c85", "#24262c", "#0f1012"] },
+  { id: "light", label: "素纸", tone: "light", ramp: ["#faf9f6", "#f2f1ed", "#606067", "#414146", "#141416"] },
   { id: "pine", label: "松烟", tone: "light", ramp: ["#f3f5f2", "#e9ede8", "#2c5a48", "#465d70", "#151e1a"] },
-  { id: "dark", label: "砚墨", tone: "dark", ramp: ["#101215", "#1c1f24", "#d2766b", "#8fa6bf", "#ecece8"] },
+  { id: "dark", label: "砚墨", tone: "dark", ramp: ["#0f1012", "#1c1e22", "#92949d", "#c2c3ca", "#f0f0ec"] },
 ] as const;
 
 export type ThemePref = (typeof THEMES)[number]["id"];
@@ -21,7 +21,7 @@ export const DARK_THEMES: ReadonlySet<ResolvedTheme> = new Set(["dark"]);
 export const THEME_COLOR: Record<ResolvedTheme, string> = {
   light: "#faf9f6",
   pine: "#f3f5f2",
-  dark: "#101215",
+  dark: "#0f1012",
 };
 
 /** 旧主题平滑迁移到三套学术主题 */
