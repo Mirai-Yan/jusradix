@@ -125,67 +125,43 @@ export default function ThemePicker() {
     <div ref={rootRef} className="relative shrink-0">
       <button
         type="button"
-        className="btn !px-2.5 !py-1 !text-[13px]"
+        className="btn !px-2.5 !py-1 !text-xs"
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
         title="切换界面主题"
       >
-        <Ramp colors={current.ramp} />
+        <span aria-hidden className="inline-block size-2.5 rounded-full border border-border-2" style={{ background: current.ramp[0] }} />
         <span className="hidden sm:inline">{current.label}</span>
-        <span className="sr-only sm:hidden">主题：{current.label}</span>
+        <span className="sr-only sm:hidden">主题 {current.label}</span>
       </button>
       {open && (
         <div
           role="menu"
           aria-label="界面主题"
           onKeyDown={onMenuKey}
-          className="card absolute right-0 top-full z-50 mt-2 w-60 p-1.5"
+          className="card absolute right-0 top-full z-50 mt-2 w-44 p-1.5"
           style={{ boxShadow: "var(--elev-3)" }}
         >
-          {GROUPS.map((g) => (
-            <div key={g.tone} role="group" aria-label={g.label}>
-              {g.label && <div className="px-2.5 pb-1 pt-2 text-[11px] tracking-[0.14em] text-ink-3">{g.label}</div>}
-              {THEMES.map((t, i) =>
-                t.tone !== g.tone ? null : (
-                  <button
-                    key={t.id}
-                    ref={(el) => {
-                      itemRefs.current[i] = el;
-                    }}
-                    type="button"
-                    role="menuitemradio"
-                    aria-checked={pref === t.id}
-                    onClick={() => choose(t.id)}
-                    className="flex w-full items-center gap-3 rounded-[10px] px-2.5 py-2 text-left text-sm text-ink-2 hover:bg-surface-2 hover:text-ink focus-visible:bg-surface-2"
-                  >
-                    <Ramp colors={t.ramp} />
-                    <span className="flex-1">{t.label}</span>
-                    <span className="text-accent-ink">{pref === t.id && <IconCheck size={15} />}</span>
-                  </button>
-                ),
-              )}
-            </div>
+          {THEMES.map((t, i) => (
+            <button
+              key={t.id}
+              ref={(el) => {
+                itemRefs.current[i] = el;
+              }}
+              type="button"
+              role="menuitemradio"
+              aria-checked={pref === t.id}
+              onClick={() => choose(t.id)}
+              className="flex w-full items-center gap-2.5 rounded-lg px-2.5 py-2 text-left text-sm text-ink-2 hover:bg-surface-2 hover:text-ink focus-visible:bg-surface-2"
+            >
+              <span aria-hidden className="inline-block size-3 shrink-0 rounded-full border border-border-2" style={{ background: t.ramp[0] }} />
+              <span className="flex-1">{t.label}</span>
+              <span className="text-accent-ink">{pref === t.id && <IconCheck size={14} />}</span>
+            </button>
           ))}
         </div>
       )}
     </div>
-  );
-}
-
-const GROUPS = [
-  { tone: "auto", label: "" },
-  { tone: "light", label: "浅色" },
-  { tone: "dark", label: "深色" },
-] as const;
-
-/** 色阶条：页面底、侧栏、主强调、次级强调、主文字 */
-function Ramp({ colors }: { colors: readonly string[] }) {
-  return (
-    <span aria-hidden className="flex h-5 w-12 shrink-0 overflow-hidden rounded-[6px]" style={{ boxShadow: "inset 0 0 0 1px rgb(0 0 0 / 0.12)" }}>
-      {colors.map((c, i) => (
-        <span key={i} style={{ background: c, flex: i < 2 ? 2 : 1 }} />
-      ))}
-    </span>
   );
 }

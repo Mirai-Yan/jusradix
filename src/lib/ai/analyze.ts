@@ -57,7 +57,7 @@ export async function analyzeCase(
   let error: Error | undefined;
   if (llmConfigured()) {
     try {
-      const raw = await chatJson({ system: caseSystemPrompt(ix), user: `案情如下：\n${text}`, maxTokens: 1800 });
+      const raw = await chatJson({ system: caseSystemPrompt(ix, text), user: `案情如下：\n${text}`, maxTokens: 1800 });
       const result = validateCaseResult(ix, raw);
       writeCache(key, raw);
       return { source: "ai", result, model: llmModel() };
@@ -108,7 +108,7 @@ export async function analyzeAsk(
   const cached = readCache(key);
   if (cached) return { source: "cache", result: validateAskResult(ix, cached, query), model: llmModel() };
   if (!llmConfigured()) throw new LlmUnavailableError("未配置 DEEPSEEK_API_KEY");
-  const raw = await chatJson({ system: askSystemPrompt(ix), user: `用户的问题：${query}`, maxTokens: 1500 });
+  const raw = await chatJson({ system: askSystemPrompt(ix, query), user: `用户的问题：${query}`, maxTokens: 1500 });
   const result = validateAskResult(ix, raw, query);
   writeCache(key, raw);
   return { source: "ai", result, model: llmModel() };

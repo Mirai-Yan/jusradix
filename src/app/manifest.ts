@@ -1,18 +1,19 @@
 import type { MetadataRoute } from "next";
+import { ONLINE_DEMO } from "@/lib/deploy";
 
-/** PWA 应用清单：浏览器据此「安装」网站，显示图标、名称，并以独立窗口打开 */
+/** PWA 应用清单 */
 export default function manifest(): MetadataRoute.Manifest {
   return {
     id: "/",
-    name: "法脉·刑法学",
-    short_name: "法脉·刑法学",
-    description: "按学说史组织的刑法学习工具：溯源、对话、谱系、光谱、根据论透镜与先决问题。",
+    name: "法脉 刑法学",
+    short_name: "法脉",
+    description: "顺着具体争议，一路追到各家学说的根本分歧。",
     lang: "zh-CN",
     start_url: "/",
     scope: "/",
     display: "standalone",
-    background_color: "#fcfcfb",
-    theme_color: "#fcfcfb",
+    background_color: "#faf9f6",
+    theme_color: "#faf9f6",
     categories: ["education", "books"],
     icons: [
       { src: "/icons/icon-192.png", sizes: "192x192", type: "image/png", purpose: "any" },
@@ -23,7 +24,9 @@ export default function manifest(): MetadataRoute.Manifest {
     shortcuts: [
       { name: "提问", url: "/ask/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
       { name: "案例分析", url: "/case/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
-      { name: "我的资料库", url: "/library/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
+      ONLINE_DEMO
+        ? { name: "罪名卡片", url: "/crimes/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] }
+        : { name: "我的资料库", url: "/library/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
       { name: "繁星图", url: "/graph/", icons: [{ src: "/icons/icon-192.png", sizes: "192x192" }] },
     ],
   };

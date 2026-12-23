@@ -11,9 +11,9 @@ import { InlineRich, RichText, termScope } from "@/components/RichText";
 import SpectrumView from "@/components/SpectrumView";
 import Tabs from "@/components/Tabs";
 import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
-import { makeBundle } from "@/lib/bundle";
+import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
-import { answerLabel } from "@/lib/graph";
+import { WIKI_RE, answerLabel } from "@/lib/graph";
 import { AREA_LABEL, RELATION_LABEL } from "@/lib/schema";
 import { conceptGraphData, conceptLaneEvents, conceptScholarIds, genealogyData, spectrumEntities } from "@/lib/view";
 import { IconStar } from "@/components/icons";
@@ -26,7 +26,12 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  return { title: `${getIndex().concept.get(id)?.name ?? ""} · 法脉·刑法学` };
+  const c = getIndex().concept.get(id);
+  const desc = c?.summary?.replace(WIKI_RE, (_m, _k, wid, label) => label ?? wid).slice(0, 140);
+  return {
+    title: c?.name ?? "专题",
+    ...(desc ? { description: desc } : {}),
+  };
 }
 
 const TABS = [
@@ -195,8 +200,8 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           </section>
           {mainQ && (
             <section>
-              <div className="eyebrow mb-1">以本专题的核心问题为例</div>
-              <QuestionWorkbench bundle={makeBundle(ix)} questionId={mainQ.id} showHeader />
+              <div className="mb-1 text-xs text-ink-3">以本专题的核心问题为例</div>
+              <QuestionWorkbench bundle={sliceBundleForQuestion(ix, mainQ.id)} questionId={mainQ.id} showHeader />
               {questions.length > 1 && (
                 <p className="mt-4 text-sm text-ink-2">
                   本专题的其他问题：

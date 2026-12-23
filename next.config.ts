@@ -17,9 +17,20 @@ const nextConfig: NextConfig = {
   outputFileTracingExcludes: {
     "/**/*": ["content/_private/**", "content/_inbox/**", ".cache/ai/**", ".cache/books/**", ".cache/wikidata/**", "data/app.db*", ".env.local"],
   },
-  // Service Worker 本身不能被浏览器长期缓存，否则更新不到
+  // 安全响应头 + Service Worker 不长期缓存
   async headers() {
-    return [{ source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }] }];
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          { key: "X-Content-Type-Options", value: "nosniff" },
+          { key: "X-Frame-Options", value: "SAMEORIGIN" },
+          { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
+          { key: "Permissions-Policy", value: "camera=(), microphone=(), geolocation=()" },
+        ],
+      },
+      { source: "/sw.js", headers: [{ key: "Cache-Control", value: "no-cache, no-store, must-revalidate" }] },
+    ];
   },
 };
 

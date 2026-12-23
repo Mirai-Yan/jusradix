@@ -27,7 +27,7 @@ for (const m of css.matchAll(/^:root(?:\[data-theme="([a-z]+)"\])?\s*\{([^}]*)\}
 }
 
 describe("主题令牌的对比度", () => {
-  it("8 套主题都定义了令牌", () => {
+  it("三套学术主题都定义了令牌", () => {
     for (const t of THEMES) if (t.id !== "system") expect(blocks.has(t.id), t.id).toBe(true);
   });
 

@@ -6,16 +6,16 @@
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v3";
+const VERSION = "v4";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
 const KEEP = [PAGES, STATIC, ASSETS];
 const OFFLINE = "/offline.html";
-// 安装时预先缓存的公共页面（连同它们用到的脚本和样式）
-const CORE = ["/", "/ask/", "/concepts/", "/crimes/", "/graph/", "/practice/", "/scholars/", "/lens/", "/spectrum/", "/about/"];
-const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//];
-const LIMIT = { [PAGES]: 400, [STATIC]: 800, [ASSETS]: 400 };
+// 仅预缓存首页外壳，其余页面按浏览动态缓存，避免首访拉取数 MB 静态资源
+const CORE = ["/"];
+const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//, /^\/review\//];
+const LIMIT = { [PAGES]: 250, [STATIC]: 600, [ASSETS]: 300 };
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

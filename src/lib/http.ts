@@ -12,11 +12,22 @@ export function json(body: unknown, status = 200, headers: Record<string, string
 
 const buckets = new Map<string, number[]>();
 
-/** 简单的内存限流：同一来源在窗口期内最多 max 次 */
+function clientIp(req: Request): string {
+  return req.headers.get("x-nf-client-connection-ip")?.trim() || req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local";
+}
+
+/** 简单的内存限流：同一来源在窗口期内最多 max 次（超量时清扫过期桶防内存增长） */
 export function rateLimited(req: Request, bucket: string, max: number, windowMs: number): boolean {
-  const ip = req.headers.get("x-forwarded-for")?.split(",")[0].trim() || "local";
+  const ip = clientIp(req);
   const key = `${bucket}:${ip}`;
   const t = Date.now();
+  if (buckets.size > 2000) {
+    for (const [k, arr] of buckets) {
+      const kept = arr.filter((x) => t - x < 3_600_000);
+      if (kept.length) buckets.set(k, kept);
+      else buckets.delete(k);
+    }
+  }
   const list = (buckets.get(key) ?? []).filter((x) => t - x < windowMs);
   if (list.length >= max) return true;
   list.push(t);

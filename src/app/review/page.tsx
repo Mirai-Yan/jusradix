@@ -25,6 +25,7 @@ const KIND_LABEL: Record<string, string> = {
   spectra: "光谱定位",
   bookViews: "教科书论述",
   crimes: "罪名卡片",
+  terms: "基础词条",
 };
 
 /** 开发模式：审核台可以直接改 status，并显示本机私有的原文锚点（线上构建不包含这两样） */
@@ -113,6 +114,9 @@ export default function ReviewPage() {
         case "crimes":
           label = `${it.name}${it.article ? `（${it.article}）` : "（条文待查）"}`;
           href = `/crime/${it.id}/`;
+          break;
+        case "terms":
+          label = `${it.term} ${it.short}`;
           break;
       }
       const anchorList =

@@ -1,9 +1,9 @@
 import Link from "next/link";
 import type { ReactNode } from "react";
 import { LEVEL_LABEL, PREREQ_KIND_LABEL, type PrereqKind, type QuestionLevel, type Status } from "@/lib/schema";
-import { IconAlert, IconCheckCircle, IconClock, IconSparkle, IconStar } from "./icons";
+import { IconAlert, IconCheckCircle, IconSparkle, IconStar } from "./icons";
 
-/* ---------------- 审核状态 ---------------- */
+/* ---------------- 审核状态（克制降噪：待核实不再铺满黄色胶囊） ---------------- */
 
 type Claimish = { status?: Status; needsSource?: boolean; origin?: "human" | "ai" };
 
@@ -12,13 +12,13 @@ export function StatusBadge({ item, compact = false }: { item: Claimish; compact
   if (item.origin === "ai")
     badges.push(
       <span key="ai" className="chip" style={{ borderColor: "var(--accent)", color: "var(--accent-ink)" }}>
-        <IconSparkle size={13} />
-        AI 推测·未入库
+        <IconSparkle size={12} />
+        AI 推测 未入库
       </span>,
     );
   if (item.status === "verified")
     badges.push(
-      <span key="v" className="chip" style={{ background: "var(--status-good-soft)", borderColor: "transparent", color: "var(--status-good)" }}>
+      <span key="v" className="inline-flex items-center gap-1 text-xs" style={{ color: "var(--status-good)" }}>
         <IconCheckCircle size={13} />
         {!compact && "已核实"}
         {compact && <span className="sr-only">已核实</span>}
@@ -27,25 +27,25 @@ export function StatusBadge({ item, compact = false }: { item: Claimish; compact
   else if (item.status === "disputed")
     badges.push(
       <span key="d" className="chip" style={{ background: "var(--status-serious-soft)", borderColor: "transparent", color: "var(--status-serious)" }}>
-        <IconAlert size={13} />
+        <IconAlert size={12} />
         存疑
       </span>,
     );
-  else
+  else if (!compact)
     badges.push(
-      <span key="draft" className="chip" title="AI 起草，尚未核对原文" style={{ background: "var(--status-warning-soft)", borderColor: "transparent", color: "var(--status-warning)" }}>
-        <IconClock size={13} />
-        待核实
+      <span key="draft" className="text-xs text-ink-3" title="尚未核对原始文献">
+        待核对原文
       </span>,
     );
+
   if (item.needsSource)
     badges.push(
-      <span key="ns" className="chip" title="年份、卷期、出处或立场归属没有把握">
-        <span aria-hidden>?</span>
+      <span key="ns" className="text-xs text-ink-3" title="年份、出处或立场归属尚未核实">
         缺出处
       </span>,
     );
-  return <span className="inline-flex flex-wrap gap-1 align-middle">{badges}</span>;
+  if (badges.length === 0) return null;
+  return <span className="inline-flex flex-wrap items-center gap-2 align-middle">{badges}</span>;
 }
 
 /* ---------------- 法域 ---------------- */
@@ -79,12 +79,12 @@ export function JurChip({ id, label, href = true }: { id: string; label: string;
 export function LevelBadge({ level }: { level: QuestionLevel }) {
   if (level === "foundation")
     return (
-      <span className="chip" style={{ background: "var(--accent-soft)", borderColor: "transparent", color: "var(--accent-ink)" }}>
-        <IconStar size={13} filled />
+      <span className="inline-flex items-center gap-1 text-xs font-medium text-accent-ink">
+        <IconStar size={12} filled />
         根据论
       </span>
     );
-  return <span className="chip">{LEVEL_LABEL[level]}</span>;
+  return <span className="text-xs text-ink-3">{LEVEL_LABEL[level]}</span>;
 }
 
 const KIND_GLYPH: Record<PrereqKind, string> = {
@@ -105,9 +105,9 @@ export function KindChip({ kind }: { kind: PrereqKind }) {
 
 export function SectionTitle({ children, sub }: { children: ReactNode; sub?: ReactNode }) {
   return (
-    <div className="mb-3">
+    <div className="mb-4">
       <h2 className="section-title">{children}</h2>
-      {sub && <p className="mt-0.5 text-sm text-ink-3">{sub}</p>}
+      {sub && <p className="mt-1 text-xs text-ink-3">{sub}</p>}
     </div>
   );
 }
@@ -122,8 +122,8 @@ export function PageHeader({
   children?: ReactNode;
 }) {
   return (
-    <div className="mb-8">
-      {eyebrow && <div className="eyebrow mb-1">{eyebrow}</div>}
+    <div className="mb-8 border-b border-border pb-6">
+      {eyebrow && <div className="mb-1.5 text-xs text-ink-3">{eyebrow}</div>}
       <h1 className="font-serif text-2xl font-bold leading-snug sm:text-3xl">{title}</h1>
       {children && <div className="mt-3">{children}</div>}
     </div>

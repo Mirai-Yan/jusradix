@@ -171,83 +171,64 @@ export default function CaseClient({ bundle, demos, sample }: { bundle: Bundle; 
       </ol>
 
       {stage === "input" && (
-        <>
-          <div className="grid gap-3 md:grid-cols-3">
-            <div className="card p-4">
-              <div className="eyebrow mb-1">先确认案情</div>
-              <p className="text-sm text-ink-2">
-                你可以随口描述。AI 会先把案情<b className="text-ink">整理复述</b>，有说不清的地方会像做选择题一样问你，直到你们理解一致。
-              </p>
-            </div>
-            <div className="card p-4">
-              <div className="eyebrow mb-1">大模型做什么</div>
-              <p className="text-sm text-ink-2">
-                只做两件事：<b className="text-ink">理解案情、定位争点</b>，并把每个争点对应到知识库中已有的问题；库中不存在的编号一律丢弃。
-              </p>
-            </div>
-            <div className="card p-4">
-              <div className="eyebrow mb-1">结论从哪里来</div>
-              <p className="text-sm text-ink-2">
-                各学说的结论、推演链、先决问题，<b className="text-ink">全部来自结构化知识库</b>，不由大模型生成；每一条都标着「已核实」或「待核实」。
-              </p>
-            </div>
-          </div>
-
-          <div>
-            <div className="mb-2 flex flex-wrap items-center gap-2">
-              <span className="text-sm text-ink-2">示例案情：</span>
-              {sample && (
-                <button className="chip hover:bg-surface-2" style={{ borderColor: "var(--accent)", color: "var(--accent-ink)" }} onClick={() => setText(sample.text)} title="填进输入框，再点「下一步：整理案情」">
-                  {sample.title}
-                </button>
-              )}
-              {demos.map((d) => (
-                <button
-                  key={d.id}
-                  className="chip hover:bg-surface-2"
-                  onClick={() => {
-                    setText(d.text);
-                    setBrief(null);
-                    setTurns([]);
-                    analyze({ text: d.text });
-                  }}
-                >
-                  {d.title}
-                </button>
-              ))}
-            </div>
-            <label htmlFor="case-text" className="sr-only">
-              案情
-            </label>
-            <textarea
-              id="case-text"
-              value={text}
-              onChange={(e) => setText(e.target.value)}
-              rows={6}
-              maxLength={2000}
-              placeholder="用自己的话说说发生了什么（2000 字以内），不必通顺，例如：我同学跟我说，他表哥那天喝了酒，跟人在烧烤摊吵起来……"
-              className="w-full rounded-lg border border-border bg-surface px-4 py-3 font-serif text-base leading-relaxed outline-none focus:border-ink-3"
-            />
-            <div className="mt-2 flex flex-wrap items-center gap-3">
-              <button className="btn btn-primary !px-5" disabled={busy || text.trim().length < 10} onClick={startBrief}>
-                {busy ? "AI 正在整理…" : "下一步：整理案情"}
+        <div>
+          <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink-3">
+            <span>示例</span>
+            {sample && (
+              <button
+                className="text-accent-ink hover:underline underline-offset-4"
+                onClick={() => setText(sample.text)}
+                title="填入输入框后再整理案情"
+              >
+                {sample.title}
               </button>
-              <button className="btn" disabled={busy || text.trim().length < 10} onClick={() => analyze({ text })}>
-                跳过确认，直接分析
+            )}
+            {demos.map((d) => (
+              <button
+                key={d.id}
+                className="text-ink-2 hover:text-ink hover:underline underline-offset-4"
+                onClick={() => {
+                  setText(d.text);
+                  setBrief(null);
+                  setTurns([]);
+                  analyze({ text: d.text });
+                }}
+              >
+                {d.title}
               </button>
-              <span className="text-xs text-ink-3">{text.length} / 2000</span>
-              <span className="ml-auto text-xs text-ink-3">
-                {status === null
-                  ? ""
-                  : !status.configured
-                    ? "未配置大模型：只能分析内置示例案情（使用预置演示结果）"
-                    : status.accessCodeRequired
-                      ? `实时 AI 需要访问口令；示例案情不用口令，直接查看预置结果`
-                      : `已连接大模型：${status.model}`}
-              </span>
-            </div>
+            ))}
           </div>
-        </>
+          <label htmlFor="case-text" className="sr-only">
+            案情
+          </label>
+          <textarea
+            id="case-text"
+            value={text}
+            onChange={(e) => setText(e.target.value)}
+            rows={6}
+            maxLength={2000}
+            placeholder="用自己的话说说发生了什么，不必讲究措辞（2000 字以内）"
+            className="w-full rounded-lg border border-border bg-surface px-4 py-3 font-serif text-base leading-relaxed outline-none focus:border-ink-3"
+          />
+          <div className="mt-3 flex flex-wrap items-center gap-3">
+            <button className="btn btn-primary !px-5" disabled={busy || text.trim().length < 10} onClick={startBrief}>
+              {busy ? "正在整理" : "先确认案情"}
+            </button>
+            <button className="btn" disabled={busy || text.trim().length < 10} onClick={() => analyze({ text })}>
+              直接分析
+            </button>
+            <span className="font-mono text-xs tabular-nums text-ink-3">{text.length} / 2000</span>
+            <span className="ml-auto text-xs text-ink-3">
+              {status === null
+                ? ""
+                : !status.configured
+                  ? "未配置模型，可点上方示例看预置结果"
+                  : status.accessCodeRequired
+                    ? "自定义案情需口令，内置示例可直接看"
+                    : `已连接 ${status.model}`}
+            </span>
+          </div>
+        </div>
       )}
 
       {stage === "brief" && brief && (
@@ -277,12 +258,40 @@ export default function CaseClient({ bundle, demos, sample }: { bundle: Bundle; 
   );
 }
 
+function caseToMarkdown(ix: Index, result: CaseResult, confirmed: Confirmed | null): string {
+  const lines: string[] = ["# 案情争点剖析", ""];
+  if (confirmed) {
+    lines.push("## 已确认案情", "", confirmed.restated, "");
+    confirmed.facts.forEach((f, i) => lines.push(`${i + 1}. ${f.text}`));
+    lines.push("");
+  }
+  if (result.summary) lines.push(result.summary, "");
+  result.issues.forEach((issue, idx) => {
+    lines.push(`## 争点 ${idx + 1} ${issue.title}`, "");
+    if (issue.facts) lines.push(`- 案情要点 ${issue.facts}`);
+    if (issue.note) lines.push(`- 对应理由 ${issue.note}`);
+    for (const qid of issue.questionIds) {
+      const q = ix.question.get(qid);
+      if (!q) continue;
+      lines.push("", `### ${q.text}`);
+      const rows = ix.db.theories.map((t) => ({ t, ta: theoryAnswer(ix, t.id, qid) })).filter((r) => r.ta);
+      for (const { t, ta } of rows) {
+        const deriv = ta!.position?.derivation.join(" → ");
+        lines.push(`- **${t.name}** → ${answerLabel(ix, qid, ta!.answer)}${deriv ? `（${deriv}）` : ""}`);
+      }
+    }
+    lines.push("");
+  });
+  return lines.join("\n");
+}
+
 function CaseResultView({ ix, bundle, out, confirmed, onBack }: { ix: Index; bundle: Bundle; out: Out; confirmed: Confirmed | null; onBack?: () => void }) {
   const { result } = out;
   const [showCase, setShowCase] = useState(false);
+  const [copied, setCopied] = useState(false);
   const toc = [
     ...(confirmed ? [{ id: "case-confirmed", label: "已确认的案情" }] : []),
-    ...result.issues.map((it, i) => ({ id: `issue-${i + 1}`, label: `争点 ${i + 1} · ${it.title}` })),
+    ...result.issues.map((it, i) => ({ id: `issue-${i + 1}`, label: `争点 ${i + 1} ${it.title}` })),
   ];
   return (
     <div className="lg:grid lg:grid-cols-[11rem_minmax(0,1fr)] lg:gap-10">
@@ -313,12 +322,28 @@ function CaseResultView({ ix, bundle, out, confirmed, onBack }: { ix: Index; bun
             )}
           </div>
         )}
-        <div className="flex flex-wrap items-center gap-2 text-sm">
+        <div className="flex flex-wrap items-center gap-3 text-xs text-ink-3">
           <span className="chip" style={out.source === "demo" ? { background: "var(--status-warning-soft)", borderColor: "transparent" } : undefined}>
             {SOURCE_LABEL[out.source]}
-            {out.model && out.source !== "demo" ? ` · ${out.model}` : ""}
+            {out.model && out.source !== "demo" ? ` ${out.model}` : ""}
           </span>
-          <span className="text-ink-3">共 {result.issues.length} 个争点</span>
+          <span>共 {result.issues.length} 个争点</span>
+          <div className="no-print ml-auto flex items-center gap-2">
+            <button
+              type="button"
+              className="btn !px-2.5 !py-1 !text-xs"
+              onClick={async () => {
+                await navigator.clipboard?.writeText(caseToMarkdown(ix, result, confirmed));
+                setCopied(true);
+                window.setTimeout(() => setCopied(false), 1800);
+              }}
+            >
+              {copied ? "已复制" : "复制 Markdown"}
+            </button>
+            <button type="button" className="btn !px-2.5 !py-1 !text-xs" onClick={() => window.print()}>
+              打印
+            </button>
+          </div>
         </div>
         {result.summary && (
           <p className="prose-cn">
