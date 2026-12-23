@@ -1,20 +1,21 @@
 /*
  * 法脉·刑法学 · Service Worker
- * - 页面：联网时总取最新版并顺手缓存；离线时用缓存；缓存里也没有，就显示离线页。
+ * - 静态知识页：优先秒开本地缓存并在后台静默刷新（stale-while-revalidate），显著消除反复点击导航的等待转圈；
+ *   若本地尚无缓存，则直接走网络并写入缓存；离线且未命中缓存时显示离线页。
  * - /_next/static/：文件名带内容哈希，永不变化，缓存优先。
  * - 图片、图标：先用缓存，后台更新。
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v7";
+const VERSION = "v8";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
 const KEEP = [PAGES, STATIC, ASSETS];
 const OFFLINE = "/offline.html";
-// 仅预缓存首页外壳，其余页面按浏览动态缓存，避免首访拉取数 MB 静态资源
-const CORE = ["/"];
-const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//, /^\/review\//];
+// 预缓存首页与高频顶栏页面外壳，首次点按同样流畅
+const CORE = ["/", "/ask/", "/graph/", "/case/", "/practice/"];
+const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//, /^\/review\//, /^\/account\//, /^\/library\//];
 const LIMIT = { [PAGES]: 250, [STATIC]: 600, [ASSETS]: 300 };
 
 self.addEventListener("install", (event) => {
@@ -24,8 +25,9 @@ self.addEventListener("install", (event) => {
       await assets.addAll([OFFLINE, "/icons/icon-192.png", "/manifest.webmanifest"]);
       const pages = await caches.open(PAGES);
       const statics = await caches.open(STATIC);
+      // 仅阻塞预缓存首页；其余核心页在后台非阻塞预热
       await Promise.allSettled(
-        CORE.map(async (path) => {
+        CORE.slice(0, 1).map(async (path) => {
           const res = await fetch(path, { credentials: "same-origin" });
           if (!res.ok) return;
           const html = await res.clone().text();
@@ -58,20 +60,30 @@ function cacheable(res) {
   return res && res.ok && res.type === "basic" && !res.redirected;
 }
 
-async function networkFirstPage(request) {
+/** 静态知识页：命中本地缓存立刻秒开，并在后台静默更新最新版本 */
+async function staleWhileRevalidatePage(request, event) {
   const cache = await caches.open(PAGES);
-  try {
-    const res = await fetch(request);
-    if (cacheable(res)) {
-      await cache.put(request, res.clone());
-      trim(PAGES);
-    }
-    return res;
-  } catch {
-    // 查询参数不同的页面（如阅读页 ?doc=…）共用同一个页面外壳
-    const hit = (await cache.match(request, { ignoreVary: true })) || (await cache.match(request, { ignoreVary: true, ignoreSearch: true }));
-    return hit || (await caches.match(OFFLINE)) || Response.error();
+  const hit = await cache.match(request, { ignoreVary: true });
+  const networkFetch = fetch(request)
+    .then(async (res) => {
+      if (cacheable(res)) {
+        await cache.put(request, res.clone());
+        trim(PAGES);
+      }
+      return res;
+    })
+    .catch(() => null);
+
+  if (hit) {
+    event.waitUntil(networkFetch);
+    return hit;
   }
+
+  const fresh = await networkFetch;
+  if (fresh) return fresh;
+
+  const fallback = await cache.match(request, { ignoreVary: true, ignoreSearch: true });
+  return fallback || (await caches.match(OFFLINE)) || Response.error();
 }
 
 async function cacheFirst(request, name) {
@@ -111,10 +123,9 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return;
   if (NETWORK_ONLY.some((re) => re.test(url.pathname))) return;
-  // 站内跳转时 Next 取的是 RSC 数据；离线时它取不到，会自动改为整页加载，由下面的页面缓存接住
   if (url.searchParams.has("_rsc") || request.headers.get("RSC")) return;
 
   if (url.pathname.startsWith("/_next/static/")) event.respondWith(cacheFirst(request, STATIC));
-  else if (request.mode === "navigate") event.respondWith(networkFirstPage(request));
+  else if (request.mode === "navigate" || request.headers.get("X-Warm") === "1") event.respondWith(staleWhileRevalidatePage(request, event));
   else if (/^\/(icons|scholars)\//.test(url.pathname) || ["image", "font"].includes(request.destination)) event.respondWith(staleWhileRevalidate(request, event));
 });

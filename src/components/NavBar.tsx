@@ -25,11 +25,20 @@ const SEARCH_CATS = ["全部", "专题", "问题", "罪名", "学者"] as const;
 type SearchCat = (typeof SEARCH_CATS)[number];
 
 let cachedIndex: GlobalSearchEntry[] | null = null;
+const warmedUrls = new Set<string>();
+
+/** 悬停/聚焦时低优先级预热目标页面 HTML，点击时可秒开 */
+function warmUrl(href: string) {
+  if (typeof window === "undefined" || warmedUrls.has(href)) return;
+  warmedUrls.add(href);
+  fetch(href, { credentials: "same-origin", headers: { "X-Warm": "1" }, priority: "low" } as RequestInit).catch(() => {});
+}
 
 export default function NavBar() {
   const path = usePathname();
   const [moreOpen, setMoreOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
+  const [navigating, setNavigating] = useState(false);
   const [query, setQuery] = useState("");
   const [cat, setCat] = useState<SearchCat>("全部");
   const [entries, setEntries] = useState<GlobalSearchEntry[]>(cachedIndex ?? []);
@@ -55,7 +64,15 @@ export default function NavBar() {
 
   useEffect(() => {
     setMoreOpen(false);
+    setNavigating(false);
   }, [path]);
+
+  // 防止极端情况下进度条残留
+  useEffect(() => {
+    if (!navigating) return;
+    const t = window.setTimeout(() => setNavigating(false), 6000);
+    return () => window.clearTimeout(t);
+  }, [navigating]);
 
   useEffect(() => {
     if (!moreOpen) return;
@@ -112,11 +129,13 @@ export default function NavBar() {
   }, [entries, query, cat]);
 
   const navigate = (href: string) => {
+    setNavigating(true);
     window.location.assign(href);
   };
 
   return (
     <>
+      {navigating && <div aria-hidden className="nav-progress" />}
       <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-sm sm:gap-1.5" aria-label="主导航">
         <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-1.5">
           {PRIMARY.map((n) => {
@@ -125,8 +144,10 @@ export default function NavBar() {
               <Link
                 key={n.href}
                 href={n.href}
-                prefetch={false}
                 aria-current={active ? "page" : undefined}
+                onClick={() => {
+                  if (!active) setNavigating(true);
+                }}
                 className={`shrink-0 rounded-lg px-2.5 py-1 transition-colors ${
                   active ? "bg-accent-soft font-medium text-ink" : "text-ink-2 hover:bg-surface-2/80 hover:text-ink"
                 }`}
@@ -162,6 +183,11 @@ export default function NavBar() {
                   key={m.href}
                   href={m.href}
                   role="menuitem"
+                  onPointerEnter={() => warmUrl(m.href)}
+                  onFocus={() => warmUrl(m.href)}
+                  onClick={() => {
+                    if (!isActive(m.href)) setNavigating(true);
+                  }}
                   className={`flex items-baseline justify-between px-3.5 py-2 transition-colors hover:bg-accent-soft ${
                     isActive(m.href) ? "font-medium text-ink" : "text-ink-2 hover:text-ink"
                   }`}
@@ -282,7 +308,12 @@ export default function NavBar() {
                   <li key={`${h.k}-${h.h}-${i}`}>
                     <a
                       href={h.h}
-                      onMouseEnter={() => setActiveIdx(i)}
+                      onMouseEnter={() => {
+                        setActiveIdx(i);
+                        warmUrl(h.h);
+                      }}
+                      onFocus={() => warmUrl(h.h)}
+                      onClick={() => setNavigating(true)}
                       className={`flex w-full items-center justify-between gap-3 px-4 py-2.5 transition-colors ${
                         i === activeIdx ? "bg-accent-soft" : "hover:bg-accent-soft/70"
                       }`}

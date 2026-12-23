@@ -330,16 +330,51 @@ html {
   background: var(--bg);
 }
 
-/* 柔和环境光底景，为磨砂玻璃卡片提供细腻纵深折射 */
+/* 柔和环境光底景：用独立 GPU 固定层承载，避免 background-attachment:fixed 触发滚动重绘 */
 body {
   background-color: var(--bg);
-  background-image: var(--paper);
-  background-attachment: fixed;
   color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   line-height: 1.65;
   font-feature-settings: "tnum" 0;
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background-image: var(--paper);
+  transform: translateZ(0);
+}
+
+/* 顶栏极细单色跳转进度条：点击任意入口立即响应 */
+@keyframes nav-progress-glide {
+  0% {
+    transform: scaleX(0.08);
+    opacity: 0.9;
+  }
+  55% {
+    transform: scaleX(0.72);
+    opacity: 0.95;
+  }
+  100% {
+    transform: scaleX(0.94);
+    opacity: 0.7;
+  }
+}
+.nav-progress {
+  position: fixed;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 2px;
+  z-index: 80;
+  pointer-events: none;
+  background: var(--accent);
+  transform-origin: left center;
+  animation: nav-progress-glide 2.2s cubic-bezier(0.22, 1, 0.36, 1) forwards;
 }
 
 ::selection {
@@ -444,12 +479,10 @@ a {
   border: 1px solid var(--glass-border);
   color: var(--ink-2);
   background: var(--glass-bg);
-  backdrop-filter: blur(10px);
-  -webkit-backdrop-filter: blur(10px);
   box-shadow: inset 0 1px 0 var(--glass-spec);
 }
 
-/* 克制磨砂按钮：细腻镜面边线与柔和触感 */
+/* 克制磨砂按钮：轻透底衬与镜面高光，避免小按钮过度叠层拖慢 GPU 合成 */
 .btn {
   display: inline-flex;
   align-items: center;
@@ -462,8 +495,6 @@ a {
   line-height: 1.5;
   color: var(--ink);
   background: var(--glass-bg);
-  backdrop-filter: blur(12px) saturate(135%);
-  -webkit-backdrop-filter: blur(12px) saturate(135%);
   border: 1px solid var(--glass-border);
   box-shadow: inset 0 1px 0 var(--glass-spec);
   cursor: pointer;

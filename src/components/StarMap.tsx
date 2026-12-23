@@ -12,6 +12,10 @@ import { LINK_LABEL, LINK_ORDER, stripWiki, type FlyRef, type SL, type SN } from
 import { createPainter, drawConstellationName, drawHaze, drawLabels, drawLink, drawStar, hexA, paintSky, setPainterTheme, updateFocus } from "./starfield/paint";
 import { IconX } from "./icons";
 
+const preload3D = () => {
+  import("./StarMap3D").catch(() => {});
+};
+
 const StarCanvas3DLazy = dynamic(() => import("./StarMap3D"), {
   ssr: false,
   loading: () => <div className="grid h-[60vh] place-items-center text-sm text-ink-3">正在加载三维星图</div>,
@@ -124,7 +128,13 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
           <button className="btn !px-2.5 !py-1 !text-xs" aria-pressed={mode === "2d"} onClick={() => setMode("2d")}>
             平面
           </button>
-          <button className="btn !px-2.5 !py-1 !text-xs" aria-pressed={mode === "3d"} onClick={() => setMode("3d")}>
+          <button
+            className="btn !px-2.5 !py-1 !text-xs"
+            aria-pressed={mode === "3d"}
+            onPointerEnter={preload3D}
+            onFocus={preload3D}
+            onClick={() => setMode("3d")}
+          >
             三维
           </button>
         </div>
@@ -406,8 +416,19 @@ function StarCanvas2D({
       const centers = constellationCenters([...AREA_ORDER]);
       const painter = painterRef.current;
       let last = performance.now();
+      let frameFocus: string | null = null;
+      let frameNear: Set<string> | null = null;
+      let cachedFocusKey: string | null = null;
+      let cachedNearSet: Set<string> | null = null;
+      const constellationBuckets = new Map<Area, SN[]>();
       const focusOf = () => hoverRef.current ?? selectedRef.current;
-      const nearOf = (focus: string | null) => (focus ? new Set((neighborsRef.current.get(focus) ?? []).map((n) => n.id)) : null);
+      const nearOf = (focus: string | null) => {
+        if (!focus) return null;
+        if (focus === cachedFocusKey) return cachedNearSet;
+        cachedFocusKey = focus;
+        cachedNearSet = new Set((neighborsRef.current.get(focus) ?? []).map((n) => n.id));
+        return cachedNearSet;
+      };
 
       const fg = new ForceGraph<SN, SL>(host)
         .backgroundColor("rgba(0,0,0,0)")
@@ -416,9 +437,7 @@ function StarCanvas2D({
         .nodeId("id")
         .nodeLabel(() => "")
         .nodeCanvasObject((n, ctx, scale) => {
-          const focus = focusOf();
-          const near = nearOf(focus);
-          drawStar(ctx, n, styleRef.current, painter, reducedRef.current ? 0 : performance.now(), scale, focus === n.id, reducedRef.current, !!(focus && near?.has(n.id) && focus !== n.id));
+          drawStar(ctx, n, styleRef.current, painter, reducedRef.current ? 0 : performance.now(), scale, frameFocus === n.id, reducedRef.current, !!(frameFocus && frameNear?.has(n.id) && frameFocus !== n.id));
         })
         .nodePointerAreaPaint((n, color, ctx) => {
           ctx.fillStyle = color;
@@ -446,14 +465,14 @@ function StarCanvas2D({
           const dt = Math.min(64, now - last);
           last = now;
           const { nodes, links } = fg.graphData();
-          const focus = focusOf();
-          updateFocus(painter, nodes, links, focus, nearOf(focus), dt, reducedRef.current);
+          frameFocus = focusOf();
+          frameNear = nearOf(frameFocus);
+          updateFocus(painter, nodes, links, frameFocus, frameNear, dt, reducedRef.current);
           drawHaze();
-          drawConstellations(ctx, scale, nodes, styleRef.current);
+          drawConstellations(ctx, scale, nodes, styleRef.current, constellationBuckets);
         })
         .onRenderFramePost((ctx, scale) => {
-          const focus = focusOf();
-          drawLabels(ctx, fg.graphData().nodes, styleRef.current, painter, scale, focus, nearOf(focus));
+          drawLabels(ctx, fg.graphData().nodes, styleRef.current, painter, scale, frameFocus, frameNear);
         })
         .d3VelocityDecay(0.32)
         .cooldownTicks(260)
@@ -531,13 +550,26 @@ function StarCanvas2D({
   );
 }
 
-function drawConstellations(ctx: CanvasRenderingContext2D, scale: number, nodes: SN[], style: StarStyle) {
-  const groups = new Map<Area, SN[]>();
-  for (const n of nodes) if (n.x != null) groups.set(n.area, [...(groups.get(n.area) ?? []), n]);
+function drawConstellations(ctx: CanvasRenderingContext2D, scale: number, nodes: SN[], style: StarStyle, groups: Map<Area, SN[]>) {
+  groups.clear();
+  for (const n of nodes) {
+    if (n.x == null) continue;
+    let bucket = groups.get(n.area);
+    if (!bucket) {
+      bucket = [];
+      groups.set(n.area, bucket);
+    }
+    bucket.push(n);
+  }
   for (const [area, ns] of groups) {
     if (ns.length < 2) continue;
-    const cx = ns.reduce((s, n) => s + n.x!, 0) / ns.length;
-    const top = Math.min(...ns.map((n) => n.y! - n.r * 2.5));
-    drawConstellationName(ctx, CONSTELLATION_LABEL[area], cx, top - 8 / scale, scale, style);
+    let sx = 0;
+    let top = Infinity;
+    for (const n of ns) {
+      sx += n.x!;
+      const yTop = n.y! - n.r * 2.5;
+      if (yTop < top) top = yTop;
+    }
+    drawConstellationName(ctx, CONSTELLATION_LABEL[area], sx / ns.length, top - 8 / scale, scale, style);
   }
 }
