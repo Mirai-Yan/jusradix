@@ -76,7 +76,7 @@ function makeSerifLabelSprite(
     toneMapped: false,
   });
   const sprite = new THREE.Sprite(mat);
-  const worldH = emphasized ? 5.6 : 4.5;
+  const worldH = emphasized ? 11.5 : 8.5;
   sprite.scale.set((c.width / c.height) * worldH, worldH, 1);
   return { sprite, tex, mat };
 }
@@ -170,7 +170,7 @@ export default function StarMap3D({
             const emphasized = n.foundation || n.r >= 9;
             const { sprite, tex: lTex, mat: lMat } = makeSerifLabelSprite(THREE, n.label, style, emphasized, anisotropy);
             disposables.push(lTex, lMat);
-            sprite.position.y = -(n.r * 1.4 + 4.4);
+            sprite.position.y = -(n.r * 1.45 + (emphasized ? 8.5 : 6.5));
             group.add(sprite);
           }
           return group;
