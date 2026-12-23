@@ -6,7 +6,7 @@
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v6";
+const VERSION = "v7";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;

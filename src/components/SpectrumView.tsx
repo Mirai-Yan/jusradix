@@ -174,7 +174,7 @@ export default function SpectrumView({
         </label>
       </div>
 
-      <div ref={wrap} className="relative overflow-x-auto rounded-lg border border-border bg-surface">
+      <div ref={wrap} className="card relative overflow-x-auto !rounded-2xl">
         <svg width={width} height={height} role="img" aria-label={`学术光谱：${spectrum.title}`}>
           <defs>
             <marker id="sp-arrow" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto">

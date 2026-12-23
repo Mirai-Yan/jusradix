@@ -42,35 +42,41 @@ export default function Home() {
             顺着具体争议，一路追到各家学说的根本分歧。
           </p>
 
-          <form
-            action="/ask/"
-            method="get"
-            className="mt-9 flex items-center border-b-2 border-border-2 pb-2 transition-colors focus-within:border-accent"
-          >
+          <form action="/ask/" method="get" className="glass-search mt-9 flex items-center gap-3 rounded-2xl px-4 py-2.5">
+            <svg width="17" height="17" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+              <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+              <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+            </svg>
             <label htmlFor="home-q" className="sr-only">
               输入一个刑法问题
             </label>
             <input
               id="home-q"
               name="q"
+              type="text"
+              autoComplete="off"
               placeholder="搜一个问题、罪名或学者，比如偶然防卫"
-              className="min-w-0 flex-1 bg-transparent font-serif text-base text-ink outline-none placeholder:text-ink-3 sm:text-lg"
+              className="bare-input min-w-0 flex-1 font-serif text-base text-ink placeholder:text-ink-3 sm:text-[17px]"
             />
-            <button type="submit" className="btn btn-primary ml-3 shrink-0 !px-4 !py-1.5">
+            <button type="submit" className="btn btn-primary shrink-0 !rounded-xl !px-4 !py-1.5">
               追问
             </button>
           </form>
 
-          <div className="mt-4 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs text-ink-3">
-            <span>常问</span>
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-xs text-ink-3">
+            <span className="mr-1">常问</span>
             {EXAMPLES.slice(0, 4).map((e) => (
-              <Link key={e} href={`/ask/?q=${encodeURIComponent(e)}`} className="text-ink-2 hover:text-ink hover:underline underline-offset-4">
+              <a
+                key={e}
+                href={`/ask/?q=${encodeURIComponent(e)}`}
+                className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
+              >
                 {e}
-              </Link>
+              </a>
             ))}
-            <Link href="/case/" className="text-accent-ink hover:underline underline-offset-4">
+            <a href="/case/" className="ml-1 text-accent-ink hover:underline underline-offset-4">
               或分析一段案情
-            </Link>
+            </a>
           </div>
         </div>
       </section>

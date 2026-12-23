@@ -39,7 +39,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script dangerouslySetInnerHTML={{ __html: THEME_BOOT_SCRIPT }} />
       </head>
       <body className="min-h-screen">
-        <header className="sticky top-0 z-40 border-b border-border bg-bg/92 backdrop-blur">
+        <header className="glass-header sticky top-0 z-40">
           <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4 sm:gap-5">
             <Link href="/" className="flex shrink-0 items-center gap-2.5 font-serif text-[17px] font-bold tracking-[0.06em]">
               <span aria-hidden className="inline-block h-3.5 w-[3px] rounded-full bg-accent" />

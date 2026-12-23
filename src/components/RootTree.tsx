@@ -56,7 +56,7 @@ export default function RootTree({
   const canopy = useMemo(() => downstream(ix, rootId).direct.map((p) => p.question), [ix, rootId]);
   const shownLeaves = canopy.slice(0, MAX_LEAVES);
   const leafRows = shownLeaves.length > 3 ? 2 : shownLeaves.length > 0 ? 1 : 0;
-  const top = leafRows === 0 ? 74 : 58 + leafRows * 58 + 42;
+  const top = leafRows === 0 ? 74 : 62 + leafRows * 66 + 40;
 
   const layout = useMemo(
     () => layoutRootTree(tree, { collapsed, heights, top, gapY: 68 }),
@@ -72,7 +72,7 @@ export default function RootTree({
       const inRow = Math.min(perRow, shownLeaves.length - row * perRow);
       const col = i - row * perRow;
       const x = root.x + (col - (inRow - 1) / 2) * (CANOPY_NODE_W + 18) + (row % 2 ? 36 : 0);
-      return { qid, x, y: 24 + row * 58 };
+      return { qid, x, y: 24 + row * 66 };
     });
   }, [shownLeaves, leafRows, root.x]);
 
@@ -244,7 +244,7 @@ export default function RootTree({
 
   return (
     <div>
-      <div ref={fullscreenRef} className="relative overflow-hidden rounded-xl border border-border bg-surface [&:fullscreen]:rounded-none">
+      <div ref={fullscreenRef} className="card relative overflow-hidden !rounded-2xl [&:fullscreen]:!rounded-none">
         <div
           ref={viewportRef}
           className="relative cursor-grab touch-none select-none active:cursor-grabbing"
@@ -660,12 +660,14 @@ function NodeCard({
         left: n.x + offsetX - n.w / 2,
         top: n.y,
         width: n.w,
-        background: foundation ? "var(--accent-soft)" : "var(--surface)",
+        background: foundation ? "var(--accent-soft)" : "var(--glass-bg-strong)",
+        backdropFilter: "blur(14px)",
+        WebkitBackdropFilter: "blur(14px)",
         borderWidth: isRoot || selected ? 1.5 : 1,
-        borderColor: selected ? "var(--accent)" : isRoot || foundation ? "var(--border-2)" : "var(--border)",
+        borderColor: selected ? "var(--accent)" : isRoot || foundation ? "var(--glass-border-hover)" : "var(--glass-border)",
         boxShadow: selected
-          ? "0 0 0 2.5px color-mix(in oklab, var(--accent) 18%, transparent), 0 8px 22px -12px rgb(var(--shadow-rgb) / 0.32)"
-          : "0 1px 2px rgb(var(--shadow-rgb) / 0.05), 0 6px 16px -12px rgb(var(--shadow-rgb) / 0.2)",
+          ? "0 0 0 2.5px color-mix(in oklab, var(--accent) 18%, transparent), var(--glass-shadow)"
+          : "var(--glass-shadow)",
         cursor: "pointer",
       }}
     >

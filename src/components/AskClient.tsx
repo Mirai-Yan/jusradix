@@ -42,20 +42,26 @@ export default function AskClient({ bundle }: { bundle: Bundle }) {
           e.preventDefault();
           go(draft.trim());
         }}
-        className="flex gap-2"
+        className="glass-search flex items-center gap-3 rounded-2xl px-4 py-2.5"
       >
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+          <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+          <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+        </svg>
         <label htmlFor="ask-input" className="sr-only">
           输入一个刑法问题
         </label>
         <input
           id="ask-input"
+          type="text"
+          autoComplete="off"
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
-          placeholder="输入一个刑法问题，例如：偶然防卫怎么处理"
-          className="min-w-0 flex-1 rounded-lg border border-border bg-surface px-4 py-2.5 font-serif text-base outline-none focus:border-ink-3"
+          placeholder="输入一个刑法问题，例如 偶然防卫怎么处理"
+          className="bare-input min-w-0 flex-1 font-serif text-base text-ink placeholder:text-ink-3"
           autoFocus
         />
-        <button type="submit" className="btn btn-primary !px-5">
+        <button type="submit" className="btn btn-primary shrink-0 !rounded-xl !px-5 !py-1.5">
           提问
         </button>
       </form>
