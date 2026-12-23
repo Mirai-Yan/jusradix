@@ -13,7 +13,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  return { title: `${getIndex().spectrum.get(id)?.title ?? ""} · 法脉·刑法学` };
+  return { title: getIndex().spectrum.get(id)?.title ?? "学术光谱" };
 }
 
 export default async function SpectrumPage({ params }: { params: Promise<{ id: string }> }) {

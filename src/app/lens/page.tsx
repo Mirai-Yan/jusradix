@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/ui";
 import { makeBundle } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "根据论透镜 · 法脉·刑法学" };
+export const metadata = { title: "根据论透镜" };
 
 export default function LensPage() {
   const bundle = makeBundle(getIndex());

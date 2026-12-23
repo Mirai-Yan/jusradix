@@ -17,7 +17,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  return { title: `${getIndex().scholar.get(id)?.name ?? ""} · 法脉·刑法学` };
+  return { title: getIndex().scholar.get(id)?.name ?? "学者" };
 }
 
 export default async function ScholarPage({ params }: { params: Promise<{ id: string }> }) {

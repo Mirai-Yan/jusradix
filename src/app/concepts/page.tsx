@@ -4,7 +4,7 @@ import { getIndex } from "@/lib/content";
 import { AREA_LABEL, AREA_ORDER } from "@/lib/schema";
 import { IconStar } from "@/components/icons";
 
-export const metadata = { title: "专题 · 法脉·刑法学" };
+export const metadata = { title: "专题目录" };
 
 export default function ConceptsPage() {
   const ix = getIndex();

@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/ui";
 import { makeBundle } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "提问 · 法脉·刑法学" };
+export const metadata = { title: "提问" };
 
 export default function AskPage() {
   const bundle = makeBundle(getIndex());

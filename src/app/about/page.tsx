@@ -3,7 +3,7 @@ import TocLayout from "@/components/TocLayout";
 import { PageHeader, SectionTitle } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "关于 · 法脉·刑法学" };
+export const metadata = { title: "关于" };
 
 export default function AboutPage() {
   const { db } = getIndex();

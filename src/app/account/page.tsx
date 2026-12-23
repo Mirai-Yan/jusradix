@@ -2,7 +2,7 @@ import AccountClient from "@/components/AccountClient";
 import { PageHeader } from "@/components/ui";
 import { ONLINE_DEMO } from "@/lib/deploy";
 
-export const metadata = { title: `${ONLINE_DEMO ? "我的学习记录" : "我的账户"} · 法脉·刑法学` };
+export const metadata = { title: ONLINE_DEMO ? "我的学习记录" : "我的账户" };
 
 export default function AccountPage() {
   return (

@@ -7,7 +7,7 @@ import { entityKey } from "@/lib/load";
 import { DB_KEYS, RELATION_LABEL } from "@/lib/schema";
 import { workCitation } from "@/lib/view";
 
-export const metadata = { title: "审核台 · 法脉·刑法学" };
+export const metadata = { title: "审核台" };
 
 const KIND_LABEL: Record<string, string> = {
   jurisdictions: "法域",

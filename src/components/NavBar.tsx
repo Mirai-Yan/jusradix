@@ -50,6 +50,11 @@ export default function NavBar() {
       .catch(() => {});
   }, [cmdOpen]);
 
+  // 路由真正切换后再收起下拉菜单，避免点击瞬间卸载 <Link> 导致偶发不跳转
+  useEffect(() => {
+    setMoreOpen(false);
+  }, [path]);
+
   useEffect(() => {
     if (!moreOpen) return;
     const onDown = (e: PointerEvent) => {
@@ -101,8 +106,8 @@ export default function NavBar() {
 
   return (
     <>
-      <nav className="flex min-w-0 flex-1 items-center gap-1 text-sm sm:gap-2" aria-label="主导航">
-        <div className="no-scrollbar flex min-w-0 items-center gap-1 overflow-x-auto sm:gap-2">
+      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-sm sm:gap-1.5" aria-label="主导航">
+        <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-1.5">
           {PRIMARY.map((n) => {
             const active = isActive(n.href);
             return (
@@ -110,7 +115,7 @@ export default function NavBar() {
                 key={n.href}
                 href={n.href}
                 aria-current={active ? "page" : undefined}
-                className={`shrink-0 rounded-md px-2.5 py-1 transition-colors ${
+                className={`shrink-0 rounded-md px-2 py-1 transition-colors sm:px-2.5 ${
                   active ? "font-medium text-ink" : "text-ink-2 hover:bg-surface-2 hover:text-ink"
                 }`}
               >
@@ -126,7 +131,7 @@ export default function NavBar() {
             aria-haspopup="menu"
             aria-expanded={moreOpen}
             onClick={() => setMoreOpen((o) => !o)}
-            className={`inline-flex items-center gap-1 rounded-md px-2.5 py-1 transition-colors ${
+            className={`inline-flex items-center gap-1 rounded-md px-2 py-1 transition-colors sm:px-2.5 ${
               moreActive || moreOpen ? "font-medium text-ink" : "text-ink-2 hover:bg-surface-2 hover:text-ink"
             }`}
           >
@@ -138,7 +143,7 @@ export default function NavBar() {
           {moreOpen && (
             <div
               role="menu"
-              className="card absolute right-0 top-full z-50 mt-2 w-52 p-1.5 text-sm sm:left-0 sm:right-auto"
+              className="card absolute right-0 top-full z-50 mt-2 w-52 overflow-hidden py-1 text-sm sm:left-0 sm:right-auto"
               style={{ boxShadow: "var(--elev-3)" }}
             >
               {MORE.map((m) => (
@@ -146,8 +151,7 @@ export default function NavBar() {
                   key={m.href}
                   href={m.href}
                   role="menuitem"
-                  onClick={() => setMoreOpen(false)}
-                  className={`flex items-baseline justify-between rounded-lg px-2.5 py-1.5 transition-colors hover:bg-surface-2 ${
+                  className={`flex items-baseline justify-between px-3.5 py-2 transition-colors hover:bg-surface-2 ${
                     isActive(m.href) ? "font-medium text-ink" : "text-ink-2 hover:text-ink"
                   }`}
                 >

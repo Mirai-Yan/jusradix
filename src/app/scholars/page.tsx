@@ -2,7 +2,7 @@ import Link from "next/link";
 import { JurDot, PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "学者 · 法脉·刑法学" };
+export const metadata = { title: "学者谱系" };
 
 export default function ScholarsPage() {
   const ix = getIndex();

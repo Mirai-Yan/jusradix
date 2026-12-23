@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/ui";
 import { makeBundle } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "练习 · 法脉·刑法学" };
+export const metadata = { title: "练习与自测" };
 
 export default function PracticePage() {
   return (

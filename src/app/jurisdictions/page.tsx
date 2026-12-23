@@ -4,7 +4,7 @@ import { JurDot, PageHeader, SectionTitle } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { toLaneEvents } from "@/lib/view";
 
-export const metadata = { title: "法域 · 法脉·刑法学" };
+export const metadata = { title: "六个法域" };
 
 export default function JurisdictionsPage() {
   const ix = getIndex();

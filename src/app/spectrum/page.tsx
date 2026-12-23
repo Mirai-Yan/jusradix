@@ -2,7 +2,7 @@ import Link from "next/link";
 import { PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "学术光谱 · 法脉·刑法学" };
+export const metadata = { title: "学术光谱" };
 
 export default function SpectraPage() {
   const ix = getIndex();

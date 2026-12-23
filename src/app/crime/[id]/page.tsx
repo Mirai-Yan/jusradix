@@ -15,7 +15,7 @@ export function generateStaticParams() {
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }) {
   const { id } = await params;
-  return { title: `${getIndex().crime.get(id)?.name ?? ""} · 法脉·刑法学` };
+  return { title: getIndex().crime.get(id)?.name ?? "罪名" };
 }
 
 export default async function CrimePage({ params }: { params: Promise<{ id: string }> }) {

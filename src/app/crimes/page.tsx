@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { workCitation } from "@/lib/view";
 
-export const metadata = { title: "罪名 · 法脉·刑法学" };
+export const metadata = { title: "罪名卡片" };
 
 export default function CrimesPage() {
   const ix = getIndex();
