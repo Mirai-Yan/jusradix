@@ -114,6 +114,7 @@ export default function NavBar() {
               <Link
                 key={n.href}
                 href={n.href}
+                prefetch={false}
                 aria-current={active ? "page" : undefined}
                 className={`shrink-0 rounded-md px-2 py-1 transition-colors sm:px-2.5 ${
                   active ? "font-medium text-ink" : "text-ink-2 hover:bg-surface-2 hover:text-ink"
@@ -147,7 +148,7 @@ export default function NavBar() {
               style={{ boxShadow: "var(--elev-3)" }}
             >
               {MORE.map((m) => (
-                <Link
+                <a
                   key={m.href}
                   href={m.href}
                   role="menuitem"
@@ -157,7 +158,7 @@ export default function NavBar() {
                 >
                   <span>{m.label}</span>
                   <span className="text-xs text-ink-3">{m.hint}</span>
-                </Link>
+                </a>
               ))}
             </div>
           )}

@@ -49,7 +49,7 @@ export default function HomeDirectory({ groups }: { groups: DirectoryGroup[] }) 
 
       <div className="divide-y divide-border" role="tabpanel">
         {current.items.map((c) => (
-          <Link key={c.id} href={`/concept/${c.id}/`} className="group flex items-baseline py-3.5">
+          <Link key={c.id} href={`/concept/${c.id}/`} prefetch={false} className="group flex items-baseline py-3.5">
             <div className="min-w-0">
               <div className="flex items-center gap-2.5">
                 <span className="font-serif text-[16px] font-semibold group-hover:underline underline-offset-4">{c.name}</span>

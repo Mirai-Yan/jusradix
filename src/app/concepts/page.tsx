@@ -27,7 +27,7 @@ export default function ConceptsPage() {
               {g.list.map((c) => (
                 <div key={c.id} className="card p-4">
                   <div className="flex flex-wrap items-baseline gap-2">
-                    <Link href={`/concept/${c.id}/`} className="font-serif text-lg font-bold hover:underline">
+                    <Link href={`/concept/${c.id}/`} prefetch={false} className="font-serif text-lg font-bold hover:underline">
                       {c.kind === "foundation" && <span className="mr-1 text-accent-ink"><IconStar size={13} filled /><span className="sr-only">根据论</span></span>}
                       {c.name}
                     </Link>
@@ -37,7 +37,7 @@ export default function ConceptsPage() {
                     {(ix.questionsOfConcept.get(c.id) ?? []).map((q) => (
                       <li key={q.id} className="flex items-start gap-2">
                         <span className="shrink-0 scale-90"><LevelBadge level={q.level} /></span>
-                        <Link href={`/question/${q.id}/`} className="hover:underline">
+                        <Link href={`/question/${q.id}/`} prefetch={false} className="hover:underline">
                           {q.text}
                         </Link>
                       </li>

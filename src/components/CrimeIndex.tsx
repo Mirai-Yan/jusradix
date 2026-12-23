@@ -53,6 +53,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
                       <li key={r.id}>
                         <Link
                           href={`/crime/${r.id}/`}
+                          prefetch={false}
                           className="chip hover:bg-surface-2"
                           title={`${r.article ? `刑法${r.article} · ` : ""}《刑法学》第 ${r.pages} 页${r.done ? "" : " · 要点待整理"}`}
                         >

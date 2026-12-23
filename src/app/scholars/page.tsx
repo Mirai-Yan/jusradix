@@ -25,7 +25,7 @@ export default function ScholarsPage() {
                 .sort((a, b) => (a.born ?? 3000) - (b.born ?? 3000))
                 .map((s) => (
                   <li key={s.id}>
-                    <Link href={`/scholar/${s.id}/`} className="link">
+                    <Link href={`/scholar/${s.id}/`} prefetch={false} className="link">
                       {s.name}
                     </Link>
                     <span className="text-ink-3">
