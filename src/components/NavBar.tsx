@@ -34,7 +34,8 @@ export default function NavBar() {
   const moreRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
-  const isActive = (href: string) => path === href || (href !== "/" && path.startsWith(href));
+  const normPath = path.endsWith("/") ? path : `${path}/`;
+  const isActive = (href: string) => normPath === href || (href !== "/" && normPath.startsWith(href));
   const moreActive = MORE.some((m) => isActive(m.href));
 
   // 加载轻量索引（首次打开 ⌘K 时拉取一次）
@@ -100,22 +101,24 @@ export default function NavBar() {
 
   return (
     <>
-      <nav className="no-scrollbar flex min-w-0 flex-1 items-center gap-1 overflow-x-auto text-sm sm:gap-2" aria-label="主导航">
-        {PRIMARY.map((n) => {
-          const active = isActive(n.href);
-          return (
-            <Link
-              key={n.href}
-              href={n.href}
-              aria-current={active ? "page" : undefined}
-              className={`shrink-0 rounded-md px-2.5 py-1 transition-colors ${
-                active ? "font-medium text-ink" : "text-ink-2 hover:bg-surface-2 hover:text-ink"
-              }`}
-            >
-              {n.label}
-            </Link>
-          );
-        })}
+      <nav className="flex min-w-0 flex-1 items-center gap-1 text-sm sm:gap-2" aria-label="主导航">
+        <div className="no-scrollbar flex min-w-0 items-center gap-1 overflow-x-auto sm:gap-2">
+          {PRIMARY.map((n) => {
+            const active = isActive(n.href);
+            return (
+              <Link
+                key={n.href}
+                href={n.href}
+                aria-current={active ? "page" : undefined}
+                className={`shrink-0 rounded-md px-2.5 py-1 transition-colors ${
+                  active ? "font-medium text-ink" : "text-ink-2 hover:bg-surface-2 hover:text-ink"
+                }`}
+              >
+                {n.label}
+              </Link>
+            );
+          })}
+        </div>
 
         <div ref={moreRef} className="relative shrink-0">
           <button
@@ -135,7 +138,7 @@ export default function NavBar() {
           {moreOpen && (
             <div
               role="menu"
-              className="card absolute left-0 top-full z-50 mt-2 w-52 p-1.5 text-sm"
+              className="card absolute right-0 top-full z-50 mt-2 w-52 p-1.5 text-sm sm:left-0 sm:right-auto"
               style={{ boxShadow: "var(--elev-3)" }}
             >
               {MORE.map((m) => (
