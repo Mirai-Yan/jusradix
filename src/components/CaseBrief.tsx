@@ -106,22 +106,24 @@ export default function CaseBrief({
                     <label className="sr-only" htmlFor={`fact-${f.id}`}>
                       修改第 {i + 1} 条事实
                     </label>
-                    <textarea
-                      id={`fact-${f.id}`}
-                      autoFocus
-                      rows={2}
-                      value={draft}
-                      maxLength={160}
-                      onChange={(e) => setDraft(e.target.value)}
-                      onKeyDown={(e) => {
-                        if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
-                          e.preventDefault();
-                          saveEdit(f.id);
-                        }
-                        if (e.key === "Escape") cancelEdit();
-                      }}
-                      className="w-full resize-none rounded-md border border-border bg-surface px-2 py-1.5 text-sm outline-none"
-                    />
+                    <div className="glass-search rounded-xl px-2.5 py-1.5">
+                      <textarea
+                        id={`fact-${f.id}`}
+                        autoFocus
+                        rows={2}
+                        value={draft}
+                        maxLength={160}
+                        onChange={(e) => setDraft(e.target.value)}
+                        onKeyDown={(e) => {
+                          if (e.key === "Enter" && !e.shiftKey && !e.nativeEvent.isComposing) {
+                            e.preventDefault();
+                            saveEdit(f.id);
+                          }
+                          if (e.key === "Escape") cancelEdit();
+                        }}
+                        className="bare-input block w-full resize-none text-sm text-ink"
+                      />
+                    </div>
                     <div className="mt-1.5 flex gap-2">
                       <button className="btn !px-2.5 !py-0.5 !text-[13px]" onClick={() => saveEdit(f.id)}>
                         <IconCheck size={14} />
@@ -210,11 +212,12 @@ export default function CaseBrief({
                         <span className="brief-mark" aria-hidden />
                         <span className="sr-only">其他回答</span>
                         <input
+                          type="text"
                           value={a.other}
                           maxLength={120}
                           onChange={(e) => setAnswers((x) => ({ ...x, [q.id]: { picked: q.multi ? a.picked : [], other: e.target.value } }))}
                           placeholder="其他…（自己写）"
-                          className="min-w-0 flex-1 bg-transparent text-sm outline-none"
+                          className="bare-input min-w-0 flex-1 text-sm text-ink placeholder:text-ink-3"
                         />
                       </label>
                     </div>
@@ -229,18 +232,22 @@ export default function CaseBrief({
             <label htmlFor="brief-note" className="text-sm font-medium">
               还有要补充或更正的？
             </label>
-            <textarea
-              id="brief-note"
-              rows={3}
-              maxLength={600}
-              value={note}
-              onChange={(e) => setNote(e.target.value)}
-              placeholder="例如：其实乙是先动手的；甲事后把钱还了一半……"
-              className="mt-1.5 w-full resize-none rounded-lg border border-border bg-surface px-3 py-2 text-sm leading-relaxed outline-none"
-            />
-            <button className="btn mt-2 w-full sm:w-auto" disabled={!canReply} onClick={submit}>
-              {busy ? "AI 正在更新理解…" : "提交回答，更新理解"}
-            </button>
+            <div className="glass-search mt-2 overflow-hidden rounded-2xl">
+              <textarea
+                id="brief-note"
+                rows={3}
+                maxLength={600}
+                value={note}
+                onChange={(e) => setNote(e.target.value)}
+                placeholder="例如：其实乙是先动手的；甲事后把钱还了一半……"
+                className="bare-input block w-full resize-none px-3.5 py-2.5 text-sm leading-relaxed text-ink placeholder:text-ink-3"
+              />
+              <div className="flex justify-end border-t border-border/70 px-3 py-2">
+                <button type="button" className="btn !rounded-xl !px-3.5 !py-1 !text-xs" disabled={!canReply} onClick={submit}>
+                  {busy ? "AI 正在更新理解…" : "提交回答，更新理解"}
+                </button>
+              </div>
+            </div>
           </div>
         </section>
       </div>

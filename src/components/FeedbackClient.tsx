@@ -55,7 +55,6 @@ function Inner() {
     if (user) loadMine();
   };
 
-  const field = "w-full rounded-lg border border-border bg-surface px-3 py-2";
   return (
     <div className="grid gap-8 md:grid-cols-5">
       <form onSubmit={submit} className="card space-y-4 p-5 md:col-span-3">
@@ -80,13 +79,33 @@ function Inner() {
           </p>
         )}
         <label className="block text-sm">
-          <span className="mb-1 block text-ink-2">{kind === "error" ? "哪里有误？正确的应该是什么？有原文出处的话请一并写上" : "你的想法"}</span>
-          <textarea className={field} rows={6} value={body} onChange={(e) => setBody(e.target.value)} required minLength={5} maxLength={2000} />
-          <span className="mt-1 block text-right text-xs text-ink-3">{body.length} / 2000</span>
+          <span className="mb-1.5 block text-ink-2">{kind === "error" ? "哪里有误？正确的应该是什么？有原文出处的话请一并写上" : "你的想法"}</span>
+          <div className="glass-search overflow-hidden rounded-2xl">
+            <textarea
+              className="bare-input block w-full resize-y px-4 py-3 text-sm leading-relaxed text-ink placeholder:text-ink-3"
+              rows={6}
+              value={body}
+              onChange={(e) => setBody(e.target.value)}
+              required
+              minLength={5}
+              maxLength={2000}
+            />
+            <div className="border-t border-border/70 px-4 py-1.5 text-right font-mono text-xs tabular-nums text-ink-3">
+              {body.length} / 2000
+            </div>
+          </div>
         </label>
         <label className="block text-sm">
-          <span className="mb-1 block text-ink-2">联系方式（选填，方便我们回复你）</span>
-          <input className={field} value={contact} onChange={(e) => setContact(e.target.value)} maxLength={300} />
+          <span className="mb-1.5 block text-ink-2">联系方式（选填，方便我们回复你）</span>
+          <div className="glass-search rounded-xl px-3.5 py-2">
+            <input
+              type="text"
+              className="bare-input w-full text-sm text-ink placeholder:text-ink-3"
+              value={contact}
+              onChange={(e) => setContact(e.target.value)}
+              maxLength={300}
+            />
+          </div>
         </label>
         {error && (
           <p className="text-sm" role="alert" style={{ color: "var(--status-serious)" }}>

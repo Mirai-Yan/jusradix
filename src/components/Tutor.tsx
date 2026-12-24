@@ -204,7 +204,7 @@ export default function Tutor() {
             <label htmlFor="tutor-input" className="sr-only">
               向 AI 助教提问
             </label>
-            <div className="flex items-end gap-2">
+            <div className="glass-search flex items-end gap-2 rounded-2xl px-3 py-2">
               <textarea
                 id="tutor-input"
                 ref={inputRef}
@@ -219,10 +219,10 @@ export default function Tutor() {
                 rows={2}
                 maxLength={800}
                 placeholder="输入问题，Enter 发送，Shift+Enter 换行"
-                className="min-w-0 flex-1 resize-none rounded-lg border border-border bg-surface px-3 py-2 text-sm leading-relaxed outline-none"
+                className="bare-input min-w-0 flex-1 resize-none text-sm leading-relaxed text-ink placeholder:text-ink-3"
               />
-              <button className="btn btn-primary !px-3" disabled={busy || !input.trim()} aria-label="发送">
-                <IconSend size={16} />
+              <button className="btn btn-primary shrink-0 !rounded-xl !px-3 !py-1.5" disabled={busy || !input.trim()} aria-label="发送">
+                <IconSend size={15} />
               </button>
             </div>
             <p className="mt-1.5 text-[11px] text-ink-3">AI 解答未经核实，仅供理解；结论以知识库中「已核实」的内容和原始文献为准。</p>

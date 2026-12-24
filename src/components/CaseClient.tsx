@@ -176,12 +176,13 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
       </ol>
 
       {stage === "input" && (
-        <div>
-          <div className="mb-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-ink-3">
-            <span>示例</span>
+        <div className="space-y-4">
+          <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
+            <span className="mr-1">示例</span>
             {sample && (
               <button
-                className="text-accent-ink hover:underline underline-offset-4"
+                type="button"
+                className="glass-pill rounded-full px-3 py-1 font-medium text-accent-ink"
                 onClick={() => setText(sample.text)}
                 title="填入输入框后再整理案情"
               >
@@ -191,7 +192,8 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
             {demos.map((d) => (
               <button
                 key={d.id}
-                className="text-ink-2 hover:text-ink hover:underline underline-offset-4"
+                type="button"
+                className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
                 onClick={() => {
                   setText(d.text);
                   setBrief(null);
@@ -203,35 +205,52 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
               </button>
             ))}
           </div>
-          <label htmlFor="case-text" className="sr-only">
-            案情
-          </label>
-          <textarea
-            id="case-text"
-            value={text}
-            onChange={(e) => setText(e.target.value)}
-            rows={6}
-            maxLength={2000}
-            placeholder="用自己的话说说发生了什么，不必讲究措辞（2000 字以内）"
-            className="w-full rounded-lg border border-border bg-surface px-4 py-3 font-serif text-base leading-relaxed outline-none focus:border-ink-3"
-          />
-          <div className="mt-3 flex flex-wrap items-center gap-3">
-            <button className="btn btn-primary !px-5" disabled={busy || text.trim().length < 10} onClick={startBrief}>
-              {busy ? "正在整理" : "先确认案情"}
-            </button>
-            <button className="btn" disabled={busy || text.trim().length < 10} onClick={() => analyze({ text })}>
-              直接分析
-            </button>
-            <span className="font-mono text-xs tabular-nums text-ink-3">{text.length} / 2000</span>
-            <span className="ml-auto text-xs text-ink-3">
-              {status === null
-                ? ""
-                : !status.configured
-                  ? "未配置模型，可点上方示例看预置结果"
-                  : status.accessCodeRequired
-                    ? "自定义案情需口令，内置示例可直接看"
-                    : `已连接 ${status.model}`}
-            </span>
+
+          <div className="glass-search overflow-hidden rounded-2xl">
+            <label htmlFor="case-text" className="sr-only">
+              案情
+            </label>
+            <textarea
+              id="case-text"
+              value={text}
+              onChange={(e) => setText(e.target.value)}
+              rows={6}
+              maxLength={2000}
+              placeholder="用自己的话说说发生了什么，不必讲究措辞（2000 字以内）"
+              className="bare-input block w-full resize-y px-5 pb-3 pt-4 font-serif text-base leading-relaxed text-ink placeholder:text-ink-3"
+            />
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border/70 px-4 py-2.5">
+              <div className="flex flex-wrap items-center gap-3 text-xs text-ink-3">
+                <span className="font-mono tabular-nums">{text.length} / 2000</span>
+                <span>
+                  {status === null
+                    ? ""
+                    : !status.configured
+                      ? "未配置模型，可点上方示例看预置结果"
+                      : status.accessCodeRequired
+                        ? "自定义案情需口令，内置示例可直接看"
+                        : `已连接 ${status.model}`}
+                </span>
+              </div>
+              <div className="flex items-center gap-2">
+                <button
+                  type="button"
+                  className="btn !rounded-xl !px-3.5 !py-1.5"
+                  disabled={busy || text.trim().length < 10}
+                  onClick={() => analyze({ text })}
+                >
+                  直接分析
+                </button>
+                <button
+                  type="button"
+                  className="btn btn-primary !rounded-xl !px-4 !py-1.5"
+                  disabled={busy || text.trim().length < 10}
+                  onClick={startBrief}
+                >
+                  {busy ? "正在整理" : "先确认案情"}
+                </button>
+              </div>
+            </div>
           </div>
         </div>
       )}

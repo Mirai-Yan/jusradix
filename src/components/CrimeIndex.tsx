@@ -28,14 +28,21 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   return (
     <div>
       <div className="mb-6 flex flex-wrap items-center gap-3">
-        <input
-          type="search"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="搜索罪名或条文号，如：诈骗、264"
-          aria-label="搜索罪名"
-          className="w-full max-w-sm rounded-lg border border-border bg-surface px-3 py-2"
-        />
+        <div className="glass-search flex w-full max-w-sm items-center gap-2.5 rounded-2xl px-3.5 py-2">
+          <svg width="15" height="15" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+            <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+            <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+          </svg>
+          <input
+            type="text"
+            autoComplete="off"
+            value={q}
+            onChange={(e) => setQ(e.target.value)}
+            placeholder="搜索罪名或条文号，如 诈骗、264"
+            aria-label="搜索罪名"
+            className="bare-input min-w-0 flex-1 text-sm text-ink placeholder:text-ink-3"
+          />
+        </div>
         <span className="text-sm text-ink-3">
           {filtered.length} / {rows.length} 个罪名
         </span>

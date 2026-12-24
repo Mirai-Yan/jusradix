@@ -34,7 +34,7 @@ export default function AccessCodeModal() {
 
   return (
     <div
-      className="fixed inset-0 z-[70] flex items-center justify-center bg-black/40 px-4 backdrop-blur-[2px]"
+      className="fixed inset-0 z-[70] flex items-center justify-center bg-black/35 px-4 backdrop-blur-md"
       onClick={(e) => {
         if (e.target === e.currentTarget) cancel();
       }}
@@ -44,25 +44,26 @@ export default function AccessCodeModal() {
         role="dialog"
         aria-modal="true"
         aria-label="输入访问口令"
-        className="card w-full max-w-sm p-5"
-        style={{ boxShadow: "var(--elev-3)" }}
+        className="glass-modal w-full max-w-sm p-5"
       >
         <h2 className="font-serif text-lg font-semibold">输入访问口令</h2>
         <p className="mt-1.5 text-xs leading-relaxed text-ink-2">{reason}</p>
-        <input
-          ref={inputRef}
-          type="password"
-          value={value}
-          onChange={(e) => setValue(e.target.value)}
-          placeholder="请输入口令"
-          autoComplete="off"
-          className="mt-4 w-full rounded-lg border border-border bg-surface px-3 py-2 text-sm outline-none"
-        />
+        <div className="glass-search mt-4 rounded-xl px-3.5 py-2">
+          <input
+            ref={inputRef}
+            type="password"
+            value={value}
+            onChange={(e) => setValue(e.target.value)}
+            placeholder="请输入口令"
+            autoComplete="off"
+            className="bare-input w-full text-sm text-ink placeholder:text-ink-3"
+          />
+        </div>
         <div className="mt-4 flex justify-end gap-2">
-          <button type="button" onClick={cancel} className="btn">
+          <button type="button" onClick={cancel} className="btn !rounded-xl">
             取消
           </button>
-          <button type="submit" disabled={!value.trim()} className="btn btn-primary">
+          <button type="submit" disabled={!value.trim()} className="btn btn-primary !rounded-xl">
             确认
           </button>
         </div>
