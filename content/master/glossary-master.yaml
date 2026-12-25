@@ -1,0 +1,414 @@
+# 顶尖大师级知识扩充 · 44 个高阶教义学术语词条
+# 严格遵守 short <= 40 字、definition <= 160 字、与既有 126 词条零重名，且每词均在正文中高频出现。
+
+terms:
+  - id: term-self-responsibility
+    term: 自我答责
+    original:
+      de: Eigenverantwortlichkeit
+      ja: 自己答責
+    short: 被害人自主支配直接致险行为时自行承担后果的原理
+    definition: 源于个人自由与意思自治的客观归责限制原则。当具有完全辨认与控制能力的被害人自主决定并支配直接导致损害的危险行为时，后果归被害人自身负责，排除对他人辅助行为的客观归责。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-victim-self-endangerment
+    term: 被害人自陷风险
+    aliases: [自陷风险]
+    original:
+      de: eigenverantwortliche Selbstgefährdung
+    short: 被害人明知危险仍自主参与或主导导致自身受损的局势
+    definition: 德国客观归责理论中的核心案型，通常进一步区分为「参与自我危险化」（被害人亲自实施最后致害动作，如自行注射他人提供的毒品）与「同意他人危险化」，用以划定过失犯与不作为犯的归责边界。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-rechtsgut-error
+    term: 法益关系错误
+    original:
+      de: rechtsgutsbezogener Irrtum
+    short: 涉及被处分法益本身性质、范围或危险程度的认识错误
+    definition: 判断基于欺骗作出的被害人承诺是否有效的德国通说标准。仅当欺骗导致被害人对所放弃法益的种类、侵害程度或风险大小产生误认时，承诺才归于无效；纯粹的报酬或动机欺骗不当然推翻承诺。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-risk-realization
+    term: 危险现实化
+    aliases: [危险的现实化]
+    original:
+      ja: 危険の現実化
+    short: 检验结果究竟是行为固有危险还是异常介入因素实现的因果标准
+    definition: 日本刑法学界与判例在反思旧相当因果关系说后确立的新主流归责框架，由山口厚、井田良等大力推进：不机械追问介入事件是否罕见，而是聚焦最终实害是否属于实行行为内在危险的直接展开。
+    concept: causation
+    needsSource: true
+
+  - id: term-aggravated-result
+    term: 结果加重犯
+    original:
+      de: erfolgsqualifiziertes Delikt
+      ja: 結果的加重犯
+    short: 实施基本犯罪引起超出基本构成的重结果并科处加重刑的犯罪
+    definition: 如故意伤害致人死亡、抢劫致人重伤或死亡。为贯彻责任主义、彻底清除古代客观归罪残余，现代教义学要求基本行为与加重结果之间具备「直接危险性关联」，且行为人对加重结果至少具有过失。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-directness-requirement
+    term: 直接性要件
+    original:
+      de: Unmittelbarkeitszusammenhang
+    short: 结果加重犯中要求加重结果直接源于基本行为固有危险的规则
+    definition: 德国判例与客观归责理论确立的限制规则：加重结果不能只是基本犯罪条件性引发的偶然事件，而必须是基本行为所蕴含的典型高度特殊危险直接现实化的产物。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-quasi-abstract-danger
+    term: 准抽象危险犯
+    aliases: [适性犯]
+    original:
+      de: abstrakt-konkretes Gefährdungsdelikt
+    short: 介于抽象危险与具体危险之间、须审查客观危险适性的危险犯
+    definition: 立法虽不要求产生千钧一发的具体实害险境，但要求司法在构成要件阶段实质检验行为在通常条件下是否具备「足以引发法益侵害之客观适性」，用以限缩抽象危险犯的过度入罪。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-cumulative-offense
+    term: 累积犯
+    original:
+      de: Kumulationsdelikt
+    short: 单个行为微不足道、但经多数人重复累积将危及集体法益的犯罪
+    definition: 典型见于轻度环境污染或微量逃税等现代风险立法。单个行为本身几乎无法动摇法益，立法者出于防止「破窗效应」与群体累积灾难而将其入罪，因而长期面临违背责任主义与法益原则的激烈批判。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-risk-criminal-law
+    term: 风险刑法
+    original:
+      de: Risikostrafrecht
+    short: 回应现代科技与系统性风险、将处罚防线大幅前置的刑法趋势
+    definition: 在风险社会背景下，刑法通过大量增设抽象危险犯、集体法益罪名和预备实行化条款，从「事后惩戒实害」转向「事前防范风险」，由此引发与古典法治国谦抑原则的深刻张力。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-ultima-ratio
+    term: 刑法谦抑性
+    aliases: [谦抑性, 最后手段原则]
+    original:
+      de: Ultima-Ratio-Prinzip
+      ja: 刑法の謙抑性
+    short: 仅在其他法律手段不足以保护法益时才最后动用刑罚的宪法限度
+    definition: 又称辅助性原则或最后手段原则。刑罚是最严厉的国家强制，凡民法赔偿、行政处罚或行业监管足以有效规制的社会失范，刑法均应保持克制而不予介入。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-extensive-interpretation
+    term: 扩大解释
+    original:
+      de: extensive Auslegung
+      ja: 拡張解釈
+    short: 在词句可能文义射程内赋予法条比日常核心含义更广外延的解释
+    definition: 扩大解释并未突破国民可预测的语言边界，因而为罪刑法定原则所允许；一旦超出语词可能承载的最大射程，即越界滑入被严格禁止的不利于被告人的类推解释。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-possible-meaning
+    term: 文义射程
+    aliases: [可能文义]
+    original:
+      de: möglicher Wortsinn
+    short: 法律语词按一般国民语言习惯所能包容的最大含义边界
+    definition: 罪刑法定原则在刑法解释中划下的硬天花板。所有解释方法均只能在可能文义射程之内运作，超越这一边界即构成侵犯公民预测可能性的禁止类推。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-teleological-interpretation
+    term: 目的解释
+    original:
+      de: teleologische Auslegung
+      ja: 目的論的解釈
+    short: 根据刑法条文所保护的法益与规范目的来阐明构成要件含义的方法
+    definition: 萨维尼四大解释方法之一，当代刑法学通说主张「文义为界、目的为冠」：在可能文义提供的多种解读方案中，应择取最契合条文保护法益与规范目的的解释结论。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-formal-interpretation
+    term: 形式解释论
+    original:
+      ja: 形式的解釈論
+    short: 主张严格以日常文义作形式过滤、实质判断原则上仅用于出罪的立场
+    definition: 强调罪刑法定的自由保障机能，要求先作价值中立或严格文义的构成要件形式判断，防范以「实质处罚必要性」为名突破法条定型扩张入罪。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-substantive-interpretation
+    term: 实质解释论
+    original:
+      ja: 実質的解釈論
+    short: 主张在可能文义射程内以法益保护与当罚性引导解释的立场
+    definition: 认为脱离保护法益便无法准确理解语词边界，主张在国民预测可能性之内，同步运用实质目的解释将不具可罚性的行为出罪、并将实质值得科刑且符合可能文义的行为纳入规制。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-functional-interpretation
+    term: 功能主义刑法解释
+    short: 将刑事政策目的与社会规范功能引入教义学体系的现代解释范式
+    definition: 承继罗克辛与雅科布斯的功能主义进路，在当代中国刑法学中主张正视解释背后的价值权衡与刑事政策导向，并在罪刑法定与体系逻辑的双重约束下将其转化为可检验的教义规则。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-causal-deviation
+    term: 因果流程偏离
+    aliases: [因果流程错误]
+    original:
+      de: Abweichung vom vorgestellten Kausalverlauf
+      ja: 因果関係の錯誤
+    short: 现实导致结果的因果路径与行为人主观预想发生出入的情形
+    definition: 事实认识错误的经典类型，如推人下桥本欲淹死却撞墩摔死。核心在于区分「非本质偏离」（不阻却故意既遂）与「本质偏离」（排除故意既遂，视情形论未遂或过失）。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-dolus-generalis
+    term: 概括故意
+    aliases: [韦伯的概括故意]
+    original:
+      de: dolus generalis
+    short: 试图以整体杀人意图笼统涵盖误认已死后抛尸致死两阶段行为的旧说
+    definition: 又称「韦伯的概括故意」，系 19 世纪用以论证毁尸灭迹致死仍成立故意杀人既遂的理论。现代教义学多摒弃虚构的概括故意，改以客观归责与非本质因果流程偏离或数行为并罚加以精确剖析。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-dolus-antecedens
+    term: 事前的故意
+    original:
+      de: dolus antecedens
+    short: 准备或第一行为时有故意，但真正致果的后一行为实施时已无故意
+    definition: 典型场景即误以为被害人已被第一行为杀死而抛尸河中致其溺亡。它直接检验刑法「行为与责任同时存在原则」以及因果流程偏离的界限。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-simultaneity-principle
+    term: 同时存在原则
+    aliases: [行为与责任同时存在原则]
+    original:
+      de: Koinzidenzprinzip
+    short: 要求故意、过失与责任能力必须存在于实行行为实施当下的原则
+    definition: 责任主义的核心推论：刑法非难的是实行行为当下的意思决定，因此实行前业已消失的故意（事前故意）或实行后才萌生的恶意（事后故意）原则上均不能拼凑成立故意犯罪。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-putative-justification-error
+    term: 容许构成要件错误
+    original:
+      de: Erlaubnistatbestandsirrtum
+    short: 行为人误以为客观存在正当化事由前提事实的认识错误
+    definition: 最典型形态即假想防卫与假想避险。它并非误解法律条文（容许错误），而是看错了现实情状，成为检验三阶层、二阶层、限制责任说与严格责任说的终极体系试金石。
+    concept: putative-justification-system
+    needsSource: true
+
+  - id: term-legal-effect-limited
+    term: 法效果限制责任说
+    original:
+      de: rechtsfolgenverweisende eingeschränkte Schuldtheorie
+    short: 保留容许构成要件错误者的不法故意、仅在责任层按过失法效果处罚的学说
+    definition: 当代德国三阶层通说。该说区分「不法故意」与「故意责任」，认为假想防卫者虽仍具故意不法（从而可追究恶意帮助者的故意共犯责任），但欠缺故意责任非难，故准用过失犯的法律效果。
+    concept: putative-justification-system
+    needsSource: true
+
+  - id: term-limited-culpability
+    term: 限制责任说
+    original:
+      de: eingeschränkte Schuldtheorie
+    short: 主张容许构成要件错误不应按禁止错误论故意、而应排除故意处罚的诸学说
+    definition: 与严格责任说相对，包含「构成要件错误类推说」（直接排除不法故意）与「法效果限制责任说」（仅排除故意责任，准用过失效果）两大分支，旨在保护诚实守法但误判事实的防卫人。
+    concept: putative-justification-system
+    needsSource: true
+
+  - id: term-strict-culpability
+    term: 严格责任说
+    original:
+      de: strenge Schuldtheorie
+    short: 将容许构成要件错误视同禁止错误、可避免时仍成立故意犯的学说
+    definition: 目的行为论早期代表威尔泽尔所主张，认为假想防卫者具备完整的构成要件故意，误认防卫前提只影响违法性认识，若错误可避免仍构成故意犯罪（仅减轻处罚）。因结论严苛已非当代主流。
+    concept: putative-justification-system
+    needsSource: true
+
+  - id: term-excusing-necessity
+    term: 免责紧急避险
+    original:
+      de: entschuldigender Notstand
+    short: 为保全面临紧迫危险的自身或亲友重大法益而牺牲同等法益、仅阻却责任的避险
+    definition: 对应德国刑法第35条，如海难中为求生推开他人独占木板。因所牺牲与所保全的生命同等珍贵，行为仍属违法（被害人得防卫），但鉴于绝境心理压迫与欠缺预防必要而免除刑事责任。
+    concept: excusing-necessity
+    needsSource: true
+
+  - id: term-social-ethics-limit
+    term: 社会伦理限制
+    original:
+      de: sozialethische Einschränkungen des Notwehrrechts
+    short: 面对无责侵害人、轻微挑拨或亲属攻击时对正当防卫权施加的克制要求
+    definition: 正当防卫虽以「法无需向不法让步」为原则，但在侵害人系儿童、精神病人或处于免责避险状态时，法确证需要大幅减弱，防卫人须遵循先退避、再防御、最后不得已才反击的渐进克制。
+    concept: excusing-necessity
+    needsSource: true
+
+  - id: term-neutral-aiding
+    term: 中立帮助行为
+    aliases: [日常帮助行为]
+    original:
+      de: neutrale Beihilfe
+      ja: 中立的幇助行為
+    short: 外观属于正常商业或日常生活活动、客观上却促进他人犯罪的行为
+    definition: 如超市售卖菜刀、房东出租房屋、云平台提供通用算力接口。教义学通过信赖原则、客观风险升高或社会角色理论划定其免责边界，以免正常社会分工与商业自由陷入瘫痪。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-regressverbot
+    term: 禁止溯及
+    original:
+      de: Regressverbot
+    short: 阻断将后续自由第三人故意犯罪的结果向先前合规行为人回溯归责的原则
+    definition: 早期用于因果关系中断论，当代经雅科布斯改造为客观归责与中立帮助的核心防线：行为人仅需管辖自身社会角色范围内的风险，无需替后续自由主体滥用其合规产品兜底。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-trust-principle
+    term: 信赖原则
+    original:
+      de: Vertrauensgrundsatz
+      ja: 信頼の原則
+    short: 行为人有权信赖他人在正常交往中会遵守规范、无需预防一切异常违法的原则
+    definition: 最初形成于道路交通与医疗分工过失领域，后被罗克辛等广泛运用于中立帮助行为：除非相对方已显现出明显犯罪倾向或异常违规征兆，合规交易者不负核查防弊的刑事义务。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-complicity-withdrawal
+    term: 共犯脱离
+    original:
+      ja: 共犯からの離脱
+    short: 共同犯罪人中途退出并切断因果连结、不再对他人后续既遂负责的制度
+    definition: 解决部分共犯退出而其余同伙继续实行至既遂时的归责难题。一旦退出者彻底消除此前贡献的物理与心理因果力，其责任便止步于脱离时点，不再受「部分实行全部责任」牵连。
+    concept: complicity-withdrawal
+    needsSource: true
+
+  - id: term-causal-cutoff
+    term: 因果关系切断说
+    original:
+      ja: 因果関係遮断説
+    short: 以退出者是否实质消除其物理与心理因果贡献作为共犯脱离标准的学说
+    definition: 因果共犯论的直接逻辑延伸，系当代中日刑法通说。着手前一般撤回工具并通知退出即可（主谋须瓦解原犯意）；着手后因危险已现实展开，必须采取实质阻止措施方能切断因果。
+    concept: complicity-withdrawal
+    needsSource: true
+
+  - id: term-tatherrschaft
+    term: 犯罪支配
+    original:
+      de: Tatherrschaft
+      ja: 行為支配
+    short: 行为人对构成要件实现过程掌握操纵、推进或叫停核心控制力的状态
+    definition: 德国区分正犯与共犯的通说核心标准，由威尔泽尔首倡、罗克辛系统发展为行为支配（直接正犯）、意思支配（间接正犯）与功能性支配（共同正犯）三种基本形态。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-org-domination
+    term: 组织支配
+    original:
+      de: Organisationsherrschaft
+    short: 幕后指挥者凭借脱离法秩序的层级化组织机器掌控犯罪实行的间接正犯形态
+    definition: 罗克辛于 1963 年提出，核心要件包括层级权力结构、脱离法秩序与直接实行人的高度可替代性，使幕后决策者即便指挥完全有责的下属亦成立间接正犯，广泛运用于柏林墙案与国际刑法。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-perpetrator-behind
+    term: 正犯背后的正犯
+    original:
+      de: Täter hinter dem Täter
+    short: 直接实行人具备完全责任能力、幕后操纵者仍同时成立间接正犯的格局
+    definition: 打破「被利用者有责即排除间接正犯」的传统责任原则教条，典型包括组织支配机器、诱发可避免的禁止错误以及利用他人身份或目的瑕疵等特殊支配形态。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-negligent-coprincipal
+    term: 过失共同正犯
+    original:
+      de: fahrlässige Mittäterschaft
+      ja: 過失の共同正犯
+    short: 数人共同违反相互依存的注意义务而致过失结果时能否成立共同正犯的争议
+    definition: 德国通说及我国刑法第25条第2款原则否认过失共同犯罪，坚持各自独立归责；日本部分判例与行为共同说学者则借由「共同注意义务违反」肯定过失共同正犯，以破解集体疏忽因果证明僵局。
+    concept: negligent-complicity-excess
+    needsSource: true
+
+  - id: term-complicity-excess
+    term: 实行过限
+    aliases: [共犯过限]
+    original:
+      de: Exzess des Täters
+    short: 共同犯罪中个别实行人超出共同犯意范围单独实施更重罪行的情形
+    definition: 如共谋盗窃中一人临时起意杀人或暴力抗拒抓捕转化为抢劫。依据责任主义，其余不知情且未参与升级暴力的共犯仅在共同犯意重合的轻罪范围内负责，不对过限故意重罪承担连带责任。
+    concept: negligent-complicity-excess
+    needsSource: true
+
+  - id: term-copunished-after-act
+    term: 不可罚的事后行为
+    aliases: [共罚的事后行为]
+    original:
+      de: mitbestrafte Nachtat
+      ja: 不可罰的事後行為
+    short: 实施主罪后对其违法状态加以维持或处分、不再另行并罚的后续行为
+    definition: 典型如盗窃财物后将其毁坏、藏匿或自行消费。因后续行为未侵害新的独立法益，其不法内涵已被主罪的构成要件充分涵摄评价，故依竞合论不再数罪并罚。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-double-eval-ban
+    term: 禁止重复评价
+    original:
+      de: Doppelverwertungsverbot
+    short: 同一事实在定罪或法定刑升格中已被评价后，不得再次作为量刑从重根据的原则
+    definition: 源自责任主义与罪刑均衡的量刑铁律：构成要件要素（如故意杀人中的死亡结果）本身绝不得在量刑时二度加罚，但超出最低入罪门槛的强度或数额梯度仍可在法定幅度内酌情调节。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-triangle-fraud
+    term: 三角诈骗
+    original:
+      de: Dreiecksbetrug
+      ja: 三角詐欺
+    short: 受骗处分财产的第三人与最终遭受财产损失的被害人并非同一人的诈骗结构
+    definition: 典型如诉讼诈骗或欺骗仓库保管员取走货主货物。成立三角诈骗的关键在于受骗第三人客观上须具有处分被害人财产的权限或处于被害人阵营内的支配地位，否则行为人仅成立盗窃罪间接正犯。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-machine-cannot-be-deceived
+    term: 机器不能被骗
+    short: 机器缺乏人类意识与处分意思，无法成为普通诈骗罪受骗对象的原则
+    definition: 财产罪教义学的基本共识：ATM、自动售货机与后台支付程序只按代码机械运作，不能陷入认识错误。无权操纵机器获取财物应归入盗窃罪，或由德国刑法第263a条等专门电脑诈骗罪规制。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-virtual-property
+    term: 虚拟财产
+    short: 存在于网络空间、具有稀缺性、可支配性与经济价值的数字资产
+    definition: 包括游戏装备、网络账号权益与加密数字货币等。其刑法定性长期在「财产性利益（盗窃罪）」与「电磁记录（非法获取计算机信息系统数据罪）」之间激烈交锋。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-aiding-cybercrime-short
+    term: 帮信罪
+    short: 帮助信息网络犯罪活动罪（刑法第287条之二）的简称
+    definition: 针对明知他人利用信息网络实施犯罪而提供互联网接入、服务器托管、支付结算等技术或资金帮助情节严重的行为。该罪究竟是共犯正犯化还是帮助犯量刑规则，是当代网络刑法焦点。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-overcriminalization
+    term: 过度犯罪化
+    original:
+      en: Overcriminalization
+    short: 国家滥用刑事立法不断扩张罪名与前置处罚、侵蚀公民自由的现象
+    definition: 由美国法哲学家胡萨克系统批判的现代立法病症：大量缺乏实质危害与可谴责性的监管罪名与重叠罪名不仅削弱刑法权威，更违背公民不受无理惩罚的宪法道德权利。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-verantwortlichkeit
+    term: 答责性
+    original:
+      de: Verantwortlichkeit
+    short: 罗克辛功能犯罪论体系中整合「责任」与「预防必要性」的第三阶层
+    definition: 罗克辛将传统三阶层中的「责任」升级为「答责性」：刑罚不仅以行为人具有规范可非难性（责任）为前提，还必须同时检验对其科处刑罚是否具备一般预防或特殊预防的必要性。
+    concept: excusing-necessity
+    needsSource: true

@@ -1,0 +1,630 @@
+# 顶尖大师级知识扩充 · 4 张高阶二维学术光谱 + 8 组经典跨学派大师对话
+# 所有学术主张保持 status: draft + needsSource: true，杜绝编造页码。
+
+spectra:
+  # ==================== 1. 因果关系与客观归责光谱 ====================
+  - id: sp-imputation
+    title: 因果关系与客观归责光谱
+    concept: causation
+    description: 纵览刑法结果归属从自然主义条件公式向规范客观归责与自我答责原理的百年演进。
+    axes:
+      - id: x
+        label: 归责方法
+        left: 事实因果与经验相当
+        right: 规范风险创设与客观归责
+      - id: y
+        label: 归责边界
+        left: 宽泛归属结果
+        right: 严格自我答责与角色限缩
+    placements:
+      - entity: scholar:buri
+        x: 0.05
+        y: 0.08
+        year: 1860
+        rationale: 创立等价条件说，凡「无彼即无此」之条件均具同等因果力，完全在事实层面展开。
+        needsSource: true
+      - entity: scholar:kries
+        x: 0.28
+        y: 0.35
+        year: 1888
+        rationale: 提出相当因果关系说，以一般生活经验与客观可能性过滤掉极端偶发结果。
+        needsSource: true
+      - entity: scholar:otsuka
+        x: 0.34
+        y: 0.42
+        rationale: 日本折中相当因果关系说代表，立足行为时一般人可认识的事实判断相当性。
+        needsSource: true
+      - entity: scholar:honig
+        x: 0.62
+        y: 0.50
+        year: 1930
+        rationale: 首次在刑法中确立客观归责思想，主张唯有客观上可目的支配的结果方能归责。
+        needsSource: true
+      - entity: scholar:yamaguchi
+        x: 0.58
+        y: 0.62
+        rationale: 力主「危险现实化说」，在不照搬德国全部客观归责标签下实质吸收风险实现逻辑。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.84
+        y: 0.72
+        year: 1970
+        rationale: 客观归责理论集大成者，系统建构制造法不允许风险、实现风险与规范保护范围三阶规则。
+        needsSource: true
+      - entity: scholar:frisch
+        x: 0.78
+        y: 0.68
+        rationale: 提出「构成要件合致行为论」，将风险制造抽离为行为不法独立前提，使客观归责更紧凑。
+        needsSource: true
+      - entity: scholar:puppe
+        x: 0.74
+        y: 0.56
+        rationale: 以合法则条件公式与最小充分条件重构因果证明，批判部分模糊的风险升高说。
+        needsSource: true
+      - entity: scholar:jakobs
+        x: 0.96
+        y: 0.92
+        rationale: 将客观归责彻底规范化为社会角色管辖、信赖原则、禁止溯及与被害人自我答责四大支柱。
+        needsSource: true
+      - entity: scholar:lin-yuxiong
+        x: 0.85
+        y: 0.74
+        rationale: 系统引介罗克辛客观归责与自我答责框架，使之成为台湾刑法教学与实务核心工具。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.80
+        y: 0.66
+        rationale: 积极推动客观归责论在中国大陆的本土适用，结合行为无价值限制不法边界。
+        needsSource: true
+      - entity: scholar:che-hao
+        x: 0.88
+        y: 0.84
+        rationale: 深耕被害人自陷风险与自我答责教义学，以规范管辖清晰界定介入因素归责。
+        needsSource: true
+      - entity: scholar:hart
+        x: 0.48
+        y: 0.70
+        year: 1959
+        overlay: true
+        rationale: 与奥诺雷合著《法律中的因果关系》，以自愿介入行为（novus actus interveniens）切断归责，与自我答责遥相呼应。
+        needsSource: true
+
+  # ==================== 2. 正犯与共犯区分光谱 ====================
+  - id: sp-complicity
+    title: 正犯与共犯区分光谱
+    concept: perpetration
+    description: 呈现从形式实行定型、主观意思说到犯罪支配与组织支配的多维坐标，揭示各法域如何界定幕后主谋与一线实行人。
+    axes:
+      - id: x
+        label: 正犯认定标准
+        left: 形式实行定型
+        right: 实质支配与关键角色
+      - id: y
+        label: 幕后正犯扩张度
+        left: 严格限缩间接正犯与共谋正犯
+        right: 肯定组织支配或共谋共同正犯
+    placements:
+      - entity: scholar:beling
+        x: 0.08
+        y: 0.12
+        year: 1906
+        rationale: 严格形式客观说奠基人，仅亲自实施构成要件实行行为者方为正犯。
+        needsSource: true
+      - entity: scholar:huang-rongjian
+        x: 0.16
+        y: 0.18
+        rationale: 质疑犯罪支配论的边界模糊，主张从纯粹因果贡献与构成要件出发审慎界定正犯。
+        needsSource: true
+      - entity: scholar:liu-mingxiang
+        x: 0.18
+        y: 0.22
+        rationale: 严守形式客观说与责任原则，反对借组织支配或共谋共同正犯随意突破正犯定型。
+        needsSource: true
+      - entity: scholar:hirano
+        x: 0.34
+        y: 0.42
+        rationale: 在形式客观说基础上重视因果惹起，审慎划定间接正犯与教唆犯界限。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.38
+        y: 0.48
+        rationale: 坚持形式客观说为主线，否认组织支配间接正犯，但例外肯定核心共谋共同正犯。
+        needsSource: true
+      - entity: scholar:welzel
+        x: 0.68
+        y: 0.45
+        year: 1939
+        rationale: 从目的行为论首创「犯罪支配」概念，以目的性掌控过程区分故意犯的正犯与共犯。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.88
+        y: 0.88
+        year: 1963
+        rationale: 将犯罪支配体系化为行为支配、意思支配与功能支配，并首创「组织支配的间接正犯」。
+        needsSource: true
+      - entity: scholar:schuenemann
+        x: 0.90
+        y: 0.90
+        rationale: 进一步将组织支配拓展至企业犯罪领域，提出「对结果原因的支配」统一解释正犯与不作为。
+        needsSource: true
+      - entity: scholar:lin-yuxiong
+        x: 0.84
+        y: 0.82
+        rationale: 全面采纳罗克辛犯罪支配与组织支配理论，清晰区分共同正犯与幕后操纵者。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.80
+        y: 0.78
+        rationale: 在中国大陆积极引进犯罪支配论，支持以组织支配解决涉黑首要分子与幕后主使正犯化问题。
+        needsSource: true
+      - entity: scholar:nishida
+        x: 0.66
+        y: 0.74
+        rationale: 采「重要作用说」肯定共谋共同正犯，以对实行是否发挥不可或缺的关键作用作为实质基准。
+        needsSource: true
+      - entity: scholar:yamaguchi
+        x: 0.62
+        y: 0.68
+        rationale: 以因果共犯论为底座，在正犯性判断中注重对法益侵害结果的实质控制与重要作用。
+        needsSource: true
+      - entity: scholar:simester
+        x: 0.45
+        y: 0.30
+        overlay: true
+        rationale: 英美共犯教义学强调区分实行者与协助者，推动废除过宽的共同犯罪预见连坐规则。
+        needsSource: true
+
+  # ==================== 3. 刑法解释方法光谱 ====================
+  - id: sp-interpretation
+    title: 刑法解释方法与谦抑光谱
+    concept: statutory-interpretation
+    description: 展示形式解释论、实质解释论与功能主义解释在「文义边界刚性」与「刑事政策回应度」之间的立体张力。
+    axes:
+      - id: x
+        label: 解释重心
+        left: 严格形式文义与体系定型
+        right: 法益目的与功能主义导向
+      - id: y
+        label: 入罪姿态
+        left: 强谦抑限缩防线
+        right: 积极回应风险与政策需求
+    placements:
+      - entity: scholar:feuerbach
+        x: 0.08
+        y: 0.14
+        year: 1801
+        rationale: 近代罪刑法定原则奠基人，坚持严格明文与禁止类推以保障心理强制的预测可能性。
+        needsSource: true
+      - entity: scholar:beling
+        x: 0.12
+        y: 0.20
+        year: 1906
+        rationale: 以价值中立的构成要件构筑罪刑法定的形式铁壁。
+        needsSource: true
+      - entity: scholar:otsuka
+        x: 0.22
+        y: 0.28
+        rationale: 日本形式解释论代表，主张先以日常文义作形式过滤，再作实质合理性检验。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.20
+        y: 0.24
+        rationale: 中国大陆形式解释论领军者，强调形式先于实质、实质判断原则上仅用于出罪。
+        needsSource: true
+      - entity: scholar:liu-mingxiang
+        x: 0.16
+        y: 0.18
+        rationale: 坚守日常语言可能文义与构成要件定型，强烈批判借实质解释变相类推入罪。
+        needsSource: true
+      - entity: scholar:husak
+        x: 0.30
+        y: 0.08
+        year: 2008
+        overlay: true
+        rationale: 从过度犯罪化批判出发，主张将刑法严格压缩至核心恶性侵害的最后手段。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.72
+        y: 0.42
+        year: 1970
+        rationale: 开创刑事政策贯通教义学的功能体系，在文义界限内以法益保护与预防需要双向约束解释。
+        needsSource: true
+      - entity: scholar:maeda
+        x: 0.84
+        y: 0.68
+        rationale: 日本实质解释论旗手，直接以处罚必要性与国民规范意识为指引展开构成要件实质判断。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.82
+        y: 0.60
+        rationale: 中国实质解释论核心代表，主张在可能文义射程内以保护法益为冠，兼顾实质出罪与必要入罪。
+        needsSource: true
+      - entity: scholar:fu-liqing
+        x: 0.76
+        y: 0.52
+        rationale: 推进温和实质解释立场，强调客观目的解释与可能文义边界的良性互动。
+        needsSource: true
+      - entity: scholar:lao-dongyan
+        x: 0.86
+        y: 0.55
+        year: 2020
+        rationale: 系统提出功能主义刑法解释论，主张以风险防控与体系协调回应社会转型，同时守住谦抑底线。
+        needsSource: true
+      - entity: scholar:jakobs
+        x: 0.94
+        y: 0.86
+        rationale: 彻底的功能规范主义者，以维护社会规范效力与角色期待作为概念重构的最高准则。
+        needsSource: true
+
+  # ==================== 4. 财产犯罪保护法益光谱 ====================
+  - id: sp-property-interest
+    title: 财产犯罪保护法益与民刑关系光谱
+    concept: property-rechtsgut
+    description: 刻画本权说、占有说与折中说在财产法益界定及「民刑从属 vs 刑法独立」轴线上的精确站位。
+    axes:
+      - id: x
+        label: 保护对象重心
+        left: 所有权与合法本权
+        right: 事实占有与经济财产
+      - id: y
+        label: 民刑关系立场
+        left: 严守民法秩序从属性
+        right: 肯定刑法独立财产秩序
+    placements:
+      - entity: scholar:ono-seiichiro
+        x: 0.10
+        y: 0.14
+        rationale: 日本古典本权说代表，强调盗窃罪旨在维护民法上的所有权等合法本权。
+        needsSource: true
+      - entity: scholar:otsuka
+        x: 0.18
+        y: 0.22
+        rationale: 坚持本权说基调，否定不法原因给付物成立侵占罪，重视法秩序统一性。
+        needsSource: true
+      - entity: scholar:liu-mingxiang
+        x: 0.16
+        y: 0.18
+        rationale: 在中国财产罪教义学中坚守本权说与法律财产观，注重盗窃、诈骗与民法权属边界的严密衔接。
+        needsSource: true
+      - entity: scholar:wang-huangyu
+        x: 0.28
+        y: 0.30
+        rationale: 强调财产犯罪须与民法所有权及债法清偿规则协调，反对脱离民事权限滥用财产罪名。
+        needsSource: true
+      - entity: scholar:che-hao
+        x: 0.44
+        y: 0.36
+        rationale: 注重以民法债权清偿与处分权限精细析解二维码调包、三角诈骗等新型交易财产案。
+        needsSource: true
+      - entity: scholar:yamaguchi
+        x: 0.56
+        y: 0.52
+        rationale: 采「平稳占有说」（中间说），保护非明显违法、具有平稳外观的占有，但排除对真正本权人的对抗。
+        needsSource: true
+      - entity: scholar:bai-langtao
+        x: 0.62
+        y: 0.60
+        rationale: 兼顾占有事实与本权基础，在新型移动支付与二维码调包案中精细化区分盗窃与诈骗结构。
+        needsSource: true
+      - entity: scholar:hirano
+        x: 0.84
+        y: 0.80
+        rationale: 日本现代占有说重要推手，主张刑法直接维护现实占有秩序以禁绝私力夺回。
+        needsSource: true
+      - entity: scholar:nishida
+        x: 0.80
+        y: 0.74
+        rationale: 立足占有说与事实支配秩序，对权利行使型恐吓与窃回己物持较严厉的违法评价。
+        needsSource: true
+      - entity: scholar:maeda
+        x: 0.90
+        y: 0.86
+        rationale: 彻底占有说与经济财产说代表，主张刑法独立评价事实占有与不法原因给付侵占。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.86
+        y: 0.84
+        rationale: 主张占有说与相对独立的刑法财产秩序，肯定虚拟财产盗窃、公开盗窃与不法原因委托侵占。
+        needsSource: true
+      - entity: scholar:simester
+        x: 0.72
+        y: 0.68
+        overlay: true
+        rationale: 英国 1968 年盗窃法传统将「占有或控制」纳入属于他人的财产（如 Turner 案窃回送修汽车），与占有说高度接近。
+        needsSource: true
+
+# ==============================================================================
+# 8 组经典跨学派大师对话（每组 4–5 轮深度交锋）
+# ==============================================================================
+dialogues:
+  # ==================== 1. 法益保护 vs 规范效力 ====================
+  - id: dlg-roxin-jakobs-task
+    title: 法益保护还是规范效力稳定？——德国刑法任务论的巅峰对决
+    concept: rechtsgut
+    jurisdictions: [de]
+    summary: 围绕「刑法究竟旨在保护先于规范的法益，还是旨在确证社会规范的效力」，罗克辛、雅科布斯与当代弟子展开了半个世纪的哲学与教义学交锋。
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 刑法在自由法治国中的唯一正当任务，是辅助性地保护公民自由发展所必需的「法益」。纯粹的道德违反或空洞的秩序维护不能动用刑罚；法益概念必须充当批判不当立法的宪法标尺。
+      - id: t2
+        scholar: jakobs
+        work: w-jakobs-1983
+        year: 1983
+        claim: 刑法介入时法益其实早已被毁灭，刑罚根本无法让死者复生。刑法真正保护的是「规范的效力」本身：犯罪是对规范效力的否定，刑罚则是对这一否定的否定，借此稳定国民对规范的信赖期待。
+        respondsTo: t1
+      - id: t3
+        scholar: schuenemann
+        work: schuenemann-1971
+        year: 2003
+        claim: 一旦抛弃批判性的法益概念，只谈「维护现有规范效力」，刑法学就彻底沦为替任何实定立法背书的工具，连反自由的恶法规范也成了值得稳定的对象，这动摇了启蒙刑法的根基。
+        respondsTo: t2
+      - id: t4
+        scholar: pawlik
+        work: pawlik-unrecht
+        year: 2012
+        claim: 规范主义绝非替恶法背书。公民在自由法治国中彼此负有「共同维系自由秩序」的公民协力义务；刑罚非难的是公民违背自由共同体法义务的失职，这比模糊的前实证法益概念更能奠定责任根基。
+        respondsTo: t3
+    needsSource: true
+
+  # ==================== 2. 客观归责论的存废与精细化 ====================
+  - id: dlg-imputation-critique
+    title: 客观归责论是体系飞跃还是概念叠加？——德日归责论争锋
+    concept: causation
+    jurisdictions: [de, jp]
+    summary: 罗克辛将客观归责打造成德国刑法皇冠上的明珠，但德国本土学者弗里施、普珀对其内部构造提出锐利改造，日本学界则以「危险现实化说」展开回应。
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970b
+        year: 1970
+        claim: 单靠条件说与主观故意无法妥当处理雷击山林案、超越因果或被害人自陷风险。必须把「制造法所不允许的风险」与「实现该风险」确立为构成要件客观归责的独立过滤层。
+      - id: t2
+        scholar: frisch
+        work: frisch-1988
+        year: 1988
+        claim: 客观归责把太多性质迥异的问题塞进了一个大篮子。「创设法不允许的风险」其实界定的是「构成要件合致行为」本身，而真正属于结果归属的只是后半段的「风险实现关系」。
+        respondsTo: t1
+      - id: t3
+        scholar: puppe
+        work: puppe-kausalitaet
+        year: 1980
+        claim: 客观归责不能以含糊的「风险升高」替代严格因果证明。必须先通过「合法则条件公式」严格确认最小充分条件，再校验规范保护目的，否则会违背存疑有利于被告原则。
+        respondsTo: t1
+      - id: t4
+        scholar: ida
+        work: w-ida-2005
+        year: 2005
+        claim: 德国客观归责所解决的实质问题（如风险容许与异常介入），在日本刑法体系内完全可以通过「实行行为的危险性」与「危险的现实化」更简洁地处理，无需另起繁复体系。
+        respondsTo: t1
+      - id: t5
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 我也主张以「行为危险的现实化」替代旧相当因果关系说：关键在于检验结果究竟是行为本身蕴含的危险现实化，还是介入因素新创危险的现实化，这在结论上与客观归责殊途同归。
+        respondsTo: t4
+    needsSource: true
+
+  # ==================== 3. 容许构成要件错误的体系试金石 ====================
+  - id: dlg-putative-justification
+    title: 假想防卫动摇三阶层了吗？——容许构成要件错误交锋
+    concept: putative-justification-system
+    jurisdictions: [de, tw, cn]
+    summary: 假想防卫既是目的行为论最难啃的硬骨头，也是三阶层与二阶层体系正面对决的经典战场。
+    turns:
+      - id: t1
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1954
+        claim: 既然故意属于构成要件的实现意志，误以为存在防卫前提而开枪杀人的行为人，显然具备完整的「杀人故意」。他错在以为自己被法律允许，这属于禁止错误，应采严格责任说，可避免时仍成立故意犯！
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1992
+        claim: 把诚实守法却看错事实的假想防卫者定为故意杀人犯，严重违背法感情与正义。行为人原本完全忠于法秩序，只是看错了客观情状，理应排除故意刑罚而按过失犯的法效果处理（法效果限制责任说），同时保留不法故意以处罚恶意帮助者。
+        respondsTo: t1
+      - id: t3
+        scholar: huang-rongjian
+        work: huang-jichu
+        year: 2003
+        claim: 根本无需发明「不法故意存在、责任故意不存在」这种绕口的分身术！只要采二阶层与消极构成要件要素论，阻却违法前提事实本就是构成要件的反面，误认它就是最纯粹的构成要件事实错误，直接阻却故意。
+        respondsTo: t2
+      - id: t4
+        scholar: lin-yuxiong
+        work: lin-yuxiong-zongze
+        year: 2006
+        claim: 消极构成要件要素论虽然直白，却模糊了「杀人与拍苍蝇」在构成要件评价上的质别，还会在恶意第三人协助假想防卫者时产生共犯处罚漏洞；三阶层配合法效果限制责任说仍是兼顾精准与周延的最佳方案。
+        respondsTo: t3
+      - id: t5
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 在中国司法实务中，采法效果限制责任说既能确保假想防卫者不背负故意杀人的重罪污名，又能借由限制从属性稳妥追究背后恶意煽动或递刀者的故意帮助责任。
+        respondsTo: t4
+    needsSource: true
+
+  # ==================== 4. 中立帮助行为的入罪底线 ====================
+  - id: dlg-neutral-aiding
+    title: 卖菜刀、租房与云服务：中立帮助行为的边界之辩
+    concept: neutral-aiding
+    jurisdictions: [de, jp, cn]
+    summary: 在高度分工的商业与互联网时代，如何既防止日常交易动辄入罪，又不放纵明知故犯的精准赋能黑产？
+    turns:
+      - id: t1
+        scholar: jakobs
+        work: w-jakobs-1983
+        year: 1991
+        claim: 社会分工要求角色界限清晰。面包师卖面包、五金店卖螺丝刀，只要行为完全处于标准化的职业角色之内，就缺乏客观的「犯罪意义关联」，触发禁止溯及——即便店主听说买主可能拿去作案，也不构成帮助犯。
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1963
+        year: 2003
+        claim: 彻底无视主观认知过于绝对：如果五金店老板确切知道门外斗殴者买螺丝刀就是为了立刻刺杀仇家，却依然递刀收钱，这已彻底沦为犯罪工具供应。应当二分：确知对方犯罪时原则可罚；仅未必预见时适用信赖原则，唯有对方呈现明显犯罪倾向才入罪。
+        respondsTo: t1
+      - id: t3
+        scholar: saeki-hitoshi
+        work: saeki-souron
+        year: 2013
+        claim: 中立帮助问题的核心不是另创一套神秘特权，而是用「法益利益衡量与客观危险实质升高」来检验：该日常交易对社会自由的价值是否高于其对法益造成的具体促进危险。
+        respondsTo: t2
+      - id: t4
+        scholar: lao-dongyan
+        work: lao-gongnengzhuyi
+        year: 2020
+        claim: 在中国帮信罪扩张适用的背景下，中立帮助理论尤为紧迫。对通用支付、云存储与网络接口必须确立客观合规边界，区分正常商业服务与异常黑产定制，绝不能仅凭「可能被下游滥用」就将技术提供者一网打尽。
+        respondsTo: t2
+      - id: t5
+        scholar: zhang-mingkai
+        work: zmk-xingfaxue-7
+        year: 2021
+        claim: 评判中立帮助应坚持结果无价值与客观因果促进：如果行为人以明显高于市场常理的对价或刻意规避风控的方式提供技术支持，已实质制造了高度紧迫的法益侵害危险，理当按帮助犯或帮信罪论处。
+        respondsTo: t4
+    needsSource: true
+
+  # ==================== 5. 形式解释论、实质解释论与功能主义 ====================
+  - id: dlg-formal-material-cn
+    title: 文义红线与功能主义：中国刑法解释论的深层分歧
+    concept: statutory-interpretation
+    jurisdictions: [cn]
+    summary: 从「形式解释论 vs 实质解释论」到「功能主义刑法解释」，中国当代刑法学者围绕罪刑法定与司法实质妥当展开了影响最深远的方法论大讨论。
+    turns:
+      - id: t1
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 刑法解释必须坚持「形式判断先于实质判断」。罪刑法定的生命力在于日常语言的清晰文义边界；实质判断只能用于将形式上符合条文却无处罚必要性的行为出罪，绝不允许以处罚必要性为名扩张入罪。
+      - id: t2
+        scholar: zhang-mingkai
+        work: zmk-shizhixing
+        year: 2011
+        claim: 离开保护法益与实质当罚性，连字面含义本身都无法确定！实质解释论绝非突破文义的类推，而是在国民预测可能性的最大文义射程之内，以法益保护目的引导解释，同时实现实质出罪与必要的实质入罪。
+        respondsTo: t1
+      - id: t3
+        scholar: lao-dongyan
+        work: lao-gongnengzhuyi
+        year: 2020
+        claim: 形式与实质之争需要向「功能主义刑法解释」跃迁：解释者不应假装在字典里机械寻找现成答案，而应坦诚亮出背后的刑事政策与规范功能考量，并接受体系一致性与罪刑法定的公开检验。
+        respondsTo: t2
+      - id: t4
+        scholar: liu-mingxiang
+        work: zmk-shizhixing
+        year: 2014
+        claim: 无论是实质解释还是功能解释，只要把「处罚必要性」抬到文义之上，在司法实践中就极易滑向不利于被告人的隐蔽类推。面对新型社会现象的立法空白，宁可保持克制等待修法，也不可越俎代庖。
+        respondsTo: t3
+      - id: t5
+        scholar: che-hao
+        work: che-beihairentongyi
+        year: 2017
+        claim: 形式与实质并非水火不容：高质量的刑法教义学应当在尊重构成要件形式定型的前提下，通过精细化的下位教义规则把价值权衡转化为可复现、可反驳的说理标准。
+        respondsTo: t4
+    needsSource: true
+
+  # ==================== 6. 偷换商家二维码定性争鸣 ====================
+  - id: dlg-qr-code-swap
+    title: 偷换商家二维码：盗窃罪还是诈骗罪？
+    concept: machine-fraud-qr
+    jurisdictions: [cn, tw]
+    summary: 一张贴在收银台上的调包二维码，几乎调动了财产犯罪教义学的全部核心工具：处分意识、三角诈骗权限、债权占有与民法清偿效力。
+    turns:
+      - id: t1
+        scholar: zhang-mingkai
+        work: zmk-xingfaxue-7
+        year: 2021
+        claim: 商家对收款码被调包毫不知情，完全没有处分自己债权的意识；顾客也无权替商家处分财产，因此不构成三角诈骗。行为人以秘密调包手段截留了本应归入商家账户的财产性利益，应认定为盗窃罪（或与诈骗罪想象竞合）。
+      - id: t2
+        scholar: che-hao
+        work: che-beihairentongyi
+        year: 2017
+        claim: 必须先看民法清偿关系！顾客误把行为人二维码当作商家账户扫码付款，民法上通常不发生对商家的有效清偿，真正丧失自有资金的是受骗的顾客本人。顾客受骗而主动输入密码处分自己账户里的钱，是最标准的普通诈骗罪。
+        respondsTo: t1
+      - id: t3
+        scholar: bai-langtao
+        work: bai-xingfajiaoyixue
+        year: 2019
+        claim: 在商家不知情且顾客具有高度外观信赖的场景下，若司法基于交易安全认定顾客已履行付款义务而由商家承受损失，那么受损者就是商家——由于顾客并非商家阵营的处分辅助人，商家既无处分意识，就只能回到盗窃罪来准确评价。
+        respondsTo: t2
+      - id: t4
+        scholar: wang-huangyu
+        work: wang-huangyu-zongze
+        year: 2014
+        claim: 这一争论恰恰说明财产犯罪不能脱离民法基础自说自话：先清晰界定民事债之清偿与财产损失归属，再检验处分意识与权限要件，才能避免盗窃与诈骗的界线在数字支付时代彻底失焦。
+        respondsTo: t3
+    needsSource: true
+
+  # ==================== 7. 哈特—德夫林之争到过度犯罪化批判 ====================
+  - id: dlg-hart-devlin-husak
+    title: 法律能否强制推行道德？——从哈特与德夫林到过度犯罪化批判
+    concept: harm-principle
+    jurisdictions: [uk-ew, us]
+    summary: 1957 年英国沃尔芬登报告引发的法哲学世纪大辩论，一路延伸至当代英美刑法对过度犯罪化与危害原则边界的深刻反思。
+    turns:
+      - id: t1
+        scholar: devlin
+        work: w-devlin-1959
+        year: 1959
+        claim: 社会之所以成其为社会，维系于一套共同的道德纽带。正如国家有权镇压叛国罪以防政权瓦解，社会同样有权通过刑法捍卫共享道德底线，哪怕某些不道德行为发生在私密空间。
+      - id: t2
+        scholar: hart
+        work: w-hart-1963
+        year: 1963
+        claim: 没有任何经验证据表明私密道德观念的变迁会导致社会解体。将多数人的厌恶情绪等同于道德真理并动用刑罚强迫服从，只会以牺牲个体自由为代价制造不必要的痛苦；刑法干预必须坚守密尔的伤害原则。
+        respondsTo: t1
+      - id: t3
+        scholar: feinberg
+        work: w-feinberg-1984
+        year: 1984
+        claim: 纯粹伤害原则需要适度补充：除防止对他人的实质利益伤害外，对公开场合无法回避的严重冒犯亦可谨慎动用轻缓刑罚，但绝不允许纯粹以「纠正道德败坏」为由入罪。
+        respondsTo: t2
+      - id: t4
+        scholar: husak
+        work: husak-overcrim
+        year: 2008
+        claim: 今天更大的危机已经不是古典法律道德主义，而是立法者以「预防风险」和「便利监管」为名大肆增设远离实质伤害的罪名。我们必须确立一套宪法级别的「刑法限缩审查清单」，遏制过度犯罪化。
+        respondsTo: t3
+      - id: t5
+        scholar: simester
+        work: simester-sullivan
+        year: 2011
+        claim: 伤害原则本身并不足以独自决定入罪，它必须与「可谴责性」和「比例调节机制」协同运作，唯有当行为既侵害重要利益又具显著可非难性、且无更轻替代手段时，刑事化才具正当性。
+        respondsTo: t4
+    needsSource: true
+
+  # ==================== 8. 韦伯概括故意与因果流程偏离 ====================
+  - id: dlg-causal-deviation
+    title: 毁尸灭迹才致死：韦伯概括故意与因果流程偏离的百年悬案
+    concept: causal-deviation-dolus
+    jurisdictions: [de, jp, tw, cn]
+    summary: 勒晕被害人后误以为已死，为掩盖罪行将其抛入河中导致溺死——究竟是故意杀人既遂一罪，还是杀人未遂与过失致人死亡并罚？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970b
+        year: 1992
+        claim: 严守责任主义与同时存在原则：行为人抛尸入河时以为对方已是尸体，完全没有杀人故意。把第一行为的杀意强行贴到第二行为上，违背了故意必须支配实行行为的铁律，故应原则认定杀人未遂与过失致人死亡并罚（除非事前即计划好抛尸步骤）。
+      - id: t2
+        scholar: puppe
+        work: puppe-at
+        year: 2002
+        claim: 不能把紧密衔接的两个举动机械切割。第一行为不仅创造了致命风险，还直接促成了随后掩尸的风险延续；站在客观归责与规范整体视角，死亡结果仍在行为人启动的致命危险射程之内，构成故意杀人既遂。
+        respondsTo: t1
+      - id: t3
+        scholar: hashizume
+        work: hashizume-seitoubouei
+        year: 2015
+        claim: 关键不在于虚构一个笼统的「概括故意」，而在于检验第一行为本身是否已蕴含导致后续抛尸致死的高度内在危险。若第一行为的暴力已使被害人濒死丧失反抗并直接诱发误判抛尸，结果即可作为第一行为危险的现实化而论既遂。
+        respondsTo: t2
+      - id: t4
+        scholar: lin-yuxiong
+        work: lin-yuxiong-zongze
+        year: 2006
+        claim: 从教学与实务清晰度出发，应区分行为人第一动作前是否已将「抛尸灭迹」纳入整体计划：若系临时起意抛尸，前后两行为截然可分，严守同时存在原则论「杀人未遂＋过失致死」更为妥当。
+        respondsTo: t3
+      - id: t5
+        scholar: zhang-mingkai
+        work: zmk-xingfaxue-7
+        year: 2021
+        claim: 在我国刑法语境下，如果按未遂加过失并罚，往往导致实际造成故意追求之死亡结果的凶手获得不当轻判。既然抛尸掩盖系杀人后经验上极易发生的非本质因果偏离，认定故意杀人既遂更契合法益保护与罪刑均衡。
+        respondsTo: t4
+    needsSource: true

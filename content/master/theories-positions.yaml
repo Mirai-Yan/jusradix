@@ -1,0 +1,1278 @@
+# 顶尖大师级知识扩充 · 9 大核心学说阵营 + 130+ 学说推演立场 + 18 项大师偏离标注
+# 全部保持 status: draft + needsSource: true，杜绝编造页码。
+
+theories:
+  - id: objective-imputation
+    name: 客观归责理论
+    original:
+      de: Lehre von der objektiven Zurechnung
+      ja: 客観的帰属論
+      en: Objective Imputation Theory
+    question: q-causation-test
+    answer: imputation
+    thesis: 事实因果关系仅是归责的必要前提而非充分条件；唯有当行为人创设了法所不允许的风险、该风险在具体结果中得以实现、且结果落入构成要件规范保护范围之内时，结果方能客观归责于行为人。
+    proponents: [roxin, jakobs, frisch, schuenemann, puppe, lin-yuxiong, zhou-guangquan, lao-dongyan, che-hao]
+    jurisdictions: [de, tw, cn]
+    needsSource: true
+
+  - id: adequate-causation
+    name: 相当因果关系说
+    original:
+      de: Adäquanztheorie
+      ja: 相当因果関係説
+    question: q-causation-test
+    answer: adequacy
+    thesis: 刑法上的因果关系不仅要求条件联系，更要求依一般生活经验，该行为通常具有引发此类结果的相当可能性；介入异常偶发因素时中断因果关系。
+    proponents: [kries, otsuka, otani-minoru, fukuda, ma-kechang]
+    jurisdictions: [jp, cn, de]
+    needsSource: true
+
+  - id: tatherrschaft
+    name: 犯罪支配理论
+    original:
+      de: Tatherrschaftslehre
+      ja: 行為支配論
+    question: q-perpetrator-criterion
+    answer: tatherrschaft
+    thesis: 正犯是处于犯罪事件核心的关键人物，对构成要件实现过程掌握操纵与支配力（包括行为支配、意思支配与功能性支配），共犯则是处于边缘的促成者。
+    proponents: [welzel, roxin, schuenemann, jescheck, lin-shantian, lin-yuxiong, chen-xingliang]
+    jurisdictions: [de, tw, cn]
+    needsSource: true
+
+  - id: formal-objective
+    name: 形式客观说
+    original:
+      de: Formal-objektive Theorie
+      ja: 形式的客観説
+    question: q-perpetrator-criterion
+    answer: formal
+    thesis: 以罪刑法定与构成要件定型性为底线，亲自实施了分则构成要件实行行为（全部或一部）者方为正犯，未分担实行行为的幕后策划与协助者原则上属共犯。
+    proponents: [beling, hirano, zhang-mingkai, liu-mingxiang, huang-rongjian]
+    jurisdictions: [jp, cn, tw, de]
+    needsSource: true
+
+  - id: causal-complicity
+    name: 因果共犯论（惹起说）
+    original:
+      de: Verursachungstheorie
+      ja: 因果的共犯論（惹起説）
+    question: q-comp-basis
+    answer: causation
+    thesis: 教唆犯与帮助犯之所以受罚，并非因为将正犯拉入罪恶深渊，而是因为其通过正犯的行为因果性地惹起或促进了构成要件法益侵害。
+    proponents: [roxin, hirano, yamaguchi, nishida, zhang-mingkai, chen-ziping]
+    jurisdictions: [de, jp, cn, tw]
+    needsSource: true
+
+  - id: substantive-interpretation
+    name: 实质解释论
+    original:
+      ja: 実質的解釈論
+    question: q-formal-material
+    answer: material
+    thesis: 构成要件是违法类型而非价值中立框架；在可能文义射程之内，必须以法益保护目的和值得科处刑罚的实质当罚性为指导，同步实现实质出罪与必要入罪。
+    proponents: [maeda, zhang-mingkai, lao-dongyan, fu-liqing]
+    jurisdictions: [jp, cn]
+    needsSource: true
+
+  - id: formal-interpretation
+    name: 形式解释论
+    original:
+      ja: 形式的解釈論
+    question: q-formal-material
+    answer: formal
+    thesis: 罪刑法定原则要求先作严格的形式构成要件判断，严守日常语词的通常文义射程；实质判断原则上仅能用于限缩出罪，而不得以处罚必要性为由扩张入罪。
+    proponents: [otsuka, chen-xingliang, liu-mingxiang, bai-langtao]
+    jurisdictions: [jp, cn]
+    needsSource: true
+
+  - id: possession-theory
+    name: 占有说
+    original:
+      ja: 占有説
+    question: q-theft-rechtsgut
+    answer: possession
+    thesis: 盗窃罪等取得罪直接保护的法益是他人对财物的事实支配状态（占有本身），以此防止私力救济泛滥、维护和平财产秩序；即便所有权人私自窃回仍构成盗窃。
+    proponents: [hirano, maeda, nishida, zhang-mingkai]
+    jurisdictions: [jp, cn]
+    needsSource: true
+
+  - id: title-theory
+    name: 本权说
+    original:
+      ja: 本権説
+    question: q-theft-rechtsgut
+    answer: honken
+    thesis: 财产犯罪保护的终极法益是所有权及其他合法民事本权，而非违法的事实占有状态；所有权人从窃贼手中取回己物欠缺对本权的侵害，不成立盗窃罪。
+    proponents: [ono-seiichiro, fukuda, otsuka, liu-mingxiang, wang-huangyu]
+    jurisdictions: [jp, cn, tw]
+    needsSource: true
+
+positions:
+  # ====================================================================
+  # 一、objective-imputation（客观归责理论）
+  # ====================================================================
+  - theory: objective-imputation
+    question: q-intervening-act
+    answer: risk-realization
+    derivation:
+      - 不以机械时间先后或单一异常性判断中断，而是检验介入因素是否开启了独立于前行为的新危险
+      - 若结果仅是后介入第三人或被害人自主创设的新风险实现，则阻断前行为人的客观归责
+    scholars: [roxin, frisch, lin-yuxiong, zhou-guangquan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-self-endangerment
+    answer: self-responsibility
+    derivation:
+      - 构成要件规范保护范围不包括被害人以完全自主意思自我支配的直接致险行为
+      - 凡被害人自我答责地主导最后致死环节（如自行注射毒品），参与提供条件者排除客观归责
+    scholars: [roxin, schuenemann, che-hao, lin-yuxiong]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-consent-vs-agreement
+    answer: unitary
+    derivation:
+      - 被害人有效同意处分可支配法益时，行为人根本未创设「法所不允许的风险」
+      - 因此有效同意在构成要件客观归责阶段即统一排除不法，不必割裂为合意与承诺
+    scholars: [roxin, che-hao]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-deceptive-consent
+    answer: rechtsgut-error
+    derivation:
+      - 只有欺骗直接涉及被处分法益的性质、范围与危险程度时，才破坏被害人的自主风险评估
+      - 单纯商业对价或外围动机错误不推翻法益处分效力，以免将欺骗全面转化为人身犯罪
+    scholars: [roxin, kindhaeuser, che-hao]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-aggravated-basis
+    answer: direct-danger
+    derivation:
+      - 结果加重犯大幅提高法定刑的正当性，在于基本行为固有危险的「直接实现」
+      - 若加重结果系异常介入因素而非基本行为典型危险所致，即使存在条件因果亦阻断加重归责
+    scholars: [roxin, puppe, zhou-guangquan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-aggravated-attempt-complicity
+    answer: complicity-negligence
+    derivation:
+      - 区分加重结果源自基本实行行为的固有危险还是基本犯既遂状态本身
+      - 共犯仅在基本行为危险涵盖且自身具客观可预见的过失范围内承担加重结果责任
+    scholars: [roxin, lin-yuxiong]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-causal-deviation-test
+    answer: objective-imputation
+    derivation:
+      - 现实因果进程若未实现行为人所创设的特定不允许风险，在客观归责层面即已否定既遂
+      - 唯有通过客观归责检验后，才在主观面判断偏离是否仍在通常预见框架内
+    scholars: [roxin, puppe, lin-yuxiong]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-weber-dolus-generalis
+    answer: attempt-plus-negligence
+    derivation:
+      - 第一行为虽创设死亡风险但未实现死亡，第二行为系在已无杀意情况下独立开启新风险
+      - 严守行为与责任同时存在及风险对应原则，第一行为论未遂，第二行为论过失致人死亡
+    scholars: [roxin, lin-yuxiong, che-hao]
+    alternatives:
+      - answer: completed-nonessential
+        note: 德国判例及部分学者认为掩尸系杀人经验上的伴随流程，属非本质偏离而论一罪既遂
+        jurisdictions: [de, cn]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-neutral-aiding-criterion
+    answer: roxin-recognizable-purpose
+    derivation:
+      - 日常业务行为属于社会容许风险，受信赖原则保护
+      - 唯有在确知对方犯罪意图，或对方已呈现明显犯罪倾向使信赖基础瓦解时，方创设法所不允许的促进风险
+    scholars: [roxin, lao-dongyan, zhou-guangquan]
+    alternatives:
+      - answer: jakobs-social-role
+        note: 雅科布斯以社会角色与禁止溯及为由，主张彻底客观化排除标准业务行为的可罚性
+        jurisdictions: [de]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-neutral-aiding-subjective-tier
+    answer: include-if-specific-risk
+    derivation:
+      - 一般模糊怀疑时仍适用信赖原则排除帮助犯
+      - 但当交易场景明显偏离常规、显现出高度具体的犯罪倾向时，信赖原则失效，未必故意亦具可罚性
+    scholars: [roxin, lao-dongyan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-neutral-aiding-platform
+    answer: objective-abnormal-pattern
+    derivation:
+      - 通用网络基础服务属于法所容许的现代社会风险
+      - 唯有平台提供专门定制化黑产接口、或明知异常高频涉诈流转仍放任不管时，才突破允许风险边界
+    scholars: [lao-dongyan, che-hao]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-neg-structure
+    answer: new
+    derivation:
+      - 过失犯的不法核心即「创设法所不允许的风险并实现该风险」，与客观归责完美合流
+      - 遵守社会容许风险与注意规范的行为，即便发生实害结果亦不具客观不法
+    scholars: [roxin, frisch, zhou-guangquan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-negligent-co-perpetration
+    answer: deny-concurrent-negligence
+    derivation:
+      - 过失犯中每个参与者的注意义务违反与风险实现均应独立检验，不应借共同正犯转嫁因果证明负担
+      - 各行为人应按过失同时犯分别归责
+    scholars: [roxin, puppe]
+    needsSource: true
+
+  # ====================================================================
+  # 二、adequate-causation（相当因果关系说）
+  # ====================================================================
+  - theory: adequate-causation
+    question: q-intervening-act
+    answer: abnormal
+    derivation:
+      - 以一般社会生活经验为尺度，审查介入因素是通常可能伴随发生的，还是极为罕见的异常事件
+      - 介入因素异常且对结果起决定性作用时，否定前行为的相当因果关系
+    scholars: [otsuka, otani-minoru, ma-kechang]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-self-endangerment
+    answer: joint-risk
+    derivation:
+      - 相当因果关系说不设独立的「被害人自我答责」排除规则
+      - 若被害人自陷危险仍在一般人可预见的相当范围内，提供危险源者仍可能成立过失因果归责
+    scholars: [otsuka, otani-minoru]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-aggravated-basis
+    answer: adequate-only
+    derivation:
+      - 只要基本犯行为与加重结果之间具备一般经验上的相当因果关系，即可肯定客观归属
+      - 主观上结合过失要件限制结果责任的过度扩张
+    scholars: [otsuka, otani-minoru, fukuda]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-causal-deviation-test
+    answer: adequate-experience
+    derivation:
+      - 现实因果流程只要仍在相当因果关系涵盖的一般生活经验范围内，即属非本质偏离
+      - 仅当因果进程极端异常脱离社会经验时，才阻断故意既遂归责
+    scholars: [otsuka, otani-minoru, ma-kechang]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-weber-dolus-generalis
+    answer: completed-nonessential
+    derivation:
+      - 杀人后抛尸或掩埋在生活经验上并非异常，现实死亡过程仍在相当因果关系范围之内
+      - 故属非本质因果流程错误，直接认定故意杀人既遂
+    scholars: [otsuka, otani-minoru, ma-kechang]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-concrete-danger-test
+    answer: ex-ante-average
+    derivation:
+      - 与折中相当因果关系说相呼应，以行为时一般人可认识的事实为基准评估危险是否相当紧迫
+    scholars: [otsuka, otani-minoru]
+    needsSource: true
+
+  # ====================================================================
+  # 三、tatherrschaft（犯罪支配理论）
+  # ====================================================================
+  - theory: tatherrschaft
+    question: q-org-domination
+    answer: affirm-tatherrschaft
+    derivation:
+      - 犯罪支配不仅包括亲自实行与利用无责工具，还包括对脱离法秩序的层级化组织机器的掌控
+      - 因直接实行人具有高度可替代性，幕后下令者凭借组织支配成立「正犯背后的正犯」
+    scholars: [roxin, schuenemann, lin-yuxiong, chen-xingliang]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-conspiracy-coprincipal
+    answer: yes-if-dominant
+    derivation:
+      - 仅参与事前谋划者，原则上只有在其对实行阶段保留实质功能性支配或掌控组织运转时才成立共同正犯
+      - 单纯出谋划策而脱离实行支配者应归入教唆或帮助犯
+    scholars: [roxin, lin-yuxiong]
+    alternatives:
+      - answer: no
+        note: 传统严格犯罪支配论要求共同正犯必须在实行阶段提供实质功能分担，否认纯粹共谋共同正犯
+        jurisdictions: [de]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-indirect-commencement
+    answer: differentiated
+    derivation:
+      - 当利用者释放危险流程并失去控制（如寄出毒包裹）时，支配力已直接危及法益，此时即着手
+      - 尚需被利用者进一步自行展开实行动作时，则以工具开始迫近法益时为着手
+    scholars: [roxin, jescheck, lin-yuxiong]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-indirect-vs-instigation-error
+    answer: mistake-as-instigation
+    derivation:
+      - 间接正犯的支配故意在规范上涵摄了教唆犯的惹起故意
+      - 误以为工具无责实则有责时，在重合的教唆犯范围内成立教唆既遂
+    scholars: [roxin, lin-yuxiong]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-negligent-co-perpetration
+    answer: deny-concurrent-negligence
+    derivation:
+      - 犯罪支配是以目的性控制和共同决意为前提的故意范畴，过失行为人无法形成功能性犯罪支配
+      - 因此德国犯罪支配通说否认过失共同正犯
+    scholars: [roxin, jescheck, schuenemann]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-complicity-withdrawal-stage
+    answer: organizer-must-prevent
+    derivation:
+      - 犯罪支配力越强的核心组织者或主谋，其对实行进程的功能支撑越深
+      - 脱离共同犯罪时必须付出与支配力相称的实质消除努力，仅口头退群不足以切断支配因果
+    scholars: [roxin, lin-yuxiong]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-putative-just-complicity
+    answer: indirect-perpetration-only
+    derivation:
+      - 若幕后人利用处于容许构成要件错误中的不知情者实施侵害，幕后人凭借优越认知掌握意思支配
+      - 可以直接按间接正犯论处，无需担心正犯欠缺故意不法造成处罚漏洞
+    scholars: [roxin, schuenemann]
+    needsSource: true
+
+  # ====================================================================
+  # 四、formal-objective（形式客观说）
+  # ====================================================================
+  - theory: formal-objective
+    question: q-org-domination
+    answer: instigation-only
+    derivation:
+      - 严守构成要件实行行为的定型性与责任原则：直接实行人既具完全责任，幕后指挥者未亲自实行即非正犯
+      - 幕后下令者应定性为教唆犯（按中国刑法主犯条款仍可科处重刑）
+    scholars: [zhang-mingkai, huang-rongjian, liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-conspiracy-coprincipal
+    answer: no
+    derivation:
+      - 未分担任何分则构成要件实行行为的纯粹共谋人，不具备正犯的形式构成要件定型
+      - 应严格限定在教唆犯或帮助犯范围内，防止共同正犯无边界扩张
+    scholars: [huang-rongjian, liu-mingxiang]
+    alternatives:
+      - answer: yes-if-dominant
+        note: 张明楷等在形式客观说基础上作实质修正，承认发挥核心支配作用的部分幕后主谋可成立共谋共同正犯
+        jurisdictions: [cn, jp]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-indirect-commencement
+    answer: instrument-standard
+    derivation:
+      - 间接正犯是利用他人作为工具实施实行行为，唯工具开始直接实施侵害构成要件法益的举动时，始产生现实紧迫危险
+      - 故原则采被利用者标准认定着手
+    scholars: [hirano, zhang-mingkai, huang-rongjian]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-status-complicity
+    answer: by-perpetrator
+    derivation:
+      - 真正身份犯的实行行为唯有具备法定身份者方可亲自实施
+      - 无身份者与有身份者勾结的，应以有身份的正犯所触犯的身份犯罪定性，无身份者从属为共犯
+    scholars: [zhang-mingkai, liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-aiding-cybercrime-nature
+    answer: sentencing-rule
+    derivation:
+      - 维护正犯与共犯的区分体系，避免把普通技术帮助无条件升格为独立正犯
+      - 帮信罪仍应受下游正犯实施犯罪的实质从属性制约，属于帮助犯的量刑规则化
+    scholars: [zhang-mingkai, liu-mingxiang]
+    needsSource: true
+
+  # ====================================================================
+  # 五、causal-complicity（因果共犯论 / 惹起说）
+  # ====================================================================
+  - theory: causal-complicity
+    question: q-comp-accessory
+    answer: limited
+    derivation:
+      - 共犯通过正犯的不法行为惹起法益侵害，因此正犯必须具备构成要件该当性与违法性
+      - 至于正犯个人是否具备责任能力，不影响不法层面的法益侵害连带，故采限制从属性
+    scholars: [roxin, hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-complicity-withdrawal-standard
+    answer: causal-cut-off
+    derivation:
+      - 既然共犯受罚的根据在于对正犯法益侵害的物理与心理因果贡献
+      - 脱离共犯的唯一实质条件就是彻底切断自身此前贡献的物理因果力与心理因果力
+    scholars: [yamaguchi, nishida, zhang-mingkai, chen-ziping]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-complicity-withdrawal-stage
+    answer: stricter-after-commencement
+    derivation:
+      - 着手前犯罪危险尚未实质展开，通知退出并撤回所供工具通常足以消除因果力（主谋须瓦解原犯意）
+      - 着手后实行行为已直逼法益，脱离者必须采取实质阻止措施方能切断因果连结
+    scholars: [yamaguchi, nishida, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-complicity-attempt-benefit
+    answer: distinguish-causal-link
+    derivation:
+      - 成功切断自身因果力即阻断既遂归责，可就此前阶段成立中止犯
+      - 竭力阻止仍未切断自己所提供的决定性因果力（如凶器已被用于致死）时，对既遂仍具因果连结，仅量刑从宽
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-one-sided-complicity
+    answer: aid-only
+    derivation:
+      - 因果共犯论不要求共犯与正犯之间必须存在双向意思联络
+      - 只要帮助行为在物理或心理上客观促进了正犯的法益侵害（片面帮助），即具惹起因果性并可罚
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-successive-liability
+    answer: "no"
+    derivation:
+      - 因果关系绝不可能溯及既往：中途加入者对加入前已经发生的伤害或死亡结果毫无因果贡献
+      - 依据因果共犯论，承继共犯绝不对加入前已发生的结果承担责任
+    scholars: [yamaguchi, nishida, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-neutral-aiding-criterion
+    answer: objective-risk-escalation
+    derivation:
+      - 因果共犯论必须避免一切条件性日常交易皆入罪，遂以「是否超越容许范围、实质升高法益侵害危险」作为帮扶因果性的规范滤网
+    scholars: [yamaguchi, saeki-hitoshi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-instigation-less-or-more
+    answer: overlap-principle
+    derivation:
+      - 教唆犯仅对其因果惹起且落在自身故意重合范围内的正犯不法承担既遂责任
+      - 超出教唆故意的重罪属正犯过限，未达教唆故意的轻罪则在重合范围内既遂
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-complicity-excess-boundary
+    answer: negligence-if-foreseeable
+    derivation:
+      - 对超出共同故意的过限重罪不成立故意共犯
+      - 但若过限结果与共同实施的基础行为具备因果关联且共犯人存在预见可能性，则可能就重结果负过失责
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-aggravated-attempt-complicity
+    answer: affirm-if-direct
+    derivation:
+      - 只要共犯行为对基本实行行为具因果促进、基本实行行为直接引发加重结果且共犯对重结果具过失，即可成立结果加重犯的共犯
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  # ====================================================================
+  # 六、substantive-interpretation（实质解释论）
+  # ====================================================================
+  - theory: substantive-interpretation
+    question: q-literal-boundary
+    answer: teleological-bound
+    derivation:
+      - 语词的含义只有在具体案件事实与条文保护法益的往返顾盼中才能显现
+      - 只要未超出国民预测可能性且契合保护目的与当罚性，即属容许的扩大解释而非类推
+    scholars: [maeda, zhang-mingkai, lao-dongyan, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-interpretation-hierarchy
+    answer: literal-ceiling-purpose-guide
+    derivation:
+      - 文义射程提供罪刑法定的外部界限，而在一切可能的文义选项之中，客观法益保护目的拥有最高决断权
+    scholars: [maeda, zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-functional-interpretation
+    answer: policy-within-dogmatics
+    derivation:
+      - 拒绝机械概念法学，主张将刑事政策与法益保护功能融入构成要件解释，同时受罪刑法定可能文义的双向约束
+    scholars: [lao-dongyan, zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-abstract-danger-rebuttal
+    answer: rebuttable
+    derivation:
+      - 构成要件必须体现值得科刑的实质法益危险；当个案可确证绝对不存在任何危险时，应以实质解释排除入罪
+    scholars: [zhang-mingkai, fu-liqing, lao-dongyan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-robbery-vs-extortion-threshold
+    answer: suppress-resistance
+    derivation:
+      - 摒弃机械的「两个当场」形式公式，以暴力胁迫是否实质达到足以压制被害人反抗的程度作为抢劫与敲诈勒索的分界
+    scholars: [zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-extortion-vs-fraud-overlap
+    answer: ideal-concurrence-overlap
+    derivation:
+      - 从实质法益侵害与心理受迫机理出发，受骗与受恐吓完全可以同时并存，承认诈骗与敲诈勒索的想象竞合
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-virtual-property-theft
+    answer: theft-property-interest
+    derivation:
+      - 刑法上的「财物」应从经济价值与可支配性作实质解释，虚拟财产与财产性利益完全可归入盗窃罪对象
+    scholars: [zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-crawler-authorization-limit
+    answer: substantial-harm-required
+    derivation:
+      - 对「非法获取」与「侵入」须作法益导向的实质限缩，仅突破实质非公开认证或破坏系统功能才值得动用刑罚
+    scholars: [lao-dongyan, zhang-mingkai]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-theft-secrecy
+    answer: open
+    derivation:
+      - 盗窃的实质在于违背占有人意志平和转移占有，不以秘密性为绝对形式门槛，公开平和取财亦可构成盗窃
+    scholars: [zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-qr-code-swap
+    answer: theft-no-disposal
+    derivation:
+      - 从实质财产归属与无处分意识切入，偷换二维码使商家本应到账的货款被秘密截留，实质契合盗窃罪（或与诈骗竞合）
+    scholars: [zhang-mingkai, bai-langtao]
+    alternatives:
+      - answer: triangle-fraud
+        note: 部分实质解释学者（如陈兴良与部分实务派）则认为受骗并处分自有资金的是顾客，应认定诈骗罪
+        jurisdictions: [cn]
+    needsSource: true
+
+  # ====================================================================
+  # 七、formal-interpretation（形式解释论）
+  # ====================================================================
+  - theory: formal-interpretation
+    question: q-literal-boundary
+    answer: possible-meaning
+    derivation:
+      - 罪刑法定的首要功能是限制国家刑罚权，必须以一般国民日常语言的通常可能文义作为不可逾越的铁律
+      - 宁可承受立法漏洞由立法机关修法填补，也绝不允许以处罚必要性突破形式文义
+    scholars: [otsuka, chen-xingliang, liu-mingxiang, bai-langtao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-interpretation-hierarchy
+    answer: strict-textual
+    derivation:
+      - 文义解释与体系解释具有优先的刚性过滤地位，唯有在文义存在复数合理解读时才引入目的解释
+    scholars: [chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-functional-interpretation
+    answer: formal-wall
+    derivation:
+      - 警惕功能主义以刑事政策目的消解构成要件的形式定型性，强调刑法教义学必须为自由构筑坚固的形式防线
+    scholars: [chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-virtual-property-theft
+    answer: data-crime-only
+    derivation:
+      - 刑法条文明确区分财物与计算机数据，虚拟货币等电磁记录未获法定货币属性，恪守形式文义应归入非法获取计算机信息系统数据罪
+    scholars: [liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-theft-secrecy
+    answer: secret
+    derivation:
+      - 在中国刑法同时规定盗窃罪与抢夺罪的体系文义下，「盗窃」在日常语境中隐含秘密窃取之意，公开取财归入抢夺可维持体系清晰
+    scholars: [liu-mingxiang, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-robbery-vs-extortion-threshold
+    answer: immediacy-two-on-spot
+    derivation:
+      - 以「当场暴力、当场取财」的清晰形式标准区分抢劫罪与敲诈勒索罪，避免把将来胁迫随意升格为重刑抢劫
+    scholars: [liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-statutory-vs-ideal-concurrence
+    answer: strict-special-law
+    derivation:
+      - 只要法条之间存在形式上的特别关系，就必须严格遵循特别法优于普通法的封锁效应，严禁司法以实质均衡为由改用重法
+    scholars: [chen-xingliang, che-hao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-machine-can-be-deceived
+    answer: cannot-be-deceived-theft
+    derivation:
+      - 诈骗罪文义要求「使自然人陷入认识错误」，机器无心理意识不可能被骗，不可擅自将操纵机器扩张解释为普通诈骗
+    scholars: [chen-xingliang, liu-mingxiang, zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-mobile-pay-secret-transfer
+    answer: card-fraud-bound
+    derivation:
+      - 依据司法解释与条文体系，秘密扣划第三方支付绑定银行卡资金涉及冒用信用卡资料，应区分余额盗窃与绑卡信用卡诈骗
+    scholars: [liu-mingxiang]
+    needsSource: true
+
+  # ====================================================================
+  # 八、possession-theory（占有说）
+  # ====================================================================
+  - theory: possession-theory
+    question: q-self-help-recovery
+    answer: theft
+    derivation:
+      - 盗窃罪保护的是事实占有秩序而非终局民事所有权
+      - 所有人私自窃回处于他人（含窃贼）平稳支配下的己物，破坏了事实占有状态，仍成立盗窃罪
+    scholars: [hirano, maeda, nishida]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-dead-possession
+    answer: deny
+    derivation:
+      - 占有是生者对财物的现实支配意思与支配事实，死者已无支配能力，原则上不存在死者的占有（但杀人后当场取财可整体评价）
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-illegal-cause-embezzlement
+    answer: affirm
+    derivation:
+      - 刑法独立保护既成占有与委托信任秩序，不因给付原因在民法上不法（如贿赂款）而放任受托人私吞
+      - 受领人将不法原因委托物据为己有仍成立侵占罪
+    scholars: [maeda, zhang-mingkai]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-rights-exercise-extortion
+    answer: means-illegality-test
+    derivation:
+      - 即使行为人享有民事债权本权，也不得使用非法胁迫手段破坏对方和平财产占有
+      - 只要胁迫手段与权利实现欠缺合理关联或明显过当，即具备财产罪违法性
+    scholars: [maeda, nishida]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-qr-code-swap
+    answer: theft-no-disposal
+    derivation:
+      - 商家对收银台正常扫码交易形成的预期收款控制被秘密截断，行为人打破既有交易占有秩序，倾向以盗窃罪评价
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  # ====================================================================
+  # 九、title-theory（本权说）
+  # ====================================================================
+  - theory: title-theory
+    question: q-self-help-recovery
+    answer: not-theft
+    derivation:
+      - 盗窃罪保护的是所有权等合法本权，窃贼对赃物的事实占有不值得刑法对抗真正所有权人
+      - 所有权人从窃贼处取回己物并未侵害任何合法本权，不成立盗窃罪
+    scholars: [ono-seiichiro, otsuka, liu-mingxiang]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-illegal-cause-embezzlement
+    answer: deny
+    derivation:
+      - 民法对不法原因给付不予返还请求权保护，给付人已丧失可受法律救济的所有权本权
+      - 维持法秩序统一性，受领人处分不法原因给付物不成立侵占罪
+    scholars: [fukuda, otsuka, liu-mingxiang]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-rights-exercise-extortion
+    answer: excess-unlawful-purpose
+    derivation:
+      - 在合法民事请求权与损害赔偿本权范围内主张财物，未侵害对方合法财产本权，原则不构成敲诈勒索
+      - 唯有明显超出合理权利基础的畸高索赔才具备非法占有目的而入罪
+    scholars: [otsuka, liu-mingxiang, wang-huangyu]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-qr-code-swap
+    answer: distinguish-merchant-customer
+    derivation:
+      - 必须严格依据民法债权清偿与所有权移转规则确定究竟谁的本权受损：清偿有效则商家本权受损，无效则顾客资金所有权受损
+    scholars: [liu-mingxiang, wang-huangyu]
+    needsSource: true
+
+  # ====================================================================
+  # 十、既有核心学说在 48 道新问题上的系统延伸推演
+  # ====================================================================
+  # ---- result-disvalue（结果无价值论）在新问题上的推演 ----
+  - theory: result-disvalue
+    question: q-consent-vs-agreement
+    answer: unitary
+    derivation:
+      - 有效同意使法益保护的必要性归零，不再存在值得刑法否定的结果无价值
+      - 故无论合意抑或承诺，均在构成要件阶段统一排除法益侵害
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-abstract-danger-rebuttal
+    answer: rebuttable
+    derivation:
+      - 无危险即无不法：抽象危险犯仍须立足法益侵害的实质可能性
+      - 若能客观反证在具体场合绝对不可能产生任何危险，应阻却构成要件该当性
+    scholars: [yamaguchi, zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-concrete-danger-test
+    answer: ex-post-scientific
+    derivation:
+      - 具体危险是一种客观存在的结果状态，而非行为人的主观恐慌
+      - 必须立足全部事后查明的客观事实与科学法则检验法益是否现实陷入险境
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-precautionary-criminalization
+    answer: strict-rechtsgut-limit
+    derivation:
+      - 坚守清晰具体的法益侵害作为不法基石，警惕抽象危险犯与累积犯借风险社会之名消解结果无价值底线
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: strict-limited
+    derivation:
+      - 故意是责任要素（或构成要件与违法性统一考察不法事实），误认违法阻却前提事实时欠缺对不法事实的认识
+      - 类推适用事实错误直接阻却故意，仅在有过失且刑法处罚过失时论过失犯
+    scholars: [hirano, zhang-mingkai, huang-rongjian]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-defense-against-excused
+    answer: affirm-unlawful
+    derivation:
+      - 违法性纯依客观法益侵害判断，无责任能力者或免责避险人的攻击仍具完整的客观违法性
+      - 被害人原则上享有正当防卫权（仅在必要性判断上考量具体情势）
+    scholars: [hirano, zhang-mingkai, huang-rongjian]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-co-punished-acts
+    answer: absorbed-rechtsgut-unit
+    derivation:
+      - 不法的核心是法益侵害结果；事后销毁赃物等行为未产生新的法益侵害结果，故被主罪吸收不再并罚
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-complicity-withdrawal-standard
+    answer: causal-cut-off
+    derivation:
+      - 不法取决于对侵害结果的因果贡献，共犯脱离必须实质切断物理与心理因果关系，使最终结果不再归属于自己
+    scholars: [yamaguchi, nishida, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-data-rechtsgut-nature
+    answer: dual-layered-interest
+    derivation:
+      - 反对把抽象「管理秩序」直接当作入罪法益，主张透过数据安全载体还原背后保护的隐私、财产与系统安全实质利益
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-weber-dolus-generalis
+    answer: completed-nonessential
+    derivation:
+      - 只要第一行为已制造致命危险且客观因果未异常中断，构成要件结果在法定符合范围内实现，多倾向论故意杀人既遂
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  # ---- dual-act-disvalue（二元行为无价值论）在新问题上的推演 ----
+  - theory: dual-act-disvalue
+    question: q-consent-vs-agreement
+    answer: bipartite
+    derivation:
+      - 区分构成要件定型（合意直接排除构成要件违背意思要素）与法益衡量（承诺作为违法阻却事由）
+      - 保留三阶层清晰过滤功能，防止被害人同意过度模糊行为规范边界
+    scholars: [welzel, jescheck, zhou-guangquan, ida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-abstract-danger-rebuttal
+    answer: quasi-abstract
+    derivation:
+      - 行为规范的遵守本身承载独立的行为无价值，不可轻易以事后侥幸无实害推翻规范禁止
+      - 仅对「准抽象危险犯」在构成要件内审查行为是否具备通常引发危险的客观适性
+    scholars: [ida, zhou-guangquan, jescheck]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-concrete-danger-test
+    answer: ex-ante-average
+    derivation:
+      - 行为规范是面向行为人的事前行动指南，判断具体危险应立足行为时一般人可认识的事实状况
+    scholars: [ida, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: legal-effect-limited
+    derivation:
+      - 构成要件故意属于人的不法核心（行为无价值），误认防卫前提并不抹消行为人故意伤人的不法故意
+      - 故保留不法故意（以维持对恶意共犯的处罚），仅在责任阶层排除「故意责任」按过失法效果处理
+    scholars: [jescheck, roxin, zhou-guangquan, ida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-putative-just-complicity
+    answer: intentional-complicity
+    derivation:
+      - 依循法效果限制责任说，假想防卫者仍具备故意不法（仅阻却故意责任）
+      - 恶意帮助假想防卫者的第三人可依限制从属性顺理成章成立故意帮助犯
+    scholars: [jescheck, zhou-guangquan, ida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-defense-against-excused
+    answer: restricted-social-ethics
+    derivation:
+      - 正当防卫依托「个人保全＋法确证」二元根据；面对无责精神病人或免责避险人时，法确证需要大幅减弱
+      - 因此防卫权虽成立，但须受优先退避、最小侵害等社会伦理限制
+    scholars: [roxin, jescheck, zhou-guangquan, ida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-neutral-aiding-criterion
+    answer: roxin-recognizable-purpose
+    derivation:
+      - 日常业务行为本身符合社会相当性与行为规范，不具行为无价值
+      - 唯有明知对方犯罪决意或对方显露明显犯罪倾向时，行为才丧失社会相当性而转化为可罚帮助
+    scholars: [roxin, zhou-guangquan, ida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-excusing-necessity-basis
+    answer: double-reduction
+    derivation:
+      - 避险人保全同等生命减轻了结果不法，同时绝境压迫大幅减轻责任非难
+      - 不法与责任的双重减损合力使行为降至可罚门槛之下
+    scholars: [jescheck, ida, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-trolley-airplane-shootdown
+    answer: never-justified-dignity
+    derivation:
+      - 主动剥夺无辜者生命构成极度严重的行为无价值与人性尊严侵犯，绝对不得通过数量功利计算正当化
+    scholars: [roxin, jescheck, ida, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-weber-dolus-generalis
+    answer: attempt-plus-negligence
+    derivation:
+      - 故意是支配具体实行行为的主观不法核心；第二行为实施时已无杀害意思，不具故意杀人行为无价值
+      - 故严格区分为第一行为杀人未遂与第二行为过失致死
+    scholars: [ida, zhou-guangquan]
+    needsSource: true
+
+  # ---- monist-act-disvalue（一元行为无价值论）在新问题上的推演 ----
+  - theory: monist-act-disvalue
+    question: q-abstract-danger-rebuttal
+    answer: irrebuttable
+    derivation:
+      - 不法的全部本质在于违反决定规范的意图行为本身，结果发生与否纯属偶然
+      - 只要行为人实施了规范禁止的抽象危险举动即完成不法，不容许以事后无现实危险反证
+    scholars: [zielinski, armin-kaufmann]
+    needsSource: true
+
+  - theory: monist-act-disvalue
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: strict-culpability
+    derivation:
+      - 目的行为论将构成要件故意限定在纯粹事实实现意志，正当化前提错误属于违法性认识（禁止）错误
+      - 故采严格责任说，可避免时仍成立故意犯
+    scholars: [armin-kaufmann, hirsch]
+    needsSource: true
+
+  - theory: monist-act-disvalue
+    question: q-indirect-commencement
+    answer: user-standard
+    derivation:
+      - 不法重心在于行为人完成违反规范的决定与释放行为，因此利用者一旦完成支配推动即已着手
+    scholars: [zielinski, armin-kaufmann]
+    needsSource: true
+
+  # ---- rechtsgut-protection（法益保护说）在新问题上的推演 ----
+  - theory: rechtsgut-protection
+    question: q-precautionary-criminalization
+    answer: strict-rechtsgut-limit
+    derivation:
+      - 刑法的唯一正当任务是保护具体可感知的法益，必须严格抵制以抽象安全焦虑为名的过度犯罪化与象征性立法
+    scholars: [roxin, schuenemann, husak, zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-data-rechtsgut-nature
+    answer: dual-layered-interest
+    derivation:
+      - 拒绝空洞的秩序法益化，要求把数据犯罪锚定在数据安全载体与背后真实隐私、财产权益的双重保护上
+    scholars: [schuenemann, lao-dongyan, zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-crawler-authorization-limit
+    answer: public-data-safe-harbor
+    derivation:
+      - 面向公众开放展示的网页数据不涉及隐私泄露或核心法益侵害，应严守刑法谦抑，由民商法调节商业爬取纠纷
+    scholars: [lao-dongyan, che-hao]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-co-punished-acts
+    answer: absorbed-rechtsgut-unit
+    derivation:
+      - 既然未侵害新的独立法益，事后处分赃物即无再次发动刑罚的法益保护根据
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  # ---- norm-violation（规范违反说）在新问题上的推演 ----
+  - theory: norm-violation
+    question: q-precautionary-criminalization
+    answer: functional-expansion
+    derivation:
+      - 刑法核心功能是稳定社会规范期待与制度信任，面对系统性现代风险，前置化危险犯具有维护规范效力的正当性
+    scholars: [jakobs, pawlik]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-functional-interpretation
+    answer: norm-stabilization
+    derivation:
+      - 刑法解释的终极指向不是前实证法益，而是通过角色管辖分配与规范期待稳定化来界定可罚范围
+    scholars: [jakobs, pawlik]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-neutral-aiding-criterion
+    answer: jakobs-social-role
+    derivation:
+      - 规范归责以社会角色管辖为界：处于标准商业角色内的售卖或运输行为欠缺独立「犯罪意义关联」，即使知情亦触发禁止溯及而不可罚
+    scholars: [jakobs, pawlik, feng-jun]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-data-rechtsgut-nature
+    answer: data-security-order
+    derivation:
+      - 保护数字社会的规范访问秩序与权限边界本身即具有独立规范效力，无需还原为传统有体财产损失
+    scholars: [jakobs, pawlik]
+    needsSource: true
+
+  # ---- normative-culp（规范责任论）在新问题上的推演 ----
+  - theory: normative-culp
+    question: q-expectability-standard
+    answer: average-person
+    derivation:
+      - 责任是法秩序对具备他行为可能性者作出的规范非难，以处于相同绝境下的平均人标准平衡人道体恤与规范权威
+    scholars: [frank, goldschmidt, otsuka, feng-jun]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-expectability-system-place
+    answer: independent-element
+    derivation:
+      - 期待可能性与责任能力、故意过失共同构成规范非难的三根支柱，欠缺期待可能性直接阻却责任
+    scholars: [frank, freudenthal, otsuka]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-expectability-domestic
+    answer: narrow-strict
+    derivation:
+      - 先严格审查持续性正当防卫与紧急避险，仅在绝对缺乏合法替代出路的极端压迫下慎重适用期待可能性免责
+    scholars: [otsuka, chen-xingliang]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-aggravated-mens-rea
+    answer: negligence-min
+    derivation:
+      - 无责任则无刑罚：对大幅升格法定刑的加重结果必须至少具备主观过失，彻底扫除结果责任残余
+    scholars: [jescheck, zhang-mingkai, lin-yuxiong]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-double-evaluation-prohibition
+    answer: degree-excess-allowed
+    derivation:
+      - 规范非难不得对同一入罪事实重复计算两次，但在构成要件幅度内评估超出基准线的罪责轻重仍属必要
+    scholars: [jescheck, roxin, lin-yuxiong]
+    needsSource: true
+
+  # ---- functional-culp（功能责任论）在新问题上的推演 ----
+  - theory: functional-culp
+    question: q-expectability-standard
+    answer: normative-state
+    derivation:
+      - 能否期待守法并非心理学经验调查，而是由刑事政策与预防必要性决定的规范答责判断
+    scholars: [roxin, jakobs, feng-jun]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-expectability-system-place
+    answer: policy-safety-valve
+    derivation:
+      - 期待可能性在功能责任体系中被整合进「答责性」（责任＋预防必要性）之中，充当法定免责与预防限缩的体系杠杆
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-excusing-necessity-basis
+    answer: prevention-unnecessary
+    derivation:
+      - 在卡尔内阿德斯木板式的极端悲剧中，威慑无法奏效且行为人并无再犯危险，欠缺一般预防与特殊预防必要性故免除答责
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-trolley-airplane-shootdown
+    answer: excused-only
+    derivation:
+      - 绝不允许立法将牺牲无辜者正当化，但对身陷无法逃避之灾难抉择的决断者，因缺乏预防必要性可成立超法规免责
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-expectability-domestic
+    answer: sentencing-mitigation
+    derivation:
+      - 考量一般预防对生命法益的底线守护，对家暴反杀通常不全面免罪，而是通过大幅减轻答责性与法定从宽实现衡平
+    scholars: [roxin, feng-jun]
+    needsSource: true
+
+  # ---- cl-objectivism & cl-subjectivism（英美阵营在跨法域新问题上的推演） ----
+  - theory: cl-objectivism
+    question: q-precautionary-criminalization
+    answer: strict-rechtsgut-limit
+    derivation:
+      - 以伤害原则与过度犯罪化批判为武器，反对将远离真实侵害的预防性罪名无限扩张
+    scholars: [husak, ashworth, simester, duff]
+    needsSource: true
+
+  - theory: cl-objectivism
+    question: q-trolley-airplane-shootdown
+    answer: never-justified-dignity
+    derivation:
+      - 承继达德利与斯蒂芬斯案以来普通法「紧急避险不得成为谋杀辩护」的道德防线，拒绝以功利算术正当化杀死无辜者
+    scholars: [dressler, ashworth, duff]
+    needsSource: true
+
+  - theory: cl-objectivism
+    question: q-complicity-excess-boundary
+    answer: strict-outside-intent
+    derivation:
+      - 呼应英国最高法院 Jogee 案转向，废除仅凭预见即可牵连共犯重罪的苛刻规则，要求对过限重罪具备促进意图
+    scholars: [simester, ashworth, dressler]
+    needsSource: true
+
+  - theory: cl-subjectivism
+    question: q-deceptive-consent
+    answer: normative-autonomy
+    derivation:
+      - 注重被害人主观自主同意是否被欺骗实质掏空，在性自主与人身欺骗案中倾向扩大否定欺骗同意的效力
+    scholars: [ashworth, glanville-williams]
+    needsSource: true
+
+  - theory: cl-subjectivism
+    question: q-aggravated-mens-rea
+    answer: negligence-only
+    derivation:
+      - 彻底反对重罪谋杀规则等结果责任残余，主张一切重刑归责必须与行为人主观可谴责心智严格匹配
+    scholars: [ashworth, dressler, husak]
+    needsSource: true
+
+# ==============================================================================
+# 大师偏离标注（展示顶级学者并非机械站队，而在关键问题上展现独特体系智慧）
+# ==============================================================================
+scholarPositions:
+  - scholar: roxin
+    question: q-consent-vs-agreement
+    answer: unitary
+    deviatesFrom: dual-act-disvalue
+    note: 罗克辛虽属温和二元论与客观归责集大成者，但在被害人同意上打破德国传统二元区分，主张有效承诺一律直接排除构成要件该当性。
+    needsSource: true
+
+  - scholar: roxin
+    question: q-excusing-necessity-basis
+    answer: prevention-unnecessary
+    deviatesFrom: dual-act-disvalue
+    note: 不同于德国通说的「双重减损说」，罗克辛以其「答责性」理论指出免责避险的核心是极端绝境下欠缺一般与特殊预防必要性。
+    needsSource: true
+
+  - scholar: jakobs
+    question: q-neutral-aiding-criterion
+    answer: jakobs-social-role
+    deviatesFrom: objective-imputation
+    note: 同为客观归责大师，雅科布斯比罗克辛更彻底地推进客观化，主张只要严守标准社会角色即适用禁止溯及，即使确知对方犯罪意图亦排除帮助犯。
+    needsSource: true
+
+  - scholar: puppe
+    question: q-weber-dolus-generalis
+    answer: completed-nonessential
+    deviatesFrom: objective-imputation
+    note: 普珀虽精于客观归责与因果律分析，但在韦伯概括故意案中，基于规范风险连贯与因果流程相当性，反对机械拆分为未遂加过失，肯定既遂。
+    needsSource: true
+
+  - scholar: schuenemann
+    question: q-putative-just-complicity
+    answer: intentional-complicity
+    deviatesFrom: objective-imputation
+    note: 许乃曼结合不法故意与共犯从属考量，在恶意帮助假想防卫者问题上强调保留可从属的故意不法，不完全依赖间接正犯填补。
+    needsSource: true
+
+  - scholar: zhang-mingkai
+    question: q-org-domination
+    answer: instigation-only
+    deviatesFrom: substantive-interpretation
+    note: 张明楷虽力倡实质解释论，但在间接正犯问题上却坚守责任原则与形式定型，批判罗克辛的组织支配论，认为幕后指挥者应论教唆犯（按主犯处罚）。
+    needsSource: true
+
+  - scholar: zhang-mingkai
+    question: q-dead-possession
+    answer: compromise
+    deviatesFrom: possession-theory
+    note: 张明楷虽采占有说，但针对杀人后当场取财的「死者占有」争议，并未机械否定一切盗窃可能，而是区分凶手本人取财（盗窃）与第三人顺手牵羊（侵占）。
+    needsSource: true
+
+  - scholar: zhou-guangquan
+    question: q-weber-dolus-generalis
+    answer: completed-nonessential
+    deviatesFrom: objective-imputation
+    note: 周光权积极引入客观归责与行为无价值二元论，但在中国司法语境下的韦伯概括故意案中，认为毁尸灭迹属经验常发偏离，倾向肯定故意杀人既遂。
+    needsSource: true
+
+  - scholar: chen-xingliang
+    question: q-org-domination
+    answer: affirm-tatherrschaft
+    deviatesFrom: formal-interpretation
+    note: 陈兴良虽高举形式解释论大旗，但在正犯理论中坚定支持犯罪支配论，积极肯定组织支配的间接正犯（正犯背后的正犯）。
+    needsSource: true
+
+  - scholar: lao-dongyan
+    question: q-precautionary-criminalization
+    answer: cumulative-only-core
+    deviatesFrom: substantive-interpretation
+    note: 劳东燕虽推崇功能主义解释，但在风险刑法与前置化立法问题上保持高度警惕，强调必须在严格比例原则与个体规范归责底线内限缩抽象危险犯。
+    needsSource: true
+
+  - scholar: che-hao
+    question: q-qr-code-swap
+    answer: triangle-fraud
+    deviatesFrom: objective-imputation
+    note: 车浩在二维码调包案中从民法清偿关系与受骗顾客处分自身财产的视角出发，反对将商家债权强行拟制为盗窃对象，主张成立诈骗罪。
+    needsSource: true
+
+  - scholar: yamaguchi
+    question: q-aggravated-basis
+    answer: direct-danger
+    deviatesFrom: causal-complicity
+    note: 山口厚虽是日本结果无价值与因果共犯论领军人物，但在结果加重犯中高度吸收危险现实化理念，严格要求基本行为固有高度危险的直接实现。
+    needsSource: true
+
+  - scholar: ida
+    question: q-abstract-danger-rebuttal
+    answer: rebuttable
+    deviatesFrom: dual-act-disvalue
+    note: 井田良作为当代日本行为无价值二元论旗手，对抽象危险犯却并未固守不可反驳推定，在确认绝对不存在危险的极端场合承认实质限缩出罪的余地。
+    needsSource: true
+
+  - scholar: huang-rongjian
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: negative-elements
+    deviatesFrom: result-disvalue
+    note: 黄荣坚以彻底的结果无价值与二阶层体系立场出发，将容许构成要件错误直接纳入消极构成要件要素论处理，旗帜鲜明反对法效果限制责任说。
+    needsSource: true
+
+  - scholar: lin-yuxiong
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: legal-effect-limited
+    deviatesFrom: objective-imputation
+    note: 林钰雄将德国三阶层与客观归责体系化引入台湾，在容许构成要件错误上力主法效果限制责任说，以兼顾排除故意刑罚与处罚恶意共犯。
+    needsSource: true
+
+  - scholar: bai-langtao
+    question: q-qr-code-swap
+    answer: theft-no-disposal
+    deviatesFrom: formal-interpretation
+    note: 柏浪涛在解释方法上强调形式边界与体系自洽，而在二维码调包案中通过区分顾客付款行为与商家债权遭秘密截留，有力论证了盗窃罪立场。
+    needsSource: true
+
+  - scholar: feng-jun
+    question: q-neutral-aiding-criterion
+    answer: jakobs-social-role
+    deviatesFrom: normative-culp
+    note: 冯军在责任论领域深耕规范责任论的同时，在中立帮助与规范归责上深度吸纳雅科布斯的角色管辖与禁止溯及学说。
+    needsSource: true
+
+  - scholar: simester
+    question: q-deceptive-consent
+    answer: rechtsgut-error
+    deviatesFrom: cl-objectivism
+    note: 西梅斯特在英美刑法语境下对欺骗同意持精微分析立场，区分涉及核心行为性质的欺骗与外围条件欺骗，与德国法益关系错误说遥相呼应。
+    needsSource: true

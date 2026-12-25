@@ -75,8 +75,11 @@ export default function Home() {
               </a>
             ))}
             <a href="/case/" className="ml-1 text-accent-ink hover:underline underline-offset-4">
-              或分析一段案情
+              分析一段案情
             </a>
+            <Link href="/roadmap/" className="ml-1 text-accent-ink hover:underline underline-offset-4">
+              五阶大师路线
+            </Link>
           </div>
         </div>
       </section>

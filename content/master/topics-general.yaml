@@ -1,0 +1,587 @@
+# 顶尖大师级知识扩充 · 刑法总论 13 个高阶深水专题、奇点/判例事件与概念关系
+
+concepts:
+  - id: victim-consent-risk
+    name: 被害人同意与自陷风险
+    original:
+      de: Einwilligung und eigenverantwortliche Selbstgefährdung
+      ja: 被害者の同意・自己危殆化
+      en: Consent and Victim's Assumption of Risk
+    kind: problem
+    area: tatbestand
+    tradition: both
+    summary: >-
+      围绕「自己决定权」与「自我答责原理」，界分阻却构成要件的合意与阻却违法的承诺，
+      并剖析被害人自陷风险（如自行注射他人提供的毒品）与合意他险（如明知酒驾仍同乘飙车）能否排除客观归责。
+    needsSource: true
+
+  - id: aggravated-result
+    name: 结果加重犯
+    original:
+      de: Erfolgsqualifizierte Delikte
+      ja: 結果的加重犯
+      en: Result-Aggravated Offences
+    kind: problem
+    area: tatbestand
+    tradition: civil
+    summary: >-
+      在基本犯罪之外引发更严重加重结果（如故意伤害致死、抢劫致人死亡）并大幅加重法定刑的构造。
+      核心教义学难题在于「直接性要件」（基本行为固有危险的实现）、基本犯未遂与加重结果既遂，以及共犯对加重结果的责任。
+    needsSource: true
+
+  - id: endangerment-offenses
+    name: 危险犯与抽象危险犯
+    original:
+      de: Gefährdungsdelikte / Abstrakte Gefährdungsdelikte
+      ja: 危険犯・抽象的危険犯
+      en: Endangerment Offences
+    kind: problem
+    area: tatbestand
+    tradition: both
+    summary: >-
+      风险社会中刑法防线不断前移，抽象危险犯以立法推定危险取代个案危险审查。
+      核心争议在于抽象危险犯是否允许「无危险反证」（准抽象危险犯/适性犯），以及预防性刑法与法益保护原则的合宪边界。
+    needsSource: true
+
+  - id: statutory-interpretation
+    name: 刑法解释论
+    original:
+      de: Strafrechtliche Auslegungslehre
+      ja: 刑法解釈論
+      en: Statutory Interpretation in Criminal Law
+    kind: foundation
+    area: foundations
+    tradition: both
+    summary: >-
+      围绕 [[concept:legality]] 展开的方法论基石：在「文义可能射程」内，解释构成要件究竟应以形式文义与预测可能性为先（形式解释论），
+      还是以法益保护与处罚必要性为导向（实质解释论），以及扩大解释与类推解释的实质划界。
+    needsSource: true
+
+  - id: causal-deviation-dolus
+    name: 因果流程偏离与概括故意
+    original:
+      de: Abweichung vom vorgestellten Kausalverlauf / Dolus generalis
+      ja: 因果関係の錯誤・ウェーバーの概括的故意
+      en: Mistake in Causal Chain
+    kind: problem
+    area: mens
+    tradition: civil
+    summary: >-
+      行为人预想的因果路径与实际发生路径不一致时，是否阻却既遂故意？涵盖一般因果流程偏离、
+      「勒晕后误以为已死而抛尸溺死」的韦伯概括故意（dolus generalis），以及事前故意/结果提前实现等经典母案。
+    needsSource: true
+
+  - id: putative-justification-system
+    name: 容许构成要件错误的体系定位
+    original:
+      de: Erlaubnistatbestandsirrtum (ETBI)
+      ja: 誤想防衛の体系的位置づけ
+      en: Mistake as to Justification
+    kind: problem
+    area: mens
+    tradition: civil
+    summary: >-
+      行为人误以为存在正当化事由前提事实（如 [[concept:putative-defense]]）时，在三阶层体系中究竟是阻却构成要件故意、
+      阻却不法故意、还是仅按「法效果限制责任说」阻却故意责任？这一选择直接决定背后的教唆者与帮助者是否成立故意共犯。
+    needsSource: true
+
+  - id: expectability
+    name: 期待可能性
+    original:
+      de: Zumutbarkeit normgemäßen Verhaltens
+      ja: 期待可能性
+      en: Expectability of Lawful Conduct
+    kind: problem
+    area: schuld
+    tradition: civil
+    summary: >-
+      规范责任论的皇冠明珠：法律不强人所难，在极端附随情状下无法期待行为人实施适法行为时，可阻却或减轻责任。
+      核心争议在于其体系地位（积极责任要素 vs 阻却责任事由）、判断标准及能否作为超法规阻却责任事由。
+    needsSource: true
+
+  - id: excusing-necessity
+    name: 免责紧急避险与生命衡量
+    original:
+      de: Entschuldigender Notstand und Lebensabwägung
+      ja: 免責的緊急避難
+      en: Excusing Necessity and Duress of Circumstances
+    kind: problem
+    area: schuld
+    tradition: both
+    summary: >-
+      在 [[concept:necessity]] 二分说框架下，当牺牲的法益与保全的法益等价（尤其是生命对生命，如电车难题、劫机击落案、海难吃人案）时，
+      为何不能阻却违法、在何种限度内可以阻却责任，以及防卫过当的责任减免构造。
+    needsSource: true
+
+  - id: neutral-aiding
+    name: 中立帮助行为
+    original:
+      de: Neutrale Beihilfe / Berufstypische Handlungen
+      ja: 中立的行為による幇助
+      en: Neutral Assistance
+    kind: problem
+    area: participation
+    tradition: civil
+    summary: >-
+      日常交易、职业服务与通用技术供给（如五金店卖刀、程序员编写通用代码、提供常规支付或云服务）客观上促进了他人犯罪时，
+      如何在保障经济交易自由与打击犯罪之间划定帮助犯的成立边界。
+    needsSource: true
+
+  - id: complicity-withdrawal
+    name: 共犯的脱离
+    original:
+      de: Abstandnahme vom Beteiligungsversuch / Rücktritt im Vorfeld
+      ja: 共犯関係の解消（離脱）
+      en: Withdrawal from Complicity
+    kind: problem
+    area: participation
+    tradition: both
+    summary: >-
+      部分共犯人在着手前或着手后退出共同犯罪，而其余人继续实行并既遂时，退出者能否仅就未遂负责或完全免于对后续结果归责？
+      核心在于能否彻底切断先前提供的「物理因果力」与「心理因果力」。
+    needsSource: true
+
+  - id: indirect-perpetration-org
+    name: 间接正犯与组织支配
+    original:
+      de: Mittelbare Täterschaft kraft organisatorischer Machtapparate
+      ja: 間接正犯・組織的支配
+      en: Indirect Perpetration via Organizational Control
+    kind: problem
+    area: participation
+    tradition: civil
+    summary: >-
+      在 [[concept:perpetration]] 的犯罪支配框架下，幕后人不仅可通过利用无责任者或有错误者成立间接正犯，
+      [[scholar:roxin]] 更提出「权力机构组织支配论」：即使直接实行者完全有责，只要处于可替代的科层犯罪机器中，幕后指挥者仍构成「正犯后正犯」。
+    needsSource: true
+
+  - id: negligent-complicity-excess
+    name: 过失共同正犯与共犯过剩
+    original:
+      de: Fahrlässige Mittäterschaft und Exzess
+      ja: 過失の共同正犯・共犯の過剰
+      en: Negligent Co-Perpetration and Excess
+    kind: problem
+    area: participation
+    tradition: civil
+    summary: >-
+      检验犯罪共同说与行为共同说的两块试金石：多人共同违反注意义务导致结果（无法查明谁直接致果）时能否成立过失共同正犯；
+      以及部分正犯超出共同决意范围（实行过限，如盗窃转抢劫或重伤致死）时，其余共犯的责任边界。
+    needsSource: true
+
+  - id: concurrence-sentencing
+    name: 竞合论与量刑教义学
+    original:
+      de: Konkurrenzlehre und Strafzumessungslehre
+      ja: 罪数論・量刑論
+      en: Concurrence of Offences and Sentencing Doctrine
+    kind: problem
+    area: sanctions
+    tradition: civil
+    summary: >-
+      连接定罪与量刑的精密枢纽：深入辨析法条竞合（特别/补充/吸收关系）、想象竞合与不可罚的事后行为，
+      并剖析现代量刑教义学的「幅的理论」（Spielraumtheorie）、责任刑与预防刑关系及禁止重复评价原则。
+    needsSource: true
+
+events:
+  # 被害人同意与自陷风险
+  - id: ev-self-endangerment-origin
+    year: 1984
+    jurisdiction: de
+    type: origin
+    originOf: victim-consent-risk
+    originType: case
+    title: 德国联邦最高法院「海洛因注射案」确立被害人自陷风险原则
+    description: >-
+      被害人明知危险仍自行注射被告人提供的海洛因致死。德国联邦最高法院（BGHSt 32, 262）判定：
+      参与他人自我答责的故意自陷风险原则上不成立过失致死罪，成为客观归责论「自我答责原理」的里程碑判例。
+    concepts: [victim-consent-risk, causation]
+    works: [bghst-32-262]
+    needsSource: true
+
+  - id: ev-che-victim-dogmatics
+    year: 2015
+    jurisdiction: cn
+    type: reception
+    title: 自我答责与被害人教义学在中国大陆系统展开
+    description: >-
+      [[scholar:che-hao]] 等学者系统引入德国被害人同意与自我答责理论，用于重塑中国实务中约架、酒驾同乘、共同吸毒与欺骗性同意等疑难案件的归责边界。
+    concepts: [victim-consent-risk]
+    scholars: [che-hao, schuenemann]
+    works: [che-ziwodaze, che-beihairentongyi]
+    derivedFrom: [ev-self-endangerment-origin]
+    needsSource: true
+
+  # 结果加重犯
+  - id: ev-aggravated-origin
+    year: 1953
+    jurisdiction: de
+    type: origin
+    originOf: aggravated-result
+    originType: statute
+    title: 德国刑法引入第 18 条（旧第 56 条）要求结果加重犯对加重结果至少有过失
+    description: >-
+      德国立法明确废除结果加重犯中的纯粹结果责任，要求行为人对加重结果至少具有过失；此后学说进一步发展出「直接性要件」（Gefahrspezifischer Zusammenhang）。
+    concepts: [aggravated-result, strict-liability]
+    scholars: [roxin, hirsch]
+    needsSource: true
+
+  - id: ev-aggravated-directness
+    year: 1971
+    jurisdiction: de
+    type: development
+    title: 德国联邦最高法院围绕「直接性要件」限定结果加重犯归责
+    description: >-
+      在「Rötzel 案」（阳台跳楼致死）等判例推动下，德国刑法学确立：仅有基本行为与加重结果间的因果关系尚不足够，加重结果必须直接源于基本行为所特有的致命危险。
+    concepts: [aggravated-result, causation]
+    scholars: [roxin, puppe]
+    derivedFrom: [ev-aggravated-origin]
+    needsSource: true
+
+  # 危险犯与抽象危险犯
+  - id: ev-endangerment-origin
+    year: 1989
+    jurisdiction: de
+    type: origin
+    originOf: endangerment-offenses
+    originType: term
+    title: 金德霍伊泽尔《作为犯罪的危险化》与抽象危险犯的现代教义学建构
+    description: >-
+      [[scholar:kindhaeuser]] 系统分析具体危险犯与抽象危险犯的规范结构，将抽象危险犯重新阐释为对安全条件（Sicherheit）的侵害，引发围绕风险社会刑法边界的持续争鸣。
+    concepts: [endangerment-offenses, rechtsgut]
+    scholars: [kindhaeuser]
+    works: [kindhaeuser-gefaehrdung]
+    needsSource: true
+
+  - id: ev-husak-overcrim
+    year: 2008
+    jurisdiction: us
+    type: critique
+    title: 胡萨克《过度犯罪化》批判预防性抽象危险立法
+    description: >-
+      [[scholar:husak]] 从英美刑法哲学与伤害原则出发，猛烈批判现代国家滥用抽象危险犯与持有型犯罪，提出限制刑事化的内部与外部约束准则。
+    concepts: [endangerment-offenses, harm-principle]
+    scholars: [husak]
+    works: [husak-overcrim]
+    derivedFrom: [ev-endangerment-origin]
+    needsSource: true
+
+  - id: ev-lao-risk-society
+    year: 2015
+    jurisdiction: cn
+    type: reception
+    title: 风险社会与抽象危险犯限缩解释在中国引发论战
+    description: >-
+      围绕醉酒驾驶、食品安全、环境与网络犯罪立法扩张，[[scholar:lao-dongyan]]、[[scholar:fu-liqing]] 与 [[scholar:zhang-mingkai]] 等就抽象危险犯应否允许无危险反证展开深入交锋。
+    concepts: [endangerment-offenses, drunk-driving]
+    scholars: [lao-dongyan, fu-liqing, zhang-mingkai]
+    works: [lao-fengxianshehui]
+    derivedFrom: [ev-endangerment-origin]
+    needsSource: true
+
+  # 刑法解释论
+  - id: ev-interpretation-origin
+    year: 1801
+    jurisdiction: de
+    type: origin
+    originOf: statutory-interpretation
+    originType: problem
+    title: 费尔巴哈确立严格罪刑法定与文义约束下的刑法解释起点
+    description: >-
+      [[scholar:feuerbach]] 在《德国现行普通刑法教科书》中以心理强制说证立罪刑法定，由此开启「文义射程」与「目的/实质解释」之间长达两百余年的张力。
+    concepts: [statutory-interpretation, legality]
+    scholars: [feuerbach]
+    needsSource: true
+
+  - id: ev-cn-formal-material-debate
+    year: 2010
+    jurisdiction: cn
+    type: development
+    title: 中国大陆形式解释论与实质解释论大论战
+    description: >-
+      [[scholar:chen-xingliang]] 主张以文义形式判断过滤入罪、防止突破罪刑法定；[[scholar:zhang-mingkai]] 则强调以法益保护目的进行实质判断；[[scholar:che-hao]]、[[scholar:lao-dongyan]] 进而反思两派在解释限度上的交汇点。
+    concepts: [statutory-interpretation, legality]
+    scholars: [chen-xingliang, zhang-mingkai, che-hao, lao-dongyan]
+    works: [chen-jiaoyixingfaxue, zmk-shizhixing, lao-gongnengzhuyi]
+    derivedFrom: [ev-interpretation-origin]
+    needsSource: true
+
+  # 因果流程偏离与概括故意
+  - id: ev-dolus-generalis-origin
+    year: 1825
+    jurisdiction: de
+    type: origin
+    originOf: causal-deviation-dolus
+    originType: term
+    title: 韦伯提出「概括故意」（dolus generalis）概念处理两阶段致死案
+    description: >-
+      针对行为人先暴力攻击误以为被害人已死、随即抛尸掩埋却真正导致被害人死亡的案型，德国学者韦伯（Weber）首倡「概括故意」概念，开启因果流程错误的教义学史。
+    concepts: [causal-deviation-dolus, mistake-of-fact]
+    needsSource: true
+
+  - id: ev-jauchegrube-1955
+    year: 1955
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院「粪坑抛尸案」以非重大因果偏离肯定故意既遂
+    description: >-
+      被告人将沙土塞入被害人口中致其昏迷、误以为已死而投入粪坑致溺死。BGHSt 7, 363 摒弃旧「概括故意」概念，改从「一般生活经验下的非重大因果流程偏离」认定成立杀人既遂。
+    concepts: [causal-deviation-dolus, causation]
+    works: [bghst-7-363]
+    derivedFrom: [ev-dolus-generalis-origin]
+    needsSource: true
+
+  # 容许构成要件错误的体系定位
+  - id: ev-etbi-origin
+    year: 1952
+    jurisdiction: de
+    type: origin
+    originOf: putative-justification-system
+    originType: problem
+    title: 目的行为论兴起后「容许构成要件错误」成为三阶层体系核心战场
+    description: >-
+      随着 [[scholar:welzel]] 将故意前置到构成要件阶层，假想防卫究竟按严格责任说（构成故意犯）、消极构成要件要素理论（排除构成要件故意），
+      还是按 [[scholar:gallas]]、[[scholar:roxin]] 发展的「法效果限制责任说」（仅排除故意责任、保留故意不法以处罚共犯）处理，成为德国刑法最精致的体系争论。
+    concepts: [putative-justification-system, putative-defense, crime-system]
+    scholars: [welzel, gallas, roxin]
+    needsSource: true
+
+  - id: ev-etbi-tw-cn
+    year: 2008
+    jurisdiction: tw
+    type: reception
+    title: 华语刑法界围绕法效果限制责任说展开深入检讨
+    description: >-
+      [[scholar:cai-shengwei]]、[[scholar:lin-yuxiong]] 与 [[scholar:huang-rongjian]] 围绕限制责任说与消极构成要件要素理论在共犯从属性与过失转引上的逻辑自洽性展开精细交锋。
+    concepts: [putative-justification-system, putative-defense]
+    scholars: [cai-shengwei, lin-yuxiong, huang-rongjian]
+    works: [cai-shengwei-cuowu, lin-yuxiong-zongze]
+    derivedFrom: [ev-etbi-origin]
+    needsSource: true
+
+  # 期待可能性
+  - id: ev-expectability-origin
+    year: 1897
+    jurisdiction: de
+    type: origin
+    originOf: expectability
+    originType: case
+    title: 德意志帝国法院「癖马案」（Leinenfängerfall）催生期待可能性理论
+    description: >-
+      马车夫受雇主威逼驾驶一匹有绕缰恶癖的烈马，致路人受伤。RGSt 30, 25 以不能期待车夫不顾生计违抗雇主为由宣告无罪，成为规范责任论与期待可能性理论的标志性奇点。
+    concepts: [expectability, culpability-essence]
+    scholars: [frank, freudenthal, goldschmidt]
+    works: [rgst-30-25]
+    needsSource: true
+
+  - id: ev-expectability-jp
+    year: 1933
+    jurisdiction: jp
+    type: reception
+    title: 佐伯千仞与泷川幸辰将期待可能性引入日本刑法责任论
+    description: >-
+      [[scholar:saeki-chihiro]] 与 [[scholar:takigawa]] 系统发展期待可能性作为超法规阻却责任事由的学说，使期待可能性在战后日本与华语刑法学界产生深远影响。
+    concepts: [expectability, culpability-essence]
+    scholars: [saeki-chihiro, takigawa]
+    derivedFrom: [ev-expectability-origin]
+    needsSource: true
+
+  # 免责紧急避险与生命衡量
+  - id: ev-excusing-necessity-origin
+    year: 1884
+    jurisdiction: uk-ew
+    type: origin
+    originOf: excusing-necessity
+    originType: case
+    title: 英国「达德利与斯蒂芬斯海难案」确立生命不可借紧急避险正当化
+    description: >-
+      海难漂流船员杀死奄奄一息的少年充饥求生。英国法院判决紧急避险不能正当化杀害无辜者，成为英美与大陆法系讨论生命衡量与免责紧急避险的共同母案。
+    concepts: [excusing-necessity, necessity]
+    works: [uk-dudley-stephens]
+    needsSource: true
+
+  - id: ev-luftsicherheit-2006
+    year: 2006
+    jurisdiction: de
+    type: case
+    title: 德国联邦宪法法院判决「航空安全法击落被劫客机条款」违宪
+    description: >-
+      德国宪法法院（BVerfGE 115, 118）基于《基本法》人性尊严不可侵犯，宣告授权击落载有无辜乘客之被劫客机的法律违宪，重申生命之间绝对不得作数量衡量，仅可能个案讨论超法规免责。
+    concepts: [excusing-necessity, necessity]
+    works: [bverfge-115-118]
+    scholars: [roxin, pawlik]
+    derivedFrom: [ev-excusing-necessity-origin]
+    needsSource: true
+
+  # 中立帮助行为
+  - id: ev-neutral-aiding-origin
+    year: 2000
+    jurisdiction: de
+    type: origin
+    originOf: neutral-aiding
+    originType: case
+    title: 德国联邦最高法院确立「中立帮助行为」主客观折中审查基准
+    description: >-
+      BGHSt 46, 107 明确区分两种情形：若正犯行为纯粹指向犯罪且帮助人明知，日常职业行为亦成立帮助犯；若帮助人仅认识到存在犯罪可能，则仅在具有明显犯罪倾向时才可罚。
+    concepts: [neutral-aiding, complicity-basis]
+    works: [bghst-46-107]
+    scholars: [roxin, jakobs, frisch]
+    needsSource: true
+
+  - id: ev-neutral-aiding-cn-jp
+    year: 2018
+    jurisdiction: cn
+    type: reception
+    title: 互联网技术服务与「中立帮助行为」在日中刑法实务中爆发争论
+    description: >-
+      围绕快播案、通用软件外挂、第三方支付与通信接口提供，[[scholar:lao-dongyan]]、[[scholar:chen-xingliang]] 与 [[scholar:saeki-hitoshi]]、[[scholar:takahashi-norio]] 就客观归责限缩与主观明知标准展开系统探讨。
+    concepts: [neutral-aiding, aiding-cybercrime]
+    scholars: [lao-dongyan, chen-xingliang, saeki-hitoshi, takahashi-norio]
+    derivedFrom: [ev-neutral-aiding-origin]
+    needsSource: true
+
+  # 共犯的脱离
+  - id: ev-complicity-withdrawal-origin
+    year: 1949
+    jurisdiction: jp
+    type: origin
+    originOf: complicity-withdrawal
+    originType: problem
+    title: 日本战后学说与判例系统建构「共犯关系的脱离」理论
+    description: >-
+      围绕共谋共同正犯与着手前后的退出情形，日本最高裁判所与 [[scholar:dando]]、[[scholar:hirano]]、[[scholar:nishida]]、[[scholar:hashizume]] 逐步确立「物理因果力与心理因果力切断」的审查框架。
+    concepts: [complicity-withdrawal, withdrawal]
+    scholars: [dando, hirano, nishida, hashizume]
+    needsSource: true
+
+  # 间接正犯与组织支配
+  - id: ev-org-control-origin
+    year: 1963
+    jurisdiction: de
+    type: origin
+    originOf: indirect-perpetration-org
+    originType: term
+    title: 罗克辛提出「权力机构组织支配论」（Organisationsherrschaft）
+    description: >-
+      [[scholar:roxin]] 针对纳粹官僚机器与艾希曼案发表里程碑论文，论证即使直接实行者完全具有刑事责任，
+      只要组织脱离法秩序且实行者可随时被替代，幕后发号施令者仍构成「正犯后正犯」的间接正犯。
+    concepts: [indirect-perpetration-org, perpetration]
+    scholars: [roxin]
+    works: [roxin-1963-org]
+    needsSource: true
+
+  - id: ev-mauerschuetzen-1994
+    year: 1994
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院在「柏林墙射手案」中正式采纳组织支配间接正犯
+    description: >-
+      BGHSt 40, 218 将 [[scholar:roxin]] 的组织支配论转化为德国最高法院判例法，并此后被国际刑事法院（ICC）广泛援引于反人类罪与有组织犯罪归责。
+    concepts: [indirect-perpetration-org, perpetration]
+    scholars: [roxin]
+    works: [bghst-40-218]
+    derivedFrom: [ev-org-control-origin]
+    needsSource: true
+
+  # 过失共同正犯与共犯过剩
+  - id: ev-negligent-complicity-origin
+    year: 1953
+    jurisdiction: jp
+    type: origin
+    originOf: negligent-complicity-excess
+    originType: case
+    title: 日本最高裁判所判例与行为共同说推动「过失共同正犯」争论
+    description: >-
+      围绕共同经营者违反共同注意义务致人死亡案（如共同饮酒驾车、共同贩售有毒食品），日本实务与 [[scholar:otsuka]]、[[scholar:hirano]]、[[scholar:yamaguchi]] 就过失能否成立共同正犯展开长期对峙。
+    concepts: [negligent-complicity-excess, perpetration, negligence-structure]
+    scholars: [otsuka, hirano, yamaguchi]
+    needsSource: true
+
+  # 竞合论与量刑教义学
+  - id: ev-spielraumtheorie-origin
+    year: 1954
+    jurisdiction: de
+    type: origin
+    originOf: concurrence-sentencing
+    originType: case
+    title: 德国联邦最高法院确立量刑教义学「幅的理论」（Spielraumtheorie）
+    description: >-
+      德国联邦最高法院明确：与行为人责任相称的刑罚不是一个精确的点，而是一个「幅度空间」（Spielraum）；
+      法官先依责任划定上下限，再于幅度内兼顾一般预防与特别预防目的裁量具体宣告刑。
+    concepts: [concurrence-sentencing, punishment-justification]
+    scholars: [roxin, frisch, xue-zhiren]
+    needsSource: true
+
+relations:
+  - from: victim-consent-risk
+    to: causation
+    type: part_of
+    description: 被害人自陷风险与自我答责是客观归责论「规范保护范围」的核心排除事由。
+  - from: victim-consent-risk
+    to: consented-injury
+    type: is_a
+    description: 同意的伤害是被害人同意在生命身体法益领域最尖锐的具体化边界。
+  - from: aggravated-result
+    to: causation
+    type: derived_from
+    description: 结果加重犯的「直接性要件」本质上是客观归责中「基本行为特定危险实现」的深化。
+  - from: endangerment-offenses
+    to: rechtsgut
+    type: derived_from
+    description: 抽象危险犯的正当性争议直接取决于法益概念的边界与前置保护限度。
+  - from: endangerment-offenses
+    to: harm-principle
+    type: functional_equivalent
+    description: 大陆法系对抽象危险犯的批判与英美法系基于伤害原则对过度犯罪化的批判功能对应。
+  - from: statutory-interpretation
+    to: legality
+    type: part_of
+    description: 刑法解释论是在罪刑法定原则框架下操作构成要件的方法论核心。
+  - from: causal-deviation-dolus
+    to: mistake-of-fact
+    type: is_a
+    description: 因果流程偏离与概括故意属于构成要件事实认识错误的高阶疑难类型。
+  - from: causal-deviation-dolus
+    to: commencement
+    type: symmetric
+    description: 结果提前实现（第一阶段即致死）与概括故意（误以为已死后抛尸致死）构成镜像对称。
+  - from: putative-justification-system
+    to: putative-defense
+    type: is_a
+    description: 假想防卫是容许构成要件错误最典型的场景，其体系定位牵动整个三阶层与共犯从属性。
+  - from: expectability
+    to: culpability-essence
+    type: part_of
+    description: 期待可能性是规范责任论的核心支柱。
+  - from: excusing-necessity
+    to: necessity
+    type: is_a
+    description: 免责紧急避险对应紧急避险二分说中无法阻却违法但可阻却责任的极端冲突情形。
+  - from: excusing-necessity
+    to: expectability
+    type: derived_from
+    description: 免责紧急避险与防卫过当的免责根据均根植于期待可能性降低。
+  - from: neutral-aiding
+    to: complicity-basis
+    type: derived_from
+    description: 中立帮助行为的限缩路径取决于共犯处罚根据与客观归责风险制造理论。
+  - from: neutral-aiding
+    to: aiding-cybercrime
+    type: is_a
+    description: 帮信罪中技术支持与支付结算服务的可罚边界是中立帮助行为在网络时代的集中体现。
+  - from: complicity-withdrawal
+    to: withdrawal
+    type: derived_from
+    description: 共犯脱离将单独犯的中止犯原理延伸至多人协作的因果力切断问题。
+  - from: indirect-perpetration-org
+    to: perpetration
+    type: part_of
+    description: 间接正犯与组织支配是罗克辛犯罪支配论三大支柱之一。
+  - from: negligent-complicity-excess
+    to: perpetration
+    type: derived_from
+    description: 过失共同正犯与实行过限直接检验共同犯罪本质（犯罪共同说 vs 行为共同说）。
+  - from: concurrence-sentencing
+    to: crime-number
+    type: derived_from
+    description: 竞合论与量刑教义学将罪数区分进一步连接到处断原则与责任刑幅度裁量。

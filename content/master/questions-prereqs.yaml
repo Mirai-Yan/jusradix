@@ -1,0 +1,1922 @@
+# 顶尖大师级知识扩充 · 48 道高阶核心问题 + 90+ 先决推理 DAG 边
+# 所有新建学术主张均保持 status: draft + needsSource: true，杜绝编造页码。
+
+questions:
+  # ==================== 1. 被害人同意与自陷风险 ====================
+  - id: q-consent-vs-agreement
+    concept: victim-consent-risk
+    text: 被害人同意应二分为排除构成要件的「合意」与阻却违法的「承诺」，还是统一处理？
+    aliases:
+      - 合意与承诺的区分
+      - 被害人同意二元论与一元论
+      - Einverständnis与Einwilligung
+    level: intermediate
+    summary: 德国传统通说区分排除构成要件该当性的合意（如同意进入住宅）与阻却违法性的承诺（如同意轻微伤害）；一元论（如罗克辛、张明楷等）主张只要法益处分有效，原则上均直接排除构成要件该当性。
+    answers:
+      - id: bipartite
+        label: 二元区分说（合意排除构成要件，承诺阻却违法）
+        summary: 违背意思本身即构成要件要素的（如侵入住宅、盗窃）属合意；法益受损但可处分的（如伤害）属违法阻却事由的承诺。
+      - id: unitary
+        label: 一元构成要件排除说
+        summary: 自由处分法益本就是自我决定权的实现，有效同意均未创设法所不允许的风险，统一在构成要件阶段排除不法。
+    needsSource: true
+
+  - id: q-deceptive-consent
+    concept: victim-consent-risk
+    text: 基于欺骗作出的被害人承诺（法益关系错误 vs 动机错误）何时有效？
+    aliases:
+      - 欺骗同意的效力
+      - 法益关系错误说
+      - 动机错误与被害人承诺
+    level: applied
+    summary: 若行为人欺骗被害人令其同意献血、发生性关系或交出财物，是只有涉及法益种类、范围、危险程度的「法益关系错误」才使承诺无效，还是重大动机欺骗也排除承诺效力？
+    answers:
+      - id: rechtsgut-error
+        label: 法益关系错误说
+        summary: 仅当欺骗涉及被处分法益本身的性质、范围或危险程度时承诺无效；单纯对价或动机欺骗不当然推翻承诺。
+      - id: normative-autonomy
+        label: 规范自主决定权说
+        summary: 结合具体罪名保护目的，若欺骗直接掏空了决定同意的核心前提（含重大社会意义错误），承诺无效。
+      - id: any-deception
+        label: 全面无效说
+        summary: 只要没有欺骗被害人就不会作出承诺，意思自治即存在实质瑕疵，承诺归于无效。
+    needsSource: true
+
+  - id: q-self-endangerment
+    concept: victim-consent-risk
+    text: 参与被害人自陷风险（如提供毒品由被害人自行注射致死）与同意他人危险化，应如何划分归责界限？
+    aliases:
+      - 被害人自陷风险
+      - 自我答责原理
+      - 参与自我危险化与同意他人危险化
+    level: applied
+    summary: 自我答责原理认为，被害人以完全自主的意思支配着直接导致法益受损的最后危险行为时，参与人原则上不受结果归责；但若风险由他人实行支配，则需检验同意是否有效。
+    answers:
+      - id: self-responsibility
+        label: 支配区分与自我答责说
+        summary: 被害人自主支配直接致害行为的（参与自我危险化），基于自我答责排除客观归责；他人支配危险的则按同意规则判断。
+      - id: consent-analogy
+        label: 实质风险同等说（类推承诺规则）
+        summary: 只要被害人充分认识风险且与行为人同等支配危险，无论由谁执行最后一环，均应等同于自陷风险排除归责。
+      - id: joint-risk
+        label: 实质因果与过失共责说
+        summary: 即使被害人自行实施危险行为，提供高度危险条件者仍创设了法所不允许的风险，在预见范围内应负过失责任。
+    needsSource: true
+
+  # ==================== 2. 结果加重犯 ====================
+  - id: q-aggravated-basis
+    concept: aggravated-result
+    text: 结果加重犯为何科处大幅加重的法定刑？其归责核心是单纯因果关系，还是基本行为蕴含的「直接危险性关联」？
+    aliases:
+      - 结果加重犯的归责根据
+      - 直接性要件
+      - 固有危险现实化
+    level: intermediate
+    summary: 现代教义学摒弃了早期的结果责任残余，主张结果加重犯必须要求基本犯罪行为本身典型地蕴含了引发加重结果的固有高度危险，且该危险直接现实化为加重结果。
+    answers:
+      - id: direct-danger
+        label: 直接性要件 / 固有危险现实化说
+        summary: 除因果关系与过失外，加重结果必须是基本行为固有特殊危险的直接现实化，介入异常第三人行为时阻断加重归责。
+      - id: adequate-only
+        label: 相当因果关系与过失说
+        summary: 只要基本行为与加重结果之间存在相当因果关系且行为人有预见可能性，即可成立结果加重犯。
+      - id: strict-causation
+        label: 纯粹条件因果说（重结果责任倾向）
+        summary: 只要实施了基本犯罪并条件性地引起重结果，即满足客观归责，无需额外限定直接危险关联。
+    needsSource: true
+
+  - id: q-aggravated-mens-rea
+    concept: aggravated-result
+    text: 结果加重犯对加重结果是否必须至少具有过失？基本行为与加重结果均出于故意时能否成立结果加重犯？
+    aliases:
+      - 结果加重犯的主观罪过
+      - 故意能否成立结果加重犯
+    level: applied
+    summary: 责任主义要求对加重结果至少存在过失（排除纯意外事件）；争议在于若对加重结果本身具有故意（如抢劫中故意杀人），是涵盖于结果加重犯还是与故意杀人罪竞合。
+    answers:
+      - id: negligence-min
+        label: 至少过失且包含故意说
+        summary: 对加重结果至少须有过失；若法定刑足以评价故意（如抢劫致人死亡），加重结果亦包括故意。
+      - id: negligence-only
+        label: 限于过失说
+        summary: 结果加重犯的典型构造是「故意基本犯＋过失重结果」；对重结果有故意的，应另论故意重罪并与基本犯竞合。
+      - id: intent-included
+        label: 罪名分别解释说
+        summary: 视具体条文构造与法定刑配置而定：如故意伤害致死仅限过失，而抢劫致人死亡则包含故意与过失。
+    needsSource: true
+
+  - id: q-aggravated-attempt-complicity
+    concept: aggravated-result
+    text: 基本犯未遂却发生加重结果时能否成立结果加重犯？共犯对加重结果承担责任的条件是什么？
+    aliases:
+      - 结果加重犯的未遂
+      - 结果加重犯的共犯
+    level: applied
+    summary: 例如强奸未遂但暴力手段致被害人死亡，或共同伤害中仅一人下手过重致死，能否按结果加重犯论处，检验着对「基本行为固有危险」与「部分实行全部责任」的理解。
+    answers:
+      - id: affirm-if-direct
+        label: 行为危险肯定说
+        summary: 只要基本犯的实行行为本身已直接实现固有高度危险并致重结果，基本犯未遂亦成立结果加重犯；共犯只要对重结果具预见可能性即共担责任。
+      - id: deny-uncompleted
+        label: 基本犯既遂必要说
+        summary: 基本犯未遂不能成立结果加重犯既遂，仅成立基本犯未遂与过失致人死亡罪的想象竞合。
+      - id: complicity-negligence
+        label: 危险来源区分说
+        summary: 区分结果源自「基本行为本身」还是「基本犯既遂结果」；前者可成立未遂型结果加重犯，共犯须分别检验其个体过失。
+    needsSource: true
+
+  # ==================== 3. 危险犯体系与风险刑法 ====================
+  - id: q-abstract-danger-rebuttal
+    concept: endangerment-offenses
+    text: 抽象危险犯的实质根据是什么？行为人能否反证具体案件中绝对不存在任何危险而排除犯罪成立？
+    aliases:
+      - 抽象危险犯反证
+      - 准抽象危险犯
+      - 抽象危险犯的实质限缩
+    level: intermediate
+    summary: 传统上抽象危险被视为立法者的不可反驳推定，但在醉驾、空屋放火等边缘案件中，越来越多学者主张允许以无具体危险的实质反证限制过度入罪。
+    answers:
+      - id: rebuttable
+        label: 允许反证的实质限缩说
+        summary: 为坚持法益保护原则，若事后查明行为在具体情形下绝对不可能威胁法益（如确认无人的孤岛空屋放火），应排除构成要件该当性。
+      - id: irrebuttable
+        label: 立法推定不可反驳说
+        summary: 抽象危险是立法基于一般生活经验对类型化行为的拟制禁止，司法不得以个案无现实危险架空条文。
+      - id: quasi-abstract
+        label: 适性犯 / 准抽象危险犯二分说
+        summary: 区分纯行为规制型与需要具备「足以引发危险之适性」的准抽象危险犯，对后者在构成要件内审查客观危险能力。
+    needsSource: true
+
+  - id: q-concrete-danger-test
+    concept: endangerment-offenses
+    text: 具体危险犯中的「具体危险」应如何判断：客观事后预测、一般人事前判断，还是规范性法益侵害紧迫性？
+    aliases:
+      - 具体危险的判断标准
+      - 危险结果说
+    level: applied
+    summary: 具体危险作为独立的构成要件结果，关系到危险状态是否现实出现以及行为人主观上是否必须认识到这种紧迫危险。
+    answers:
+      - id: ex-post-scientific
+        label: 客观事后科学预测说
+        summary: 立足全部客观查明事实与科学法则判断法益是否处于千钧一发的状态，实害未发生纯属偶然。
+      - id: ex-ante-average
+        label: 行为时一般人事前判断说
+        summary: 以行为时一般人可认识的事实为基础，判断通常是否会产生法益受侵害的现实恐惧与可能。
+      - id: normative-imminence
+        label: 规范支配丧失说
+        summary: 以保护对象是否落入行为人已失去控制的安全漏洞、实害发生是否仅赖偶然因素避免为标准。
+    needsSource: true
+
+  - id: q-precautionary-criminalization
+    concept: endangerment-offenses
+    text: 风险社会中大量增设前置化的抽象危险犯与累积犯，是否冲击法益保护原则与刑法谦抑性？
+    aliases:
+      - 风险刑法与预防刑法
+      - 累积犯的正当性
+      - 过度犯罪化
+    level: intermediate
+    summary: 面对环境污染、金融风险、网络黑产等系统性威胁，刑法防线不断前移；批判者警惕刑法沦为行政管理工具，支持者则强调必须通过集体法益与功能预防应对现代风险。
+    answers:
+      - id: strict-rechtsgut-limit
+        label: 坚持古典法益批判与谦抑限缩说
+        summary: 抽象危险犯与累积犯仅在涉及重大不可逆法益且前置行政手段彻底失灵时例外容许，严防象征性立法与过度犯罪化。
+      - id: functional-expansion
+        label: 功能主义风险防控肯定说
+        summary: 现代社会结构性风险无法靠传统实害犯兜底，刑法有必要通过规范化集体法益提前介入维护制度信任。
+      - id: cumulative-only-core
+        label: 严格比例与行为归责限定说
+        summary: 容许一定限度的前置化立法，但拒绝将他人将来累积行为归责于单个微小行为人，须要求个体行为具备实质规范违反度。
+    needsSource: true
+
+  # ==================== 4. 刑法解释学与体系思考 ====================
+  - id: q-literal-boundary
+    concept: statutory-interpretation
+    text: 扩大解释与禁止类推的界限究竟是「国民预测可能性的文义射程」，还是结合规范目的的类型性判断？
+    aliases:
+      - 扩大解释与类推解释的界限
+      - 文义射程
+      - 国民预测可能性
+    level: intermediate
+    summary: 罪刑法定禁止不利于被告人的类推，却允许扩大解释；两者的分水岭是刑法解释论最核心的难题。
+    answers:
+      - id: possible-meaning
+        label: 可能文义射程说
+        summary: 以一般国民日常语言理解的「可能词义边界」为不可逾越的红线，超出字面最大射程即属违禁类推。
+      - id: typological-similarity
+        label: 事物本质与类型比较说
+        summary: 语词含义本就流动，界限不在于机械字典定义，而在于案件是否归属条文背后的法益侵害核心类型。
+      - id: teleological-bound
+        label: 规范目的引导下的文义双重限定说
+        summary: 既需受日常文义边界与国民预测可能性约束，又需通过条文保护法益校验解释结果是否实质妥当。
+    needsSource: true
+
+  - id: q-interpretation-hierarchy
+    concept: statutory-interpretation
+    text: 文义解释、体系解释、历史解释与目的解释发生冲突时，是否具有固定的位阶顺序？
+    aliases:
+      - 解释方法的位阶
+      - 目的解释的优先性
+    level: intermediate
+    summary: 萨维尼确立了四大经典解释方法，但当文义看似宽泛而目的指向限缩、或历史原意落后于社会变迁时，哪一种解释方法掌握最终裁判权？
+    answers:
+      - id: literal-ceiling-purpose-guide
+        label: 文义为界、目的为冠说
+        summary: 文义解释划定不可突破的外部边界（天花板与地板），在文义射程之内由客观目的解释（法益保护目的）居于决定地位。
+      - id: strict-textual
+        label: 严格文义与体系优先说
+        summary: 优先遵循法条字面通常含义与法典体系协调，只有在文义多义或存疑时才动用目的解释。
+      - id: open-balancing
+        label: 论证负担与动态衡平说
+        summary: 四种方法不存在僵硬的绝对先后，但偏离通常文义或历史原意的一方承担更重的说理论证负担。
+    needsSource: true
+
+  - id: q-functional-interpretation
+    concept: statutory-interpretation
+    text: 功能主义刑法解释是否会导致实质目的架空罪刑法定，还是能在教义学框架内实现刑事政策与法教义学的融通？
+    aliases:
+      - 功能主义刑法解释
+      - 刑事政策与刑法教义学贯通
+    level: applied
+    summary: 罗克辛提出以刑事政策贯通犯罪论体系后，当代中国学界围绕「功能主义解释会不会滑向结果导向的司法恣意」展开激烈交锋。
+    answers:
+      - id: policy-within-dogmatics
+        label: 体系内限定的功能解释说
+        summary: 刑事政策不是跳出法条的便宜行事，而是通过法益、客观归责与预防必要性内化为可检验的教义学规则，同时受文义边界制约。
+      - id: formal-wall
+        label: 形式教义学防线说
+        summary: 刑法教义学必须保持对刑事政策的屏蔽距离，过度强调功能导向极易导致重刑化与突破构成要件定型性。
+      - id: norm-stabilization
+        label: 规范效力维护导向说
+        summary: 解释的核心功能在于回应社会规范期待的稳定化需求，应以角色分配与规范归责重构概念内涵。
+    needsSource: true
+
+  # ==================== 5. 因果流程偏离与概括故意 ====================
+  - id: q-weber-dolus-generalis
+    concept: causal-deviation-dolus
+    text: 行为人误以为第一行为已致被害人死亡，为毁尸灭迹实施第二行为才真正致其死亡（事前的故意 / 韦伯的概括故意），应如何处理？
+    aliases:
+      - 事前的故意
+      - 韦伯的概括故意
+      - 毁尸灭迹致死案
+    level: applied
+    summary: 经典的「勒晕后误以为已死而抛尸河中溺死」案，集中考验因果流程偏离、客观归责与行为和责任同时存在原则之间的张力。
+    answers:
+      - id: completed-nonessential
+        label: 非本质因果偏离说（故意杀人既遂）
+        summary: 毁尸灭迹系杀人行为经验上常伴随的后续举动，现实死亡与预想流程的偏离处于一般生活经验范围内，仍构成一罪既遂。
+      - id: attempt-plus-negligence
+        label: 数行为并罚说（杀人未遂＋过失致人死亡）
+        summary: 实施第二行为时已无杀人故意，为严守行为与故意同时存在原则，只能认定第一行为未遂与第二行为过失致死并罚。
+      - id: intent-if-foreseeable
+        label: 计划实现区分说
+        summary: 若第一行为前即已计划好毁尸灭迹，整体作为单一实现计划论既遂；若系临时起意抛尸，则论未遂加过失。
+    needsSource: true
+
+  - id: q-causal-deviation-test
+    concept: causal-deviation-dolus
+    text: 现实发生的因果流程与行为人预想偏离时，区分「非本质偏离」与「本质偏离」的核心标准是什么？
+    aliases:
+      - 因果流程错误的判断标准
+      - 本质偏离与非本质偏离
+    level: intermediate
+    summary: 例如意图将人推下桥淹死却撞上桥墩摔死，或仅造成轻伤却在救护车途中因车祸身亡，何时阻却故意既遂归责？
+    answers:
+      - id: objective-imputation
+        label: 客观归责风险实现说
+        summary: 首先检验客观上是否实现了行为人所创设的特定危险；凡不能客观归责的偏离，在客观面即直接否定既遂，无需待主观故意层面处理。
+      - id: adequate-experience
+        label: 一般生活经验相当性说
+        summary: 若现实因果进程仍在一般生活经验可预见的范围之内且不改变法益评价，则属非本质偏离，不阻却故意既遂。
+      - id: plan-realization
+        label: 行为人计划本质同一说
+        summary: 只要结果发生在行为人所认识并推动的危险实现框架内，具体致死机理的微小差异不影响故意归责。
+    needsSource: true
+
+  - id: q-dolus-antecedens-subsequens
+    concept: causal-deviation-dolus
+    text: 事前故意与事后故意能否满足「行为与责任同时存在原则」？
+    aliases:
+      - 事前故意
+      - 事后故意
+      - 行为与责任同时存在原则
+    level: intermediate
+    summary: 准备阶段有故意但实行时已无故意（事前故意），或过失造成伤害后才产生杀意（事后故意），能否拼凑成立故意犯罪？
+    answers:
+      - id: strict-simultaneity
+        label: 严格同时存在原则说
+        summary: 故意必须在实行行为着手至实施期间存在；纯粹的事前故意与事后故意均不能回溯或延后成立故意犯（除非后续形成不作为杀人）。
+      - id: normative-unity
+        label: 规范整体归责说
+        summary: 在前后行为具有紧密风险延续的场合，可从整体规范视角评价早期故意是否支配了后续结果的发生。
+    needsSource: true
+
+  # ==================== 6. 容许构成要件错误 ====================
+  - id: q-erlaubnistatbestandsirrtum-theory
+    concept: putative-justification-system
+    text: 假想防卫等「容许构成要件错误」在阶层体系中应采哪一学说处理：消极构成要件要素论、严格限制责任说、法效果限制责任说，还是严格责任说？
+    aliases:
+      - 容许构成要件错误的体系定位
+      - 法效果限制责任说
+      - 限制责任说与严格责任说
+    level: intermediate
+    summary: 误以为路人拔枪攻击而开枪反击，行为人客观上并无防卫情状却以为自己正当防卫；如何在不破坏共犯从属性的前提下避免按故意犯罪处罚，是德国刑法史上最著名的体系试金石。
+    answers:
+      - id: legal-effect-limited
+        label: 法效果限制责任说
+        summary: 构成要件故意（不法故意）仍然存在，仅在责任阶层排除「故意责任」，参照过失犯的法律效果处罚，从而保留对恶意共犯的处罚可能。
+      - id: strict-limited
+        label: 构成要件错误类推说（严格限制责任说）
+        summary: 容许构成要件错误在结构上等同于构成要件事实错误，类推适用事实错误规则直接排除构成要件故意。
+      - id: negative-elements
+        label: 消极构成要件要素论
+        summary: 违法阻却事由前提事实的不存在本身即构成要件要素，误认存在即直接属于事实错误，当然阻却故意。
+      - id: strict-culpability
+        label: 严格责任说
+        summary: 容许构成要件错误本质上是对行为违法性的认识错误（禁止错误），若错误可避免仍成立故意犯罪，仅减轻处罚。
+    needsSource: true
+
+  - id: q-putative-just-complicity
+    concept: putative-justification-system
+    text: 在容许构成要件错误中，明知真相而故意帮助误认防卫者的第三人，能否成立故意犯罪的共犯（或间接正犯）？
+    aliases:
+      - 假想防卫的共犯
+      - 恶意帮助假想防卫者
+    level: applied
+    summary: 检验法效果限制责任说与消极构成要件要素论的致命分水岭：若正犯被直接否定故意不法，仅提供助力的第三人可能既非间接正犯又因缺乏故意正犯而脱罪。
+    answers:
+      - id: intentional-complicity
+        label: 故意帮助犯肯定说（法效果限制责任说）
+        summary: 误认者仍具故意不法，仅欠缺故意责任；依据限制从属性，明知真相的帮助者仍可从属于故意不法成立故意帮助犯。
+      - id: indirect-perpetration-only
+        label: 间接正犯解决说
+        summary: 误认者不具故意不法，但若幕后者具有优越认知支配事态，可直接按故意犯罪的间接正犯处理，无需强留正犯故意。
+      - id: no-complicity
+        label: 共犯否定说
+        summary: 既无故意不法正犯、又无单方支配利用的单纯协助，受限于罪刑法定不得强行入罪。
+    needsSource: true
+
+  - id: q-putative-just-double-error
+    concept: putative-justification-system
+    text: 行为人既误认了防卫前提事实，又同时误解了正当防卫的法律界限（容许错误与容许构成要件错误竞合）时，应如何处理？
+    aliases:
+      - 容许错误与容许构成要件错误竞合
+      - 双重正当化错误
+    level: applied
+    summary: 例如误以为对方即将偷摘自家水果（事实误认），又误以为对盗窃水果可以直接开枪击毙（法律界限误认），此时能否享受排除故意责任的优惠？
+    answers:
+      - id: mistake-of-law-rule
+        label: 按容许错误（禁止错误）处理说
+        summary: 即使假想的事实为真，行为依然不被法秩序允许，故核心瑕疵在于对法律界限的误解，应适用禁止错误规则。
+      - id: fact-error-first
+        label: 事实错误与过当分步检验说
+        summary: 先依假想事实判断是否成立防卫过当或假想防卫过当，再就超出必要限度的部分结合禁止错误或期待可能性评价。
+    needsSource: true
+
+  # ==================== 7. 期待可能性 ====================
+  - id: q-expectability-standard
+    concept: expectability
+    text: 判断有无期待可能性时，应以行为人本人标准、平均人标准，还是国家法规范标准为准？
+    aliases:
+      - 期待可能性的判断标准
+      - 行为人标准说与平均人标准说
+    level: intermediate
+    summary: 癖马案确立期待可能性后，判断基准一直摇摆在「过度迁就个体软弱」与「脱离个案处境的抽象苛责」之间。
+    answers:
+      - id: average-person
+        label: 平均人标准说
+        summary: 置身于行为人当时具体处境中的通常一般人，是否会被期待作出合法行为，以此兼顾个案体恤与一般预防。
+      - id: actor-personal
+        label: 行为人本人标准说
+        summary: 彻底贯彻责任主义的个别化要求，以行为人当时的具体能力与心理承受力判断能否期待其守法。
+      - id: normative-state
+        label: 法规范标准说
+        summary: 并非心理经验的统计预测，而是法秩序基于价值权衡与刑事政策决定是否豁免对该处境下行为人的谴责。
+    needsSource: true
+
+  - id: q-expectability-system-place
+    concept: expectability
+    text: 期待可能性在阶层体系中居于何种地位：独立于责任能力与故意过失的第三责任要素，还是内在于故意过失之中的原则？
+    aliases:
+      - 期待可能性的体系地位
+      - 规范责任论的第三要素
+    level: intermediate
+    summary: 在规范责任论的演进中，期待可能性既可能被当作具体可操作的独立免责要件，也可能被抽象为贯通所有责任阻却事由的指导原则。
+    answers:
+      - id: independent-element
+        label: 独立第三责任要素说
+        summary: 责任由责任能力、故意过失（及违法性认识可能性）与期待可能性三大并列要素构成，欠缺期待可能性直接阻却责任。
+      - id: inside-mens-rea
+        label: 故意过失内在构成说
+        summary: 期待可能性并非外加要素，而是决定故意或过失本身能否构成规范非难的内在前提。
+      - id: policy-safety-valve
+        label: 原则性指导与例外安全阀说
+        summary: 期待可能性是对法定免责事由的上位原理概括，在故意犯中仅作极为例外的超法规安全阀，在过失与不作为犯中更具直接作用。
+    needsSource: true
+
+  - id: q-expectability-domestic
+    concept: expectability
+    text: 在家暴受虐妇女杀夫、被迫顶包或走投无路型案件中，司法应如何稳妥适用期待可能性以免动摇一般预防？
+    aliases:
+      - 受虐妇女杀夫与期待可能性
+      - 期待可能性的司法边界
+    level: applied
+    summary: 当案件不符合典型正当防卫的「正在进行」要件、却令人深感同情时，期待可能性是直接宣告无罪还是主要作为减轻量刑的根据？
+    answers:
+      - id: narrow-strict
+        label: 严格限缩免责＋优先检视正当化说
+        summary: 先充分检验持续性防卫与免责避险要件；超法规期待可能性仅在彻底丧失合法替代出路时例外免责，防止泛化。
+      - id: sentencing-mitigation
+        label: 责任减轻量刑导向说
+        summary: 对故意侵害生命等重大法益原则上不以期待可能性完全免罪，而是作为大幅降低责任程度的法定或酌定减轻根据。
+      - id: flexible-equity
+        label: 实质人道出罪说
+        summary: 刑法不强人所难，在长期绝望压迫导致合法选择实质瘫痪时，司法应果断以缺乏期待可能性作出无罪或免刑裁决。
+    needsSource: true
+
+  # ==================== 8. 免责紧急避险与生命冲突 ====================
+  - id: q-excusing-necessity-basis
+    concept: excusing-necessity
+    text: 免责紧急避险（德国刑法第35条）为何阻却责任而非阻却违法？是因心理压迫削弱非难可能性，还是双重不法与责任减损？
+    aliases:
+      - 免责紧急避险的理论根据
+      - 双重减损说
+    level: intermediate
+    summary: 卡尔内阿德斯木板案中，落水者推开他人独占木板自救，行为侵害了同等生命法益因此仍是违法的，但国家为何免除其刑事责任？
+    answers:
+      - id: double-reduction
+        label: 双重减损说（不法减轻＋责任减轻）
+        summary: 避险人保全了同等重要生命使整体不法有所减轻，再叠加绝境中的强烈心理压力削弱非难，二者共同跨过免责门槛。
+      - id: psychological-pressure
+        label: 心理强制与缺乏期待可能性说
+        summary: 面临死亡或近亲属重伤威胁时，人类的求生本能使守法期待降至冰点，因而直接阻却责任。
+      - id: prevention-unnecessary
+        label: 预防必要性欠缺说（功能责任论）
+        summary: 此类极端悲剧罕见且无法靠刑罚威慑阻止，既无一般预防必要亦无特殊预防必要，故无需动用刑罚。
+    needsSource: true
+
+  - id: q-trolley-airplane-shootdown
+    concept: excusing-necessity
+    text: 面对「击落被劫持客机以拯救地面更多人」（9·11 航空安全法判例）或扳道工困境，能否以紧急避险正当化？
+    aliases:
+      - 911击落客机案
+      - 电车难题与紧急避险
+      - 生命数量能否比较
+    level: applied
+    summary: 德国联邦宪法法院在 2006 年航空安全法判决中以人的尊严不可工具化宣告授权击落客机违宪，成为现代刑法生命权绝对不可衡量原则的里程碑。
+    answers:
+      - id: never-justified-dignity
+        label: 绝对禁止正当化说（人性尊严防线）
+        summary: 生命不能以数量进行功利计算，将无辜乘客工具化为拯救他人的手段绝对不能被正当化，最多在极端悲剧中探讨超法规免责。
+      - id: excused-only
+        label: 违法但超法规免责说
+        summary: 击落或变轨致无辜者死亡始终构成违法杀人，但面对无法逃避的灾难性选择时，可以对决断者成立超法规的责任阻却。
+      - id: utilitarian-justified
+        label: 危险共同体 / 极端数量衡量正当化说
+        summary: 在乘客已注定瞬间丧生（危险共同体）且能挽救成百上千人的极端情形下，例外承认紧急避险的正当化效果。
+    needsSource: true
+
+  - id: q-defense-against-excused
+    concept: excusing-necessity
+    text: 面对处于免责紧急避险或无责任能力状态下的侵害人，被害人是否享有正当防卫权？
+    aliases:
+      - 对免责避险人的正当防卫
+      - 对精神病人的正当防卫
+      - 正当防卫的社会伦理限制
+    level: applied
+    summary: 若紧急避险仅阻却责任而不阻却违法，则该侵害仍是「不法侵害」，但面对绝境自救者或精神病人，防卫人是否应负有优先退避的克制义务？
+    answers:
+      - id: restricted-social-ethics
+        label: 肯定防卫权但受社会伦理限制说
+        summary: 因侵害依然违法，被害人原则上享有防卫权，但不再适用「法无需向不法让步」，须优先采取退避、躲闪等最小侵害手段。
+      - id: affirm-unlawful
+        label: 完全肯定正当防卫说
+        summary: 只要构成客观不法侵害即可依法实施必要防卫，不因侵害人欠缺责任能力或处于免责避险而克减被害人防卫权。
+      - id: deny
+        label: 否定正当防卫说（仅限紧急避险）
+        summary: 欠缺责任的举动不构成完整意义上的不法侵害，被害人只能按紧急避险标准采取防卫措施。
+    needsSource: true
+
+  # ==================== 9. 中立帮助行为的可罚性界限 ====================
+  - id: q-neutral-aiding-criterion
+    concept: neutral-aiding
+    text: 日常业务行为（售卖菜刀、出租房屋、提供通用技术接口）客观上促进他人犯罪时，应以何种标准划定可罚与不可罚的边界？
+    aliases:
+      - 中立帮助行为的判断标准
+      - 日常行为与帮助犯
+    level: intermediate
+    summary: 在分工高度细化的现代社会，若仅凭因果关系与模糊认知就将日常商业与技术服务定性为帮助犯，社会交往自由将陷入瘫痪。
+    answers:
+      - id: roxin-recognizable-purpose
+        label: 主客观折中说（罗克辛案型二分）
+        summary: 行为人确知对方实行犯罪的，除完全不具犯罪关联外原则可罚；仅预见可能的，除对方已呈现明显犯罪倾向外适用信赖原则出罪。
+      - id: objective-risk-escalation
+        label: 客观规范风险升高说
+        summary: 聚焦行为本身是否违背行业规范、客观上是否实质升高了法益侵害风险，而非单纯依赖主观认知差异。
+      - id: jakobs-social-role
+        label: 社会角色与禁止溯及说（雅科布斯）
+        summary: 只要行为完全处于标准的日常职业角色范围内，即便行为人知道对方可能用于犯罪，亦因缺乏「犯罪意义关联」而不可罚。
+      - id: subjective-knowledge
+        label: 全面主观故意说
+        summary: 只要客观上促进了正犯实行且主观上具有明知（含未必故意），即按一般帮助犯处理，无需创设中立帮助特权。
+    needsSource: true
+
+  - id: q-neutral-aiding-subjective-tier
+    concept: neutral-aiding
+    text: 业务提供者仅「可能预见」（未必故意）而非「确知」对方用于犯罪时，中立帮助行为是否具有可罚性？
+    aliases:
+      - 未必故意与中立帮助
+      - 信赖原则在中立帮助中的适用
+    level: applied
+    summary: 德国联邦最高法院与主流学说高度重视「确定故意（直接故意）」与「未必故意」在中立帮助中的分野。
+    answers:
+      - id: exclude-eventualis
+        label: 原则排除未必故意说
+        summary: 仅存在模糊怀疑或一般可能性时，国民有权信赖交易相对人会合法行事，原则上排除帮助犯成立。
+      - id: include-if-specific-risk
+        label: 显见犯罪倾向例外入罪说
+        summary: 虽非确知，但交易场景已明显异于常规、呈现出高度具体的犯罪风险时，不再享有信赖保护。
+      - id: punish-all-dolus
+        label: 同等处罚未必故意说
+        summary: 只要对犯罪促进存在容认心态，未必故意与直接故意在构成帮助犯上并无本质差异。
+    needsSource: true
+
+  - id: q-neutral-aiding-platform
+    concept: neutral-aiding
+    text: 互联网平台提供通用支付、云存储或即时通讯服务被用于电信诈骗时，如何区分中立技术服务与帮助信息网络犯罪活动罪？
+    aliases:
+      - 网络技术中立与帮信罪
+      - 平台责任边界
+    level: applied
+    summary: 信息网络时代，中立帮助理论与《刑法》第287条之二帮信罪直接交锋，核心在于技术中立抗辩的边界与平台合规审核义务的范围。
+    answers:
+      - id: duty-to-verify-notice
+        label: 经通知拒不整改＋明知异常说
+        summary: 通用技术服务本身受技术中立保护，但经监管提醒或明显偏离正常商业对价与风控底线仍持续提供的，丧失中立性并入罪。
+      - id: objective-abnormal-pattern
+        label: 专门化与风险定向化标准说
+        summary: 区分「通用基础服务」与「专为黑灰产定制或放任异常高频流转的服务」，仅后者创设法所不允许的法益危险。
+      - id: pure-neutral-safe-harbor
+        label: 严格技术中立避风港说
+        summary: 只要代码与接口本身具有实质合法用途，网络服务提供者原则上不因下游用户的滥用而承担刑事帮助责任。
+    needsSource: true
+
+  # ==================== 10. 共犯脱离与共犯中止 ====================
+  - id: q-complicity-withdrawal-standard
+    concept: complicity-withdrawal
+    text: 共同犯罪人在其他共犯人继续实行至既遂时退出，要成立「共犯脱离」（切断既遂归责），核心标准是什么？
+    aliases:
+      - 共犯脱离的成立标准
+      - 物理因果性与心理因果性切断
+    level: intermediate
+    summary: 当甲乙合谋盗窃，甲中途退却并明确表示不干了，但乙依然独自偷得财物，甲凭什么不必对乙的既遂负责？
+    answers:
+      - id: causal-cut-off
+        label: 因果关系切断说
+        summary: 脱离者必须实质性消除自己此前对共同犯罪所贡献的物理因果力（如取回工具）与心理因果力（如瓦解共谋犯意）。
+      - id: sincere-effort
+        label: 真挚努力阻止说
+        summary: 只要脱离者出于自动性作出了客观上足以通常阻止结果发生的真挚努力，即使他人仍侥幸既遂，亦应阻断归责。
+      - id: consent-of-others
+        label: 脱离表示与共犯了承说
+        summary: 脱离者明确表明退出并获得其余共犯人同意或确认不再依赖其协助的，即解除共同正犯关系。
+    needsSource: true
+
+  - id: q-complicity-withdrawal-stage
+    concept: complicity-withdrawal
+    text: 着手前脱离与着手后脱离在因果关系切断要求上有何不同？教唆犯与主谋在着手前如何有效脱离？
+    aliases:
+      - 着手前脱离与着手后脱离
+      - 主谋的共犯脱离
+    level: applied
+    summary: 着手前尚未形成紧迫危险，一般通知退出或撤回工具较易切断因果力；而发起合谋的主谋或着手后的实行者则面临更严格的消除要求。
+    answers:
+      - id: stricter-after-commencement
+        label: 阶段差异化切断说
+        summary: 着手前通常通知退出并收回物理贡献即可（但造意主谋须说服他人放弃）；着手后危险已现实展开，必须采取积极防止既遂的实质措施。
+      - id: organizer-must-prevent
+        label: 贡献度与支配力比例说
+        summary: 不机械以着手为界，而依退出者此前施加的心理与物理影响力大小决定：影响力越大（如教唆犯、组织者），彻底消除原犯意的门槛越高。
+      - id: uniform-causal-cut
+        label: 统一因果切断说
+        summary: 无论着手前后，统一检验既遂结果中是否仍残存退出者的贡献；只要彻底清除残余因果力，即成立脱离。
+    needsSource: true
+
+  - id: q-complicity-attempt-benefit
+    concept: complicity-withdrawal
+    text: 共犯人已竭力阻止但仍未能防止正犯既遂时，能否适用刑法关于犯罪中止的减免规定，还是仅能酌情从宽？
+    aliases:
+      - 共犯未能阻止既遂能否成立中止
+      - 准中止犯
+    level: applied
+    summary: 共同犯罪中实行行为具有相互补充性，脱离者虽未导致全案中止，但其积极抢救或报警行为在量刑与定性上应如何评价？
+    answers:
+      - id: distinguish-causal-link
+        label: 切断因果即享中止（脱离与中止联动说）
+        summary: 若已彻底切断自身物理与心理因果力，其不再对正犯既遂负责，对自身此前阶段可成立犯罪中止；未切断因果力则负既遂责任但酌情从宽。
+      - id: mitigation-only
+        label: 既遂结果统一归责＋量刑从宽说
+        summary: 共同犯罪是一体化的整体，只要最终发生既遂，未成功阻止者即不能成立中止，只能在量刑时大幅从轻。
+      - id: grant-withdrawal
+        label: 真挚努力即准用中止说
+        summary: 依据刑事政策奖励回归合法的理念，凡在共同犯罪中竭尽全力试图阻止既遂者，均应直接享有中止犯的减免待遇。
+    needsSource: true
+
+  # ==================== 11. 间接正犯与组织支配理论 ====================
+  - id: q-org-domination
+    concept: indirect-perpetration-org
+    text: 幕后操纵者利用层级化犯罪组织（如国家暴力机器或黑社会组织）指挥具有完全责任能力的直接实行人犯罪时，是否成立「组织支配的间接正犯」？
+    aliases:
+      - 组织支配理论
+      - 正犯背后的正犯
+      - 柏林墙射手案
+    level: intermediate
+    summary: 传统教义学主张「被利用者有完全责任即排除间接正犯」；罗克辛在 1963 年创设组织支配理论，并在柏林墙射手案与国际刑法中被广为采纳。
+    answers:
+      - id: affirm-tatherrschaft
+        label: 组织支配间接正犯肯定说（正犯背后的正犯）
+        summary: 在脱离法秩序的层级化组织中，直接实行人具有高度可替代性，幕后指挥者掌控着自动运转的权力机器，故仍具犯罪支配并成立间接正犯。
+      - id: instigation-only
+        label: 教唆犯坚持说（责任原则防线）
+        summary: 只要直接实行人具有完全自我答责能力，幕后下令者就不具完全支配，在规范上仍应定性为教唆犯（按主犯量刑）。
+      - id: co-perpetration
+        label: 共同正犯解决说
+        summary: 幕后策划者与一线执行者在犯罪组织框架内分工配合，认定为垂直分工的共同正犯更契合共同犯罪结构。
+    needsSource: true
+
+  - id: q-indirect-commencement
+    concept: indirect-perpetration-org
+    text: 间接正犯的实行着手，应以利用者开始诱使或支配被利用人时为准（利用者标准），还是以被利用人着手实施侵害时为准（被利用者标准）？
+    aliases:
+      - 间接正犯的着手时间
+      - 利用者标准与被利用者标准
+    level: applied
+    summary: 例如向不知情的邮递员寄出毒药包裹，是在邮寄完成失去控制时即已着手，还是必须等到邮递员送抵被害人手中？
+    answers:
+      - id: differentiated
+        label: 风险脱离控制区分说（个别化折中说）
+        summary: 区分被利用人是否已被置于对法益产生直接紧迫危险的轨道：邮寄毒药一旦脱离利用者掌控进入必然送达流程即着手，否则以被利用者实行时为准。
+      - id: user-standard
+        label: 利用者行为标准说
+        summary: 间接正犯的实行行为就是利用行为本身，因此从开始支配或诱使被利用人时即已着手。
+      - id: instrument-standard
+        label: 被利用者行为标准说
+        summary: 被利用人如同工具，只有当工具开始直接作用于被害人法益时，才产生现实紧迫的法益侵害危险，此时方为着手。
+    needsSource: true
+
+  - id: q-indirect-vs-instigation-error
+    concept: indirect-perpetration-org
+    text: 利用者误以为被利用人无责任能力（实则有责），或误以为对方有责（实则无责）时，如何处理正犯与教唆犯的认识错误？
+    aliases:
+      - 间接正犯与教唆犯的认识错误
+      - 误以为无责实则有责
+    level: applied
+    summary: 甲以为乙是精神病人而教唆其杀人，实则乙神智清醒并故意杀人；或者甲以为乙是正常人，实则乙年仅十一岁。此类正犯与共犯间的主客观不一致如何定性？
+    answers:
+      - id: mistake-as-instigation
+        label: 规范重合论教唆说
+        summary: 间接正犯的故意包含教唆故意，误以为无责实则有责时在较轻的教唆犯范围内主客观重合，成立教唆犯既遂；反之在有客观支配与惹起范围内论教唆或间接正犯。
+      - id: attempted-indirect
+        label: 间接正犯未遂＋教唆既遂竞合说
+        summary: 误以为支配无责工具实则落空，构成间接正犯未遂，同时客观上惹起他人犯意，与教唆犯既遂形成想象竞合。
+      - id: follow-objective-role
+        label: 客观角色优先说
+        summary: 只要行为人认识到对方会实施法益侵害，正犯与教唆犯同属导致结果的参与形态，按客观实际角色定性。
+    needsSource: true
+
+  # ==================== 12. 过失共犯与共犯过限 ====================
+  - id: q-negligent-co-perpetration
+    concept: negligent-complicity-excess
+    text: 刑法教义学上是否承认「过失共同正犯」（如两人共同抬木头疏忽砸死路人且无法查明具体原因）？
+    aliases:
+      - 过失共同正犯
+      - 过失共同犯罪
+      - 共同注意义务违反
+    level: intermediate
+    summary: 德国通说及我国刑法第25条第2款原则否认过失共同犯罪，而日本判例与部分学者通过「共同注意义务」肯定过失共同正犯，以破解疑难集体事故中的因果归责僵局。
+    answers:
+      - id: deny-concurrent-negligence
+        label: 否定说（按过失同时犯分别归责）
+        summary: 共同正犯要求共同犯罪故意或犯罪支配，过失缺乏意思联络，只能各自独立检验注意义务违反与因果关系，不得转嫁因果证明责任。
+      - id: affirm-only-joint-care
+        label: 共同注意义务肯定说
+        summary: 仅当数人共同承担且共同违反一项相互依存的注意义务时，肯定过失共同正犯，使整体疏忽行为与结果挂钩。
+      - id: affirm-joint-duty
+        label: 广义行为共同肯定说
+        summary: 依行为共同说，共同犯罪仅要求共同实施客观危险行为即可，无需故意联络，故全面承认过失共同正犯。
+    needsSource: true
+
+  - id: q-complicity-excess-boundary
+    concept: negligent-complicity-excess
+    text: 共犯实行过限（如共谋盗窃中一人临时起意杀人或转化为抢劫）时，其余共犯在何种条件下对过限结果承担责任？
+    aliases:
+      - 共犯实行过限
+      - 转化抢劫的共犯责任
+    level: applied
+    summary: 共同实行中一旦有人突破原定计划升级暴力，其余不知情或未参与暴力者是否受「部分实行全部责任」牵连，检验责任主义的底线。
+    answers:
+      - id: strict-outside-intent
+        label: 严格超出犯意免责说
+        summary: 过限行为完全超出共同故意范围，其他共犯仅在共同犯意重合的轻罪内负责，对过限行为既不负故意责也不轻易扩大归责。
+      - id: negligence-if-foreseeable
+        label: 重合故意＋可预见过失说
+        summary: 对过限的故意重罪不负责，但如果按共同计划性质客观上能够预见同伙极易升级暴力，则就死亡等重结果承担过失责任。
+      - id: aggravated-if-inherent-risk
+        label: 内在危险结果加重归责说
+        summary: 若共同实施的基础行为本身具有高度暴力演化风险（如持械入户），对可预见的加重后果需按结果加重犯共担责任。
+    needsSource: true
+
+  - id: q-instigation-less-or-more
+    concept: negligent-complicity-excess
+    text: 教唆重罪而正犯仅实行轻罪，或教唆轻罪而正犯实行重罪时，教唆犯应按何罪定性？
+    aliases:
+      - 教唆过限与教唆不足
+      - 教唆伤害却杀人
+      - 教唆杀人却伤害
+    level: applied
+    summary: 教唆伤害而正犯故意杀人，或教唆杀人而正犯仅故意伤害，如何运用重合原则与共犯从属性确定教唆犯的罪责？
+    answers:
+      - id: overlap-principle
+        label: 重合限度归责说
+        summary: 教唆轻罪而正犯犯重罪的，在重合的轻罪范围内成立既遂（对重结果若有预见可另论过失或结果加重）；教唆重罪而正犯仅犯轻罪的，在轻罪重合范围成立既遂并与重罪教唆未遂竞合。
+      - id: follow-principal
+        label: 正犯从属单一说
+        summary: 严格依限制从属性，只按正犯实际实现的较轻构成要件从属定罪，不另行评价未被接受的重罪教唆。
+      - id: attempted-instigation
+        label: 独立教唆评价说
+        summary: 教唆重罪而正犯未依嘱实行重罪的，直接以重罪的教唆未遂独立定罪处罚。
+    needsSource: true
+
+  # ==================== 13. 竞合论与量刑基准 ====================
+  - id: q-statutory-vs-ideal-concurrence
+    concept: concurrence-sentencing
+    text: 区分法条竞合与想象竞合的核心标准是什么？重法优于轻法在法条竞合中能否例外适用？
+    aliases:
+      - 法条竞合与想象竞合区分
+      - 重法优于轻法
+      - 特别法优于普通法
+    level: intermediate
+    summary: 法条竞合重在防止重复评价（特别法排斥普通法），想象竞合重在全面评价（择一重处）；当特别法法定刑反而远轻于普通法时，是否允许例外适用重法争议极大。
+    answers:
+      - id: logical-inclusion-plus-clarity
+        label: 逻辑包含＋澄清功能区分说
+        summary: 仅当两法条在规范结构上存在逻辑包含（特别关系）且适用一法条即足以充分评价全部不法时为法条竞合；部分交叉或涉及不同法益的均属想象竞合。
+      - id: strict-special-law
+        label: 严格特别法封锁效应说
+        summary: 只要构成特别关系，即便特别法法定刑更轻，也体现立法者的宽缓评价，普通法被彻底封锁，严禁适用重法优于轻法。
+      - id: heavy-law-exception
+        label: 罪刑均衡重法补充说
+        summary: 法条竞合原则上特别法优先，但在严重违背罪刑相适应且无明文排除的场合，例外允许按重法优于轻法补充适用。
+    needsSource: true
+
+  - id: q-co-punished-acts
+    concept: concurrence-sentencing
+    text: 「不可罚的事前行为」与「不可罚的事后行为」（如盗窃后销毁赃物、伪造证件后使用）为什么不再单独数罪并罚？
+    aliases:
+      - 不可罚的事后行为
+      - 不可罚的事前行为
+      - 共罚的事后行为
+    level: applied
+    summary: 盗窃汽车后再将其砸毁，客观上同时符合盗窃罪与故意毁坏财物罪，但司法实践几乎一致不并罚，背后的教义学依据值得深究。
+    answers:
+      - id: absorbed-rechtsgut-unit
+        label: 法益同一与不法涵摄说
+        summary: 事后行为没有侵害新的法益也没有超出主行为已经涵盖的侵害范围，主罪的构成要件已将典型伴随的处分行为一并评价。
+      - id: no-new-harm
+        label: 缺乏新期待可能性与预防必要说
+        summary: 实施主罪后隐藏或处分赃物系常情所趋，不再具备单独加重非难与另行科刑的刑事政策必要。
+      - id: double-evaluation-ban
+        label: 禁止重复评价说
+        summary: 若对未产生独立新法益侵害的事后行为再行定罪，等于将同一财产权丧失的损害重复评价两次。
+    needsSource: true
+
+  - id: q-double-evaluation-prohibition
+    concept: concurrence-sentencing
+    text: 禁止重复评价原则在量刑中如何运作：构成要件已经评价过的事实能否再次作为从重处罚情节？
+    aliases:
+      - 禁止重复评价原则
+      - 构成要件事实不得重复作为量刑情节
+    level: applied
+    summary: 例如故意杀人罪不能再以「造成死亡结果」从重，受贿罪不能再以「利用职务便利」从重；但在超出最低成立门槛的「程度量差」上是否允许继续作为量刑考量？
+    answers:
+      - id: degree-excess-allowed
+        label: 定性禁止、定量梯度允许说
+        summary: 作为入罪或升格门槛的事实本身绝不得重复从重，但同一要素在构成要件幅度内呈现出的强度差异（如远超门槛的数额或手段残忍度）可作量刑调节。
+      - id: strict-ban-on-elements
+        label: 绝对排除构成要件要素说
+        summary: 凡法条在定罪或法定刑升格中已经预设的事实类型，在量刑阶段一律彻底剔除，不得任何形式地二次考量。
+    needsSource: true
+
+  # ==================== 14. 机器诈骗与二维码调包 ====================
+  - id: q-machine-can-be-deceived
+    concept: machine-fraud-qr
+    text: 机器（ATM、自动售货机、计算机支付系统）能否成为普通诈骗罪中的「被骗人」？
+    aliases:
+      - 机器能否被骗
+      - 盗窃与诈骗的界限
+    level: intermediate
+    summary: 普通诈骗罪要求受骗人陷入认识错误并基于错误处分财产；面对无意识的机器设备，各国在「认定为盗窃罪」与「另设电脑诈骗罪」之间形成鲜明路径分化。
+    answers:
+      - id: cannot-be-deceived-theft
+        label: 机器不能被骗说（归入盗窃罪）
+        summary: 机器缺乏自由意志与心理认识，无法陷入「认识错误」；无权输入指令或绕过系统验证取财，实质是违背财产权人意志的盗窃。
+      - id: special-computer-fraud
+        label: 专门电脑诈骗罪说
+        summary: 机器虽不能被骗，但操纵程序获取财产性利益与传统盗窃有别，应通过类似德国刑法第263a条的专门计算机诈骗罪规制。
+      - id: can-be-deceived-fraud
+        label: 拟制代表人被骗说（诈骗罪）
+        summary: 机器按背后管理者设定的程序规则处分财产，欺骗机器即等同于欺骗其背后的自然人管理意志。
+    needsSource: true
+
+  - id: q-qr-code-swap
+    concept: machine-fraud-qr
+    text: 行为人偷换商家收款二维码，致使顾客扫码付款至行为人账户，应成立盗窃罪还是诈骗罪（三角诈骗）？
+    aliases:
+      - 二维码调包案
+      - 偷换收款码定性
+    level: applied
+    summary: 中国数字支付时代最具代表性的教义学经典争鸣：焦点在于究竟是谁遭受财产损失、顾客付款是否对商家债权构成有效处分。
+    answers:
+      - id: theft-no-disposal
+        label: 盗窃罪说（破坏商家预期债权或秘密截留）
+        summary: 顾客扫码是向商家付款却因条码被换导致资金秘密落入行为人账户，商家从未产生处分意思，顾客亦无权处分商家债权，故为盗窃（或与诈骗竞合）。
+      - id: triangle-fraud
+        label: 诈骗罪说（欺骗顾客使其处分自身资金）
+        summary: 顾客误信二维码属于商家而主动转移自己账户资金，被害人（或直接受损人）即顾客本人，构成典型普通诈骗（或三角诈骗）。
+      - id: distinguish-merchant-customer
+        label: 民法清偿效力决定说
+        summary: 依据民法判断顾客付款是否产生债务清偿效力：若认定已对商家有效清偿则商家受损（盗窃或三角诈骗），否则顾客受损（对顾客的诈骗）。
+    needsSource: true
+
+  - id: q-mobile-pay-secret-transfer
+    concept: machine-fraud-qr
+    text: 趁被害人熟睡或借用手机之际，秘密通过支付宝或微信免密支付转走资金，成立盗窃罪还是信用卡诈骗罪？
+    aliases:
+      - 秘密转走支付宝微信资金
+      - 借手机转账定性
+    level: applied
+    summary: 第三方支付账户同时绑定银行卡与零钱余额，秘密操作转账直接考验「冒用他人信用卡」与「盗窃财产性利益」之间的分界。
+    answers:
+      - id: theft-account-property
+        label: 统一盗窃罪说
+        summary: 第三方支付平台指令并非传统银行信用卡交易，秘密转走绑定资金实质是违背占有人意志秘密转移财产性利益，应统一按盗窃罪处理。
+      - id: card-fraud-bound
+        label: 资金来源区分说（绑定银行卡论信用卡诈骗）
+        summary: 转走支付宝余额或微信零钱成立盗窃罪，而直接扣划所绑定银行借记卡或信用卡内资金的，属于冒用信用卡信息资料，成立信用卡诈骗罪。
+      - id: computer-data-concurrence
+        label: 盗窃与计算机犯罪想象竞合说
+        summary: 同时触犯盗窃罪与非法获取计算机信息系统数据罪，应择一重罪从重处罚。
+    needsSource: true
+
+  # ==================== 15. 敲诈勒索与抢劫边界 ====================
+  - id: q-robbery-vs-extortion-threshold
+    concept: extortion-robbery-boundary
+    text: 抢劫罪与敲诈勒索罪的本质分界线是什么：暴力胁迫是否达到「足以压制被害人反抗」的程度，还是「当场性」（两个当场）？
+    aliases:
+      - 抢劫与敲诈勒索的界限
+      - 压制反抗程度
+      - 两个当场说
+    level: intermediate
+    summary: 我国传统司法长期沿用「当场暴力、当场取财」的两个当场说，而德日及当代中国教义学通说主张以暴力胁迫是否彻底压制被害人意思自由作为实质界限。
+    answers:
+      - id: suppress-resistance
+        label: 压制反抗程度实质说
+        summary: 只要暴力或胁迫足以使一般被害人不敢反抗、彻底丧失是否交付财物的选择自由，即构成抢劫罪；尚留有选择余地的恐惧则属敲诈勒索罪。
+      - id: immediacy-two-on-spot
+        label: 两个当场形式说
+        summary: 抢劫必须当场使用暴力胁迫并当场劫取财物；以将来恶害相威胁或令被害人日后交付财物的，原则归入敲诈勒索罪。
+      - id: comprehensive-coercion
+        label: 压制反抗为主＋当场性辅证说
+        summary: 核心看被害人意思自由是否已被彻底压制，而暴力胁迫的紧迫当场性通常是判断是否足以压制反抗的关键指标。
+    needsSource: true
+
+  - id: q-extortion-vs-fraud-overlap
+    concept: extortion-robbery-boundary
+    text: 同时使用欺骗与恐吓手段使被害人交付财物（如假冒执法人员威胁罚款、制造「碰瓷」索赔）时，应如何界定诈骗与敲诈勒索的关系？
+    aliases:
+      - 交织型诈骗与敲诈勒索
+      - 碰瓷定性
+      - 诈骗与敲诈勒索是互斥还是竞合
+    level: applied
+    summary: 传统观点将诈骗与敲诈勒索视为非此即彼的排斥关系，当代通说越来越多地承认二者的竞合可能。
+    answers:
+      - id: ideal-concurrence-overlap
+        label: 竞合包容说（允许想象竞合）
+        summary: 欺骗与恐吓在心理机制上完全可以并存（如因受骗而产生恐惧），二者并非互斥关系，同时满足要件时成立想象竞合择一重处。
+      - id: mutual-exclusion-dominant
+        label: 排斥主导原因说
+        summary: 检验导致被害人交付财物的决定性心理因素是「陷入认识错误」还是「产生恐惧心理」，据此二选一确定唯一罪名。
+    needsSource: true
+
+  - id: q-rights-exercise-extortion
+    concept: extortion-robbery-boundary
+    text: 被害人确有违约或侵权行为时，维权人以举报违法、曝光丑闻相威胁索要远超合理范围的赔偿，何时跨入敲诈勒索罪？
+    aliases:
+      - 过度维权与敲诈勒索
+      - 权利行使与敲诈勒索
+      - 职业打假索赔
+    level: applied
+    summary: 消费者因产品瑕疵索赔天价、或员工以举报偷税相要挟索要高额补偿，如何平衡合法维权空间与打击借机勒索？
+    answers:
+      - id: excess-unlawful-purpose
+        label: 权利基础＋明显超额非法占有目的说
+        summary: 在法律或合理民事争议范围内主张赔偿不构成犯罪；若明知无任何合法依据或索赔金额畸高且彻底脱离损害赔偿范围，则具备非法占有目的。
+      - id: means-illegality-test
+        label: 手段与目的关联性审查说（德国第253条非难性标准）
+        summary: 关键审查「胁迫手段」与「所求赔偿目的」之间是否具备内在关联性；以毫不相干的隐私或另案违法相威胁索财，即使存在债权亦属可非难的勒索。
+      - id: social-adequacy-balance
+        label: 社会相当性综合衡平说
+        summary: 综合考量权利依据的确定性、谈判博弈的常规性、胁迫手段的合法性与金额比例，严守刑法不介入一般民事过度谈判的谦抑底线。
+    needsSource: true
+
+  # ==================== 16. 数据法益与网络犯罪 ====================
+  - id: q-data-rechtsgut-nature
+    concept: data-cybercrime-rechtsgut
+    text: 非法获取计算机信息系统数据等数据犯罪的保护法益究竟是「数据安全秩序」，还是数据所承载的「信息自决与财产利益」？
+    aliases:
+      - 数据犯罪的保护法益
+      - 数据法益的本质
+    level: intermediate
+    summary: 随着数据成为核心生产要素，纯粹将计算机犯罪视为「公共管理秩序」的传统定位已难回应个人信息、商业秘密与虚拟资产的交织需求。
+    answers:
+      - id: dual-layered-interest
+        label: 载体安全与内容法益双层保护说
+        summary: 计算机数据罪直接保护数据的机密性、完整性与可用性（安全载体），同时背后指向个体隐私、财产权益与公共信息安全。
+      - id: data-security-order
+        label: 独立数据安全与访问控制秩序说
+        summary: 只要数据处于技术权限保护之下，刑法即独立保护数据控制权与系统安全秩序，不问数据内容本身是否具有经济价值。
+      - id: property-access-control
+        label: 实质内容法益还原说
+        summary: 不应脱离数据承载的具体实质利益泛化处罚；唯有危及个人隐私、财产或重大公共安全的数据侵害才具备刑法可罚性。
+    needsSource: true
+
+  - id: q-virtual-property-theft
+    concept: data-cybercrime-rechtsgut
+    text: 盗窃虚拟货币、游戏装备或网络账号内财产性利益时，应优先认定为盗窃罪还是非法获取计算机信息系统数据罪？
+    aliases:
+      - 虚拟财产的刑法属性
+      - 盗窃比特币定性
+      - 虚拟财产定盗窃还是数据罪
+    level: applied
+    summary: 实务中对盗窃比特币、高等级游戏装备长期存在「数据犯罪论」与「财产犯罪论」的激烈分裂，直接导致量刑幅度相差数倍。
+    answers:
+      - id: theft-property-interest
+        label: 财产性利益盗窃罪说
+        summary: 虚拟财产具有稀缺性、可支配性与稳定经济价值，符合刑法上「财物」（含财产性利益）的实质特征，应认定为盗窃罪。
+      - id: data-crime-only
+        label: 纯粹电磁数据罪说
+        summary: 虚拟货币等缺乏国家法定货币背书且本质为电磁记录，受限于文义与金融监管政策，宜统一按非法获取计算机信息系统数据罪处理。
+      - id: ideal-concurrence-heavy
+        label: 财产与数据双重属性想象竞合说
+        summary: 虚拟财产兼具数据载体与财产价值双重属性，采取侵入手段窃取的，同时触犯盗窃罪与数据犯罪，从一重罪处罚。
+    needsSource: true
+
+  - id: q-crawler-authorization-limit
+    concept: data-cybercrime-rechtsgut
+    text: 爬虫程序绕过技术防爬措施抓取公开网页数据，是否构成非法获取计算机信息系统数据罪中的「侵入」或「非法获取」？
+    aliases:
+      - 网络爬虫入罪边界
+      - 绕过反爬措施是否构成非法获取数据
+    level: applied
+    summary: 公开数据能否自由抓取与企业反爬协议（如 robots.txt、频率限制、验证码）的刑法边界，直接关乎数据要素流通与人工智能训练合规。
+    answers:
+      - id: substantial-harm-required
+        label: 实质法益侵害与访问权限区分说
+        summary: 仅违反 robots 协议抓取公开信息不构成犯罪；只有突破实质身份认证防线窃取非公开数据、或高并发恶意爬取实质破坏系统正常运行才可入罪。
+      - id: tech-barrier-breach
+        label: 突破技术保护措施即入罪说
+        summary: 只要权利人设置了明确的技术反爬措施表明拒绝访问意志，采用技术手段强行绕过即构成违背授权的非法获取。
+      - id: public-data-safe-harbor
+        label: 公开数据原则出罪说
+        summary: 面向不特定公众开放展示的数据不具刑法意义上的排他保密性，商业抓取纠纷应交由反不正当竞争法等前置民商法调整。
+    needsSource: true
+
+# ==============================================================================
+# 先决推理 DAG 边（每条新问题均可回溯至 foundation 根据论问题，零环路）
+# ==============================================================================
+prerequisites:
+  # ---- 1. 被害人同意与自陷风险 ----
+  - question: q-consent-vs-agreement
+    requires: q-consent
+    kind: systematic
+    why: 区分合意与承诺的前提，在于对被害人承诺阻却不法（缺失法益侵害还是利益放弃）的根据论定性。
+    branches:
+      - answer: no-interest
+        leadsTo: 既然法益保护因权利人处分而彻底归零，合意与承诺无需割裂，倾向一元构成要件排除说
+      - answer: autonomy
+        leadsTo: 视自由处分是否为自我决定权本身的实现，往往支持一元说或精巧重构二元界限
+      - answer: social-adequacy
+        leadsTo: 传统二元论在构成要件与违法阻却之间维持分层，以社会相当性区分日常合意与例外伤害承诺
+    needsSource: true
+
+  - question: q-consent-vs-agreement
+    requires: q-system-structure
+    kind: systematic
+    why: 构成要件是否与违法性合一，直接影响合意与承诺有无二分的体系意义。
+    branches:
+      - answer: bipartite
+        leadsTo: 二阶层（不法—责任）本就打通构成要件与违法性，自然采一元说
+      - answer: tripartite
+        leadsTo: 三阶层体系中，是否坚持构成要件定型性决定采二元论还是一元说
+    needsSource: true
+
+  - question: q-deceptive-consent
+    requires: q-consent-vs-agreement
+    kind: logical
+    why: 若将承诺定位为法益处分的构成要件问题，则判断欺骗效力时自然以「是否关涉被处分法益本身」为核心。
+    branches:
+      - answer: unitary
+        leadsTo: 倾向以法益关系错误或规范自主决定权检验是否实质损害法益自我决定
+      - answer: bipartite
+        leadsTo: 往往区分合意（仅需事实同意，欺骗不当然推翻）与承诺（要求无瑕疵的法益处分意思）
+    needsSource: true
+
+  - question: q-self-endangerment
+    requires: q-causation-test
+    kind: foundational
+    why: 自我答责与自陷风险原则，本质上是客观归责理论在被害人参与介入领域的最高阶展开。
+    branches:
+      - answer: imputation
+        leadsTo: 以被害人自主支配直接致害行为划定自我答责范围，排除对提供者的客观归责
+      - answer: adequacy
+        leadsTo: 仍通过介入被害人行为是否异常及过失预见可能性判断归责，较少以自我答责一刀切
+      - answer: realization
+        leadsTo: 检验最终死亡结果究竟是行为人行为危险的现实化，还是被害人自主决定风险的现实化
+    needsSource: true
+
+  - question: q-self-endangerment
+    requires: q-consent
+    kind: conceptual
+    why: 参与自陷风险与同意他人危险化的分野，直接受被害人自主处分边界的制约。
+    branches:
+      - answer: autonomy
+        leadsTo: 高度尊重被害人完全自主的自我决定，宽泛承认自陷风险排除他人归责
+      - answer: social-adequacy
+        leadsTo: 在涉及生命与重伤时限制自我答责的绝对化，防止助长高度危险行为
+    needsSource: true
+
+  # ---- 2. 结果加重犯 ----
+  - question: q-aggravated-basis
+    requires: q-causation-test
+    kind: foundational
+    why: 结果加重犯的「直接性要件」正是客观归责理论中「特定危险实现」规则在加重构成中的精准投射。
+    branches:
+      - answer: imputation
+        leadsTo: 严格要求基本行为所蕴含的典型特殊危险直接现实化为加重结果（直接性要件）
+      - answer: adequacy
+        leadsTo: 多以基本行为与加重结果间存在相当因果关系及过失作为成立基准
+      - answer: conditio
+        leadsTo: 早期条件说易流于结果责任，现代多被迫借由过失或直接性加以补救
+    needsSource: true
+
+  - question: q-aggravated-basis
+    requires: q-culp-essence
+    kind: foundational
+    why: 责任主义彻底清算古代「既行非法则担一切后果」的客观归罪残余，迫使结果加重犯确立严格归责门槛。
+    branches:
+      - answer: normative
+        leadsTo: 必须证明加重结果在客观危险与主观预见两面均具有可非难性，方能匹配重刑
+      - answer: functional
+        leadsTo: 仅在基本行为典型蕴含重大风险且具一般预防引导意义时肯定加重归责
+    needsSource: true
+
+  - question: q-aggravated-mens-rea
+    requires: q-aggravated-basis
+    kind: logical
+    why: 对加重结果的归责根据决定了主观要件是否必须以过失为底线、以及是否容纳故意。
+    branches:
+      - answer: direct-danger
+        leadsTo: 强调至少须有过失以契合责任主义，并视各罪法定刑配置决定是否包容故意重结果
+      - answer: strict-causation
+        leadsTo: 淡化对加重结果的独立罪过要求，滑向客观结果责任
+    needsSource: true
+
+  - question: q-aggravated-attempt-complicity
+    requires: q-aggravated-basis
+    kind: logical
+    why: 若直接危险源自「基本实行行为本身」，即使基本犯未遂亦可能触发加重结果；若要求源自基本犯既遂结果，则未遂不能成立。
+    branches:
+      - answer: direct-danger
+        leadsTo: 依具体罪名区分危险源是基本实行行为还是既遂状态，并要求共犯对加重结果具独立过失
+      - answer: adequate-only
+        leadsTo: 只要基本犯着手后的实行行为相当地引起重结果，即可肯定未遂型结果加重犯
+    needsSource: true
+
+  - question: q-aggravated-attempt-complicity
+    requires: q-comp-basis
+    kind: systematic
+    why: 共犯能否对正犯惹起的加重结果负责，取决于共犯处罚根据是因果惹起还是从属正犯不法。
+    branches:
+      - answer: causation
+        leadsTo: 仅当共犯自身行为对加重结果具备因果关联且自身具有预见可能性时才共同承担加重责任
+      - answer: unrecht
+        leadsTo: 若正犯实现基本行为固有危险导致重结果，共犯在具备过失的前提下从属于该加重不法
+    needsSource: true
+
+  # ---- 3. 危险犯体系与风险刑法 ----
+  - question: q-abstract-danger-rebuttal
+    requires: q-task
+    kind: foundational
+    why: 刑法任务是保护法益还是维持规范效力，直接决定抽象危险犯在毫无实际危险时能否反证出罪。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 坚持实质法益保护，倾向允许反证无危险以排除构成要件该当性（或限缩为准抽象危险犯）
+      - answer: ethic
+        leadsTo: 强调行为本身的规范违反与示范效应，倾向将抽象危险视为不可反驳的立法禁止
+    needsSource: true
+
+  - question: q-abstract-danger-rebuttal
+    requires: q-unrecht-core
+    kind: foundational
+    why: 结果无价值与行为无价值之争在抽象危险犯反证问题上呈现最纯粹的对立。
+    branches:
+      - answer: result
+        leadsTo: 既然无任何法益危险即无结果无价值，必须允许以客观绝对无危险进行反证出罪
+      - answer: monist-act
+        leadsTo: 只要实施了违反行为规范的类型化举动即成立不法，无需也不可通过事后无危险反证
+      - answer: dual
+        leadsTo: 折中采适性犯或有限反证，要求行为在一般社会观念上仍具类型性危险
+    needsSource: true
+
+  - question: q-concrete-danger-test
+    requires: q-danger-standard
+    kind: conceptual
+    why: 具体危险犯中的危险判断与未遂犯的危险判断同出一源，共享事前与事后、一般人与科学法则的判断框架。
+    branches:
+      - answer: objective
+        leadsTo: 采客观事后科学预测，立足全部查明事实检验法益是否处于千钧一发的状态
+      - answer: concrete
+        leadsTo: 立足行为时一般人可认识的事实，判断是否存在引发实害的紧迫危险
+      - answer: abstract
+        leadsTo: 从行为人主观计划出发判断危险，易模糊具体危险与抽象危险界限
+    needsSource: true
+
+  - question: q-precautionary-criminalization
+    requires: q-rechtsgut-critical
+    kind: foundational
+    why: 法益概念是否具备批判立法的宪法机能，直接决定学理上能否对风险刑法的过度前置化说不。
+    branches:
+      - answer: critical
+        leadsTo: 运用批判性法益概念与最后手段原则，严厉审查并限缩象征性抽象危险犯与累积犯
+      - answer: immanent
+        leadsTo: 承认立法者在现代风险社会享有宽泛形成自由，法益仅作体系解释工具而非违宪审查尺子
+    needsSource: true
+
+  - question: q-precautionary-criminalization
+    requires: q-harm
+    kind: foundational
+    why: 英美法系同样围绕伤害原则与过度犯罪化反思前置性危险立法。
+    branches:
+      - answer: harm-only
+        leadsTo: 严格限制远离实际伤害的预防性罪名，批评过度犯罪化侵蚀个人自由
+      - answer: harm-offense
+        leadsTo: 允许在防止重大公共危险与严重冒犯的限度内设立前置规制罪名
+    needsSource: true
+
+  # ---- 4. 刑法解释学与体系思考 ----
+  - question: q-literal-boundary
+    requires: q-formal-material
+    kind: foundational
+    why: 形式解释论与实质解释论的对立，在「扩大解释与禁止类推如何划线」上直接展开。
+    branches:
+      - answer: formal
+        leadsTo: 坚守日常语言可能文义射程作为不可突破的外部硬界限，防止以实质处罚必要性偷渡类推
+      - answer: material
+        leadsTo: 主张结合法益保护目的与国民预测可能性确定语词边界，容许在文义边缘作实质妥当的扩张
+    needsSource: true
+
+  - question: q-literal-boundary
+    requires: q-legality-basis
+    kind: foundational
+    why: 罪刑法定保障国民自由与民主立法的根基，决定了文义边界能否向实质处罚需要妥协。
+    branches:
+      - answer: liberal
+        leadsTo: 以保障公民行动预测可能性为最高价值，强调严格可能文义红线
+      - answer: both
+        leadsTo: 兼顾民主立法权威与公民自由，反对司法以目的解释越权造法
+    needsSource: true
+
+  - question: q-interpretation-hierarchy
+    requires: q-interp-goal
+    kind: foundational
+    why: 主观解释论与客观解释论的选择，直接决定历史解释与客观目的解释在冲突时的位阶高低。
+    branches:
+      - answer: subjective
+        leadsTo: 赋予历史解释与立法原意更高权重，限制借客观目的改写条文
+      - answer: objective
+        leadsTo: 在文义射程内赋予客观目的解释（当代法益保护目的）最高指引地位
+    needsSource: true
+
+  - question: q-interpretation-hierarchy
+    requires: q-literal-boundary
+    kind: logical
+    why: 只有先明确文义是否构成解释的外部天花板，才能排定目的解释在诸方法中的座次。
+    branches:
+      - answer: possible-meaning
+        leadsTo: 形成「文义为界、目的为冠」的稳定位阶结构
+      - answer: typological-similarity
+        leadsTo: 倾向开放性的动态衡平与论证负担分配
+    needsSource: true
+
+  - question: q-functional-interpretation
+    requires: q-formal-material
+    kind: systematic
+    why: 功能主义解释是当代实质思考的精细升级版，与形式解释论展开新一轮方法论对话。
+    branches:
+      - answer: material
+        leadsTo: 积极拥抱以刑事政策与规范功能贯通教义学，在文义界限内推动解释回应社会变迁
+      - answer: formal
+        leadsTo: 警惕功能主义消解教义学安定性，坚持形式构成要件对刑事政策的刚性阻隔
+    needsSource: true
+
+  - question: q-functional-interpretation
+    requires: q-task
+    kind: foundational
+    why: 不同功能主义流派对「刑法功能」的理解各异（罗克辛之法益保护 vs 雅科布斯之规范稳定），导致解释方向迥异。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 走向以法益保护与预防必要性双约束的温和功能主义解释
+      - answer: ethic
+        leadsTo: 走向以规范效力维护与社会角色期待为核心的激进功能主义解释
+    needsSource: true
+
+  # ---- 5. 因果流程偏离与概括故意 ----
+  - question: q-causal-deviation-test
+    requires: q-causation-test
+    kind: foundational
+    why: 客观归责论兴起后，许多传统的「因果流程错误」其实在客观归责阶段便已解决，无需延至故意层面讨论。
+    branches:
+      - answer: imputation
+        leadsTo: 先以风险实现检验客观归责，未实现原风险者直接排除客观归属；客观可归责者再检视是否本质偏离
+      - answer: adequacy
+        leadsTo: 以一般生活经验上的相当性作为划分本质与非本质偏离的统一基准
+      - answer: realization
+        leadsTo: 检验最终结果是否为第一行为内在危险的现实化
+    needsSource: true
+
+  - question: q-causal-deviation-test
+    requires: q-mistake-standard
+    kind: systematic
+    why: 事实错误的符合说立场也会向因果流程错误领域传导。
+    branches:
+      - answer: concrete
+        leadsTo: 要求现实因果进程与主观预想在重要环节上保持相当范围内的具体一致
+      - answer: legal
+        leadsTo: 只要客观因果成立且在法定构成要件范围内实现，倾向较宽泛地肯定故意既遂
+    needsSource: true
+
+  - question: q-weber-dolus-generalis
+    requires: q-causal-deviation-test
+    kind: logical
+    why: 韦伯概括故意案的核心分歧，就在于把毁尸灭迹致死视作第一行为的非本质因果偏离，还是割裂为两个独立行为。
+    branches:
+      - answer: adequate-experience
+        leadsTo: 认为抛尸掩盖系杀人后经验上常发行为，属非本质偏离，论故意杀人既遂
+      - answer: objective-imputation
+        leadsTo: 若第二行为系独立介入且实施时无杀意，许多客观归责论者倾向严格区分：论杀人未遂＋过失致死
+      - answer: plan-realization
+        leadsTo: 区分事前是否已规划好掩埋步骤，决定论单罪既遂还是未遂加过失
+    needsSource: true
+
+  - question: q-weber-dolus-generalis
+    requires: q-dolus-antecedens-subsequens
+    kind: logical
+    why: 是否允许把第一行为时的故意延伸覆盖到无杀意的第二行为，直接受同时存在原则宽严程度的支配。
+    branches:
+      - answer: strict-simultaneity
+        leadsTo: 严守第二行为实施时无杀人故意即不得拼凑故意既遂，导向「杀人未遂＋过失致人死亡」
+      - answer: normative-unity
+        leadsTo: 容许从整体规范风险延续看待前后两动作，导向一罪既遂
+    needsSource: true
+
+  - question: q-dolus-antecedens-subsequens
+    requires: q-culp-essence
+    kind: foundational
+    why: 行为与责任同时存在原则植根于责任主义，要求非难必须紧扣实行行为当下的意思决定。
+    branches:
+      - answer: normative
+        leadsTo: 严格坚持实行时点必须存在可非难的故意或过失，原则排斥事前故意与事后故意
+      - answer: functional
+        leadsTo: 在规范风险前后连贯时，讨论是否可做一定限度的整体归责评价
+    needsSource: true
+
+  # ---- 6. 容许构成要件错误 ----
+  - question: q-erlaubnistatbestandsirrtum-theory
+    requires: q-pd-treatment
+    kind: systematic
+    why: 假想防卫的结论确定「排除故意按过失处理」之后，更深层的教义学难题在于：究竟应通过哪一套体系理论来论证这一结论？
+    branches:
+      - answer: negate-intent
+        leadsTo: 进一步在消极构成要件要素论、构成要件错误类推说与法效果限制责任说之间展开体系竞争
+      - answer: strict-culpability
+        leadsTo: 归入严格责任说，将其作为禁止错误保留故意成立
+    needsSource: true
+
+  - question: q-erlaubnistatbestandsirrtum-theory
+    requires: q-negative-elements
+    kind: systematic
+    why: 是否承认消极的构成要件要素，直接决定了容许构成要件错误是不是正宗的构成要件事实错误。
+    branches:
+      - answer: yes
+        leadsTo: 直接导出消极构成要件要素论，二阶层下自然排除故意
+      - answer: no
+        leadsTo: 坚持三阶层区分构成要件与违法性，只能通过类推说、法效果限制责任说或严格责任说解决
+    needsSource: true
+
+  - question: q-erlaubnistatbestandsirrtum-theory
+    requires: q-intent-position
+    kind: foundational
+    why: 故意位于构成要件不法还是责任阶层（或具双重机能），决定了「法效果限制责任说」能否将不法故意与故意责任拆解开来。
+    branches:
+      - answer: double
+        leadsTo: 故意的双重机能完美支撑法效果限制责任说：保留不法故意以维持共犯从属，排除责任故意以按过失科刑
+      - answer: unrecht
+        leadsTo: 纯粹将故意归入构成要件的学者，常在类推排除构成要件故意与严格责任说之间分流
+      - answer: schuld
+        leadsTo: 传统故意责任说将违法性认识纳入故意，自然在责任层直接阻却故意
+    needsSource: true
+
+  - question: q-putative-just-complicity
+    requires: q-erlaubnistatbestandsirrtum-theory
+    kind: logical
+    why: 对容许构成要件错误所采体系学说，会在「恶意第三人帮助假想防卫者」一案上产生截然不同的定罪漏洞或闭环。
+    branches:
+      - answer: legal-effect-limited
+        leadsTo: 因保留正犯的故意不法，恶意第三人顺理成章成立故意犯罪的帮助犯
+      - answer: strict-limited
+        leadsTo: 正犯缺乏故意不法导致共犯无从附丽，只能尝试用间接正犯填补，不支配事态的单纯帮手可能脱罪
+      - answer: negative-elements
+        leadsTo: 同上，正犯构成要件即不该当，非支配性的恶意帮助者面临处罚漏洞
+      - answer: strict-culpability
+        leadsTo: 正犯成立故意犯罪，恶意帮助者自然成立故意帮助犯
+    needsSource: true
+
+  - question: q-putative-just-complicity
+    requires: q-comp-accessory
+    kind: systematic
+    why: 限制从属性原则要求正犯具备「构成要件该当＋违法」的不法行为，这是检验恶意帮助能否成立共犯的杠杆。
+    branches:
+      - answer: limited
+        leadsTo: 只要正犯保留故意不法（即使阻却故意责任），共犯即可从属成立
+      - answer: extreme
+        leadsTo: 要求正犯同时有责，故正犯阻却责任时共犯难以从属
+    needsSource: true
+
+  - question: q-putative-just-double-error
+    requires: q-erlaubnistatbestandsirrtum-theory
+    kind: logical
+    why: 双重错误案件的拆解依赖于先区分「事实层面的容许构成要件错误」与「规范层面的容许错误」。
+    branches:
+      - answer: legal-effect-limited
+        leadsTo: 假想事实即便为真仍不合法，故适用容许错误（禁止错误）规则，不免除故意责任
+      - answer: negative-elements
+        leadsTo: 同样需检验假想事实是否落入正当化界限，超出法律许可范围的部分回归禁止错误
+    needsSource: true
+
+  - question: q-putative-just-double-error
+    requires: q-mistake-of-law
+    kind: systematic
+    why: 对法律界限的误解属于禁止错误，其处理效果由违法性认识错误的体系立场决定。
+    branches:
+      - answer: culpability
+        leadsTo: 仅当法律界限误解不可避免时免责，可避免时仍成立故意犯但可减轻
+      - answer: strict-intent
+        leadsTo: 欠缺违法性认识即阻却故意，对双重错误者反而不利区分
+    needsSource: true
+
+  # ---- 7. 期待可能性 ----
+  - question: q-expectability-standard
+    requires: q-culp-essence
+    kind: foundational
+    why: 心理责任论、规范责任论与功能责任论对责任本质的定义，直接决定期待可能性以谁为尺度。
+    branches:
+      - answer: normative
+        leadsTo: 在平均人标准（兼顾法秩序安定）与行为人本人标准（贯彻彻底个别化）之间权衡
+      - answer: functional
+        leadsTo: 跳出单纯心理能力测算，采法规范与预防必要性标准
+    needsSource: true
+
+  - question: q-expectability-system-place
+    requires: q-expectability
+    kind: systematic
+    why: 是否承认超法规期待可能性，与期待可能性在责任阶层中是独立要素还是原则性指导密切互动。
+    branches:
+      - answer: yes
+        leadsTo: 倾向将期待可能性确立为可独立运作的第三责任要素
+      - answer: statutory-only
+        leadsTo: 倾向将其视为支撑法定免责事由的上位指导原则，而非随意出罪的口袋要件
+    needsSource: true
+
+  - question: q-expectability-domestic
+    requires: q-expectability-standard
+    kind: logical
+    why: 在受虐妇女杀夫等边缘悲剧案件中，采行为人标准还是平均人/法规范标准直接影响能否免责。
+    branches:
+      - answer: actor-personal
+        leadsTo: 深入体察长期家暴造成的习得性无助，更易肯定缺乏期待可能性而实质出罪
+      - answer: average-person
+        leadsTo: 检验一般理性人处于同样绝境能否另觅求助途径，往往倾向严格限缩免责或转入大幅减轻量刑
+      - answer: normative-state
+        leadsTo: 基于生命权不可剥夺的底线考量，原则不免罪而通过量刑减轻回应情理
+    needsSource: true
+
+  # ---- 8. 免责紧急避险与生命冲突 ----
+  - question: q-excusing-necessity-basis
+    requires: q-necessity-nature
+    kind: systematic
+    why: 只有在紧急避险采「二分说」（区分阻却违法与阻却责任）的前提下，才会追问免责紧急避险的独立根据。
+    branches:
+      - answer: differentiated
+        leadsTo: 深入区分免责避险是双重减损、心理强制还是预防必要性欠缺
+      - answer: excuse
+        leadsTo: 将全部紧急避险均归入缺乏期待可能性或心理压迫的免责原理
+    needsSource: true
+
+  - question: q-excusing-necessity-basis
+    requires: q-culp-essence
+    kind: foundational
+    why: 对责任本质的理解决定了免责避险归因于「不法与责任双重减损」还是「预防不需要」。
+    branches:
+      - answer: normative
+        leadsTo: 支持双重减损说或心理强制缺乏期待可能性说
+      - answer: functional
+        leadsTo: 罗克辛等主张在极端悲剧中既无一般预防必要亦无特殊预防必要，故无须科刑
+    needsSource: true
+
+  - question: q-trolley-airplane-shootdown
+    requires: q-life-vs-life
+    kind: logical
+    why: 9·11 击落客机与电车难题正是「生命法益能否衡量」在现代宪法与国家权力维度上的终极考验。
+    branches:
+      - answer: excused
+        leadsTo: 坚守生命不可量化正当化，严禁立法授权击落，仅在极端悲剧中保留个人超法规免责余地
+      - answer: liable
+        leadsTo: 彻底坚持生命尊严绝对不可侵犯，既不正当化也不轻易免责
+      - answer: justified
+        leadsTo: 功利主义衡量下允许为挽救多数生命而牺牲少数（或以危险共同体作极狭隘例外）
+    needsSource: true
+
+  - question: q-defense-against-excused
+    requires: q-objective-wrong
+    kind: foundational
+    why: 客观违法论将「不法」与「责任」严格剥离，使无责任能力者或免责避险人的行为仍具违法性，从而开启对其正当防卫的探讨。
+    branches:
+      - answer: objective
+        leadsTo: 承认免责避险人与精神病人的行为构成客观不法侵害，进而探讨正当防卫的社会伦理限制
+      - answer: subjective
+        leadsTo: 既然欠缺责任即无所谓违法，原则上只能以紧急避险应对而无权主张正当防卫
+    needsSource: true
+
+  - question: q-defense-against-excused
+    requires: q-defense-basis
+    kind: systematic
+    why: 正当防卫的法确证原则在面对无责侵害人时显著减弱，成为社会伦理限制的核心依据。
+    branches:
+      - answer: dual-basis
+        leadsTo: 因缺乏对法秩序的故意挑衅，法确证利益大幅衰减，防卫人须先退避或采最温和防卫
+      - answer: individual
+        leadsTo: 立足单纯个人法益保全，不因侵害人无责而过度削弱被害人防卫权
+    needsSource: true
+
+  # ---- 9. 中立帮助行为的可罚性界限 ----
+  - question: q-neutral-aiding-criterion
+    requires: q-causation-test
+    kind: foundational
+    why: 中立帮助行为的限缩本质上是客观归责（法所容许的风险与禁止溯及）向共犯领域的纵深延伸。
+    branches:
+      - answer: imputation
+        leadsTo: 借由法所容许的风险、信赖原则或社会角色划分，将日常业务行为排除在帮助犯归责之外
+      - answer: adequacy
+        leadsTo: 较难在客观因果层面一刀切排除，往往更依赖主观认知程度与处罚必要性进行实质限缩
+    needsSource: true
+
+  - question: q-neutral-aiding-criterion
+    requires: q-comp-basis
+    kind: foundational
+    why: 因果共犯论把帮助行为与法益侵害的因果促进挂钩，迫使教义学必须另辟规范标准以免日常交易全面入罪。
+    branches:
+      - answer: causation
+        leadsTo: 必须通过客观风险升高、信赖原则或主客观折中方案过滤掉正常的日常业务促进
+      - answer: unrecht
+        leadsTo: 考察帮助行为是否具备与正犯不法相联结的独立犯罪意义
+    needsSource: true
+
+  - question: q-neutral-aiding-subjective-tier
+    requires: q-neutral-aiding-criterion
+    kind: logical
+    why: 采客观角色说、主客观折中说还是全面主观说，直接决定「未必故意」在中立帮助中的命运。
+    branches:
+      - answer: roxin-recognizable-purpose
+        leadsTo: 明确二分确知与未必故意，对未必故意适用信赖原则原则出罪
+      - answer: jakobs-social-role
+        leadsTo: 不仅排除未必故意，甚至在纯粹标准角色范围内排除确知者的可罚性
+      - answer: subjective-knowledge
+        leadsTo: 直接故意与未必故意同等入罪
+    needsSource: true
+
+  - question: q-neutral-aiding-platform
+    requires: q-neutral-aiding-criterion
+    kind: logical
+    why: 互联网技术中立抗辩正是中立帮助理论在数字平台与帮信罪中的直接映射。
+    branches:
+      - answer: roxin-recognizable-purpose
+        leadsTo: 经监管通知或呈现明显异常涉诈特征仍提供服务的，丧失信赖保护成立帮信罪
+      - answer: objective-risk-escalation
+        leadsTo: 聚焦技术架构是否专门化定向赋能黑灰产、是否突破行业合规风控底线
+      - answer: jakobs-social-role
+        leadsTo: 为标准通用云服务与通信通道划出宽泛的技术中立避风港
+    needsSource: true
+
+  - question: q-neutral-aiding-platform
+    requires: q-aiding-cybercrime-nature
+    kind: systematic
+    why: 将帮信罪定性为独立正犯还是帮助犯量刑规则，深刻影响平台中立帮助的入罪门槛与明知认定。
+    branches:
+      - answer: principalization
+        leadsTo: 容易脱离下游正犯单独追责，故更需要借助中立帮助理论与合规义务严格划定出罪防线
+      - answer: sentencing-rule
+        leadsTo: 仍须严格从属于下游网络犯罪的实行与因果促进，自然适用帮助犯的中立行为限缩规则
+    needsSource: true
+
+  # ---- 10. 共犯脱离与共犯中止 ----
+  - question: q-complicity-withdrawal-standard
+    requires: q-comp-basis
+    kind: foundational
+    why: 共犯处罚的根据既然在于因果性地惹起法益侵害，脱离共犯的实质就是彻底切断这一因果连结。
+    branches:
+      - answer: causation
+        leadsTo: 直接导出「因果关系切断说」，要求同时消除物理因果力与心理因果力
+      - answer: unrecht
+        leadsTo: 侧重检验退出者是否已解除与正犯不法的规范连带关系
+    needsSource: true
+
+  - question: q-complicity-withdrawal-standard
+    requires: q-withdrawal-basis
+    kind: systematic
+    why: 中止犯减免的政策根据（奖励黄金桥、不法或责任减少）同样影响共犯脱离是否满足于「真挚努力」。
+    branches:
+      - answer: policy
+        leadsTo: 更注重激励共犯瓦解犯罪集团，对尽到真挚阻止努力者倾向从宽或缓和脱离门槛
+      - answer: unrecht-decrease
+        leadsTo: 坚持必须客观消除自身对结果的不法因果贡献，方能切断既遂归责
+    needsSource: true
+
+  - question: q-complicity-withdrawal-stage
+    requires: q-complicity-withdrawal-standard
+    kind: logical
+    why: 以因果切断为核心标准时，着手前后的危险展开程度与主谋的影响力自然导致差异化的切断要求。
+    branches:
+      - answer: causal-cut-off
+        leadsTo: 导出阶段差异化与贡献度比例标准：着手前通知并撤回工具即可，主谋及着手后须实质瓦解犯意或阻止实行
+      - answer: consent-of-others
+        leadsTo: 着手前经其余共犯同意退出即解除共谋关系，着手后则需阻止既遂
+    needsSource: true
+
+  - question: q-complicity-attempt-benefit
+    requires: q-complicity-withdrawal-standard
+    kind: logical
+    why: 脱离是否成功切断了自身因果力，是判断退出者能否享有中止犯减免的关键。
+    branches:
+      - answer: causal-cut-off
+        leadsTo: 彻底切断因果力即可脱离既遂并成立中止；未能切断则仍对既遂负责，仅作量刑从宽
+      - answer: sincere-effort
+        leadsTo: 只要竭力阻止即可准用中止犯的减免待遇
+    needsSource: true
+
+  # ---- 11. 间接正犯与组织支配理论 ----
+  - question: q-org-domination
+    requires: q-perpetrator-criterion
+    kind: foundational
+    why: 只有立基于犯罪支配理论（Tatherrschaft），才能通过「组织支配」突破传统的责任原则屏障，肯定「正犯背后的正犯」。
+    branches:
+      - answer: tatherrschaft
+        leadsTo: 肯定组织支配的间接正犯：凭借可替代性与严密层级控制，幕后者掌握完整犯罪支配
+      - answer: formal
+        leadsTo: 坚持形式客观说，幕后指挥者未亲自实行且下属具完全责任，故只能论教唆犯
+      - answer: important-role
+        leadsTo: 多以幕后指挥者发挥实质关键作用为由，归入共谋共同正犯或主犯
+    needsSource: true
+
+  - question: q-indirect-commencement
+    requires: q-commencement
+    kind: systematic
+    why: 间接正犯何时着手，取决于对实行着手本质（重视行为人主观计划还是法益面临现实紧迫危险）的一般立场。
+    branches:
+      - answer: material-result
+        leadsTo: 强调法益面临直接紧迫危险，原则采被利用者标准（但风险脱离控制进入自动流程时提前至脱离时）
+      - answer: subjective
+        leadsTo: 注重行为人已释放犯意完成自身全部行动，倾向利用者标准
+      - answer: individual
+        leadsTo: 依利用者计划判断何时跨越紧迫危险的「最后一步」，多采风险脱离控制区分说
+    needsSource: true
+
+  - question: q-indirect-vs-instigation-error
+    requires: q-perpetrator-criterion
+    kind: systematic
+    why: 正犯与共犯之间的界限是质的对立还是规范涵摄，决定误认工具责任能力时能否按重合的教唆犯定罪。
+    branches:
+      - answer: tatherrschaft
+        leadsTo: 间接正犯的支配故意涵摄教唆的惹起故意，在规范重合范围内成立教唆犯既遂
+      - answer: formal
+        leadsTo: 严格区分正犯与共犯定型，易将落空的间接正犯评价为未遂并与教唆竞合
+    needsSource: true
+
+  - question: q-indirect-vs-instigation-error
+    requires: q-mistake-standard
+    kind: logical
+    why: 如何处理正犯与教唆犯之间主客观认知错位，与事实错误中的重合原理一脉相承。
+    branches:
+      - answer: legal
+        leadsTo: 重视在规范保护与可罚性重合限度内肯定既遂成立
+      - answer: concrete
+        leadsTo: 更审慎检验支配形态错误是否构成实质偏离
+    needsSource: true
+
+  # ---- 12. 过失共犯与共犯过限 ----
+  - question: q-negligent-co-perpetration
+    requires: q-joint-nature
+    kind: foundational
+    why: 犯罪共同说与行为共同说的分歧，在「是否承认过失共同正犯」这一问题上最为直接。
+    branches:
+      - answer: crime-joint
+        leadsTo: 要求共同实现特定故意犯罪，原则否认过失共同正犯，仅认同时犯
+      - answer: act-joint
+        leadsTo: 既然共同犯罪重在共同实施行为而非共同故意，倾向通过共同注意义务肯定过失共同正犯
+    needsSource: true
+
+  - question: q-negligent-co-perpetration
+    requires: q-perpetrator-criterion
+    kind: systematic
+    why: 采犯罪支配说者多认为过失缺乏有意识的支配合意，从而对过失共同正犯持否定或高度审慎态度。
+    branches:
+      - answer: tatherrschaft
+        leadsTo: 德国通说以缺乏功能性犯罪支配否认过失共同正犯，坚持个别因果与注意义务审查
+      - answer: important-role
+        leadsTo: 在数人共同分担关键安全注意义务时，部分学者肯定共同过失归责
+    needsSource: true
+
+  - question: q-complicity-excess-boundary
+    requires: q-joint-nature
+    kind: foundational
+    why: 共同犯罪的界限决定其余共犯在何处止步，不因同伙临时升级罪行而承担连坐责任。
+    branches:
+      - answer: crime-joint
+        leadsTo: 严守共同故意重合边界，超出部分属实行过限，其余共犯绝不负故意责任
+      - answer: act-joint
+        leadsTo: 在重合的客观行为基础上，分别检验其余共犯对过限结果是否具备过失或结果加重责任
+    needsSource: true
+
+  - question: q-complicity-excess-boundary
+    requires: q-cl-joint-enterprise
+    kind: conceptual
+    why: 英美法从「预见即共责」转向 Jogee 案「须具帮助意图」，与大陆法系严格限缩共犯过限的走向高度共鸣。
+    branches:
+      - answer: intention
+        leadsTo: 强化责任主义，仅在意图促进重罪时共担故意重责
+      - answer: foresight
+        leadsTo: 扩张连带责任，接近宽泛的结果加重归责立场
+    needsSource: true
+
+  - question: q-instigation-less-or-more
+    requires: q-comp-accessory
+    kind: systematic
+    why: 共犯从属性决定了教唆犯的既遂范围必须受制于正犯实际实现的不法限度。
+    branches:
+      - answer: limited
+        leadsTo: 在教唆故意与正犯实行不法相重合的轻罪范围内成立教唆既遂；超出部分视情形论教唆未遂或过失
+      - answer: minimal
+        leadsTo: 同样遵循重合限度原理，严防超越正犯不法或教唆故意的单边归罪
+    needsSource: true
+
+  # ---- 13. 竞合论与量刑基准 ----
+  - question: q-statutory-vs-ideal-concurrence
+    requires: q-crossing-statutes
+    kind: systematic
+    why: 交叉法条究竟属法条竞合还是想象竞合，直接倒逼教义学确立区分二者的逻辑与功能准则。
+    branches:
+      - answer: ideal
+        leadsTo: 将法条竞合严格收窄至逻辑包含（特别关系），把交叉竞合归入想象竞合以发挥全面评价功能
+      - answer: statutory
+        leadsTo: 宽泛承认交叉型法条竞合，进而引发应否例外适用「重法优于轻法」的持久激辩
+    needsSource: true
+
+  - question: q-statutory-vs-ideal-concurrence
+    requires: q-crime-number-standard
+    kind: foundational
+    why: 一罪与数罪的根本判定基准，决定竞合体系是侧重行为单复数还是法益侵害单复数。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 只要一行为侵害数个不同法益，即便存在竞合亦应采想象竞合以实现全面评价
+      - answer: act
+        leadsTo: 立足自然或规范单行为构造，强调通过法条排斥避免过度并罚
+      - answer: tatbestand
+        leadsTo: 以法条构成要件之间的逻辑包含关系为首要界碑
+    needsSource: true
+
+  - question: q-co-punished-acts
+    requires: q-crime-number-standard
+    kind: foundational
+    why: 不可罚的事后行为之所以不并罚，本质上是因为后续处分未产生独立的新法益侵害，仍属于单罪评价范畴。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 导出法益同一与不法涵摄说：毁坏刚盗得的财物未造成新法益损失，故由盗窃罪涵盖
+      - answer: tatbestand
+        leadsTo: 主罪构成要件在规范上已预设并吸纳了典型伴随的事前预备或事后处分
+    needsSource: true
+
+  - question: q-double-evaluation-prohibition
+    requires: q-desert-limit
+    kind: foundational
+    why: 责任主义规定刑罚绝不得超越责任上限，禁止重复评价正是守住责任刑天花板的量刑铁律。
+    branches:
+      - answer: upper-limit
+        leadsTo: 严禁将已作为入罪或升格门槛的事实二次从重，但允许在法定幅度内评估超出门槛的程度梯度
+      - answer: ground
+        leadsTo: 坚持刑罚精准对应实际不法与责任分量，绝不重复计算同一可责因素
+    needsSource: true
+
+  - question: q-double-evaluation-prohibition
+    requires: q-sentencing-structure
+    kind: systematic
+    why: 在幅的理论与点的理论的量刑结构中，禁止重复评价负责把构成要件评价与幅内微调清晰切割。
+    branches:
+      - answer: spielraum
+        leadsTo: 构成要件事实划定责任刑幅度，幅度内只得以超出基准门槛的量差与预防因素微调
+      - answer: point
+        leadsTo: 精确定位唯一责任刑点，严禁同一事实被反复加权
+    needsSource: true
+
+  # ---- 14. 机器诈骗与二维码调包 ----
+  - question: q-machine-can-be-deceived
+    requires: q-fraud-disposal-awareness
+    kind: systematic
+    why: 诈骗罪是否要求自然人具备真实处分意识，直接决定缺乏意识的机器能否成为受骗对象。
+    branches:
+      - answer: required
+        leadsTo: 机器不具认识能力与处分意识，必然导出「机器不能被骗说」，归入盗窃罪或专门电脑诈骗罪
+      - answer: not-required
+        leadsTo: 淡化自然人主观处分意识时，更易把按程序自动执行的机器拟制为代表人受骗
+    needsSource: true
+
+  - question: q-machine-can-be-deceived
+    requires: q-atm-misuse
+    kind: conceptual
+    why: ATM 取款定性之争就是「机器能否被骗」在金融实务中的先导战场。
+    branches:
+      - answer: theft
+        leadsTo: 贯彻机器不能被骗的教义学立场，归入盗窃罪
+      - answer: card-fraud
+        leadsTo: 借助立法明文将冒用信用卡含 ATM 情形拟制纳入信用卡诈骗罪，但不宜随意类推扩及一般机器
+    needsSource: true
+
+  - question: q-qr-code-swap
+    requires: q-triangle-fraud
+    kind: systematic
+    why: 二维码调包案之所以堪称世纪争点，正是因为「顾客是否具有处分商家债权的地位」直接挂钩三角诈骗的权限标准。
+    branches:
+      - answer: camp
+        leadsTo: 顾客并非处于商家阵营内的占有辅助人，无权处分商家财产，否定对商家的三角诈骗（转向盗窃或对顾客诈骗）
+      - answer: authority
+        leadsTo: 若依据民法认定顾客扫码付款对商家产生表见清偿效力，则可成立对商家的三角诈骗；否则仅欺骗顾客自身
+      - answer: proximity
+        leadsTo: 检视顾客与商家款项的事实接近关系，成为盗窃说与三角诈骗说交锋的核心
+    needsSource: true
+
+  - question: q-qr-code-swap
+    requires: q-fraud-disposal-awareness
+    kind: logical
+    why: 商家对资金被调包流向他人账户毫无察觉，是否缺失处分意识决定了能否成立对商家的诈骗。
+    branches:
+      - answer: required
+        leadsTo: 商家完全没有处分意识，故对商家不能成立诈骗，偏向盗窃罪说（或认定欺骗了有付款意识的顾客）
+      - answer: differentiated
+        leadsTo: 精细区分顾客支付自有资金的意思与商家债权实现之间的落差
+    needsSource: true
+
+  - question: q-mobile-pay-secret-transfer
+    requires: q-machine-can-be-deceived
+    kind: logical
+    why: 趁人熟睡操作手机向第三方支付系统发送指令，本质上是对机器的秘密操作，与机器能否被骗紧密相连。
+    branches:
+      - answer: cannot-be-deceived-theft
+        leadsTo: 手机与支付后台系机器系统，不能被骗，应统一以盗窃罪论处
+      - answer: special-computer-fraud
+        leadsTo: 结合我国立法，在盗窃罪与信用卡诈骗罪（绑定银行卡）之间展开竞合或区分讨论
+    needsSource: true
+
+  # ---- 15. 敲诈勒索与抢劫边界 ----
+  - question: q-robbery-vs-extortion-threshold
+    requires: q-formal-material
+    kind: foundational
+    why: 「两个当场说」体现形式化划界思维，而「压制反抗程度说」体现聚焦被害人意思自由受损程度的实质解释思维。
+    branches:
+      - answer: material
+        leadsTo: 突破机械的当场时空限制，以暴力胁迫是否实质压制反抗能力作为抢劫与敲诈勒索的根本分界
+      - answer: formal
+        leadsTo: 坚守「当场暴力、当场取财」的清晰形式门槛，防范抢劫罪重刑不当扩张
+    needsSource: true
+
+  - question: q-robbery-vs-extortion-threshold
+    requires: q-robbery-completion
+    kind: systematic
+    why: 抢劫罪同时保护财产与人身安全（特别是压制人身自由），其重刑配置要求暴力胁迫强度显著高于敲诈勒索。
+    branches:
+      - answer: either
+        leadsTo: 强调抢劫对人身安全的高度压迫属性，支持以足以压制反抗区分敲诈勒索
+      - answer: property
+        leadsTo: 仍须以足以压制被害人反抗的暴力胁迫作为与单纯恐惧取财的区分门槛
+    needsSource: true
+
+  - question: q-extortion-vs-fraud-overlap
+    requires: q-crossing-statutes
+    kind: systematic
+    why: 诈骗与敲诈勒索是互斥还是竞合，正是对构成要件能否重叠并存的竞合观在财产罪中的投射。
+    branches:
+      - answer: ideal
+        leadsTo: 承认欺骗与恐吓可并存，支持同时成立诈骗与敲诈勒索的想象竞合
+      - answer: statutory
+        leadsTo: 倾向维护财产罪内部各罪名的排斥界限，依主导原因择一认定
+    needsSource: true
+
+  - question: q-rights-exercise-extortion
+    requires: q-debt-collection-threat
+    kind: logical
+    why: 合法债权人以胁迫讨债是否构成敲诈勒索的基础立场，直接延伸到「维权人索要超额赔偿」的入罪界限。
+    branches:
+      - answer: no-crime
+        leadsTo: 享有真实权利基础时不具非法占有目的，唯有明显超出合理主张范围的畸高索赔才转入敲诈勒索
+      - answer: coercion
+        leadsTo: 财产上不构成敲诈勒索，仅当胁迫手段本身独立构成强迫或寻衅滋事时另作评价
+      - answer: extortion
+        leadsTo: 只要采用非法威胁手段逼迫交付财物，即使存在民事争议亦以手段非难性论敲诈勒索
+    needsSource: true
+
+  - question: q-rights-exercise-extortion
+    requires: q-theft-rechtsgut
+    kind: foundational
+    why: 财产犯罪保护的是所有权本权还是占有与财产整体秩序，直接左右权利行使索赔时的不法评估。
+    branches:
+      - answer: honken
+        leadsTo: 有合法请求权依据的范围内欠缺对本权的实质侵害，仅超额部分可能入罪
+      - answer: possession
+        leadsTo: 即使享有本权，以非法恐吓破坏对方财产占有秩序亦可能具备可罚的违法性
+    needsSource: true
+
+  # ---- 16. 数据法益与网络犯罪 ----
+  - question: q-data-rechtsgut-nature
+    requires: q-rechtsgut-critical
+    kind: foundational
+    why: 如何界定「数据法益」而不让其沦为空洞的秩序口袋，是批判性法益论在数字时代的首要命题。
+    branches:
+      - answer: critical
+        leadsTo: 警惕将单纯管理秩序升格为独立法益，主张采载体安全与实质内容（隐私/财产）双层法益限定入罪
+      - answer: immanent
+        leadsTo: 肯定立法对独立数据安全秩序与访问控制权的一体保护
+    needsSource: true
+
+  - question: q-virtual-property-theft
+    requires: q-fraud-property
+    kind: foundational
+    why: 刑法上「财产」采法律说、经济说还是法律—经济说，直接决定不受法定货币背书却有真实市场价值的虚拟货币能否成为财产罪对象。
+    branches:
+      - answer: economic
+        leadsTo: 虚拟货币具有高度可流通的经济交换价值，直接肯定其财物属性，优先认定盗窃罪
+      - answer: juristic
+        leadsTo: 鉴于监管否定其法定货币地位，从严解释法律权属，倾向退回计算机数据犯罪处理
+      - answer: juristic-economic
+        leadsTo: 认可合法持有的虚拟财产具有财产性利益，兼顾数据载体属性，支持盗窃罪或想象竞合
+    needsSource: true
+
+  - question: q-virtual-property-theft
+    requires: q-data-rechtsgut-nature
+    kind: logical
+    why: 数据罪保护的是纯载体秩序还是实质财产利益，决定窃取虚拟财产能否由数据罪充分评价。
+    branches:
+      - answer: dual-layered-interest
+        leadsTo: 数据罪难以充分评价巨额财产损失，故应肯定与盗窃罪的想象竞合或优先论盗窃罪
+      - answer: data-security-order
+        leadsTo: 将电磁记录统一交由数据犯罪评价，维持财产罪的传统有体物或明确债权边界
+    needsSource: true
+
+  - question: q-crawler-authorization-limit
+    requires: q-data-rechtsgut-nature
+    kind: logical
+    why: 爬虫绕过反爬措施是否入罪，完全取决于数据罪保护的是「网站单方技术禁令」还是「实质非公开数据与系统安全」。
+    branches:
+      - answer: property-access-control
+        leadsTo: 公开数据未侵害实质隐私或核心安全，主张原则出罪交由民商法调节
+      - answer: data-security-order
+        leadsTo: 突破技术保护措施即侵犯数据访问控制权，倾向肯定非法获取入罪
+      - answer: dual-layered-interest
+        leadsTo: 区分公开数据与非公开认证数据，仅突破实质权限防线或破坏系统运行方具刑法可罚性
+    needsSource: true
+
+  - question: q-crawler-authorization-limit
+    requires: q-task
+    kind: foundational
+    why: 刑法谦抑性与前置法协调在数字竞争领域表现得尤为尖锐：是否动用刑罚替企业维护商业数据护城河？
+    branches:
+      - answer: rechtsgut
+        leadsTo: 严守刑法谦抑底线，避免将违反商业协议的公开数据爬取草率入罪
+      - answer: ethic
+        leadsTo: 更强调维护网络数据访问规范的权威性与确定性
+    needsSource: true

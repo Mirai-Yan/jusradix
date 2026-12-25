@@ -7,14 +7,14 @@
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v10";
+const VERSION = "v11";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
 const KEEP = [PAGES, STATIC, ASSETS];
 const OFFLINE = "/offline.html";
 // 预缓存首页与高频顶栏页面外壳，首次点按同样流畅
-const CORE = ["/", "/ask/", "/graph/", "/case/", "/practice/"];
+const CORE = ["/", "/roadmap/", "/ask/", "/graph/", "/case/", "/practice/"];
 const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//, /^\/review\//, /^\/account\//, /^\/library\//];
 const LIMIT = { [PAGES]: 250, [STATIC]: 600, [ASSETS]: 300 };
 

@@ -1,0 +1,127 @@
+# 顶尖大师级知识扩充 · 刑法分论 3 个王牌深水专题、判例事件与概念关系
+
+concepts:
+  - id: machine-fraud-qr
+    name: 机器诈骗与二维码调包
+    original:
+      de: Computerbetrug (§ 263a StGB)
+      ja: 電子計算機使用詐欺罪
+      en: Computer and Payment-Channel Fraud
+    kind: problem
+    area: sp-property
+    tradition: civil
+    summary: >-
+      机器能否「被骗」？在 ATM 盗刷、网络支付通道冒用以及「替换商家收款二维码」案中，
+      因不存在具有处分意识的自然人受骗者或受骗者与财产处分人分离，在盗窃罪、诈骗罪与信用卡诈骗罪之间引发激烈教义学交锋。
+    needsSource: true
+
+  - id: extortion-robbery-boundary
+    name: 敲诈勒索与抢劫、诈骗的界分
+    original:
+      de: Abgrenzung von Erpressung, Raub und Betrug
+      ja: 恐喝罪と強盗罪・詐欺罪の区別
+      en: Extortion vs Robbery and Fraud
+    kind: problem
+    area: sp-property
+    tradition: civil
+    summary: >-
+      暴力胁迫取财中「压制反抗」与「产生恐惧但仍有选择余地」的实质划界，
+      以及兼具欺骗与恐吓成分（如假冒警察抓嫖索财、虚假威胁曝光隐私）时如何认定敲诈勒索罪与诈骗罪的竞合或界分。
+    needsSource: true
+
+  - id: data-cybercrime-rechtsgut
+    name: 数据犯罪与信息网络法益
+    original:
+      de: Datenstrafrecht und IT-Sicherheit
+      ja: 不正アクセス・データ犯罪の保護法益
+      en: Cybercrime and Data Legal Interests
+    kind: problem
+    area: sp-order
+    tradition: both
+    summary: >-
+      数字时代刑法分论的新前沿：电子数据与虚拟财产能否作为盗窃罪的「财物」？
+      非法获取计算机信息系统数据罪的保护法益究竟是系统安全、数据权属还是数据管理秩序？以及「两卡」犯罪中帮信罪与掩隐罪的实质划界。
+    needsSource: true
+
+events:
+  - id: ev-computer-fraud-de
+    year: 1986
+    jurisdiction: de
+    type: origin
+    originOf: machine-fraud-qr
+    originType: statute
+    title: 德国增设《刑法典》第 263a 条计算机诈骗罪回应「机器不能被骗」难题
+    description: >-
+      由于传统诈骗罪严格要求自然人陷入认识错误，德国 1986 年《第二次反经济犯罪法》增设第 263a 条计算机诈骗罪；
+      日本随后于 1987 年增设电子计算机使用诈骗罪。中国刑法未设一般计算机诈骗罪，从而在盗窃与诈骗之间激发出丰富的解释论之争。
+    concepts: [machine-fraud-qr, fraud-disposal, card-fraud-misuse]
+    scholars: [kindhaeuser, nishida]
+    needsSource: true
+
+  - id: ev-qr-swap-cn
+    year: 2017
+    jurisdiction: cn
+    type: case
+    title: 中国「调换商家收款二维码案」引发盗窃罪与诈骗罪大论战
+    description: >-
+      被告人暗中用自己的收款码覆盖餐馆收款码，顾客扫码付款进入被告人账户。
+      [[scholar:zhang-mingkai]]、[[scholar:che-hao]] 主张成立盗窃罪（秘密转移商家债权或顾客缺乏向被告人处分的意识），
+      [[scholar:liu-mingxiang]]、[[scholar:bai-langtao]] 等则围绕三角诈骗与盗窃罪间接正犯展开深度交锋。
+    concepts: [machine-fraud-qr, fraud-disposal, theft-act]
+    scholars: [zhang-mingkai, che-hao, liu-mingxiang, bai-langtao]
+    derivedFrom: [ev-computer-fraud-de]
+    needsSource: true
+
+  - id: ev-extortion-robbery-origin
+    year: 1955
+    jurisdiction: de
+    type: origin
+    originOf: extortion-robbery-boundary
+    originType: problem
+    title: 德国刑法围绕「处分行为要件」展开抢劫罪与敲诈勒索罪界分之争
+    description: >-
+      德国联邦最高法院（外观说：以取得外观区分）与通说学界（处分说：以被害人是否仍保有自由处分余地即压制反抗与否区分）长期对立，
+      深刻影响了日本、台湾与中国大陆对抢劫罪与敲诈勒索罪界限的教义学建构。
+    concepts: [extortion-robbery-boundary, property-rechtsgut]
+    scholars: [roxin, kindhaeuser, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-data-crime-origin
+    year: 2009
+    jurisdiction: cn
+    type: origin
+    originOf: data-cybercrime-rechtsgut
+    originType: statute
+    title: 《刑法修正案（七）》增设非法获取计算机信息系统数据罪开启数据刑法时代
+    description: >-
+      随着网络虚拟财产、商业数据与个人信息成为核心社会资源，数据是否属于财物、爬虫获取公开数据是否构成犯罪，
+      以及《刑法修正案（九）》增设帮信罪后与掩隐罪的界分，成为当代中国刑法分论最具活力的前沿阵地。
+    concepts: [data-cybercrime-rechtsgut, aiding-cybercrime]
+    scholars: [lao-dongyan, che-hao, zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+relations:
+  - from: machine-fraud-qr
+    to: fraud-disposal
+    type: derived_from
+    description: 机器诈骗与二维码调包案集中检验诈骗罪的「自然人受骗」与「处分意识」边界。
+  - from: machine-fraud-qr
+    to: card-fraud-misuse
+    type: symmetric
+    description: ATM 冒用他人信用卡与二维码调包共同涉及「对机器行为」能否成立诈骗罪的法理。
+  - from: extortion-robbery-boundary
+    to: robbery-stages
+    type: part_of
+    description: 抢劫与敲诈勒索的界分决定暴力胁迫取财的定性与既未遂评价起点。
+  - from: extortion-robbery-boundary
+    to: fraud-disposal
+    type: symmetric
+    description: 诈骗罪与敲诈勒索罪同属「交付型（取得型）财产罪」，均以被害人瑕疵处分为核心结构。
+  - from: data-cybercrime-rechtsgut
+    to: aiding-cybercrime
+    type: part_of
+    description: 帮信罪与掩隐罪在「两卡」支付结算中的界分是信息网络犯罪教义学的核心实务难点。
+  - from: data-cybercrime-rechtsgut
+    to: property-rechtsgut
+    type: derived_from
+    description: 虚拟财产与电子数据能否纳入财物概念，直接牵动盗窃罪与数据犯罪的竞合边界。

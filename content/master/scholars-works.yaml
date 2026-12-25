@@ -1,0 +1,731 @@
+# 顶尖大师级知识扩充 · 学者谱系与权威著作（28 位新增大师 + 48 部核心著作）
+# 全部诚实标为 status: draft + needsSource: true，待后续逐一对照原著页码核实。
+
+scholars:
+  # ---------------- 中国大陆（+8） ----------------
+  - id: ma-kechang
+    name: 马克昌
+    jurisdiction: cn
+    born: 1926
+    died: 2011
+    affiliations: [武汉大学]
+    influencedBy: [liszt, ono-seiichiro]
+    bio: >-
+      中国当代刑法学重要奠基人之一，主编《犯罪通论》《刑罚通论》并系统译介德日比较刑法学说，
+      晚年力推比较刑法与犯罪论体系反思，培养了大批教义学中坚学者。
+    needsSource: true
+
+  - id: chu-huaizhi
+    name: 储槐植
+    jurisdiction: cn
+    born: 1933
+    affiliations: [北京大学]
+    influencedBy: [wechsler, hart]
+    bio: >-
+      北京大学刑法学者，首倡「刑事一体化」思想并著有《美国刑法》，最早将英美刑法双层次犯罪结构与刑事政策视野系统引入中国大陆。
+    needsSource: true
+
+  - id: qu-xinjiu
+    name: 曲新久
+    jurisdiction: cn
+    born: 1964
+    affiliations: [中国政法大学]
+    influencedBy: [liszt, roxin]
+    bio: >-
+      中国政法大学刑法学者，注重刑法规范保护目的、刑法解释方法与财产罪分论教义学的本土化建构。
+    needsSource: true
+
+  - id: lao-dongyan
+    name: 劳东燕
+    jurisdiction: cn
+    born: 1974
+    affiliations: [清华大学]
+    teachers: [chu-huaizhi]
+    influencedBy: [roxin, jakobs, frisch]
+    bio: >-
+      清华大学刑法学者，系统推进功能主义刑法解释、风险社会中的危险犯反思、客观归责本土化与中立帮助行为边界研究。
+    needsSource: true
+
+  - id: che-hao
+    name: 车浩
+    jurisdiction: cn
+    born: 1977
+    affiliations: [北京大学]
+    teachers: [chen-xingliang]
+    influencedBy: [roxin, schuenemann, kindhaeuser]
+    bio: >-
+      北京大学刑法学者，深耕被害人同意与自陷风险、自我答责原理、财产犯罪占有与三角诈骗等刑法教义学前沿，擅长将德国精细教义学用于剖析中国实务疑难案。
+    needsSource: true
+
+  - id: fu-liqing
+    name: 付立庆
+    jurisdiction: cn
+    born: 1976
+    affiliations: [中国人民大学]
+    teachers: [zhang-mingkai]
+    influencedBy: [hirano, yamaguchi, nishida]
+    bio: >-
+      中国人民大学刑法学者，专攻客观归责与因果关系、积极主义刑法观批判、抽象危险犯与犯罪论体系研究。
+    needsSource: true
+
+  - id: bai-langtao
+    name: 柏浪涛
+    jurisdiction: cn
+    born: 1981
+    affiliations: [华东师范大学]
+    teachers: [zhang-mingkai]
+    influencedBy: [roxin, puppe, yamaguchi]
+    bio: >-
+      华东师范大学刑法学者，长期致力于德日刑法教义学的体系化阐释，在事实错误、因果流程偏离、共犯脱离及财产罪疑难案型方面影响广泛。
+    needsSource: true
+
+  - id: feng-jun
+    name: 冯军
+    jurisdiction: cn
+    born: 1962
+    affiliations: [中国人民大学]
+    influencedBy: [jakobs, roxin, otsuka]
+    bio: >-
+      中国人民大学刑法学者，系统译介 [[scholar:jakobs]] 的规范责任论与功能主义刑法体系，专攻刑事责任论、原因自由行为与规范违反说。
+    needsSource: true
+
+  # ---------------- 台湾地区（+6） ----------------
+  - id: lin-yuxiong
+    name: 林钰雄
+    jurisdiction: tw
+    born: 1964
+    affiliations: [台湾大学]
+    teachers: [roxin]
+    influencedBy: [roxin, schuenemann, lin-shantian]
+    bio: >-
+      台湾大学刑法与刑事诉讼法学者，师从 [[scholar:roxin]]，以《新刑法总则》将客观归责理论、三阶层体系与德国实务案例深度普及于华语世界。
+    needsSource: true
+
+  - id: cai-dunming
+    name: 蔡墩铭
+    jurisdiction: tw
+    born: 1932
+    died: 2014
+    affiliations: [台湾大学]
+    influencedBy: [welzel, jescheck]
+    bio: >-
+      台湾地区战后刑法学重要先驱，长期执教于台湾大学，在刑法总论、比较刑法与分则注释方面奠定基础。
+    needsSource: true
+
+  - id: cai-shengwei
+    name: 蔡圣伟
+    jurisdiction: tw
+    born: 1971
+    affiliations: [台北大学]
+    influencedBy: [roxin, puppe, kindhaeuser, lin-shantian]
+    bio: >-
+      台北大学刑法学者，以严谨缜密的德国刑法教义学著称，在容许构成要件错误、概括故意、不作为犯、竞合论与财产犯罪领域贡献卓著。
+    needsSource: true
+
+  - id: wang-huangyu
+    name: 王皇玉
+    jurisdiction: tw
+    born: 1969
+    affiliations: [台湾大学]
+    influencedBy: [roxin, schuenemann, hsu-yuhsiu]
+    bio: >-
+      台湾大学刑法学者，著有《刑法总则》，在被害人承诺、医疗刑法、正当防卫与结果加重犯等领域兼顾德式体系与本土实务。
+    needsSource: true
+
+  - id: chen-ziping
+    name: 陈子平
+    jurisdiction: tw
+    born: 1953
+    affiliations: [高雄大学]
+    influencedBy: [otsuka, yamaguchi, nishida]
+    bio: >-
+      台湾地区深具日本刑法底蕴的学者，著有《刑法总论》与《刑法各论》，在共犯论、共谋共同正犯与未遂犯领域融通日台两地学说。
+    needsSource: true
+
+  - id: xue-zhiren
+    name: 薛智仁
+    jurisdiction: tw
+    born: 1975
+    affiliations: [台湾大学]
+    influencedBy: [roxin, frisch, puppe]
+    bio: >-
+      台湾大学刑法学者，专攻刑罚论、量刑教义学、危险犯与没收制度，对现代刑罚正当化与保安处分有深入剖析。
+    needsSource: true
+
+  # ---------------- 德国（+6） ----------------
+  - id: schuenemann
+    name: 许迺曼
+    nameOriginal: Bernd Schünemann
+    jurisdiction: de
+    born: 1944
+    affiliations: [慕尼黑大学]
+    teachers: [roxin]
+    influencedBy: [roxin, welzel]
+    bio: >-
+      [[scholar:roxin]] 门下最著名的当代德国刑法大家之一，创立不作为犯的「对结果原因的支配」保证人理论，并在法人犯罪、被害人教义学与法益论上极具影响力。
+    needsSource: true
+
+  - id: puppe
+    name: 普珀
+    nameOriginal: Ingeborg Puppe
+    jurisdiction: de
+    born: 1941
+    affiliations: [波恩大学]
+    influencedBy: [engisch, roxin]
+    bio: >-
+      德国波恩大学刑法学者，以逻辑严密的分析哲学风格著称，提出「合法则的条件公式」重构因果关系，并在故意认识说、客观归责与竞合论上形成独特体系。
+    needsSource: true
+
+  - id: kindhaeuser
+    name: 金德霍伊泽尔
+    nameOriginal: Urs Kindhäuser
+    jurisdiction: de
+    born: 1949
+    affiliations: [波恩大学]
+    influencedBy: [binding, welzel, jakobs]
+    bio: >-
+      德国波恩大学刑法学者，从规范论与言语行为哲学出发重构不法、抽象危险犯、同意理论与财产犯罪（尤其诈骗与背信）。
+    needsSource: true
+
+  - id: frisch
+    name: 弗里施
+    nameOriginal: Wolfgang Frisch
+    jurisdiction: de
+    born: 1943
+    affiliations: [弗莱堡大学]
+    influencedBy: [roxin, welzel]
+    bio: >-
+      德国弗莱堡大学刑法学者，以《构成要件该当的行为与结果归责》闻名，主张把「制造不被允许的风险」独立为客观构成要件行为本身，并精研量刑与故意理论。
+    needsSource: true
+
+  - id: hruschka
+    name: 赫鲁施卡
+    nameOriginal: Joachim Hruschka
+    jurisdiction: de
+    born: 1935
+    died: 2017
+    affiliations: [埃尔朗根—纽伦堡大学]
+    influencedBy: [kant, binding]
+    bio: >-
+      德国刑法哲学与归责论大师，复兴康德与普芬道夫的古典归责传统，在原因自由行为例外模式、紧急避险与规则/例外结构方面独树一帜。
+    needsSource: true
+
+  - id: pawlik
+    name: 帕夫利克
+    nameOriginal: Michael Pawlik
+    jurisdiction: de
+    born: 1965
+    affiliations: [弗莱堡大学]
+    teachers: [jakobs]
+    influencedBy: [hegel, jakobs]
+    bio: >-
+      [[scholar:jakobs]] 门下当代德国刑法哲学代表，从黑格尔公民协助义务理论出发重构刑罚根据、紧急避险与不法本质。
+    needsSource: true
+
+  # ---------------- 日本（+5） ----------------
+  - id: saeki-hitoshi
+    name: 佐伯仁志
+    nameOriginal: 佐伯仁志
+    jurisdiction: jp
+    born: 1958
+    affiliations: [东京大学, 中央大学]
+    teachers: [hirano]
+    influencedBy: [hirano, nishida, yamaguchi]
+    bio: >-
+      东京大学名誉教授，当代日本刑法总论与分论权威，在被害人同意、财产犯罪占有与诈骗处分意识、中立帮助行为及制裁论方面论述精辟。
+    needsSource: true
+
+  - id: hashizume
+    name: 桥爪隆
+    nameOriginal: 橋爪隆
+    jurisdiction: jp
+    born: 1971
+    affiliations: [东京大学]
+    teachers: [yamaguchi]
+    influencedBy: [yamaguchi, nishida, saeki-hitoshi]
+    bio: >-
+      东京大学刑法教授，深耕正当防卫限度、不作为犯、共犯脱离、因果流程错误与结果加重犯的精细判例教义学。
+    needsSource: true
+
+  - id: takahashi-norio
+    name: 高桥则夫
+    nameOriginal: 高橋則夫
+    jurisdiction: jp
+    born: 1951
+    affiliations: [早稻田大学]
+    influencedBy: [roxin, jakobs, ida]
+    bio: >-
+      早稻田大学刑法教授，主张规范论导向的二元行为无价值与共犯惹起说，对恢复性司法、被害人同意与中立帮助行为有深入研究。
+    needsSource: true
+
+  - id: matsumiya
+    name: 松宫孝明
+    nameOriginal: 松宮孝明
+    jurisdiction: jp
+    born: 1958
+    affiliations: [立命馆大学]
+    influencedBy: [roxin, jakobs, nishida]
+    bio: >-
+      立命馆大学刑法学者，注重罪刑法定、客观归责理论与过失犯的实质构造，批判日本实务中过度扩张的处罚倾向。
+    needsSource: true
+
+  - id: otani-minoru
+    name: 大谷实
+    nameOriginal: 大谷實
+    jurisdiction: jp
+    born: 1934
+    affiliations: [同志社大学]
+    influencedBy: [dando, otsuka]
+    bio: >-
+      日本同志社大学刑法大家，著有《刑法讲义总论》《刑法讲义各论》，为日本规范的二元行为无价值论与通说体系的重要代表。
+    needsSource: true
+
+  # ---------------- 英美（+3） ----------------
+  - id: dressler
+    name: 德雷斯勒
+    nameOriginal: Joshua Dressler
+    jurisdiction: us
+    born: 1947
+    affiliations: [俄亥俄州立大学]
+    influencedBy: [kadish, fletcher]
+    bio: >-
+      美国刑法教科书与辩护事由理论权威，著有 Understanding Criminal Law，对免责紧急避险（duress/necessity）、共犯归责与挑衅减责有系统研究。
+    needsSource: true
+
+  - id: husak
+    name: 胡萨克
+    nameOriginal: Douglas Husak
+    jurisdiction: us
+    born: 1948
+    affiliations: [罗格斯大学]
+    influencedBy: [feinberg, hart]
+    bio: >-
+      美国刑法哲学家，以《过度犯罪化》（Overcriminalization）闻名，系统批判抽象危险犯与预防性立法的扩张，主张严格的刑事化宪法与道德限制。
+    needsSource: true
+
+  - id: simester
+    name: 西梅斯特
+    nameOriginal: A. P. Simester
+    jurisdiction: uk-ew
+    born: 1966
+    affiliations: [剑桥大学, 新加坡国立大学]
+    influencedBy: [hart, ashworth, duff]
+    bio: >-
+      英美刑法与法哲学权威，合著《西梅斯特与沙利文刑法学》（Simester and Sullivan's Criminal Law），在危害原则、犯意构造与共同犯罪界限领域影响深远。
+    needsSource: true
+
+works:
+  # ---------------- 中国大陆著作 ----------------
+  - id: ma-fanzuitonglun
+    title: 犯罪通论
+    authors: [ma-kechang]
+    year: 1991
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: ma-bijiaoxingfa
+    title: 比较刑法原理——外国刑法学总论
+    authors: [ma-kechang]
+    year: 2002
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: chu-meiguoxingfa
+    title: 美国刑法
+    authors: [chu-huaizhi]
+    year: 1987
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: qu-xingfaxue
+    title: 刑法学
+    authors: [qu-xinjiu]
+    year: 2009
+    type: textbook
+    jurisdiction: cn
+    needsSource: true
+
+  - id: lao-gongnengzhuyi
+    title: 功能主义的刑法解释
+    authors: [lao-dongyan]
+    year: 2020
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: lao-fengxianshehui
+    title: 风险社会中的刑法：社会转型与刑法理论的变迁
+    authors: [lao-dongyan]
+    year: 2015
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: che-beihairentongyi
+    title: 刑法教义的本土展开
+    authors: [che-hao]
+    year: 2017
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: che-ziwodaze
+    title: 自我答责与被害人教义学研究
+    authors: [che-hao]
+    year: 2015
+    type: article
+    jurisdiction: cn
+    needsSource: true
+
+  - id: fu-keguanguize
+    title: 犯罪构成理论：比较研究与路径选择
+    authors: [fu-liqing]
+    year: 2010
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: bai-xingfajiaoyixue
+    title: 刑法攻略与教义学体系研究
+    authors: [bai-langtao]
+    year: 2019
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: feng-xingshizerenlun
+    title: 刑事责任论
+    authors: [feng-jun]
+    year: 1996
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: zmk-caichanzui
+    title: 诈骗罪与金融诈骗罪研究
+    authors: [zhang-mingkai]
+    year: 2006
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: zmk-shizhixing
+    title: 刑法分则的解释原理
+    authors: [zhang-mingkai]
+    year: 2011
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: chen-jiaoyixingfaxue
+    title: 教义刑法学
+    authors: [chen-xingliang]
+    year: 2010
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  - id: zhou-xingweixu
+    title: 行为无价值论的中国展开
+    authors: [zhou-guangquan]
+    year: 2015
+    type: monograph
+    jurisdiction: cn
+    needsSource: true
+
+  # ---------------- 台湾地区著作 ----------------
+  - id: lin-yuxiong-zongze
+    title: 新刑法总则
+    authors: [lin-yuxiong]
+    year: 2006
+    type: textbook
+    jurisdiction: tw
+    needsSource: true
+
+  - id: cai-dunming-zonglun
+    title: 刑法总论
+    authors: [cai-dunming]
+    year: 1974
+    type: textbook
+    jurisdiction: tw
+    needsSource: true
+
+  - id: cai-shengwei-cuowu
+    title: 刑法问题研究（一）：认识错误与容许构成要件错误
+    authors: [cai-shengwei]
+    year: 2008
+    type: monograph
+    jurisdiction: tw
+    needsSource: true
+
+  - id: wang-huangyu-zongze
+    title: 刑法总则
+    authors: [wang-huangyu]
+    year: 2014
+    type: textbook
+    jurisdiction: tw
+    needsSource: true
+
+  - id: chen-ziping-zonglun
+    title: 刑法总论
+    authors: [chen-ziping]
+    year: 2008
+    type: textbook
+    jurisdiction: tw
+    needsSource: true
+
+  - id: xue-zhiren-moshou
+    title: 刑法没收新制与量刑原则研究
+    authors: [xue-zhiren]
+    year: 2016
+    type: article
+    jurisdiction: tw
+    needsSource: true
+
+  - id: huang-jichu
+    title: 基础刑法学
+    authors: [huang-rongjian]
+    year: 2003
+    type: textbook
+    jurisdiction: tw
+    needsSource: true
+
+  # ---------------- 德国著作与经典判例 ----------------
+  - id: schuenemann-1971
+    title: Grund und Grenzen der unechten Unterlassungsdelikte
+    titleZh: 不真正不作为犯的根据与界限
+    authors: [schuenemann]
+    year: 1971
+    type: monograph
+    jurisdiction: de
+    needsSource: true
+
+  - id: puppe-kausalitaet
+    title: Der Erfolg und seine kausale Erklärung im Strafrecht
+    titleZh: 刑法中的结果及其因果说明
+    authors: [puppe]
+    year: 1980
+    type: article
+    jurisdiction: de
+    needsSource: true
+
+  - id: puppe-at
+    title: Strafrecht Allgemeiner Teil im Spiegel der Rechtsprechung
+    titleZh: 判例映照下的刑法总论
+    authors: [puppe]
+    year: 2002
+    type: textbook
+    jurisdiction: de
+    needsSource: true
+
+  - id: kindhaeuser-gefaehrdung
+    title: Gefährdung als Straftat
+    titleZh: 作为犯罪的危险化
+    authors: [kindhaeuser]
+    year: 1989
+    type: monograph
+    jurisdiction: de
+    needsSource: true
+
+  - id: frisch-1988
+    title: Tatbestandsmäßiges Verhalten und Zurechnung des Erfolgs
+    titleZh: 构成要件该当的行为与结果归责
+    authors: [frisch]
+    year: 1988
+    type: monograph
+    jurisdiction: de
+    needsSource: true
+
+  - id: hruschka-imputation
+    title: Strukturen der Zurechnung
+    titleZh: 归责的结构
+    authors: [hruschka]
+    year: 1976
+    type: monograph
+    jurisdiction: de
+    needsSource: true
+
+  - id: pawlik-unrecht
+    title: Das Unrecht des Bürgers
+    titleZh: 公民的不法
+    authors: [pawlik]
+    year: 2012
+    type: monograph
+    jurisdiction: de
+    needsSource: true
+
+  - id: roxin-1963-org
+    title: Straftaten im Rahmen organisatorischer Machtapparate
+    titleZh: 组织权力机构框架内的犯罪
+    authors: [roxin]
+    year: 1963
+    type: article
+    jurisdiction: de
+    venue: Goltdammer's Archiv für Strafrecht
+    needsSource: true
+
+  - id: roxin-1970-imputation
+    title: Gedanken zur Problematik der Zurechnung im Strafrecht
+    titleZh: 刑法归责问题的思考（霍尼希纪念文集）
+    authors: [roxin]
+    year: 1970
+    type: article
+    jurisdiction: de
+    needsSource: true
+
+  - id: rgst-30-25
+    title: RGSt 30, 25 (Leinenfängerfall)
+    titleZh: 德意志帝国法院「癖马案」判决
+    authorText: 德意志帝国法院（Reichsgericht）
+    year: 1897
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  - id: bghst-7-363
+    title: BGHSt 7, 363 (Jauchegrubenfall)
+    titleZh: 德国联邦最高法院「粪坑抛尸案」（概括故意案）
+    authorText: 德国联邦最高法院（BGH）
+    year: 1955
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  - id: bghst-32-262
+    title: BGHSt 32, 262 (Heroinspritzenfall)
+    titleZh: 德国联邦最高法院「海洛因注射案」（被害人自陷风险案）
+    authorText: 德国联邦最高法院（BGH）
+    year: 1984
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  - id: bghst-40-218
+    title: BGHSt 40, 218 (Mauerschützen / DDR-Nationaler Verteidigungsrat)
+    titleZh: 德国联邦最高法院「柏林墙射手案」（组织支配间接正犯判决）
+    authorText: 德国联邦最高法院（BGH）
+    year: 1994
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  - id: bverfge-115-118
+    title: BVerfGE 115, 118 (Luftsicherheitsgesetz)
+    titleZh: 德国联邦宪法法院「航空安全法击落劫机案」违宪判决
+    authorText: 德国联邦宪法法院（BVerfG）
+    year: 2006
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  - id: bghst-46-107
+    title: BGHSt 46, 107 (Neutrale Beihilfe)
+    titleZh: 德国联邦最高法院「中立帮助行为基准判决」
+    authorText: 德国联邦最高法院（BGH）
+    year: 2000
+    type: case
+    jurisdiction: de
+    needsSource: true
+
+  # ---------------- 日本著作 ----------------
+  - id: saeki-souron
+    title: 刑法総論の考え方・楽しみ方
+    titleZh: 刑法总论的思考与乐趣
+    authors: [saeki-hitoshi]
+    year: 2013
+    type: textbook
+    jurisdiction: jp
+    needsSource: true
+
+  - id: hashizume-seitoubouei
+    title: 正当防衛論の基礎
+    titleZh: 正当防卫论的基础
+    authors: [hashizume]
+    year: 2007
+    type: monograph
+    jurisdiction: jp
+    needsSource: true
+
+  - id: takahashi-souron
+    title: 刑法総論
+    titleZh: 刑法总论
+    authors: [takahashi-norio]
+    year: 2010
+    type: textbook
+    jurisdiction: jp
+    needsSource: true
+
+  - id: matsumiya-souron
+    title: 刑法総論講義
+    titleZh: 刑法总论讲义
+    authors: [matsumiya]
+    year: 1997
+    type: textbook
+    jurisdiction: jp
+    needsSource: true
+
+  - id: otani-souron
+    title: 刑法講義総論
+    titleZh: 刑法讲义总论
+    authors: [otani-minoru]
+    year: 1986
+    type: textbook
+    jurisdiction: jp
+    needsSource: true
+
+  # ---------------- 英美著作与判例 ----------------
+  - id: dressler-ucl
+    title: Understanding Criminal Law
+    titleZh: 美国刑法精解
+    authors: [dressler]
+    year: 1987
+    type: textbook
+    jurisdiction: us
+    needsSource: true
+
+  - id: husak-overcrim
+    title: "Overcriminalization: The Limits of the Criminal Law"
+    titleZh: 过度犯罪化：刑法的界限
+    authors: [husak]
+    year: 2008
+    type: monograph
+    jurisdiction: us
+    needsSource: true
+
+  - id: simester-sullivan
+    title: "Simester and Sullivan's Criminal Law: Theory and Doctrine"
+    titleZh: 西梅斯特与沙利文刑法学：理论与教义
+    authors: [simester]
+    year: 2000
+    type: textbook
+    jurisdiction: uk-ew
+    needsSource: true
+
+  - id: uk-dudley-stephens
+    title: R v Dudley and Stephens (1884) 14 QBD 273
+    titleZh: 英国「达德利与斯蒂芬斯海难吃人避险案」
+    authorText: 英格兰高等法院王座庭
+    year: 1884
+    type: case
+    jurisdiction: uk-ew
+    needsSource: true
+
+  - id: us-goetz-1986
+    title: People v. Goetz, 68 N.Y.2d 96 (1986)
+    titleZh: 美国纽约州「戈茨地铁自卫案」（防卫信念合理性判例）
+    authorText: 纽约州上诉法院
+    year: 1986
+    type: case
+    jurisdiction: us
+    needsSource: true
+
+  - id: cn-kunshan-2018
+    title: 江苏省昆山市「于海明反杀案」（最高检第十二批指导性案例）
+    authorText: 最高人民检察院
+    year: 2018
+    type: case
+    jurisdiction: cn
+    needsSource: true

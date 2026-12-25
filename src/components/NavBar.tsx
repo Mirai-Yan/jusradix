@@ -14,6 +14,7 @@ const PRIMARY = [
 ];
 
 const MORE = [
+  { href: "/roadmap/", label: "大师路线", hint: "五阶修炼" },
   { href: "/concepts/", label: "专题目录", hint: "按犯罪论体系" },
   { href: "/crimes/", label: "罪名卡片", hint: "刑法分则" },
   { href: "/lens/", label: "根据论透镜", hint: "按学说推演" },
