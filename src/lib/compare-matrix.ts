@@ -207,7 +207,7 @@ export const COMPARE_MATRIX: CompareRow[] = [
     category: "未遂共犯与竞合",
     questionId: "q-danger-standard",
     conceptId: "impossible-attempt",
-    coreDivergence: "纯客观事后危险、具体危险说、印象理论与英美主观处罚不能未遂之间的正面交锋。",
+    coreDivergence: "纯客观事后危险、具体危险说、印象理论与英美主观处罚不能未遂之间的核心分歧。",
     cells: {
       cn: { statute: "刑法第23条", stance: "客观危险说渐成学界主流", detail: "实务曾受主观未遂论影响较广处罚不能犯，当代学界力主区分客观具体危险与迷信/绝对不能犯。" },
       de: { statute: "StGB §22 / §23 Abs. 3", stance: "印象理论＋重大无知减免", detail: "原则处罚不能未遂（基于法敌对意思动摇国民法信赖印象），仅对重大无知不能未遂免除或减轻。" },

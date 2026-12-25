@@ -38,8 +38,8 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
 const TABS = [
   { id: "overview", label: "核心争点" },
   { id: "trace", label: "先决溯源" },
-  { id: "debate", label: "学派交锋" },
-  { id: "check", label: "检验本专题" },
+  { id: "debate", label: "学说争论" },
+  { id: "check", label: "随堂检验" },
 ];
 
 export default async function ConceptPage({ params }: { params: Promise<{ id: string }> }) {
@@ -90,7 +90,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           <p className="mt-3 text-sm text-ink-3">
             <span className="inline-flex items-center gap-1 text-accent-ink">
               <IconStar size={13} />
-              奇点待考
+              起源待考
             </span>{" "}
             这个专题的学说史起点尚未考证，暂不标注。
           </p>
@@ -99,7 +99,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           <p className="mt-3 text-sm">
             <span className="inline-flex items-center gap-1 text-accent-ink">
               <IconStar size={13} filled />
-              奇点
+              起点
             </span>{" "}
             <span className="font-mono text-xs">{origin.year}{origin.circa ? "（约）" : ""}</span>{" "}
             {ix.jurisdiction.get(origin.jurisdiction)?.name} {origin.title}
@@ -195,7 +195,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           )}
 
           <section>
-            <SectionTitle sub="横轴是年份，每条泳道是一个法域，点任意事件可回溯至奇点">演化与溯源</SectionTitle>
+            <SectionTitle sub="横轴是年份，每条泳道是一个法域，点任意事件可回溯至起源">演化与溯源</SectionTitle>
             {laneEvents.length === 0 ? (
               <Empty>还没有收录演化事件。</Empty>
             ) : (
@@ -269,7 +269,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           </section>
         </div>
 
-        {/* 3. 学派交锋（合并原 对话 + 光谱 + 学者谱系） */}
+        {/* 3. 学说争论（合并原 对话 + 光谱 + 学者谱系） */}
         <div className="space-y-12">
           <section className="space-y-4">
             <SectionTitle sub="谁提出主张、谁作出回应">经典对话</SectionTitle>

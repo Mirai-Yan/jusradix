@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     entry("/", 1.0),
     entry("/roadmap/", 0.9),
     entry("/explore/", 0.9),
+    entry("/schools/", 0.9),
     entry("/compare/", 0.9),
     entry("/ask/", 0.9),
     entry("/case/", 0.9),

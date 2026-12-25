@@ -422,18 +422,63 @@ export const BookViewSchema = z.object({
 });
 export type BookView = z.infer<typeof BookViewSchema>;
 
-/** 罪名卡片：内容一律是编者的概括，不是原文 */
+export const NormativeDocKindSchema = z.enum([
+  "legislative-interp",
+  "judicial-interp",
+  "departmental",
+  "meeting-minutes",
+  "guiding-case",
+]);
+export type NormativeDocKind = z.infer<typeof NormativeDocKindSchema>;
+
+export const CrimeNormativeDocSchema = z.object({
+  title: z.string(),
+  docNo: z.string().optional(),
+  authority: z.string(),
+  year: z.number().optional(),
+  effectiveDate: z.string().optional(),
+  kind: NormativeDocKindSchema.default("judicial-interp"),
+  keyPoints: z.array(z.string()).default([]),
+});
+export type CrimeNormativeDoc = z.infer<typeof CrimeNormativeDocSchema>;
+
+export const CrimeDisputeSchema = z.object({
+  title: z.string(),
+  views: z
+    .array(
+      z.object({
+        school: z.string(),
+        stance: z.string(),
+      }),
+    )
+    .min(1),
+  practice: z.string(),
+  questionId: z.string().optional(),
+});
+export type CrimeDispute = z.infer<typeof CrimeDisputeSchema>;
+
+/** 罪名卡片：支持现行刑法条文原文、司法解释与规范性文件、争议焦点（各家学说与实务立场） */
 export const CrimeSchema = z.object({
   id: z.string(),
   name: z.string(),
   /** 刑法条文，如「第264条」；没有把握时不填 */
   article: z.string().optional(),
+  /** 现行《中华人民共和国刑法》条文原文 */
+  statuteText: z.string().optional(),
+  /** 立法修正沿革说明 */
+  statuteNote: z.string().optional(),
   /** 分则章，如「侵犯财产罪」 */
   chapter: z.string(),
   section: z.string().optional(),
   area: AreaSchema.optional(),
   legalInterest: z.string().optional(),
   elements: z.array(z.string()).default([]),
+  /** 相关司法解释、部门规定、会议纪要、指导性案例等 */
+  interpretations: z.array(CrimeNormativeDocSchema).default([]),
+  /** 现行司法实务通行立场概览 */
+  practiceStance: z.string().optional(),
+  /** 本罪核心争议焦点：各家学说与实务立场 */
+  disputes: z.array(CrimeDisputeSchema).default([]),
   /** 关联的问题 */
   issues: z.array(z.string()).default([]),
   /** 此罪与彼罪 */
@@ -441,6 +486,21 @@ export const CrimeSchema = z.object({
   ...claim,
 });
 export type Crime = z.infer<typeof CrimeSchema>;
+
+/** 罪名法条与司法解释增量补录（按 crime id 无损合并至 Crime，不破坏原有教科书页码锚点） */
+export const CrimeSupplementSchema = z.object({
+  crime: z.string(),
+  article: z.string().optional(),
+  statuteText: z.string().optional(),
+  statuteNote: z.string().optional(),
+  interpretations: z.array(CrimeNormativeDocSchema).default([]),
+  practiceStance: z.string().optional(),
+  disputes: z.array(CrimeDisputeSchema).default([]),
+  legalInterest: z.string().optional(),
+  elements: z.array(z.string()).optional(),
+  issues: z.array(z.string()).optional(),
+});
+export type CrimeSupplement = z.infer<typeof CrimeSupplementSchema>;
 
 /* ---------------- 基础词条（问题页上加下划线、点开看释义） ---------------- */
 
@@ -483,6 +543,7 @@ export const ContentFileSchema = z
     scholarWiki: z.array(ScholarWikiSchema),
     bookViews: z.array(BookViewSchema),
     crimes: z.array(CrimeSchema),
+    crimeSupplements: z.array(CrimeSupplementSchema),
     terms: z.array(TermSchema),
   })
   .partial()
@@ -575,13 +636,21 @@ export const RELATION_LABEL: Record<RelationType, string> = {
 
 export const EVENT_TYPE_LABEL: Record<EventType, string> = {
   prehistory: "前史",
-  origin: "奇点",
+  origin: "起点",
   development: "发展",
   critique: "批判",
   reception: "继受",
   case: "判例",
   legislation: "立法",
   turn: "转向",
+};
+
+export const NORMATIVE_DOC_KIND_LABEL: Record<NormativeDocKind, string> = {
+  "legislative-interp": "立法解释",
+  "judicial-interp": "司法解释",
+  departmental: "部门规定与规范性文件",
+  "meeting-minutes": "会议纪要",
+  "guiding-case": "指导性案例与参考案例",
 };
 
 export const AREA_LABEL: Record<Area, string> = {

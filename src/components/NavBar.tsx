@@ -23,6 +23,7 @@ const PRIMARY = [
       "/graph/",
       "/crimes/",
       "/crime/",
+      "/schools/",
       "/compare/",
       "/lens/",
       "/spectrum/",

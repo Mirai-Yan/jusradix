@@ -17,6 +17,7 @@
 /.next/
 /out/
 /.cf-assets/
+/.wrangler/
 
 # production
 /build

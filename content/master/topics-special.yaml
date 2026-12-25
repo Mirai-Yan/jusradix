@@ -1,4 +1,4 @@
-# 顶尖大师级知识扩充 · 刑法分论 3 个王牌深水专题、判例事件与概念关系
+# 刑法分论重点专题、判例事件与概念关系
 
 concepts:
   - id: machine-fraud-qr
@@ -12,7 +12,7 @@ concepts:
     tradition: civil
     summary: >-
       机器能否「被骗」？在 ATM 盗刷、网络支付通道冒用以及「替换商家收款二维码」案中，
-      因不存在具有处分意识的自然人受骗者或受骗者与财产处分人分离，在盗窃罪、诈骗罪与信用卡诈骗罪之间引发激烈教义学交锋。
+      因不存在具有处分意识的自然人受骗者或受骗者与财产处分人分离，在盗窃罪、诈骗罪与信用卡诈骗罪之间引发长期学说争论。
     needsSource: true
 
   - id: extortion-robbery-boundary
@@ -66,7 +66,7 @@ events:
     description: >-
       被告人暗中用自己的收款码覆盖餐馆收款码，顾客扫码付款进入被告人账户。
       [[scholar:zhang-mingkai]]、[[scholar:che-hao]] 主张成立盗窃罪（秘密转移商家债权或顾客缺乏向被告人处分的意识），
-      [[scholar:liu-mingxiang]]、[[scholar:bai-langtao]] 等则围绕三角诈骗与盗窃罪间接正犯展开深度交锋。
+      [[scholar:liu-mingxiang]]、[[scholar:bai-langtao]] 等则围绕三角诈骗与盗窃罪间接正犯展开了深入讨论。
     concepts: [machine-fraud-qr, fraud-disposal, theft-act]
     scholars: [zhang-mingkai, che-hao, liu-mingxiang, bai-langtao]
     derivedFrom: [ev-computer-fraud-de]

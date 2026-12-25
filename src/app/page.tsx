@@ -87,35 +87,35 @@ export default function Home() {
         </div>
       </section>
 
-      {/* 四步极简闭环：循序 / 专题 / 追问 / 检验 */}
+      {/* 四个核心入口：循序 / 专题 / 追问 / 检验 */}
       <section className="border-b border-border py-12">
         <div className="grid gap-8 sm:grid-cols-2 lg:grid-cols-4 lg:divide-x lg:divide-border">
           <Link href="/roadmap/" className="group block lg:pr-6">
             <div className="mb-2 font-mono text-xs tabular-nums text-ink-3">01</div>
             <div className="font-serif text-xl font-normal group-hover:underline underline-offset-4">循序</div>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-              从零起步走完五阶路线，把总分论体系一步步搭起来。
+              从零开始按五个部分学完，把刑法总论和分则理顺。
             </p>
           </Link>
           <Link href="/explore/" className="group block lg:px-6">
             <div className="mb-2 font-mono text-xs tabular-nums text-ink-3">02</div>
             <div className="font-serif text-xl font-normal group-hover:underline underline-offset-4">专题</div>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-              随时切入 {db.concepts.length} 个专题、繁星图、罪名与六法域对照。
+              随时打开 {db.concepts.length} 个总论专题、{db.crimes.length} 个分则罪名，或对照不同学派与法域。
             </p>
           </Link>
           <Link href="/ask/" className="group block lg:px-6">
             <div className="mb-2 font-mono text-xs tabular-nums text-ink-3">03</div>
             <div className="font-serif text-xl font-normal group-hover:underline underline-offset-4">追问</div>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-              提出争点或写下案情，随时向上溯源并获得各家解答。
+              遇到问题或案例随时提问，向上查清先决争点，看各家学说怎么答。
             </p>
           </Link>
           <Link href="/practice/" className="group block lg:pl-6">
             <div className="mb-2 font-mono text-xs tabular-nums text-ink-3">04</div>
             <div className="font-serif text-xl font-normal group-hover:underline underline-offset-4">检验</div>
             <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
-              按记忆曲线与薄弱分卷自测，确认是不是真的学会了。
+              按记忆曲线和薄弱章节出题自测，检查是不是真的学会了。
             </p>
           </Link>
         </div>

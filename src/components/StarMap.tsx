@@ -160,7 +160,7 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
           value={area}
           onChange={(v) => setArea(v as Area | "all")}
           options={[
-            { value: "all", label: "全部星群", hint: `${nodes.length} 概念` },
+            { value: "all", label: "全部概念", hint: `${nodes.length} 概念` },
             ...AREA_ORDER.filter((a) => nodes.some((n) => n.area === a)).map((a) => ({
               value: a,
               label: AREA_LABEL[a],
@@ -219,7 +219,7 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
                   setQuery("");
                 }
               }}
-              placeholder="找一颗星"
+              placeholder="搜索概念"
               aria-label="搜索概念"
               className="bare-input min-w-0 flex-1 text-xs text-ink placeholder:text-ink-3"
             />
@@ -265,13 +265,13 @@ export default function StarMap({ nodes, links }: { nodes: StarNode[]; links: St
             <>
               <span>滚轮缩放</span>
               <span>拖动平移</span>
-              <span>点星聚焦</span>
+              <span>点击节点聚焦</span>
             </>
           ) : (
             <>
               <span>拖动旋转</span>
               <span>滚轮远近</span>
-              <span>点星飞近</span>
+              <span>点击节点聚焦</span>
             </>
           )}
         </div>
@@ -554,7 +554,7 @@ function StarCanvas2D({
   return (
     <div className="relative" style={{ height: "clamp(480px, 72vh, 820px)" }}>
       <canvas ref={bgRef} className="pointer-events-none absolute -inset-[160px] h-[calc(100%+320px)] w-[calc(100%+320px)]" aria-hidden />
-      <div ref={hostRef} className="absolute inset-0" role="img" aria-label="刑法概念繁星图" />
+      <div ref={hostRef} className="absolute inset-0" role="img" aria-label="刑法概念关系图" />
     </div>
   );
 }

@@ -4,14 +4,13 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const ITEMS = [
-  { href: "/explore/", label: "专题目录", match: ["/explore/", "/concepts/"] },
-  { href: "/graph/", label: "繁星全景", match: ["/graph/"] },
+  { href: "/explore/", label: "总论专题", match: ["/explore/", "/concepts/", "/graph/"] },
   { href: "/crimes/", label: "分则罪名", match: ["/crimes/", "/crime/"] },
-  { href: "/compare/", label: "六法域对照", match: ["/compare/"] },
-  { href: "/lens/", label: "学说透镜", match: ["/lens/"] },
-  { href: "/spectrum/", label: "学术光谱", match: ["/spectrum/"] },
-  { href: "/scholars/", label: "学者谱系", match: ["/scholars/", "/scholar/"] },
-  { href: "/jurisdictions/", label: "六个法域", match: ["/jurisdictions/", "/jurisdiction/"] },
+  {
+    href: "/schools/",
+    label: "学派与法域",
+    match: ["/schools/", "/compare/", "/lens/", "/spectrum/", "/scholars/", "/scholar/", "/jurisdictions/", "/jurisdiction/"],
+  },
 ];
 
 export default function ExploreSubNav() {
@@ -19,7 +18,7 @@ export default function ExploreSubNav() {
   const norm = path.endsWith("/") ? path : `${path}/`;
 
   return (
-    <nav aria-label="专题探索视图" className="no-scrollbar mb-6 flex items-center gap-1.5 overflow-x-auto border-b border-border pb-3 text-xs">
+    <nav aria-label="专题板块" className="no-scrollbar mb-6 flex items-center gap-1.5 overflow-x-auto border-b border-border pb-3 text-xs">
       {ITEMS.map((item) => {
         const active = item.match.some((m) => norm === m || norm.startsWith(m));
         return (

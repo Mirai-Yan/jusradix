@@ -232,12 +232,12 @@ questions:
 
   - id: q-functional-interpretation
     concept: statutory-interpretation
-    text: 功能主义刑法解释是否会导致实质目的架空罪刑法定，还是能在教义学框架内实现刑事政策与法教义学的融通？
+    text: 功能主义刑法解释是否会架空罪刑法定，还是能在法教义学框架内协调刑事政策与构成要件的边界？
     aliases:
       - 功能主义刑法解释
       - 刑事政策与刑法教义学贯通
     level: applied
-    summary: 罗克辛提出以刑事政策贯通犯罪论体系后，当代中国学界围绕「功能主义解释会不会滑向结果导向的司法恣意」展开激烈交锋。
+    summary: 罗克辛提出以刑事政策引导犯罪论体系后，当代中国学界围绕「功能主义解释会不会导致结果导向的司法恣意」展开了持续争论。
     answers:
       - id: policy-within-dogmatics
         label: 体系内限定的功能解释说
@@ -319,7 +319,7 @@ questions:
       - 法效果限制责任说
       - 限制责任说与严格责任说
     level: intermediate
-    summary: 误以为路人拔枪攻击而开枪反击，行为人客观上并无防卫情状却以为自己正当防卫；如何在不破坏共犯从属性的前提下避免按故意犯罪处罚，是德国刑法史上最著名的体系试金石。
+    summary: 误以为路人拔枪攻击而开枪反击，行为人客观上并无防卫情状却以为自己正当防卫；如何在不破坏共犯从属性的前提下避免按故意犯罪处罚，是德国刑法史上最受关注的核心体系难题。
     answers:
       - id: legal-effect-limited
         label: 法效果限制责任说
@@ -409,8 +409,8 @@ questions:
         label: 故意过失内在构成说
         summary: 期待可能性并非外加要素，而是决定故意或过失本身能否构成规范非难的内在前提。
       - id: policy-safety-valve
-        label: 原则性指导与例外安全阀说
-        summary: 期待可能性是对法定免责事由的上位原理概括，在故意犯中仅作极为例外的超法规安全阀，在过失与不作为犯中更具直接作用。
+        label: 原则指导与例外免责说
+        summary: 期待可能性是对法定免责事由的上位原理概括，在故意犯中仅作极为例外的超法规免责事由，在过失与不作为犯中更具直接作用。
     needsSource: true
 
   - id: q-expectability-domestic
@@ -547,7 +547,7 @@ questions:
       - 网络技术中立与帮信罪
       - 平台责任边界
     level: applied
-    summary: 信息网络时代，中立帮助理论与《刑法》第287条之二帮信罪直接交锋，核心在于技术中立抗辩的边界与平台合规审核义务的范围。
+    summary: 信息网络时代，中立帮助理论与《刑法》第287条之二帮信罪直接相关，核心在于技术中立抗辩的边界与平台合规审核义务的范围。
     answers:
       - id: duty-to-verify-notice
         label: 经通知拒不整改＋明知异常说
@@ -1014,7 +1014,7 @@ prerequisites:
     why: 构成要件是否与违法性合一，直接影响合意与承诺有无二分的体系意义。
     branches:
       - answer: bipartite
-        leadsTo: 二阶层（不法—责任）本就打通构成要件与违法性，自然采一元说
+        leadsTo: 二阶层（不法—责任）本就合并了构成要件与违法性，自然采一元说
       - answer: tripartite
         leadsTo: 三阶层体系中，是否坚持构成要件定型性决定采二元论还是一元说
     needsSource: true
@@ -1338,7 +1338,7 @@ prerequisites:
   - question: q-putative-just-complicity
     requires: q-erlaubnistatbestandsirrtum-theory
     kind: logical
-    why: 对容许构成要件错误所采体系学说，会在「恶意第三人帮助假想防卫者」一案上产生截然不同的定罪漏洞或闭环。
+    why: 对容许构成要件错误所采体系学说，会在「恶意第三人帮助假想防卫者」一案上决定是否产生处罚漏洞。
     branches:
       - answer: legal-effect-limited
         leadsTo: 因保留正犯的故意不法，恶意第三人顺理成章成立故意犯罪的帮助犯
@@ -1521,7 +1521,7 @@ prerequisites:
       - answer: roxin-recognizable-purpose
         leadsTo: 经监管通知或呈现明显异常涉诈特征仍提供服务的，丧失信赖保护成立帮信罪
       - answer: objective-risk-escalation
-        leadsTo: 聚焦技术架构是否专门化定向赋能黑灰产、是否突破行业合规风控底线
+        leadsTo: 聚焦技术架构是否专门为黑灰产提供定制支持、是否突破行业合规风控底线
       - answer: jakobs-social-role
         leadsTo: 为标准通用云服务与通信通道划出宽泛的技术中立避风港
     needsSource: true
@@ -1778,7 +1778,7 @@ prerequisites:
       - answer: authority
         leadsTo: 若依据民法认定顾客扫码付款对商家产生表见清偿效力，则可成立对商家的三角诈骗；否则仅欺骗顾客自身
       - answer: proximity
-        leadsTo: 检视顾客与商家款项的事实接近关系，成为盗窃说与三角诈骗说交锋的核心
+        leadsTo: 检视顾客与商家款项的事实接近关系，成为盗窃说与三角诈骗说争论的核心
     needsSource: true
 
   - question: q-qr-code-swap

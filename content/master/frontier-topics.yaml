@@ -733,7 +733,7 @@ dialogues:
     title: 不利于被告人的新司法解释能否溯及既往？
     concept: temporal-spatial-scope
     jurisdictions: [cn]
-    summary: 围绕「两高」2001 年时间效力规定，中国刑法学界在形式罪刑法定保障与司法解释附随性之间展开了针锋相对的交锋。
+    summary: 围绕「两高」2001 年时间效力规定，中国刑法学界在形式罪刑法定保障与司法解释附随性之间存在鲜明分歧。
     turns:
       - id: t1
         scholar: chen-xingliang

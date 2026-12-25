@@ -5,8 +5,8 @@ import { WIKI_RE } from "@/lib/graph";
 import { ROADMAP_STAGES } from "@/lib/roadmap";
 
 export const metadata: Metadata = {
-  title: "循序 — 法脉 刑法学",
-  description: "从零起步的五阶刑法体系修习路线，打通总分论与六大法域。",
+  title: "循序学习",
+  description: "从零开始按顺序学完刑法总论与分则，分五个部分推进。",
 };
 
 const plain = (ix: ReturnType<typeof getIndex>, s?: string) =>
@@ -72,12 +72,12 @@ export default function RoadmapPage() {
   return (
     <div className="space-y-10">
       <header className="max-w-2xl">
-        <div className="text-xs text-ink-3">从零起步 · 五阶体系</div>
+        <div className="text-xs text-ink-3">从零开始 按顺序学</div>
         <h1 className="mt-2 font-serif text-3xl font-normal leading-tight text-ink sm:text-[34px]">
-          循序修习路线
+          刑法系统学习路线
         </h1>
         <p className="mt-3 text-[15px] leading-relaxed text-ink-2">
-          把全部 {db.concepts.length} 个专题与 {db.questions.length} 道争点收拢为五个台阶，按顺序逐境推进，每境读完即可当场检验。
+          把全部 {db.concepts.length} 个专题与 {db.questions.length} 个争议问题排成五个部分，从总论基础一路学到分则各罪，每学完一部分就能做题检验。
         </p>
       </header>
 

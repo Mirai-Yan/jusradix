@@ -1,7 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
-import { ContentFileSchema, DB_KEYS, emptyDb, type Db } from "./schema";
+import { ContentFileSchema, DB_KEYS, emptyDb, type CrimeSupplement, type Db } from "./schema";
 
 export type LoadIssue = { file: string; message: string };
 
@@ -37,6 +37,7 @@ export function parseContentFiles(
   const db = emptyDb();
   const issues: LoadIssue[] = [];
   const locations: Record<string, string> = {};
+  const supplements: { file: string; item: CrimeSupplement }[] = [];
 
   for (const f of files) {
     let raw: unknown;
@@ -62,6 +63,51 @@ export function parseContentFiles(
       for (const item of arr) {
         (db[key] as unknown[]).push(item);
         locations[entityKey(key, item)] = f.path;
+      }
+    }
+
+    if (parsed.data.crimeSupplements) {
+      for (const item of parsed.data.crimeSupplements) {
+        supplements.push({ file: f.path, item });
+      }
+    }
+  }
+
+  if (supplements.length > 0) {
+    const crimeById = new Map(db.crimes.map((c) => [c.id, c]));
+    for (const { file, item } of supplements) {
+      const target = crimeById.get(item.crime);
+      if (!target) {
+        issues.push({ file, message: `crimeSupplements 引用了不存在的罪名「${item.crime}」` });
+        continue;
+      }
+      if (item.article) target.article = item.article;
+      if (item.statuteText) target.statuteText = item.statuteText;
+      if (item.statuteNote) target.statuteNote = item.statuteNote;
+      if (item.practiceStance) target.practiceStance = item.practiceStance;
+      if (item.legalInterest) target.legalInterest = item.legalInterest;
+      if (item.elements && item.elements.length > 0) target.elements = item.elements;
+      if (item.issues && item.issues.length > 0) {
+        target.issues = [...new Set([...target.issues, ...item.issues])];
+      }
+      if (item.interpretations.length > 0) {
+        const seen = new Set(target.interpretations.map((x) => `${x.title}|${x.docNo ?? ""}`));
+        for (const doc of item.interpretations) {
+          const k = `${doc.title}|${doc.docNo ?? ""}`;
+          if (!seen.has(k)) {
+            target.interpretations.push(doc);
+            seen.add(k);
+          }
+        }
+      }
+      if (item.disputes.length > 0) {
+        const seen = new Set(target.disputes.map((d) => d.title));
+        for (const d of item.disputes) {
+          if (!seen.has(d.title)) {
+            target.disputes.push(d);
+            seen.add(d.title);
+          }
+        }
       }
     }
   }

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import EvolutionLanes from "@/components/EvolutionLanes";
 import ExploreSubNav from "@/components/ExploreSubNav";
+import SchoolsSubNav from "@/components/SchoolsSubNav";
 import { JurDot, PageHeader, SectionTitle } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { toLaneEvents } from "@/lib/view";
@@ -13,8 +14,14 @@ export default function JurisdictionsPage() {
   return (
     <>
       <ExploreSubNav />
-      <PageHeader eyebrow="法域" title="两大法系、六个法域">
-        <p className="text-ink-2">英美法系取英格兰与威尔士、美国；大陆法系取德国、日本、台湾地区、中国大陆。下图是全部演化事件，虚线是跨法域的继受与影响。</p>
+      <SchoolsSubNav />
+      <PageHeader title="两大法系与六个法域">
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="text-ink-2">英美法系取英格兰与威尔士、美国；大陆法系取德国、日本、台湾地区、中国大陆。</p>
+          <Link href="/scholars/" className="link text-xs">
+            查看全部学者名录 →
+          </Link>
+        </div>
       </PageHeader>
       <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {jurs.map((j) => (

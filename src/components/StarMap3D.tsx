@@ -282,5 +282,5 @@ export default function StarMap3D({
     fg.linkDirectionalParticles(fg.linkDirectionalParticles());
   }, [reduced]);
 
-  return <div ref={hostRef} style={{ height: "clamp(480px, 74vh, 860px)" }} role="img" aria-label="三维概念星系 拖动旋转 点星飞近" />;
+  return <div ref={hostRef} style={{ height: "clamp(480px, 74vh, 860px)" }} role="img" aria-label="刑法概念三维关系图 拖动旋转 点击节点聚焦" />;
 }

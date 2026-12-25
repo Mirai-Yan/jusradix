@@ -75,7 +75,7 @@ terms:
     original:
       de: Kumulationsdelikt
     short: 单个行为微不足道、但经多数人重复累积将危及集体法益的犯罪
-    definition: 典型见于轻度环境污染或微量逃税等现代风险立法。单个行为本身几乎无法动摇法益，立法者出于防止「破窗效应」与群体累积灾难而将其入罪，因而长期面临违背责任主义与法益原则的激烈批判。
+    definition: 典型见于轻度环境污染或微量逃税等现代风险立法。单个行为本身几乎无法动摇法益，立法者出于防止多数人效仿累积造成严重后果而将其入罪，因而长期面临违背责任主义与法益原则的批评。
     concept: endangerment-offenses
     needsSource: true
 
@@ -199,7 +199,7 @@ terms:
     original:
       de: Erlaubnistatbestandsirrtum
     short: 行为人误以为客观存在正当化事由前提事实的认识错误
-    definition: 最典型形态即假想防卫与假想避险。它并非误解法律条文（容许错误），而是看错了现实情状，成为检验三阶层、二阶层、限制责任说与严格责任说的终极体系试金石。
+    definition: 最典型形态即假想防卫与假想避险。它并非误解法律条文（容许错误），而是看错了现实情状，直接检验三阶层、二阶层、限制责任说与严格责任说的逻辑自洽性。
     concept: putative-justification-system
     needsSource: true
 
@@ -384,7 +384,7 @@ terms:
   - id: term-virtual-property
     term: 虚拟财产
     short: 存在于网络空间、具有稀缺性、可支配性与经济价值的数字资产
-    definition: 包括游戏装备、网络账号权益与加密数字货币等。其刑法定性长期在「财产性利益（盗窃罪）」与「电磁记录（非法获取计算机信息系统数据罪）」之间激烈交锋。
+    definition: 包括游戏装备、网络账号权益与加密数字货币等。其刑法定性长期在「财产性利益（盗窃罪）」与「电磁记录（非法获取计算机信息系统数据罪）」之间存在争议。
     concept: data-cybercrime-rechtsgut
     needsSource: true
 

@@ -171,10 +171,10 @@ function ConceptQuickCheckInner({
           </button>
           {passed && !markedDone && (
             <button type="button" onClick={markConceptMastered} className="glass-pill rounded-full px-4 py-1.5 text-xs text-ink">
-              在「循序」路线中标为已修
+              在「循序」路线中标为已学
             </button>
           )}
-          {markedDone && <span className="text-xs text-ink-3">已在「循序」路线中标为已修</span>}
+          {markedDone && <span className="text-xs text-ink-3">已在「循序」路线中标为已学</span>}
         </div>
       </div>
     );

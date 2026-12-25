@@ -1,9 +1,10 @@
 import Link from "next/link";
 import ExploreSubNav from "@/components/ExploreSubNav";
+import SchoolsSubNav from "@/components/SchoolsSubNav";
 import { JurDot, PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
-export const metadata = { title: "学者谱系" };
+export const metadata = { title: "学者与法域" };
 
 export default function ScholarsPage() {
   const ix = getIndex();
@@ -11,8 +12,14 @@ export default function ScholarsPage() {
   return (
     <>
       <ExploreSubNav />
-      <PageHeader eyebrow="学者" title={`${ix.db.scholars.length} 位学者`}>
-        <p className="text-ink-2">按法域与出生年份排列。生卒年与师承关系均待核实。</p>
+      <SchoolsSubNav />
+      <PageHeader title={`${ix.db.scholars.length} 位学者`}>
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <p className="text-ink-2">按法域与出生年份排列。</p>
+          <Link href="/jurisdictions/" className="link text-xs">
+            切换到六个法域总览 →
+          </Link>
+        </div>
       </PageHeader>
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
         {jurs.map((j) => (

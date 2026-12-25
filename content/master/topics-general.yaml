@@ -1,4 +1,4 @@
-# 顶尖大师级知识扩充 · 刑法总论 13 个高阶深水专题、奇点/判例事件与概念关系
+# 刑法总论扩展专题、起源事件与概念关系
 
 concepts:
   - id: victim-consent-risk
@@ -165,7 +165,7 @@ concepts:
     area: participation
     tradition: civil
     summary: >-
-      检验犯罪共同说与行为共同说的两块试金石：多人共同违反注意义务导致结果（无法查明谁直接致果）时能否成立过失共同正犯；
+      集中检验犯罪共同说与行为共同说的两个经典场景：多人共同违反注意义务导致结果（无法查明谁直接致果）时能否成立过失共同正犯；
       以及部分正犯超出共同决意范围（实行过限，如盗窃转抢劫或重伤致死）时，其余共犯的责任边界。
     needsSource: true
 
@@ -272,7 +272,7 @@ events:
     type: reception
     title: 风险社会与抽象危险犯限缩解释在中国引发论战
     description: >-
-      围绕醉酒驾驶、食品安全、环境与网络犯罪立法扩张，[[scholar:lao-dongyan]]、[[scholar:fu-liqing]] 与 [[scholar:zhang-mingkai]] 等就抽象危险犯应否允许无危险反证展开深入交锋。
+      围绕醉酒驾驶、食品安全、环境与网络犯罪立法扩张，[[scholar:lao-dongyan]]、[[scholar:fu-liqing]] 与 [[scholar:zhang-mingkai]] 等就抽象危险犯应否允许无危险反证展开深入争论。
     concepts: [endangerment-offenses, drunk-driving]
     scholars: [lao-dongyan, fu-liqing, zhang-mingkai]
     works: [lao-fengxianshehui]
@@ -352,7 +352,7 @@ events:
     type: reception
     title: 华语刑法界围绕法效果限制责任说展开深入检讨
     description: >-
-      [[scholar:cai-shengwei]]、[[scholar:lin-yuxiong]] 与 [[scholar:huang-rongjian]] 围绕限制责任说与消极构成要件要素理论在共犯从属性与过失转引上的逻辑自洽性展开精细交锋。
+      [[scholar:cai-shengwei]]、[[scholar:lin-yuxiong]] 与 [[scholar:huang-rongjian]] 围绕限制责任说与消极构成要件要素理论在共犯从属性与过失转引上的逻辑自洽性展开细致辩论。
     concepts: [putative-justification-system, putative-defense]
     scholars: [cai-shengwei, lin-yuxiong, huang-rongjian]
     works: [cai-shengwei-cuowu, lin-yuxiong-zongze]
@@ -368,7 +368,7 @@ events:
     originType: case
     title: 德意志帝国法院「癖马案」（Leinenfängerfall）催生期待可能性理论
     description: >-
-      马车夫受雇主威逼驾驶一匹有绕缰恶癖的烈马，致路人受伤。RGSt 30, 25 以不能期待车夫不顾生计违抗雇主为由宣告无罪，成为规范责任论与期待可能性理论的标志性奇点。
+      马车夫受雇主威逼驾驶一匹有绕缰恶癖的烈马，致路人受伤。RGSt 30, 25 以不能期待车夫不顾生计违抗雇主为由宣告无罪，成为规范责任论与期待可能性理论的标志性判例起源。
     concepts: [expectability, culpability-essence]
     scholars: [frank, freudenthal, goldschmidt]
     works: [rgst-30-25]

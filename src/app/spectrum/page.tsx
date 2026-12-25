@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ExploreSubNav from "@/components/ExploreSubNav";
+import SchoolsSubNav from "@/components/SchoolsSubNav";
 import { PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
@@ -10,8 +11,9 @@ export default function SpectraPage() {
   return (
     <>
       <ExploreSubNav />
-      <PageHeader eyebrow="学术光谱" title="把学者放到一条轴上">
-        <p className="text-ink-2">光谱上的每一个位置都是编者的解释性判断，不是事实陈述；每个位置都附有理由，可以逐条检验。</p>
+      <SchoolsSubNav />
+      <PageHeader title="学术光谱">
+        <p className="text-ink-2">光谱上的每个位置都是整理后的定位判断，每个点都附有依据说明，可以逐条查看。</p>
       </PageHeader>
       <div className="grid gap-3 md:grid-cols-2">
         {ix.db.spectra.map((s) => (

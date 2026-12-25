@@ -254,7 +254,7 @@ positions:
     question: q-dolus-antecedens-subsequens
     answer: strict-simultaneity
     derivation:
-      - 责任非难必须精确锚定于实行行为当下：准备前消散的故意或事后萌生的恶意均不能回溯拼凑故意犯罪
+      - 责任非难必须对应于实行行为当下：准备前消散的故意或事后萌生的恶意均不能回溯拼凑故意犯罪
     scholars: [jescheck, lin-yuxiong, zhang-mingkai]
     needsSource: true
 
@@ -334,7 +334,7 @@ positions:
     question: q-school
     answer: act
     derivation:
-      - 刑罚是对已经实施之客观违法行为的公正报应，评价核心必然锚定于行为及其侵害结果而非行为人性格
+      - 刑罚是对已经实施之客观违法行为的公正报应，评价核心必然落脚于行为及其侵害结果而非行为人性格
     scholars: [kant, hegel, binding]
     needsSource: true
 

@@ -3,7 +3,16 @@
 import Link from "next/link";
 import { useMemo, useState } from "react";
 
-export type CrimeRow = { id: string; name: string; chapter: string; section?: string; article?: string; pages?: string; done: boolean };
+export type CrimeRow = {
+  id: string;
+  name: string;
+  chapter: string;
+  section?: string;
+  article?: string;
+  pages?: string;
+  done: boolean;
+  hasStatute?: boolean;
+};
 
 /** 罪名索引：按分则章、节分组，可按罪名或条文号筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
@@ -61,8 +70,8 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
                         <Link
                           href={`/crime/${r.id}/`}
                           prefetch={false}
-                          className="chip hover:bg-surface-2"
-                          title={`${r.article ? `刑法${r.article} · ` : ""}《刑法学》第 ${r.pages} 页${r.done ? "" : " · 要点待整理"}`}
+                          className={`chip hover:bg-surface-2 ${r.hasStatute ? "border-border-2 text-ink" : ""}`}
+                          title={`${r.article ? `刑法${r.article} ` : ""}《刑法学》第 ${r.pages} 页${r.hasStatute ? " 已录条文与解释" : r.done ? "" : " 要点待整理"}`}
                         >
                           {!r.done && <span aria-hidden className="text-ink-3">·</span>}
                           {r.name}

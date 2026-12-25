@@ -5,6 +5,7 @@ import { InlineRich, termScope } from "@/components/RichText";
 import TocLayout from "@/components/TocLayout";
 import { LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { getIndex } from "@/lib/content";
+import { NORMATIVE_DOC_KIND_LABEL } from "@/lib/schema";
 import { workCitation } from "@/lib/view";
 
 export const dynamicParams = false;
@@ -30,10 +31,13 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
 
   const terms = termScope();
   const toc = [
+    ...(c.statuteText ? [{ id: "statute", label: "现行刑法条文" }] : []),
     { id: "interest", label: "保护法益" },
-    { id: "elements", label: "要件要点" },
+    { id: "elements", label: "构成要件" },
+    ...(c.interpretations.length > 0 ? [{ id: "interpretations", label: "司法解释与规范性文件" }] : []),
+    ...(c.practiceStance || c.disputes.length > 0 ? [{ id: "disputes", label: "争议焦点与实务立场" }] : []),
     ...(c.related.length ? [{ id: "related", label: "此罪与彼罪" }] : []),
-    ...(c.issues.length ? [{ id: "issues", label: "主要争点" }] : []),
+    ...(c.issues.length ? [{ id: "issues", label: "关联先决问题" }] : []),
   ];
 
   return (
@@ -41,14 +45,24 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
       <PageHeader
         eyebrow={
           <Link href="/crimes/" className="hover:underline">
-            罪名 · {c.chapter}
-            {c.section ? ` · ${c.section}` : ""}
+            分则罪名 / {c.chapter}
+            {c.section ? ` / ${c.section}` : ""}
           </Link>
         }
         title={c.name}
       >
         <div className="flex flex-wrap items-center gap-2 text-sm">
-          {c.article ? <span className="chip">刑法{c.article}</span> : <span className="chip text-ink-3">条文号待补</span>}
+          {c.article ? (
+            <span className="chip font-mono">刑法{c.article}</span>
+          ) : (
+            <span className="chip text-ink-3">条文号待补</span>
+          )}
+          {c.interpretations.length > 0 && (
+            <span className="chip font-mono">{c.interpretations.length} 件司法解释与规定</span>
+          )}
+          {c.disputes.length > 0 && (
+            <span className="chip font-mono">{c.disputes.length} 项争议焦点</span>
+          )}
           <StatusBadge item={c} />
           <ReportLink target={`crimes:${c.id}`} />
         </div>
@@ -56,9 +70,27 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
       </PageHeader>
 
       <div className="grid gap-8 md:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
-        <div className="space-y-8 md:col-span-2 lg:col-span-1 xl:col-span-2">
+        <div className="space-y-9 md:col-span-2 lg:col-span-1 xl:col-span-2">
+          {/* 1. 现行刑法条文 */}
+          {c.statuteText && (
+            <section id="statute">
+              <SectionTitle sub={c.statuteNote ?? "现行《中华人民共和国刑法》条文原文"}>现行刑法条文</SectionTitle>
+              <blockquote className="rounded-xl border border-border bg-surface-2/70 px-5 py-4">
+                {c.article && (
+                  <div className="mb-2 font-mono text-xs font-medium text-ink-3">
+                    中华人民共和国刑法 {c.article}
+                  </div>
+                )}
+                <div className="whitespace-pre-line font-serif text-[15px] leading-relaxed text-ink">
+                  {c.statuteText.trim()}
+                </div>
+              </blockquote>
+            </section>
+          )}
+
+          {/* 2. 保护法益 */}
           <section id="interest">
-            <SectionTitle sub="编者的概括，不是原文">保护法益</SectionTitle>
+            <SectionTitle>保护法益</SectionTitle>
             {c.legalInterest ? (
               <p className="prose-cn">
                 <InlineRich text={c.legalInterest} ix={ix} terms={terms} />
@@ -67,8 +99,10 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               <p className="text-sm text-ink-3">尚未整理。</p>
             )}
           </section>
+
+          {/* 3. 构成要件 */}
           <section id="elements">
-            <SectionTitle sub="编者的概括，不是原文">要件要点</SectionTitle>
+            <SectionTitle>构成要件</SectionTitle>
             {c.elements.length ? (
               <ul className="list-disc space-y-1.5 pl-5 text-ink-2">
                 {c.elements.map((e, k) => (
@@ -81,6 +115,84 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               <p className="text-sm text-ink-3">尚未整理。</p>
             )}
           </section>
+
+          {/* 4. 司法解释、部门规定与规范性文件 */}
+          {c.interpretations.length > 0 && (
+            <section id="interpretations">
+              <SectionTitle sub="现行有效的立法解释、司法解释、部门规定、会议纪要与指导性案例">
+                司法解释与规范性文件
+              </SectionTitle>
+              <div className="space-y-3">
+                {c.interpretations.map((doc, idx) => (
+                  <article key={`${doc.title}-${idx}`} className="card p-4">
+                    <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
+                      <span className="chip">{NORMATIVE_DOC_KIND_LABEL[doc.kind]}</span>
+                      <span>{doc.authority}</span>
+                      {doc.docNo && <span className="font-mono text-ink-2">{doc.docNo}</span>}
+                      {doc.effectiveDate ? (
+                        <span className="font-mono">{doc.effectiveDate} 施行</span>
+                      ) : doc.year ? (
+                        <span className="font-mono">{doc.year} 年</span>
+                      ) : null}
+                    </div>
+                    <h3 className="mt-2 font-serif text-base font-medium text-ink">{doc.title}</h3>
+                    {doc.keyPoints.length > 0 && (
+                      <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-2">
+                        {doc.keyPoints.map((pt, k) => (
+                          <li key={k}>
+                            <InlineRich text={pt} ix={ix} terms={terms} />
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                  </article>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* 5. 争议焦点（各家学说与实务立场） */}
+          {(c.practiceStance || c.disputes.length > 0) && (
+            <section id="disputes" className="space-y-4">
+              <SectionTitle sub="对照各家学说观点与现行司法实务口径">争议焦点与实务立场</SectionTitle>
+              {c.practiceStance && (
+                <div className="rounded-xl border border-border bg-surface-2/70 p-4 text-sm leading-relaxed text-ink-2">
+                  <div className="mb-1 text-xs font-medium text-ink">实务通行口径</div>
+                  <InlineRich text={c.practiceStance} ix={ix} terms={terms} />
+                </div>
+              )}
+              {c.disputes.map((d, idx) => (
+                <article key={`${d.title}-${idx}`} className="card space-y-3 p-4">
+                  <div className="flex flex-wrap items-baseline justify-between gap-2">
+                    <h3 className="font-serif text-[17px] font-medium text-ink">{d.title}</h3>
+                    {d.questionId && ix.question.has(d.questionId) && (
+                      <Link href={`/question/${d.questionId}/`} className="link text-xs">
+                        查看先决问题根系 →
+                      </Link>
+                    )}
+                  </div>
+                  <div className="space-y-2">
+                    {d.views.map((v, k) => (
+                      <div key={k} className="rounded-lg border border-border/80 bg-surface px-3.5 py-2.5 text-sm">
+                        <div className="font-medium text-ink">{v.school}</div>
+                        <p className="mt-1 leading-relaxed text-ink-2">
+                          <InlineRich text={v.stance} ix={ix} terms={terms} />
+                        </p>
+                      </div>
+                    ))}
+                  </div>
+                  <div className="rounded-lg bg-accent-soft px-3.5 py-2.5 text-sm">
+                    <span className="font-medium text-ink">实务立场：</span>
+                    <span className="leading-relaxed text-ink-2">
+                      <InlineRich text={d.practice} ix={ix} terms={terms} />
+                    </span>
+                  </div>
+                </article>
+              ))}
+            </section>
+          )}
+
+          {/* 6. 此罪与彼罪 */}
           {c.related.length > 0 && (
             <section id="related">
               <SectionTitle>此罪与彼罪</SectionTitle>
@@ -96,9 +208,11 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               </ul>
             </section>
           )}
+
+          {/* 7. 关联先决问题 */}
           {c.issues.length > 0 && (
             <section id="issues">
-              <SectionTitle sub="这个罪名牵涉的争议问题">主要争点</SectionTitle>
+              <SectionTitle sub="这个罪名涉及的刑法争议问题">关联先决问题</SectionTitle>
               <ul className="space-y-2">
                 {c.issues.map((qid) => {
                   const q = ix.question.get(qid)!;
@@ -115,15 +229,21 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
             </section>
           )}
         </div>
+
         <aside className="space-y-4 text-sm">
           <div className="card p-4">
-            <div className="mb-1 text-ink-3">书中位置</div>
+            <div className="mb-1 text-ink-3">教材位置</div>
             {c.sources.map((s, k) => (
               <p key={k}>
                 {workCitation(ix, s.work)}，第 {s.pages} 页
               </p>
             ))}
           </div>
+          {!c.statuteText && (
+            <div className="card p-4 text-xs leading-relaxed text-ink-3">
+              本罪的现行刑法条文原文、司法解释、部门规定与实务争议焦点，将在接入北大法宝法规库后逐条核验补全。
+            </div>
+          )}
           <nav className="flex justify-between gap-2" aria-label="相邻罪名">
             {prev ? (
               <Link href={`/crime/${prev.id}/`} className="btn !text-[13px]">

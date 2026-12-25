@@ -8,7 +8,7 @@ export default function PracticePage() {
     <>
       <PageHeader title="检验是不是真的学会了">
         <p className="max-w-2xl text-sm text-ink-2">
-          用学说推演与记忆曲线揪出知识盲区；每个专题页内也能随时随堂自测。
+          用学说推演题和记忆曲线查出薄弱点，每个专题页里也可以随时自测。
         </p>
       </PageHeader>
       <PracticeClient />

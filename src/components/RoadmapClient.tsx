@@ -117,7 +117,7 @@ export default function RoadmapClient({
       <section className="glass-card rounded-2xl p-6 sm:p-7">
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
-            <div className="text-xs text-ink-3">修炼进度（自动保存在本地浏览器）</div>
+            <div className="text-xs text-ink-3">学习进度（自动保存在本地浏览器）</div>
             <div className="mt-1.5 flex items-baseline gap-3">
               <span className="font-mono text-2xl font-semibold tabular-nums text-ink">
                 {hydrated ? completedCount : 0}
@@ -194,24 +194,24 @@ export default function RoadmapClient({
                 onClick={() => toggleConcept(nextRecommended.concept.id)}
                 className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
               >
-                标为已修
+                标为已学
               </button>
               <Link href={`/concept/${nextRecommended.concept.id}/`} className="btn btn-primary !rounded-full !px-4 !py-1.5 text-xs">
-                进入研读
+                开始学习
               </Link>
             </div>
           </div>
         ) : hydrated ? (
           <div className="mt-5 border-t border-border pt-4 text-sm text-ink-2">
-            全部 {totalConcepts} 个核心专题均已修习完毕，前往{" "}
+            全部 {totalConcepts} 个核心专题都已经学完，可以去{" "}
             <Link href="/practice/" className="link">
-              学说推演练习
+              学说推演检验
             </Link>{" "}
             或{" "}
             <Link href="/case/" className="link">
-              案例争点解剖
+              案例分析
             </Link>{" "}
-            检验功力。
+            测试掌握程度。
           </div>
         ) : null}
       </section>
@@ -228,7 +228,7 @@ export default function RoadmapClient({
                 : "text-ink-2 hover:bg-accent-soft hover:text-ink"
             }`}
           >
-            全部五境
+            全部五部分
           </button>
           {stages.map((s) => {
             const on = activeStage === s.id;
@@ -260,7 +260,7 @@ export default function RoadmapClient({
             onChange={(e) => setOnlyTodo(e.target.checked)}
             className="h-3.5 w-3.5 rounded border-border accent-[var(--accent)]"
           />
-          仅看未修专题
+          仅看未学专题
         </label>
       </div>
 
@@ -292,7 +292,7 @@ export default function RoadmapClient({
                       href={`/practice/?area=${s.primaryArea}`}
                       className="rounded-full border border-border px-2.5 py-0.5 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
                     >
-                      验收本境 →
+                      测一测这部分 →
                     </Link>
                   )}
                   <button
@@ -300,7 +300,7 @@ export default function RoadmapClient({
                     onClick={() => toggleStageAll(s)}
                     className="rounded-full border border-border px-2.5 py-0.5 text-ink-3 transition-colors hover:border-border-2 hover:text-ink"
                   >
-                    {allDone ? "取消本境" : "本境全标已修"}
+                    {allDone ? "取消已学标记" : "全部标为已学"}
                   </button>
                 </div>
               </div>
@@ -321,7 +321,7 @@ export default function RoadmapClient({
                           type="button"
                           onClick={() => toggleConcept(c.id)}
                           aria-pressed={checked}
-                          aria-label={checked ? `取消标记 ${c.name}` : `标记已修 ${c.name}`}
+                          aria-label={checked ? `取消标记 ${c.name}` : `标记已学 ${c.name}`}
                           className={`mt-0.5 flex h-4.5 w-4.5 shrink-0 items-center justify-center rounded-md border transition-colors ${
                             checked
                               ? "border-accent bg-accent text-[var(--primary-ink)]"
@@ -364,11 +364,11 @@ export default function RoadmapClient({
                 </div>
               ) : (
                 <div className="rounded-xl border border-dashed border-border px-4 py-6 text-center text-xs text-ink-3">
-                  本境所有专题均已修习完成
+                  这一部分的专题都已经学完
                 </div>
               )}
 
-              {/* 本境配套学术光谱与经典对话 */}
+              {/* 这一部分对应的学术光谱与学者对话 */}
               {(s.spectra.length > 0 || s.dialogues.length > 0) && (
                 <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
                   {s.spectra.map((sp) => (

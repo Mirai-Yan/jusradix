@@ -98,10 +98,19 @@ export function validateDb(db: Db): Finding[] {
   for (const c of db.crimes) {
     const w = `crimes:${c.id}`;
     c.issues.forEach((q) => ref(w, "question", q));
+    for (const d of c.disputes) ref(w, "question", d.questionId);
     for (const r of c.related) if (!crimeIds.has(r.crime)) err(w, `引用了不存在的罪名「${r.crime}」`);
     if (c.article && !/^第\d+条/.test(c.article)) warn(w, `条文写法应为「第N条」：${c.article}`);
     claimRules(w, c);
-    links(w, c.legalInterest, ...c.elements, ...c.related.map((r) => r.note));
+    links(
+      w,
+      c.legalInterest,
+      c.practiceStance,
+      ...c.elements,
+      ...c.related.map((r) => r.note),
+      ...c.interpretations.flatMap((doc) => doc.keyPoints),
+      ...c.disputes.flatMap((d) => [d.practice, ...d.views.map((v) => v.stance)]),
+    );
   }
 
   const wikiSeen = new Set<string>();

@@ -7,8 +7,8 @@ import { WIKI_RE } from "@/lib/graph";
 import { AREA_LABEL, AREA_ORDER } from "@/lib/schema";
 
 export const metadata: Metadata = {
-  title: "专题",
-  description: "随时切入任意刑法专题，畅通浏览全部 95 个核心专题、繁星图、448 罪名、六法域对照与学术光谱。",
+  title: "总论专题",
+  description: "按章节随时切入任意刑法专题，查看先决问题、学说争论并做随堂检验。",
 };
 
 const plain = (ix: ReturnType<typeof getIndex>, s?: string) =>
@@ -45,16 +45,22 @@ export default function ExplorePage() {
       <ExploreSubNav />
       <header className="mb-8 flex flex-wrap items-end justify-between gap-4">
         <div>
-          <h1 className="font-serif text-3xl font-normal text-ink">任选专题自由研读</h1>
+          <h1 className="font-serif text-3xl font-normal text-ink">总论专题</h1>
           <p className="mt-2 max-w-2xl text-sm text-ink-2">
-            按总分论分卷切入任意专题，点进每个专题都能向上溯源、对照学派交锋并随堂检验。
+            按刑法体系分卷切入任意专题，点进每个专题都能向上查先决问题、对照各家学说并做随堂检验。
           </p>
         </div>
-        <div className="flex items-center gap-4 font-mono text-xs tabular-nums text-ink-3">
-          <span>{db.concepts.length} 专题</span>
-          <span>{db.questions.length} 问题</span>
-          <Link href="/concepts/" className="font-sans text-ink-2 hover:text-ink hover:underline">
-            展开全部问题一览
+        <div className="flex flex-wrap items-center gap-3 text-xs">
+          <div className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1" role="navigation" aria-label="总论视图切换">
+            <Link href="/explore/" aria-current="page" className="pill-active rounded-full px-3 py-1">
+              列表
+            </Link>
+            <Link href="/graph/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
+              关系图
+            </Link>
+          </div>
+          <Link href="/concepts/" className="text-ink-2 hover:text-ink hover:underline">
+            全部 {db.questions.length} 问一览
           </Link>
         </div>
       </header>

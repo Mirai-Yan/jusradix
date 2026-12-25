@@ -136,7 +136,7 @@ export default function EvolutionLanes({
             </button>
             <span className="text-ink-3">
               第 {step + 1} / {trace.length} 步
-              {step === trace.length - 1 && byId.get(trace[step])?.originOf && "：已到达奇点"}
+              {step === trace.length - 1 && byId.get(trace[step])?.originOf && "：已到达起点"}
             </span>
             <button className="btn" onClick={() => setTrace(null)}>
               结束
@@ -156,7 +156,7 @@ export default function EvolutionLanes({
             </svg>
             跨法域继受或影响
           </span>
-          <span className="inline-flex items-center gap-1"><IconStar size={12} filled />奇点</span>
+          <span className="inline-flex items-center gap-1"><IconStar size={12} filled />起点</span>
         </span>
       </div>
 
@@ -295,7 +295,7 @@ export default function EvolutionLanes({
       {origin && (
         <div className="mt-4 rounded-lg p-4" style={{ background: "var(--accent-soft)" }}>
           <div className="text-sm text-accent-ink">
-            <IconStar size={12} filled /> 奇点 · {origin.year}
+            <IconStar size={12} filled /> 起点 {origin.year}
             {origin.circa ? "（约）" : ""} · {origin.originType ? ORIGIN_TYPE_LABEL[origin.originType] : ""}
           </div>
           <div className="mt-1 font-serif text-lg font-bold">{origin.title}</div>

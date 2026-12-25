@@ -220,7 +220,7 @@ function StepDispute({ ix, data, s, patch, onNext }: StepProps) {
   );
 }
 
-/* ---------------- 第 3 步：论证台阶 ---------------- */
+/* ---------------- 第 3 步：先决步骤 ---------------- */
 
 function StepLadder({ ix, data, s, patch, onNext }: StepProps) {
   const scope = termScope();
@@ -338,10 +338,10 @@ function StepDerive({ ix, data, s, patch, onNext }: StepProps) {
     <>
       <p className="text-sm text-ink-2">
         {Object.keys(picked).length === 0
-          ? "你还没有在台阶上表态。可以直接选一种学说，看它怎么一环一环推到本题："
+          ? "你还没有在先决问题上表态。可以直接选一种学说，看它怎么一步步推到本题："
           : best && theory?.id === best.id
-            ? "和你在台阶上的选择最一致的学说已经选好了；也可以换一种学说比较："
-            : "选一种学说，看它怎么一环一环推到本题："}
+            ? "和你在前面先决问题上的选择最一致的学说已经选好了，也可以换一种学说比较："
+            : "选一种学说，看它怎么一步步推到本题："}
       </p>
       <div className="mt-3 flex flex-wrap gap-1.5" role="group" aria-label="选择学说">
         {withAnswer.map((t) => {
@@ -400,7 +400,7 @@ function StepDerive({ ix, data, s, patch, onNext }: StepProps) {
                       和你一开始的直觉「{intuition.label}」不同。
                       {div && (
                         <>
-                          主张「{intuition.label}」的{div.theory}，在第 {div.rung} 级台阶上选的是「{div.theirs}」，而你选了「{div.yours}」——分歧从这里开始。
+                          主张「{intuition.label}」的{div.theory}，在第 {div.rung} 步先决问题上选的是「{div.theirs}」，而你选了「{div.yours}」，分歧就从这里开始。
                         </>
                       )}
                     </>
@@ -408,7 +408,7 @@ function StepDerive({ ix, data, s, patch, onNext }: StepProps) {
                 </p>
               )}
               <button className="link text-xs" onClick={() => patch({ selection: { ...s.selection, ...applyTheory(ix, theory.id, rungIds) }, theory: theory.id })}>
-                把{theory.name}在各级台阶上的答案填回第 3 步，对照一下
+                把{theory.name}在各步先决问题上的答案填回第 3 步，对照一下
               </button>
             </div>
           )}

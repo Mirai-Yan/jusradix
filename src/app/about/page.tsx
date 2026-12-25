@@ -55,9 +55,9 @@ export default function AboutPage() {
 
   return (
     <TocLayout items={toc}>
-      <PageHeader eyebrow="关于本项目" title="法脉·刑法学：知识图谱与大模型协同的刑法学习系统">
+      <PageHeader eyebrow="关于本项目" title="法脉 刑法学">
         <p className="max-w-3xl text-ink-2">
-          按学说史组织刑法知识：追到每个问题的奇点，看它在各法域如何演化、学者如何对话；把学者放上学术光谱；选定一种根据论，看它在不同问题上推出什么；提出一个问题或一段案情，看它牵动哪些先决问题与学说争点。
+          按学说史整理刑法知识：追到每个问题的学说起源，看它在六个法域如何演变、学者之间如何争论；把不同观点放到学术光谱上；选定一种学说，看它在不同问题上推出什么结论；遇到具体问题或案情，查清它的先决问题与各家立场。
         </p>
       </PageHeader>
 
@@ -92,7 +92,7 @@ export default function AboutPage() {
       <section id="method" className="mb-12">
         <SectionTitle sub="内容如何生产与把关">方法：AI 起草，人工核对，程序校验</SectionTitle>
         <ol className="flex flex-col gap-2 md:flex-row md:items-stretch">
-          {["AI 按统一结构起草", "标记「待核实」与「缺出处」", "人工核对原文并补出处", "校验器检查引用、奇点与成环", "标为「已核实」"].map((s, i) => (
+          {["AI 按统一结构起草", "标记「待核实」与「缺出处」", "人工核对原文并补出处", "校验器检查引用、起点与成环", "标为「已核实」"].map((s, i) => (
             <li key={s} className="flex flex-1 items-center gap-2">
               <div className="card flex-1 p-3 text-sm">
                 <span className="mr-1 tabular-nums text-ink-3">{i + 1}</span>

@@ -65,25 +65,25 @@ export function buildObsidianQuizMd(items: QuizItem[], ix: Index, title = "法�
   return head.join("\n") + blocks.join("\n");
 }
 
-/** 导出五阶大师修炼路线图 Obsidian 进度清单 */
+/** 导出系统学习路线 Obsidian 进度清单 */
 export function buildObsidianRoadmapMd(stages: RoadmapStageData[], doneIds: Set<string>): string {
   const today = new Date().toISOString().slice(0, 10);
   const total = stages.reduce((acc, s) => acc + s.concepts.length, 0);
   const doneCount = stages.reduce((acc, s) => acc + s.concepts.filter((c) => doneIds.has(c.id)).length, 0);
   const lines = [
     "---",
-    "title: 刑法教义学五阶大师修炼路线",
+    "title: 刑法系统学习路线",
     `updated: ${today}`,
     `progress: "${doneCount}/${total}"`,
     "tags:",
     "  - 刑法学",
-    "  - 大师路线",
+    "  - 学习路线",
     "  - 法脉",
     "---",
     "",
-    "# 刑法教义学五阶大师修炼路线",
+    "# 刑法系统学习路线",
     "",
-    `> 当前修习进度：**${doneCount} / ${total}**（${total ? Math.round((doneCount / total) * 100) : 0}%）`,
+    `> 当前学习进度：**${doneCount} / ${total}**（${total ? Math.round((doneCount / total) * 100) : 0}%）`,
     "",
   ];
 

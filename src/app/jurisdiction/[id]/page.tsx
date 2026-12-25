@@ -123,7 +123,7 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
                   {e.year}
                   {e.circa ? "（约）" : ""}
                 </span>
-                <span>{e.originOf ? <span className="inline-flex items-center gap-1"><IconStar size={12} filled />奇点</span> : EVENT_TYPE_LABEL[e.type]}</span>
+                <span>{e.originOf ? <span className="inline-flex items-center gap-1"><IconStar size={12} filled />起点</span> : EVENT_TYPE_LABEL[e.type]}</span>
                 {e.concepts.map((c) => (
                   <Link key={c} href={`/concept/${c}/?tab=origin`} className="chip hover:bg-surface-2">
                     {ix.concept.get(c)?.name}
