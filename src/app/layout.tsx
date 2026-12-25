@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import AccountMenu from "@/components/AccountMenu";
 import AccessCodeModal from "@/components/AccessCodeModal";
+import BackButton from "@/components/BackButton";
 import NavBar from "@/components/NavBar";
 import { InstallButton, PwaRegister } from "@/components/Pwa";
 import ThemePicker from "@/components/ThemePicker";
@@ -56,7 +57,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-screen">
         <header className="glass-header sticky top-0 z-40">
-          <div className="mx-auto flex h-14 max-w-5xl items-center gap-3 px-4 sm:gap-5">
+          <div className="mx-auto flex h-14 max-w-5xl items-center gap-2.5 px-4 sm:gap-4">
+            <BackButton />
             <Link href="/" className="flex shrink-0 items-center gap-2.5 font-serif text-[17px] font-bold tracking-[0.06em]">
               <span aria-hidden className="inline-block h-3.5 w-[3px] rounded-full bg-accent" />
               <span>法脉</span>
