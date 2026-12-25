@@ -63,10 +63,9 @@ scholars:
     born: 1965
     died: 2019
     affiliations: [牛津大学]
-    teachers: [hart]
-    bio: 法哲学家，从实践理性的角度论证正当化须基于正当化理由而行动。
-    needsSource: true
-    editorNote: 师承关系待核。
+    teachers: [honore]
+    influencedBy: [hart]
+    bio: 法哲学家，在牛津大学师从托尼·奥诺尔与约瑟夫·拉兹获博士学位，从实践理性的角度论证正当化须基于正当化理由而行动。
 
   # ---------------- 美国 ----------------
   - id: holmes

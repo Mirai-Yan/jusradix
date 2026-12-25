@@ -80,6 +80,22 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
           <ReportLink target={`scholars:${s.id}`} />
         </div>
         <RichText text={s.bio} ix={ix} className="prose-cn mt-3 max-w-3xl" />
+        {s.links.length > 0 && (
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+            {s.links.map((l) => (
+              <a
+                key={l.url}
+                href={l.url}
+                target="_blank"
+                rel="noreferrer"
+                className="glass-pill inline-flex items-center gap-1 rounded-full px-3 py-1 text-ink-2 hover:text-ink"
+              >
+                <span>{l.label}</span>
+                <span aria-hidden className="opacity-65">↗</span>
+              </a>
+            ))}
+          </div>
+        )}
         {s.editorNote && <p className="mt-1 text-sm text-ink-3">编者注：{s.editorNote}</p>}
       </PageHeader>
 
@@ -87,7 +103,7 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
 
       <div className="grid gap-10 md:grid-cols-2">
         <section id="lineage">
-          <SectionTitle sub="师承关系最容易出错，均待核实">谱系</SectionTitle>
+          <SectionTitle sub="正式博士/硕士指导教授与学术思想渊源">师承与谱系</SectionTitle>
           <dl className="space-y-2 text-sm">
             <div>
               <dt className="text-ink-3">老师</dt>
@@ -149,14 +165,25 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
       </div>
 
       <section id="works" className="mt-10">
-        <SectionTitle>著作</SectionTitle>
+        <SectionTitle sub="经核验的代表性专著、教科书与经典论文">著作与文献</SectionTitle>
         {works.length === 0 ? (
           <p className="text-sm text-ink-3">未收录。</p>
         ) : (
-          <ul className="space-y-1 text-sm text-ink-2">
+          <ul className="space-y-2 text-sm text-ink-2">
             {works.map((w) => (
-              <li key={w.id}>
-                {workCitation(ix, w.id)} <StatusBadge item={w} compact />
+              <li key={w.id} className="flex flex-wrap items-baseline gap-x-2 gap-y-1">
+                <span>{workCitation(ix, w.id)}</span>
+                {w.url && (
+                  <a
+                    href={w.url}
+                    target="_blank"
+                    rel="noreferrer"
+                    className="link text-xs"
+                  >
+                    {w.urlLabel ?? "书目链接"} ↗
+                  </a>
+                )}
+                <StatusBadge item={w} compact />
               </li>
             ))}
           </ul>

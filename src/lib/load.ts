@@ -1,7 +1,15 @@
 import fs from "node:fs";
 import path from "node:path";
 import yaml from "js-yaml";
-import { ContentFileSchema, DB_KEYS, emptyDb, type CrimeSupplement, type Db } from "./schema";
+import {
+  ContentFileSchema,
+  DB_KEYS,
+  emptyDb,
+  type CrimeSupplement,
+  type Db,
+  type ScholarSupplement,
+  type WorkSupplement,
+} from "./schema";
 
 export type LoadIssue = { file: string; message: string };
 
@@ -38,6 +46,8 @@ export function parseContentFiles(
   const issues: LoadIssue[] = [];
   const locations: Record<string, string> = {};
   const supplements: { file: string; item: CrimeSupplement }[] = [];
+  const scholarSups: { file: string; item: ScholarSupplement }[] = [];
+  const workSups: { file: string; item: WorkSupplement }[] = [];
 
   for (const f of files) {
     let raw: unknown;
@@ -69,6 +79,16 @@ export function parseContentFiles(
     if (parsed.data.crimeSupplements) {
       for (const item of parsed.data.crimeSupplements) {
         supplements.push({ file: f.path, item });
+      }
+    }
+    if (parsed.data.scholarSupplements) {
+      for (const item of parsed.data.scholarSupplements) {
+        scholarSups.push({ file: f.path, item });
+      }
+    }
+    if (parsed.data.workSupplements) {
+      for (const item of parsed.data.workSupplements) {
+        workSups.push({ file: f.path, item });
       }
     }
   }
@@ -109,6 +129,52 @@ export function parseContentFiles(
           }
         }
       }
+    }
+  }
+
+  if (scholarSups.length > 0) {
+    const scholarById = new Map(db.scholars.map((s) => [s.id, s]));
+    for (const { file, item } of scholarSups) {
+      const target = scholarById.get(item.scholar);
+      if (!target) {
+        issues.push({ file, message: `scholarSupplements 引用了不存在的学者「${item.scholar}」` });
+        continue;
+      }
+      if (item.nameOriginal) target.nameOriginal = item.nameOriginal;
+      if (item.born !== undefined) target.born = item.born;
+      if (item.died !== undefined) target.died = item.died;
+      if (item.bio) target.bio = item.bio;
+      if (item.affiliations && item.affiliations.length > 0) {
+        target.affiliations = [...new Set([...target.affiliations, ...item.affiliations])];
+      }
+      if (item.teachers && item.teachers.length > 0) {
+        target.teachers = [...new Set([...target.teachers, ...item.teachers])];
+      }
+      if (item.influencedBy && item.influencedBy.length > 0) {
+        target.influencedBy = [...new Set([...target.influencedBy, ...item.influencedBy])];
+      }
+      if (item.links.length > 0) {
+        const seen = new Set(target.links.map((l) => l.url));
+        for (const l of item.links) {
+          if (!seen.has(l.url)) {
+            target.links.push(l);
+            seen.add(l.url);
+          }
+        }
+      }
+    }
+  }
+
+  if (workSups.length > 0) {
+    const workById = new Map(db.works.map((w) => [w.id, w]));
+    for (const { file, item } of workSups) {
+      const target = workById.get(item.work);
+      if (!target) {
+        issues.push({ file, message: `workSupplements 引用了不存在的文献「${item.work}」` });
+        continue;
+      }
+      if (item.url) target.url = item.url;
+      if (item.urlLabel) target.urlLabel = item.urlLabel;
     }
   }
 

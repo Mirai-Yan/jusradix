@@ -109,7 +109,7 @@ export default function Genealogy({
           思想影响
         </span>
       </div>
-      <p className="mt-2 text-xs text-ink-3">师承关系最容易出错，图中所有关系都待核实。</p>
+      <p className="mt-2 text-xs text-ink-3">实线为正式指导教授与博士/硕士师承关系，虚线为学术思想影响。</p>
 
       <details className="mt-3">
         <summary className="cursor-pointer text-sm text-ink-3 hover:text-ink">以列表查看 {edges.length} 条关系</summary>

@@ -52,6 +52,12 @@ export const JurisdictionSchema = z.object({
 });
 export type Jurisdiction = z.infer<typeof JurisdictionSchema>;
 
+export const ExternalLinkSchema = z.object({
+  label: z.string(),
+  url: z.string().url(),
+});
+export type ExternalLink = z.infer<typeof ExternalLinkSchema>;
+
 export const ScholarSchema = z.object({
   id: z.string(),
   name: z.string(),
@@ -60,14 +66,29 @@ export const ScholarSchema = z.object({
   born: z.number().optional(),
   died: z.number().optional(),
   affiliations: z.array(z.string()).default([]),
-  /** 师承：老师的 scholar id */
+  /** 师承：正式指导教授 / 博士导师的 scholar id */
   teachers: z.array(z.string()).default([]),
   /** 思想影响：受谁影响 */
   influencedBy: z.array(z.string()).default([]),
   bio: z.string().optional(),
+  /** 经核验的外部权威链接（维基百科、DNB、CiNii、高校主页等） */
+  links: z.array(ExternalLinkSchema).default([]),
   ...claim,
 });
 export type Scholar = z.infer<typeof ScholarSchema>;
+
+export const ScholarSupplementSchema = z.object({
+  scholar: z.string(),
+  nameOriginal: z.string().optional(),
+  born: z.number().optional(),
+  died: z.number().optional(),
+  affiliations: z.array(z.string()).optional(),
+  teachers: z.array(z.string()).optional(),
+  influencedBy: z.array(z.string()).optional(),
+  bio: z.string().optional(),
+  links: z.array(ExternalLinkSchema).default([]),
+});
+export type ScholarSupplement = z.infer<typeof ScholarSupplementSchema>;
 
 /* ---------------- 学者的外部资料（Wikidata） ---------------- */
 
@@ -138,9 +159,19 @@ export const WorkSchema = z.object({
   type: WorkTypeSchema,
   jurisdiction: z.string(),
   venue: z.string().optional(),
+  /** 经核验的真实外部书目或全文链接 */
+  url: z.string().url().optional(),
+  urlLabel: z.string().optional(),
   ...claim,
 });
 export type Work = z.infer<typeof WorkSchema>;
+
+export const WorkSupplementSchema = z.object({
+  work: z.string(),
+  url: z.string().url().optional(),
+  urlLabel: z.string().optional(),
+});
+export type WorkSupplement = z.infer<typeof WorkSupplementSchema>;
 
 export const ConceptKindSchema = z.enum(["foundation", "problem"]);
 
@@ -544,6 +575,8 @@ export const ContentFileSchema = z
     bookViews: z.array(BookViewSchema),
     crimes: z.array(CrimeSchema),
     crimeSupplements: z.array(CrimeSupplementSchema),
+    scholarSupplements: z.array(ScholarSupplementSchema),
+    workSupplements: z.array(WorkSupplementSchema),
     terms: z.array(TermSchema),
   })
   .partial()

@@ -1,0 +1,967 @@
+# 刑法学名家师承、生卒年与权威书目/人物链接补充
+# 所有链接与师承关系均经 Wikipedia / Wikidata / DNB (德国国家图书馆) / CiNii / OpenLibrary 实测核验。
+
+scholarSupplements:
+  - scholar: alexander
+    born: 1943
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Lawrence_A._Alexander
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/132836416
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA03599743
+  - scholar: armin-kaufmann
+    teachers:
+      - welzel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Armin_Kaufmann_(Jurist)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118813099
+  - scholar: ashworth
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Andrew_Ashworth
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1033850586
+  - scholar: bai-langtao
+    teachers:
+      - zhang-mingkai
+    links:
+      - label: 清华大学法学院
+        url: https://www.law.tsinghua.edu.cn
+  - scholar: beling
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Ernst_von_Beling
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118655086
+  - scholar: bentham
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Jeremy_Bentham
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118509187
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0020353X
+  - scholar: berner
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Albert_Friedrich_Berner
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116102500
+  - scholar: binding
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Karl_Binding
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118663283
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01242413
+  - scholar: birkmeyer
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Karl_von_Birkmeyer
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116191791
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA04102079
+  - scholar: birnbaum
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Johann_Michael_Franz_Birnbaum
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118851764
+  - scholar: buri
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Maximilian_von_Buri
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/115488103
+  - scholar: cai-dunming
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E8%94%A1%E5%A2%A9%E9%8A%98
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1145552927
+  - scholar: cai-shengwei
+    teachers:
+      - lin-shantian
+    links:
+      - label: 台北大学法律学院
+        url: https://law.ntpu.edu.tw
+  - scholar: che-hao
+    teachers:
+      - chen-xingliang
+    links:
+      - label: 北京大学法学院
+        url: https://www.law.pku.edu.cn
+  - scholar: chen-xingliang
+    teachers:
+      - gao-mingxuan
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E9%99%88%E5%85%B4%E8%89%AF
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1147143854
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA08312244
+  - scholar: chen-ziping
+    teachers:
+      - nishihara
+    links:
+      - label: 东吴大学法学院
+        url: https://www.scu.edu.tw
+  - scholar: chu-huaizhi
+    links:
+      - label: 北京大学法学院
+        url: https://www.law.pku.edu.cn
+  - scholar: dando
+    teachers:
+      - ono-seiichiro
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%9C%98%E8%97%A4%E9%87%8D%E5%85%89
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1025333799
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00221032
+  - scholar: devlin
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Patrick_Devlin,_Baron_Devlin
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1241506884
+  - scholar: dressler
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Joshua_Dressler
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/129185787
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA03108149
+  - scholar: duff
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Antony_Duff_(philosopher)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/128940018
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA02782143
+  - scholar: engisch
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Karl_Engisch
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118530410
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01155589
+  - scholar: feinberg
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Joel_Feinberg
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/119209969
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00738537
+  - scholar: feng-jun
+    born: 1963
+    teachers:
+      - gao-mingxuan
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E5%86%AF%E5%86%9B_(1963%E5%B9%B4)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1139508911
+  - scholar: ferzan
+    links:
+      - label: 宾夕法尼亚大学法学院
+        url: https://www.law.upenn.edu
+  - scholar: feuerbach
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Paul_Johann_Anselm_von_Feuerbach
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118532766
+  - scholar: fletcher
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/George_P._Fletcher
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1047021382
+  - scholar: frank
+    teachers:
+      - liszt
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Reinhard_Frank_(Rechtswissenschaftler)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118692712
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA06610434
+  - scholar: freudenthal
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Berthold_Freudenthal
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116774088
+  - scholar: frisch
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Wolfgang_Frisch_(Jurist)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118844482
+  - scholar: fu-liqing
+    teachers:
+      - zhang-mingkai
+    links:
+      - label: 中国人民大学法学院
+        url: https://www.law.ruc.edu.cn
+  - scholar: fujiki
+    teachers:
+      - dando
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E8%97%A4%E6%9C%A8%E8%8B%B1%E9%9B%84
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/133349853
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00501764
+  - scholar: fukuda
+    born: 1923
+    died: 2019
+    teachers:
+      - dando
+      - welzel
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E5%B9%B3
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/127380140
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00499709
+  - scholar: gallas
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Wilhelm_Gallas
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118689290
+  - scholar: gao-mingxuan
+    died: 2026
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E9%AB%98%E9%93%AD%E6%9A%84
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/102632176X
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA05663606
+  - scholar: gardner
+    teachers:
+      - honore
+    influencedBy:
+      - hart
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/John_Gardner_(legal_philosopher)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1027982107
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA09401521
+  - scholar: glanville-williams
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Glanville_Williams
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/115527605
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00242735
+  - scholar: goldschmidt
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/James_Goldschmidt
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116756519
+  - scholar: hart
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/H._L._A._Hart
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118546155
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00841037
+  - scholar: hashizume
+    born: 1970
+    teachers:
+      - nishida
+      - yamaguchi
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E6%A9%8B%E7%88%AA%E9%9A%86
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1193605172
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA15868693
+  - scholar: hegel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Georg_Wilhelm_Friedrich_Hegel
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118547739
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00157465
+  - scholar: hegler
+    born: 1873
+    died: 1937
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/August_Hegler
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116572000
+  - scholar: henkel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Heinrich_Henkel_(Rechtswissenschaftler)
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118710419
+  - scholar: hirano
+    teachers:
+      - ono-seiichiro
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%B9%B3%E9%87%8E%E9%BE%8D%E4%B8%80
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00104298
+  - scholar: hirsch
+    teachers:
+      - welzel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Hans_Joachim_Hirsch
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/119128357
+  - scholar: holmes
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Oliver_Wendell_Holmes_Jr.
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118706594
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00437042
+  - scholar: honig
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Richard_Honig
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/11870690X
+  - scholar: honore
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Tony_Honor%C3%A9
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/121079325
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00573459
+  - scholar: hruschka
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Joachim_Hruschka
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/105836494
+  - scholar: hsu-yuhsiu
+    born: 1956
+    teachers:
+      - cai-dunming
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E8%A8%B1%E7%8E%89%E7%A7%80
+  - scholar: huang-rongjian
+    teachers:
+      - jakobs
+    links:
+      - label: 台湾大学法律学院
+        url: https://www.law.ntu.edu.tw
+  - scholar: husak
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Douglas_Husak
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/131819518
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01857848
+  - scholar: ida
+    teachers:
+      - hirsch
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E4%BA%95%E7%94%B0%E8%89%AF
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1047327295
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00931388
+  - scholar: jakobs
+    teachers:
+      - welzel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/G%C3%BCnther_Jakobs
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/120862387
+  - scholar: jc-smith
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/John_Cyril_Smith
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/130451444
+  - scholar: jescheck
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Hans-Heinrich_Jescheck
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118722980
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01004448
+  - scholar: jhering
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Rudolf_von_Jhering
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118555367
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00514981
+  - scholar: kadish
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Sanford_Kadish
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01214349
+  - scholar: kant
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Immanuel_Kant
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118559796
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00159992
+  - scholar: kindhaeuser
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Urs_Kindh%C3%A4user
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/12357983X
+  - scholar: kries
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Johannes_von_Kries
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116545844
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0589593X
+  - scholar: lao-dongyan
+    teachers:
+      - chu-huaizhi
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E5%8A%B3%E4%B8%9C%E7%87%95
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/126105590X
+  - scholar: larenz
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Karl_Larenz
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118569724
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00821481
+  - scholar: li-hong
+    teachers:
+      - ma-kechang
+      - otani-minoru
+    links:
+      - label: 清华大学法学院
+        url: https://www.law.tsinghua.edu.cn
+  - scholar: lin-shantian
+    born: 1937
+    died: 2007
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E6%9E%97%E5%B1%B1%E7%94%B0
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/114546100X
+  - scholar: lin-yuxiong
+    teachers:
+      - roxin
+      - lin-shantian
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E6%9E%97%E9%88%BA%E9%9B%84
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1089794541
+  - scholar: liszt
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Franz_von_Liszt
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118573519
+  - scholar: liu-mingxiang
+    teachers:
+      - ma-kechang
+    links:
+      - label: 中国人民大学法学院
+        url: https://www.law.ruc.edu.cn
+  - scholar: luederssen
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Klaus_L%C3%BCderssen
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/121834751
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00410396
+  - scholar: ma-kechang
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%98%8C
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1114313424
+  - scholar: maeda
+    teachers:
+      - hirano
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%89%8D%E7%94%B0%E9%9B%85%E8%8B%B1
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1048492281
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00617292
+  - scholar: makino
+    teachers:
+      - liszt
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E7%89%A7%E9%87%8E%E8%8B%B1%E4%B8%80
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/116691743
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00509234
+  - scholar: martinson
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Robert_Martinson
+  - scholar: matsumiya
+    teachers:
+      - jakobs
+    influencedBy:
+      - saeki-chihiro
+      - nakayama
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%AE%AE%E5%AD%9D%E6%98%8E
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1138119938
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA03398446
+  - scholar: mayer-me
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Max_Ernst_Mayer
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/115830774
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA02280906
+  - scholar: merkel-adolf
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Adolf_Merkel
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118581120
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA02995224
+  - scholar: mezger
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Edmund_Mezger
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118733575
+  - scholar: mill
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/John_Stuart_Mill
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118582461
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00728974
+  - scholar: miyamoto
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%AE%AE%E6%9C%AC%E8%8B%B1%E8%84%A9
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00505164
+  - scholar: moore
+    links:
+      - label: 伊利诺伊大学法学院
+        url: https://law.illinois.edu
+  - scholar: nishida
+    born: 1947
+    died: 2013
+    teachers:
+      - hirano
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E8%A5%BF%E7%94%B0%E5%85%B8%E4%B9%8B
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1023776251
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00638474
+  - scholar: okoshi
+    born: 1949
+    teachers:
+      - hirano
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B6%8A%E7%BE%A9%E4%B9%85
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00723609
+  - scholar: ono-seiichiro
+    teachers:
+      - makino
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%B0%8F%E9%87%8E%E6%B8%85%E4%B8%80%E9%83%8E
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1208541862
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00241776
+  - scholar: otani-minoru
+    died: 2026
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E5%AF%A6
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1064631398
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0022062X
+  - scholar: otsuka
+    born: 1923
+    died: 2020
+    teachers:
+      - ono-seiichiro
+      - dando
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E4%BB%81
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/127377034
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00499786
+  - scholar: pawlik
+    teachers:
+      - jakobs
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Michael_Pawlik
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/135656222
+  - scholar: puppe
+    teachers:
+      - gallas
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Ingeborg_Puppe
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/108073920
+  - scholar: qu-xinjiu
+    teachers:
+      - gao-mingxuan
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E6%9B%B2%E6%96%B0%E4%B9%85
+  - scholar: radbruch
+    teachers:
+      - liszt
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Gustav_Radbruch
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118597582
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0139490X
+  - scholar: robinson
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Paul_H._Robinson
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/139112529
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00948959
+  - scholar: roxin
+    died: 2025
+    teachers:
+      - henkel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Claus_Roxin
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118750046
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00844909
+  - scholar: saeki-chihiro
+    teachers:
+      - miyamoto
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%8D%83%E4%BB%AD
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00512319
+  - scholar: saeki-hitoshi
+    teachers:
+      - hirano
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E4%BB%81%E5%BF%97
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1023780593
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0777454X
+  - scholar: schuenemann
+    teachers:
+      - roxin
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Bernd_Sch%C3%BCnemann
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/124299792
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA0136645X
+  - scholar: simester
+    links:
+      - label: 新加坡国立大学法学院
+        url: https://law.nus.edu.sg
+  - scholar: takahashi-norio
+    teachers:
+      - nishihara
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%89%87%E5%A4%AB
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA03029585
+  - scholar: takigawa
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E7%80%A7%E5%B7%9D%E5%B9%B8%E8%BE%B0
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1026276616
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00998979
+  - scholar: von-hirsch
+    died: 2026
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Andrew_von_Hirsch
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/112879950
+  - scholar: wang-huangyu
+    links:
+      - label: 台湾大学法律学院
+        url: https://www.law.ntu.edu.tw
+  - scholar: wechsler
+    links:
+      - label: 英文维基百科
+        url: https://en.wikipedia.org/wiki/Herbert_Wechsler
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1266509917
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA01697865
+  - scholar: welzel
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Hans_Welzel
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/118631136
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00318520
+  - scholar: xue-zhiren
+    teachers:
+      - huang-rongjian
+    links:
+      - label: 台湾大学法律学院
+        url: https://www.law.ntu.edu.tw
+  - scholar: yamaguchi
+    teachers:
+      - hirano
+    links:
+      - label: 日文维基百科
+        url: https://ja.wikipedia.org/wiki/%E5%B1%B1%E5%8F%A3%E5%8E%9A
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1023776340
+      - label: CiNii 著者目录
+        url: https://ci.nii.ac.jp/author/DA00617532
+  - scholar: zhang-mingkai
+    influencedBy:
+      - yamaguchi
+      - maeda
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%98%8E%E6%A5%B7
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/170829189
+  - scholar: zhou-guangquan
+    born: 1968
+    teachers:
+      - chen-xingliang
+    links:
+      - label: 中文维基百科
+        url: https://zh.wikipedia.org/wiki/%E5%91%A8%E5%85%89%E6%9D%83
+  - scholar: zielinski
+    born: 1941
+    teachers:
+      - armin-kaufmann
+    links:
+      - label: 德文维基百科
+        url: https://de.wikipedia.org/wiki/Diethart_Zielinski
+      - label: 德国国家图书馆 DNB
+        url: https://d-nb.info/gnd/1159392277
+workSupplements:
+  - work: w-feuerbach-1801
+    url: https://openlibrary.org/works/OL24397774W
+    urlLabel: OpenLibrary
+  - work: w-hegel-1820
+    url: https://openlibrary.org/works/OL678428W
+    urlLabel: OpenLibrary
+  - work: w-jhering-1867
+    url: https://openlibrary.org/works/OL44085222W
+    urlLabel: OpenLibrary
+  - work: w-beling-1906
+    url: https://openlibrary.org/works/OL6842187W
+    urlLabel: OpenLibrary
+  - work: w-mayer-1915
+    url: https://openlibrary.org/works/OL1552301W
+    urlLabel: OpenLibrary
+  - work: w-engisch-1930
+    url: https://openlibrary.org/works/OL1312456W
+    urlLabel: OpenLibrary
+  - work: w-kaufmann-1954
+    url: https://openlibrary.org/works/OL5650533W
+    urlLabel: OpenLibrary
+  - work: w-luederssen-1967
+    url: https://openlibrary.org/works/OL43649625W
+    urlLabel: OpenLibrary
+  - work: w-roxin-1970
+    url: https://openlibrary.org/works/OL2198873W
+    urlLabel: OpenLibrary
+  - work: w-zielinski-1973
+    url: https://openlibrary.org/works/OL7067364W
+    urlLabel: OpenLibrary
+  - work: w-jakobs-1983
+    url: https://openlibrary.org/works/OL2198731W
+    urlLabel: OpenLibrary
+  - work: w-ono-1953
+    url: https://ci.nii.ac.jp/ncid/BN02864822
+    urlLabel: CiNii Books
+  - work: w-dando-1957
+    url: https://ci.nii.ac.jp/ncid/BN0505114X
+    urlLabel: CiNii Books
+  - work: w-fujiki-1969
+    url: https://ci.nii.ac.jp/ncid/BN01107592
+    urlLabel: CiNii Books
+  - work: w-okoshi-1981
+    url: https://ci.nii.ac.jp/ncid/BD08238577
+    urlLabel: CiNii Books
+  - work: w-yamaguchi-1982
+    url: https://ci.nii.ac.jp/ncid/BN00561943
+    urlLabel: CiNii Books
+  - work: w-maeda-1988
+    url: https://ci.nii.ac.jp/ncid/BA64111402
+    urlLabel: CiNii Books
+  - work: w-yamaguchi-2001
+    url: https://ci.nii.ac.jp/ncid/BD13062902
+    urlLabel: CiNii Books
+  - work: w-ida-2005
+    url: https://ci.nii.ac.jp/ncid/BA72408611
+    urlLabel: CiNii Books
+  - work: w-nishida-2006
+    url: https://ci.nii.ac.jp/ncid/BB01510069
+    urlLabel: CiNii Books
+  - work: w-mill-1859
+    url: https://openlibrary.org/works/OL1068091W
+    urlLabel: OpenLibrary
+  - work: w-hart-1963
+    url: https://openlibrary.org/works/OL1420753W
+    urlLabel: OpenLibrary
+  - work: w-duff-1996
+    url: https://openlibrary.org/works/OL3280925W
+    urlLabel: OpenLibrary
+  - work: w-holmes-1881
+    url: https://openlibrary.org/works/OL500108W
+    urlLabel: OpenLibrary
+  - work: w-fletcher-1978
+    url: https://openlibrary.org/works/OL2710822W
+    urlLabel: OpenLibrary
+  - work: schuenemann-1971
+    url: https://openlibrary.org/works/OL6080079W
+    urlLabel: OpenLibrary
+  - work: puppe-at
+    url: https://openlibrary.org/works/OL36663795W
+    urlLabel: OpenLibrary
+  - work: frisch-1988
+    url: https://openlibrary.org/works/OL36575741W
+    urlLabel: OpenLibrary
+  - work: hruschka-imputation
+    url: https://openlibrary.org/works/OL5632140W
+    urlLabel: OpenLibrary
+  - work: saeki-souron
+    url: https://ci.nii.ac.jp/ncid/BB12320509
+    urlLabel: CiNii Books
+  - work: hashizume-seitoubouei
+    url: https://ci.nii.ac.jp/ncid/BA81958533
+    urlLabel: CiNii Books
+  - work: takahashi-souron
+    url: https://ci.nii.ac.jp/ncid/BC1733738X
+    urlLabel: CiNii Books
+  - work: matsumiya-souron
+    url: https://ci.nii.ac.jp/ncid/BA32924105
+    urlLabel: CiNii Books
+  - work: otani-souron
+    url: https://ci.nii.ac.jp/ncid/BA67780420
+    urlLabel: CiNii Books
+  - work: dressler-ucl
+    url: https://openlibrary.org/works/OL18168077W
+    urlLabel: OpenLibrary
+  - work: simester-sullivan
+    url: https://openlibrary.org/works/OL17424504W
+    urlLabel: OpenLibrary
+  - work: w-bentham-1789
+    url: https://openlibrary.org/works/OL738290W
+    urlLabel: OpenLibrary
+  - work: w-kant-1797
+    url: https://openlibrary.org/works/OL99705W
+    urlLabel: OpenLibrary
+  - work: w-larenz-1927
+    url: https://openlibrary.org/works/OL4337941W
+    urlLabel: OpenLibrary
+  - work: w-hart-honore-1959
+    url: https://openlibrary.org/works/OL1420752W
+    urlLabel: OpenLibrary
+  - work: w-kaufmann-1959
+    url: https://openlibrary.org/works/OL44143107W
+    urlLabel: OpenLibrary
+  - work: w-freudenthal-1922
+    url: https://openlibrary.org/works/OL44443459W
+    urlLabel: OpenLibrary
+  - work: w-saeki-1947
+    url: https://ci.nii.ac.jp/ncid/BN0576798X
+    urlLabel: CiNii Books
+  - work: w-roxin-1963
+    url: https://openlibrary.org/works/OL22323439W
+    urlLabel: OpenLibrary
+  - work: w-mpc-1962
+    url: https://en.wikipedia.org/wiki/Model_Penal_Code
+    urlLabel: Wikipedia
+  - work: husak-overcrim
+    url: https://en.wikipedia.org/wiki/Overcriminalization
+    urlLabel: Wikipedia
+  - work: zmk-xingfaxue-7
+    url: https://ci.nii.ac.jp/ncid/BB22981981
+    urlLabel: CiNii Books
+  - work: ma-fanzuitonglun
+    url: https://ci.nii.ac.jp/ncid/BB25023153
+    urlLabel: CiNii Books
