@@ -12,10 +12,10 @@ import {
   strandCenterUp,
   type RootNode,
 } from "@/lib/roottree";
-import { PREREQ_KIND_LABEL, type PrereqKind } from "@/lib/schema";
+import { PREREQ_KIND_LABEL, type PrereqKind, type Prerequisite } from "@/lib/schema";
 import { InlineRich } from "./RichText";
 import { KindChip, LevelBadge } from "./ui";
-import { IconStar } from "./icons";
+import { IconStar, IconX } from "./icons";
 
 /** 四类先决关系的克制单色线型 */
 const KIND_DASH: Record<PrereqKind, string | undefined> = {
@@ -25,10 +25,14 @@ const KIND_DASH: Record<PrereqKind, string | undefined> = {
   conceptual: "1.5 3.5",
 };
 
-const CANOPY_NODE_W = 156;
+const CANOPY_NODE_W = 216;
 const MAX_LEAVES = 6;
 
 type View = { x: number; y: number; k: number };
+
+type ExpandedTarget =
+  | { kind: "node"; key: string; qid: string; edge?: Prerequisite }
+  | { kind: "canopy"; qid: string; edge: Prerequisite };
 
 export default function RootTree({
   ix,
@@ -48,33 +52,53 @@ export default function RootTree({
   const uid = useId().replace(/:/g, "");
   const [collapsed, setCollapsed] = useState<Set<string>>(new Set());
   const [heights, setHeights] = useState<Map<string, number>>(new Map());
+  const [leafHeights, setLeafHeights] = useState<Map<string, number>>(new Map());
   const [selected, setSelected] = useState<string>(rootId);
+  const [expanded, setExpanded] = useState<ExpandedTarget | null>(null);
   const [flash, setFlash] = useState<string | null>(null);
   const cardRefs = useRef(new Map<string, HTMLDivElement>());
+  const leafRefs = useRef(new Map<string, HTMLButtonElement>());
 
   // ---------- 向上延伸：依赖本题的下游问题 ----------
-  const canopy = useMemo(() => downstream(ix, rootId).direct.map((p) => p.question), [ix, rootId]);
-  const shownLeaves = canopy.slice(0, MAX_LEAVES);
-  const leafRows = shownLeaves.length > 3 ? 2 : shownLeaves.length > 0 ? 1 : 0;
-  const top = leafRows === 0 ? 74 : 62 + leafRows * 66 + 40;
+  const canopyEdges = useMemo(() => downstream(ix, rootId).direct, [ix, rootId]);
+  const shownCanopy = canopyEdges.slice(0, MAX_LEAVES);
+  const leafRows = shownCanopy.length > 3 ? 2 : shownCanopy.length > 0 ? 1 : 0;
+
+  const rowLeafMaxH = useMemo(() => {
+    const perRow = Math.ceil(shownCanopy.length / Math.max(1, leafRows));
+    const hs = [0, 0];
+    shownCanopy.forEach((p, i) => {
+      const row = Math.floor(i / perRow);
+      hs[row] = Math.max(hs[row], leafHeights.get(p.question) ?? 72);
+    });
+    return hs;
+  }, [shownCanopy, leafRows, leafHeights]);
+
+  const top = useMemo(() => {
+    if (leafRows === 0) return 76;
+    if (leafRows === 1) return 26 + rowLeafMaxH[0] + 62;
+    return 26 + rowLeafMaxH[0] + 20 + rowLeafMaxH[1] + 62;
+  }, [leafRows, rowLeafMaxH]);
 
   const layout = useMemo(
-    () => layoutRootTree(tree, { collapsed, heights, top, gapY: 68 }),
+    () => layoutRootTree(tree, { collapsed, heights, cardW: 216, rootW: 304, gapX: 24, gapY: 68, top }),
     [tree, collapsed, heights, top],
   );
   const root = layout.root;
 
-  // 上方对称排开的延伸节点
+  // 上方对称排开的延伸节点（完整展示文字，不截断）
   const leaves = useMemo(() => {
-    const perRow = Math.ceil(shownLeaves.length / Math.max(1, leafRows));
-    return shownLeaves.map((qid, i) => {
+    const perRow = Math.ceil(shownCanopy.length / Math.max(1, leafRows));
+    return shownCanopy.map((edge, i) => {
       const row = Math.floor(i / perRow);
-      const inRow = Math.min(perRow, shownLeaves.length - row * perRow);
+      const inRow = Math.min(perRow, shownCanopy.length - row * perRow);
       const col = i - row * perRow;
-      const x = root.x + (col - (inRow - 1) / 2) * (CANOPY_NODE_W + 18) + (row % 2 ? 36 : 0);
-      return { qid, x, y: 24 + row * 66 };
+      const x = root.x + (col - (inRow - 1) / 2) * (CANOPY_NODE_W + 20) + (row % 2 ? 32 : 0);
+      const y = row === 0 ? 22 : 22 + rowLeafMaxH[0] + 20;
+      const h = leafHeights.get(edge.question) ?? 72;
+      return { qid: edge.question, edge, x, y, h };
     });
-  }, [shownLeaves, leafRows, root.x]);
+  }, [shownCanopy, leafRows, root.x, rowLeafMaxH, leafHeights]);
 
   const minLeafX = Math.min(Infinity, ...leaves.map((l) => l.x - CANOPY_NODE_W / 2));
   const maxLeafX = Math.max(-Infinity, ...leaves.map((l) => l.x + CANOPY_NODE_W / 2));
@@ -82,7 +106,7 @@ export default function RootTree({
   const width = Math.max(layout.width, maxLeafX + 48) + offsetX + 24;
   const height = layout.height + 36;
   const horizonY = root.y + Math.min(root.h, 96) / 2;
-  const apexY = Math.max(24, root.y - 46);
+  const apexY = Math.max(24, root.y - 44);
   const byKey = useMemo(() => new Map(layout.nodes.map((n) => [n.key, n])), [layout.nodes]);
 
   // 同一张卡片下的几条根从底部微微错开引出，避免挤在一点
@@ -99,14 +123,13 @@ export default function RootTree({
     return m;
   }, [layout.nodes, byKey]);
 
-  // 有可见子节点的节点集合，用来判断最深层末梢微须
   const visibleParents = useMemo(() => {
     const s = new Set<string>();
     for (const n of layout.nodes) if (n.parentKey) s.add(n.parentKey);
     return s;
   }, [layout.nodes]);
 
-  // ---------- 测量卡片高度，按实际高度重新排布 ----------
+  // ---------- 测量卡片与顶部延伸节点高度 ----------
   useLayoutEffect(() => {
     let changed = false;
     const next = new Map(heights);
@@ -118,7 +141,18 @@ export default function RootTree({
       }
     }
     if (changed) setHeights(next);
-  }, [layout.nodes, walk, selection, heights]);
+
+    let lChanged = false;
+    const nextL = new Map(leafHeights);
+    for (const [qid, el] of leafRefs.current) {
+      const h = el.offsetHeight;
+      if (h && Math.abs((nextL.get(qid) ?? 0) - h) > 1) {
+        nextL.set(qid, h);
+        lChanged = true;
+      }
+    }
+    if (lChanged) setLeafHeights(nextL);
+  }, [layout.nodes, shownCanopy, walk, selection, heights, leafHeights]);
 
   // ---------- 平移与缩放 ----------
   const viewportRef = useRef<HTMLDivElement>(null);
@@ -131,8 +165,8 @@ export default function RootTree({
     const vp = viewportRef.current;
     if (!vp) return;
     const vw = vp.clientWidth;
-    const k = Math.max(vw < 640 ? 0.62 : 0.78, Math.min(1, vw / width));
-    setView({ x: (vw - width * k) / 2, y: 4, k });
+    const k = Math.max(vw < 640 ? 0.6 : 0.76, Math.min(1, vw / width));
+    setView({ x: (vw - width * k) / 2, y: 6, k });
   }, [width]);
 
   useEffect(() => {
@@ -141,9 +175,22 @@ export default function RootTree({
       fit();
     }
   }, [fit, heights.size]);
+
   useEffect(() => {
     fitted.current = false;
+    setExpanded(null);
+    setSelected(rootId);
   }, [rootId]);
+
+  // ESC 收起展开卡片
+  useEffect(() => {
+    if (!expanded) return;
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setExpanded(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [expanded]);
 
   const zoomAt = useCallback((factor: number, px?: number, py?: number) => {
     const vp = viewportRef.current;
@@ -159,6 +206,7 @@ export default function RootTree({
     const vp = viewportRef.current;
     if (!vp) return;
     const onWheel = (e: WheelEvent) => {
+      if ((e.target as HTMLElement).closest("[data-nodrag]")) return;
       if (!(e.ctrlKey || e.metaKey)) return;
       e.preventDefault();
       const r = vp.getBoundingClientRect();
@@ -170,8 +218,11 @@ export default function RootTree({
 
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const pinch = useRef<{ d: number } | null>(null);
+  const moved = useRef(false);
+
   const onPointerDown = (e: React.PointerEvent) => {
     if ((e.target as HTMLElement).closest("a,button,[data-nodrag]")) return;
+    moved.current = false;
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
     pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     if (pointers.current.size === 2) {
@@ -183,6 +234,7 @@ export default function RootTree({
     const prev = pointers.current.get(e.pointerId);
     if (!prev) return;
     const cur = { x: e.clientX, y: e.clientY };
+    if (Math.hypot(cur.x - prev.x, cur.y - prev.y) > 3) moved.current = true;
     pointers.current.set(e.pointerId, cur);
     if (pointers.current.size === 2 && pinch.current) {
       const [a, b] = [...pointers.current.values()];
@@ -195,8 +247,12 @@ export default function RootTree({
     setView((v) => ({ ...v, x: v.x + cur.x - prev.x, y: v.y + cur.y - prev.y }));
   };
   const onPointerUp = (e: React.PointerEvent) => {
+    const wasClick = pointers.current.size === 1 && !moved.current;
     pointers.current.delete(e.pointerId);
     if (pointers.current.size < 2) pinch.current = null;
+    if (wasClick && expanded && !(e.target as HTMLElement).closest("[data-expanded-card]")) {
+      setExpanded(null);
+    }
   };
 
   /** 把某个节点移到视野中间并轻闪提示 */
@@ -236,6 +292,37 @@ export default function RootTree({
     else el.requestFullscreen?.().then(() => setTimeout(fit, 50));
   };
 
+  // 计算方案 A 原位展开卡片在视口内的精确锚定位置（随所点节点原位放大，同时自动防裁切）
+  const expandedAnchor = useMemo(() => {
+    if (!expanded) return null;
+    const vp = viewportRef.current;
+    const vw = vp?.clientWidth ?? 900;
+    const vh = vp?.clientHeight ?? 560;
+    const cardW = Math.min(vw - 32, 460);
+
+    let cx = vw / 2;
+    let topPx = 56;
+    if (expanded.kind === "node") {
+      const n = byKey.get(expanded.key);
+      if (n) {
+        cx = (n.x + offsetX) * view.k + view.x;
+        topPx = n.y * view.k + view.y;
+      }
+    } else {
+      const l = leaves.find((x) => x.qid === expanded.qid);
+      if (l) {
+        cx = (l.x + offsetX) * view.k + view.x;
+        topPx = l.y * view.k + view.y;
+      }
+    }
+
+    const left = Math.max(16, Math.min(vw - cardW - 16, cx - cardW / 2));
+    const maxCardH = Math.max(260, vh - 68);
+    // 让卡片顶边贴近原节点位置，同时留出底部空间避免被视口截断
+    const topClamped = Math.max(46, Math.min(vh - Math.min(340, maxCardH) - 16, topPx));
+    return { left, top: topClamped, width: cardW, maxHeight: vh - topClamped - 16 };
+  }, [expanded, byKey, leaves, offsetX, view]);
+
   const sel = byKey.get(selected) ?? root;
   const rootFadeId = `fm-root-fade-${uid}`;
   const stemFadeId = `fm-stem-fade-${uid}`;
@@ -248,7 +335,7 @@ export default function RootTree({
         <div
           ref={viewportRef}
           className="relative cursor-grab touch-none select-none active:cursor-grabbing"
-          style={{ height: "clamp(420px, 68vh, 760px)" }}
+          style={{ height: "clamp(460px, 70vh, 780px)" }}
           onPointerDown={onPointerDown}
           onPointerMove={onPointerMove}
           onPointerUp={onPointerUp}
@@ -257,23 +344,26 @@ export default function RootTree({
           aria-label="先决问题根系图：上方是延伸问题，中央是本题，向下交织的细线是先决问题，最深处为根据论"
         >
           <div
-            className="absolute left-0 top-0 origin-top-left"
-            style={{ width, height, transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})` }}
+            className="absolute left-0 top-0 origin-top-left transition-[opacity,filter] duration-200"
+            style={{
+              width,
+              height,
+              transform: `translate(${view.x}px, ${view.y}px) scale(${view.k})`,
+              opacity: expanded ? 0.34 : 1,
+              filter: expanded ? "blur(0.6px)" : "none",
+            }}
           >
             <svg width={width} height={height} className="absolute left-0 top-0 overflow-visible" aria-hidden>
               <defs>
-                {/* 伴生根丝向下自然渐隐 */}
                 <linearGradient id={rootFadeId} x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stopColor="var(--root)" stopOpacity={0.62} />
                   <stop offset="68%" stopColor="var(--root)" stopOpacity={0.28} />
                   <stop offset="100%" stopColor="var(--root)" stopOpacity={0} />
                 </linearGradient>
-                {/* 中轴两侧汇根微丝渐隐 */}
                 <linearGradient id={stemFadeId} x1="0" y1="1" x2="0" y2="0">
                   <stop offset="0%" stopColor="var(--root)" stopOpacity={0.55} />
                   <stop offset="100%" stopColor="var(--root)" stopOpacity={0} />
                 </linearGradient>
-                {/* 水平基准线两侧柔和消隐 */}
                 <linearGradient id={horizonFadeId} x1="0" y1="0" x2="1" y2="0">
                   <stop offset="0%" stopColor="var(--root)" stopOpacity={0} />
                   <stop offset="18%" stopColor="var(--root)" stopOpacity={0.14} />
@@ -281,7 +371,6 @@ export default function RootTree({
                   <stop offset="82%" stopColor="var(--root)" stopOpacity={0.14} />
                   <stop offset="100%" stopColor="var(--root)" stopOpacity={0} />
                 </linearGradient>
-                {/* 分岔推演时的单色微光 */}
                 <filter id={glowId} x="-25%" y="-25%" width="150%" height="150%">
                   <feGaussianBlur stdDeviation="2.2" result="blur" />
                   <feMerge>
@@ -292,10 +381,8 @@ export default function RootTree({
               </defs>
 
               <g transform={`translate(${offsetX},0)`}>
-                {/* 1. 中心星轨同心圆（呼应应用图标的核心几何） */}
                 <OrbitEmblem cx={root.x} cy={horizonY} />
 
-                {/* 2. 极细水平基准线：轻柔区分向上延伸与向下溯源 */}
                 <line
                   x1={Math.max(-offsetX, root.x - 420)}
                   x2={Math.min(width - offsetX, root.x + 420)}
@@ -305,21 +392,21 @@ export default function RootTree({
                   strokeWidth={0.85}
                 />
 
-                {/* 3. 向上纤细中轴与对称细枝 */}
+                {/* 向上纤细中轴与对称细枝 */}
                 <g fill="none" stroke="var(--root)" strokeLinecap="round">
                   <line x1={root.x} y1={root.y} x2={root.x} y2={apexY} strokeWidth={1.35} opacity={0.74} />
                   {leaves.length > 0 ? (
                     <>
                       <circle cx={root.x} cy={apexY} r={2.4} fill="var(--surface)" stroke="var(--root)" strokeWidth={1.25} />
                       {leaves.map((l) => {
-                        const ty = l.y + 40;
+                        const ty = l.y + l.h;
                         const my = (apexY + ty) / 2;
                         return (
                           <g key={l.qid}>
                             <path
                               d={`M${root.x},${apexY + 6} C${(root.x + l.x) / 2},${apexY + 6} ${l.x},${my + 6} ${l.x},${ty}`}
                               strokeWidth={1.1}
-                              opacity={0.52}
+                              opacity={0.54}
                             />
                             <circle cx={l.x} cy={ty} r={2} fill="var(--root)" opacity={0.58} />
                           </g>
@@ -327,7 +414,6 @@ export default function RootTree({
                       })}
                     </>
                   ) : (
-                    /* 无下游问题时，呼应图标顶端的极简平衡细弧与微点 */
                     <g opacity={0.62}>
                       <path
                         d={`M${root.x - 34},${apexY + 7} Q${root.x},${apexY - 2} ${root.x + 34},${apexY + 7}`}
@@ -340,7 +426,7 @@ export default function RootTree({
                   )}
                 </g>
 
-                {/* 4. 本题底部伴生竖丝（呼应图标根茎三线汇流） */}
+                {/* 本题底部伴生竖丝 */}
                 {layout.nodes.length > 1 && (
                   <g fill="none" strokeLinecap="round">
                     <path
@@ -356,7 +442,7 @@ export default function RootTree({
                   </g>
                 )}
 
-                {/* 5. 向下交织的单线先决根系 */}
+                {/* 向下交织的单线先决根系 */}
                 {layout.nodes.slice(1).map((n) => (
                   <Strand
                     key={n.key}
@@ -370,7 +456,7 @@ export default function RootTree({
                   />
                 ))}
 
-                {/* 6. 最深层叶子节点下方轻盈渐隐的末梢微须 */}
+                {/* 最深层叶子节点下方轻盈渐隐的末梢微须 */}
                 {layout.nodes
                   .filter((n) => !n.repeated && !n.hasChildren && !visibleParents.has(n.key) && n.depth > 0)
                   .map((n) => (
@@ -383,28 +469,40 @@ export default function RootTree({
               </g>
             </svg>
 
-            {/* 向上延伸节点：极简细框卡片 */}
+            {/* 向上延伸节点：完整显示问题文字，点击原位展开全文 */}
             {leaves.map((l) => {
               const q = ix.question.get(l.qid);
+              if (!q) return null;
               return (
-                <Link
+                <button
                   key={l.qid}
-                  href={`/question/${l.qid}/`}
-                  title={`以本题为先决 ${q?.text ?? ""}`}
-                  className="absolute line-clamp-2 rounded-lg border border-border bg-surface-2/90 px-2.5 py-1.5 text-center text-xs leading-snug text-ink-2 transition-colors hover:border-border-2 hover:bg-surface hover:text-ink"
+                  ref={(el) => {
+                    if (el) leafRefs.current.set(l.qid, el);
+                    else leafRefs.current.delete(l.qid);
+                  }}
+                  type="button"
+                  onClick={() => setExpanded({ kind: "canopy", qid: l.qid, edge: l.edge })}
+                  className="group absolute rounded-xl border border-border bg-surface-2/95 px-3 py-2 text-left transition-all hover:border-border-2 hover:bg-surface"
                   style={{
                     left: l.x + offsetX - CANOPY_NODE_W / 2,
                     top: l.y,
                     width: CANOPY_NODE_W,
+                    boxShadow: "var(--glass-shadow)",
                   }}
                 >
-                  {q?.text}
-                </Link>
+                  <div className="flex items-center justify-between gap-2 text-[10.5px] text-ink-3">
+                    <span className="truncate">{ix.concept.get(q.concept)?.name}</span>
+                    <span className="shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[10px] text-ink-2 opacity-75 transition-opacity group-hover:opacity-100">
+                      展开
+                    </span>
+                  </div>
+                  <div className="mt-1 font-serif text-[12.5px] leading-snug text-ink">{q.text}</div>
+                </button>
               );
             })}
-            {canopy.length > MAX_LEAVES && (
+            {canopyEdges.length > MAX_LEAVES && (
               <div className="absolute text-xs text-ink-3" style={{ left: root.x + offsetX + 18, top: apexY - 22 }}>
-                另有 {canopy.length - MAX_LEAVES} 个延伸问题
+                另有 {canopyEdges.length - MAX_LEAVES} 个延伸问题
               </div>
             )}
             {leaves.length > 0 && (
@@ -426,7 +524,10 @@ export default function RootTree({
                 onToggle={onToggle}
                 selected={sel.key === n.key}
                 flashing={flash === n.key}
-                onSelect={() => setSelected(n.key)}
+                onExpand={() => {
+                  setSelected(n.key);
+                  setExpanded({ kind: "node", key: n.key, qid: n.qid, edge: n.edge });
+                }}
                 onCollapse={() => toggleCollapse(n.key)}
                 onJump={() => {
                   const k = firstKeyOf.get(n.qid);
@@ -440,10 +541,23 @@ export default function RootTree({
               />
             ))}
           </div>
+
+          {/* 方案 A：原位扩大展开的玻璃全文卡片（1:1 清晰字号，自动防裁切，支持滚动） */}
+          {expanded && expandedAnchor && (
+            <ExpandedCard
+              ix={ix}
+              target={expanded}
+              anchor={expandedAnchor}
+              walk={walk}
+              selection={selection}
+              onToggle={onToggle}
+              onClose={() => setExpanded(null)}
+            />
+          )}
         </div>
 
         {/* 右上角控制按钮 */}
-        <div className="absolute right-2.5 top-2.5 flex gap-1" data-nodrag>
+        <div className="absolute right-2.5 top-2.5 z-20 flex gap-1" data-nodrag>
           <button className="btn !px-2 !py-0.5 !text-[13px]" onClick={() => zoomAt(1.2)} aria-label="放大">
             ＋
           </button>
@@ -463,17 +577,191 @@ export default function RootTree({
           </button>
         </div>
 
-        {/* 左下角操作提示（留白分隔，去冗余标点） */}
-        <div className="pointer-events-none absolute bottom-2.5 left-3.5 flex flex-wrap gap-x-4 gap-y-0.5 text-[11px] text-ink-3">
+        {/* 左下角操作提示 */}
+        <div className="pointer-events-none absolute bottom-2.5 left-3.5 z-10 flex flex-wrap gap-x-4 gap-y-0.5 text-[11px] text-ink-3">
+          <span>点任意卡片原位展开全文</span>
           <span>拖动平移</span>
           <span>按住 Ctrl 或 ⌘ 滚动缩放</span>
-          <span>点卡片看推演理由</span>
         </div>
       </div>
 
       <Legend />
-      <NodeDetail ix={ix} n={sel} walk={walk} selection={selection} />
     </div>
+  );
+}
+
+/** 方案 A：在节点原位平滑放大展开的全文阅读卡片 */
+function ExpandedCard({
+  ix,
+  target,
+  anchor,
+  walk,
+  selection,
+  onToggle,
+  onClose,
+}: {
+  ix: Index;
+  target: ExpandedTarget;
+  anchor: { left: number; top: number; width: number; maxHeight: number };
+  walk: boolean;
+  selection: Record<string, string>;
+  onToggle: (qid: string, ans: string) => void;
+  onClose: () => void;
+}) {
+  const q = ix.question.get(target.qid);
+  if (!q) return null;
+
+  const concept = ix.concept.get(q.concept);
+  const chosen = selection[q.id];
+  const positions = ix.db.positions.filter((p) => p.question === q.id && p.answer);
+  const theories = ix.db.theories.filter((t) => t.question === q.id);
+
+  const roleLabel =
+    target.kind === "canopy"
+      ? "向上延伸"
+      : q.level === "foundation"
+        ? "根据论"
+        : !target.edge
+          ? "本题"
+          : "先决问题";
+
+  return (
+    <article
+      data-nodrag
+      data-expanded-card
+      role="dialog"
+      aria-label={`${q.text} 全文`}
+      className="glass-modal absolute z-30 flex flex-col overflow-hidden !rounded-2xl select-text"
+      style={{
+        left: anchor.left,
+        top: anchor.top,
+        width: anchor.width,
+        maxHeight: anchor.maxHeight,
+        animation: "fmCardExpand 0.24s cubic-bezier(0.22, 1, 0.36, 1)",
+      }}
+      onClick={(e) => e.stopPropagation()}
+    >
+      <style>{`
+        @keyframes fmCardExpand {
+          from { opacity: 0; transform: scale(0.94); }
+          to   { opacity: 1; transform: scale(1); }
+        }
+      `}</style>
+
+      {/* 顶部栏 */}
+      <div className="flex items-center justify-between gap-2 border-b border-border px-5 py-3">
+        <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
+          <LevelBadge level={q.level} />
+          <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] font-medium text-ink">{roleLabel}</span>
+          {concept && (
+            <Link href={`/concept/${concept.id}/`} className="hover:text-ink hover:underline">
+              {concept.name}
+            </Link>
+          )}
+        </div>
+        <button
+          type="button"
+          onClick={onClose}
+          className="inline-flex items-center gap-1 rounded-full px-2 py-0.5 text-xs text-ink-3 transition-colors hover:bg-accent-soft hover:text-ink"
+          aria-label="收起全文"
+        >
+          <span>收起</span>
+          <IconX size={13} />
+        </button>
+      </div>
+
+      {/* 可滚动正文区 */}
+      <div className="flex-1 space-y-4 overflow-y-auto px-5 py-4 text-sm">
+        <h3 className="font-serif text-[17px] font-semibold leading-snug text-ink">{q.text}</h3>
+
+        {q.summary && (
+          <p className="prose-cn text-[13.5px] leading-relaxed text-ink-2">
+            <InlineRich text={q.summary} ix={ix} />
+          </p>
+        )}
+
+        {/* 先决理由与分岔传导 */}
+        {target.edge && (
+          <div className="rounded-xl bg-accent-soft px-3.5 py-3 text-xs leading-relaxed text-ink-2 space-y-2">
+            <div className="flex flex-wrap items-center gap-2">
+              <KindChip kind={target.edge.kind} />
+              <span className="font-medium text-ink">
+                {target.kind === "canopy" ? "受本题制约的原因" : "为什么先回答这一问"}
+              </span>
+            </div>
+            <p>
+              <InlineRich text={target.edge.why} ix={ix} />
+            </p>
+            {target.edge.branches.length > 0 && (
+              <ul className="space-y-1 border-t border-border/70 pt-2">
+                {target.edge.branches.map((b) => {
+                  const reqId = target.edge!.requires;
+                  const active = walk && selection[reqId] === b.answer;
+                  return (
+                    <li
+                      key={b.answer}
+                      className={active ? "rounded-md bg-surface px-2 py-1 font-medium text-ink" : ""}
+                    >
+                      <span className="font-medium text-ink">取「{answerLabel(ix, reqId, b.answer)}」：</span>
+                      <InlineRich text={b.leadsTo} ix={ix} />
+                    </li>
+                  );
+                })}
+              </ul>
+            )}
+          </div>
+        )}
+
+        {/* 各家立场 / 答案选项 */}
+        {q.answers.length > 0 && (
+          <div className="space-y-2">
+            <div className="text-xs font-medium text-ink-3">
+              {walk ? "点击选择立场（同步传导至根系图）" : "主要立场与回答"}
+            </div>
+            <div className="space-y-1.5">
+              {q.answers.map((a) => {
+                const picked = walk && chosen === a.id;
+                const matchingTheories = [
+                  ...theories.filter((t) => t.answer === a.id).map((t) => t.name),
+                  ...positions.filter((p) => p.answer === a.id).map((p) => ix.theory.get(p.theory)?.name).filter(Boolean),
+                ];
+                const uniqueTheories = [...new Set(matchingTheories)].slice(0, 4);
+
+                return (
+                  <div
+                    key={a.id}
+                    onClick={walk ? () => onToggle(q.id, a.id) : undefined}
+                    className={`rounded-xl border px-3.5 py-2.5 text-xs leading-relaxed transition-colors ${
+                      walk ? "cursor-pointer hover:border-border-2" : ""
+                    } ${picked ? "border-accent bg-accent-soft" : "border-border bg-surface"}`}
+                  >
+                    <div className="flex flex-wrap items-center justify-between gap-2">
+                      <span className="font-medium text-ink">{a.label}</span>
+                      {uniqueTheories.length > 0 && (
+                        <span className="text-[11px] text-ink-3">{uniqueTheories.join(" / ")}</span>
+                      )}
+                    </div>
+                    {a.summary && (
+                      <p className="mt-1 text-ink-2">
+                        <InlineRich text={a.summary} ix={ix} />
+                      </p>
+                    )}
+                  </div>
+                );
+              })}
+            </div>
+          </div>
+        )}
+      </div>
+
+      {/* 底部操作栏 */}
+      <div className="flex items-center justify-between gap-3 border-t border-border px-5 py-2.5 text-xs">
+        <span className="text-ink-3">点空白处或按 ESC 收回</span>
+        <Link href={`/question/${q.id}/`} className="font-medium text-ink hover:underline underline-offset-4">
+          进入完整问题页 →
+        </Link>
+      </div>
+    </article>
   );
 }
 
@@ -493,7 +781,6 @@ function countBelow(tree: PrereqTreeNode, key: string): number {
 
 /* ------------------------------------------------------------------ */
 
-/** 中心星轨同心圆纹样，呼应应用图标视觉基因 */
 function OrbitEmblem({ cx, cy }: { cx: number; cy: number }) {
   return (
     <g transform={`translate(${cx},${cy})`} fill="none">
@@ -508,7 +795,6 @@ function OrbitEmblem({ cx, cy }: { cx: number; cy: number }) {
   );
 }
 
-/** 极简细线交织根须 */
 function Strand({
   parent,
   child,
@@ -541,12 +827,10 @@ function Strand({
   return (
     <g>
       <title>{tip}</title>
-      {/* 伴生渐隐细丝：构筑图标般轻盈交织的根脉感 */}
       {tendrils.map((t, i) => (
         <path key={i} d={t.d} fill="none" stroke={`url(#${fadeId})`} strokeWidth={t.width} strokeLinecap="round" />
       ))}
 
-      {/* 主根细线 */}
       <path
         d={mainD}
         fill="none"
@@ -557,7 +841,6 @@ function Strand({
         opacity={child.repeated ? 0.34 : active ? 0.96 : 0.78}
       />
 
-      {/* 分岔推演单色微光流 */}
       {lit && (
         <>
           <path
@@ -580,7 +863,6 @@ function Strand({
         </>
       )}
 
-      {/* 两端精巧衔接圆点 */}
       <circle cx={x1} cy={y1} r={2.2} fill="var(--surface)" stroke="var(--root)" strokeWidth={1.15} opacity={child.repeated ? 0.45 : 0.82} />
       <circle cx={x2} cy={y2} r={2.2} fill="var(--surface)" stroke="var(--root)" strokeWidth={1.15} opacity={child.repeated ? 0.45 : 0.82} />
     </g>
@@ -599,7 +881,7 @@ function NodeCard({
   onToggle,
   selected,
   flashing,
-  onSelect,
+  onExpand,
   onCollapse,
   onJump,
   hiddenCount,
@@ -614,7 +896,7 @@ function NodeCard({
   onToggle: (qid: string, ans: string) => void;
   selected: boolean;
   flashing: boolean;
-  onSelect: () => void;
+  onExpand: () => void;
   onCollapse: () => void;
   onJump: () => void;
   hiddenCount: number;
@@ -629,16 +911,15 @@ function NodeCard({
     return (
       <div
         ref={cardRef}
-        className="absolute rounded-lg border border-dashed border-border-2 bg-bg/95 px-2.5 py-1.5 text-xs text-ink-3"
-        style={{ left: n.x + offsetX - n.w / 2, top: n.y, width: n.w }}
+        className="absolute rounded-xl border border-dashed border-border-2 bg-bg/95 px-2.5 py-2 text-xs text-ink-3"
+        style={{ left: n.x + offsetX - n.w / 2, top: n.y, width: Math.max(n.w, 160) }}
       >
-        <button className="line-clamp-3 text-left leading-snug hover:text-ink" onClick={onJump} title={`已在别处展开 ${q.text}`}>
+        <button className="text-left leading-snug hover:text-ink" onClick={onJump} title={`已在别处展开 ${q.text}`}>
           ↗ <span className="text-ink-2">{q.text}</span>
         </button>
       </div>
     );
 
-  // 分岔推演：下层选定的答案沿细线传导上来
   const incoming = walk
     ? (ix.prereqsOf.get(n.qid) ?? [])
         .map((p) => {
@@ -652,10 +933,18 @@ function NodeCard({
   return (
     <div
       ref={cardRef}
+      role="button"
+      tabIndex={0}
       onClick={(e) => {
-        if (!(e.target as HTMLElement).closest("a,button")) onSelect();
+        if (!(e.target as HTMLElement).closest("a,button")) onExpand();
       }}
-      className={`absolute rounded-xl border py-2.5 pr-3.5 transition-shadow ${foundation ? "pl-4" : "pl-3.5"} ${flashing ? "node-flash" : ""}`}
+      onKeyDown={(e) => {
+        if ((e.key === "Enter" || e.key === " ") && !(e.target as HTMLElement).closest("a,button")) {
+          e.preventDefault();
+          onExpand();
+        }
+      }}
+      className={`group absolute rounded-xl border py-2.5 pr-3.5 transition-shadow ${foundation ? "pl-4" : "pl-3.5"} ${flashing ? "node-flash" : ""}`}
       style={{
         left: n.x + offsetX - n.w / 2,
         top: n.y,
@@ -671,26 +960,27 @@ function NodeCard({
         cursor: "pointer",
       }}
     >
-      {/* 根据论左侧极简高对比实线，单色即可一眼辨认 */}
       {foundation && <span aria-hidden className="absolute bottom-2.5 left-1.5 top-2.5 w-[2.5px] rounded-full bg-accent" />}
 
-      <div className="mb-0.5 flex items-center gap-1.5 text-[11px] text-ink-3">
-        {foundation && (
-          <span className="inline-flex items-center gap-1 font-medium text-accent-ink">
-            <IconStar size={11} filled />
-            根据论
-          </span>
-        )}
-        {isRoot && !foundation && <span className="font-medium text-ink-2">本题</span>}
-        <span className="truncate">{ix.concept.get(q.concept)?.name}</span>
+      <div className="mb-1 flex items-center justify-between gap-1.5 text-[11px] text-ink-3">
+        <div className="flex min-w-0 items-center gap-1.5">
+          {foundation && (
+            <span className="inline-flex shrink-0 items-center gap-1 font-medium text-accent-ink">
+              <IconStar size={11} filled />
+              根据论
+            </span>
+          )}
+          {isRoot && !foundation && <span className="shrink-0 font-medium text-ink-2">本题</span>}
+          <span className="truncate">{ix.concept.get(q.concept)?.name}</span>
+        </div>
+        <span className="shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[10px] text-ink-2 opacity-75 transition-opacity group-hover:opacity-100">
+          展开全文
+        </span>
       </div>
 
-      <Link
-        href={`/question/${q.id}/`}
-        className={`block font-serif leading-snug hover:underline ${isRoot ? "text-[15.5px] font-bold" : "text-[14px] font-semibold"}`}
-      >
+      <div className={`font-serif leading-snug text-ink ${isRoot ? "text-[15.5px] font-bold" : "text-[14px] font-semibold"}`}>
         {q.text}
-      </Link>
+      </div>
 
       {walk && (
         <div className="mt-1.5 flex flex-wrap gap-1" data-nodrag>
@@ -765,59 +1055,6 @@ function Legend() {
         <span className="inline-block h-3 w-[3px] rounded-full bg-accent" />
         根据论
       </span>
-    </div>
-  );
-}
-
-function NodeDetail({ ix, n, walk, selection }: { ix: Index; n: RootNode; walk: boolean; selection: Record<string, string> }) {
-  const q = ix.question.get(n.qid);
-  if (!q) return null;
-  const edge = n.edge;
-  const chosen = selection[n.qid];
-  return (
-    <div className="card mt-3 p-3.5 text-sm sm:p-4" aria-live="polite">
-      <div className="flex flex-wrap items-center gap-2.5">
-        <LevelBadge level={q.level} />
-        <Link href={`/question/${q.id}/`} className="font-serif text-base font-semibold hover:underline">
-          {q.text}
-        </Link>
-        <Link href={`/concept/${q.concept}/`} className="text-xs text-ink-3 hover:text-ink">
-          {ix.concept.get(q.concept)?.name}
-        </Link>
-      </div>
-      {q.summary && <p className="prose-cn mt-1.5 text-ink-2">{q.summary}</p>}
-      {edge ? (
-        <div className="mt-2.5 space-y-2">
-          <div className="flex flex-wrap items-baseline gap-2">
-            <KindChip kind={edge.kind} />
-            <span className="text-ink-2">
-              构成{" "}
-              <Link href={`/question/${edge.question}/`} className="link">
-                {ix.question.get(edge.question)?.text}
-              </Link>{" "}
-              的先决前提，<InlineRich text={edge.why} ix={ix} />
-            </span>
-          </div>
-          {edge.branches.length > 0 && (
-            <ul className="space-y-1 pl-1">
-              {edge.branches.map((b) => (
-                <li
-                  key={b.answer}
-                  className={walk && chosen === b.answer ? "rounded-md px-2 py-1" : ""}
-                  style={walk && chosen === b.answer ? { background: "var(--accent-soft)" } : undefined}
-                >
-                  <span className="font-medium text-ink">取「{answerLabel(ix, n.qid, b.answer)}」</span>{" "}
-                  <InlineRich text={b.leadsTo} ix={ix} />
-                </li>
-              ))}
-            </ul>
-          )}
-        </div>
-      ) : (
-        <p className="mt-2 text-ink-3">
-          这是你当前查看的问题。向下延伸的每一缕细线，都是回答它之前需要先解决的前提；点击任意卡片可看推演理由。
-        </p>
-      )}
     </div>
   );
 }
