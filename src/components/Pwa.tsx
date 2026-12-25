@@ -20,15 +20,35 @@ export function PwaRegister() {
       return;
     }
 
+    const hadController = Boolean(navigator.serviceWorker.controller);
+    let reloaded = false;
+    const onControllerChange = () => {
+      if (!hadController || reloaded) return;
+      reloaded = true;
+      try {
+        const key = "fm-sw-reloaded-at";
+        const last = Number(sessionStorage.getItem(key) || "0");
+        if (Date.now() - last < 15000) return;
+        sessionStorage.setItem(key, String(Date.now()));
+      } catch {
+        /* ignore */
+      }
+      window.location.reload();
+    };
     const onMessage = (e: MessageEvent) => {
       if (e.data && e.data.type === "SW_UPDATED") setUpdateReady(true);
     };
+    navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
     navigator.serviceWorker.addEventListener("message", onMessage);
 
     if (window.isSecureContext) {
-      navigator.serviceWorker.register("/sw.js", { scope: "/" }).catch(() => {});
+      navigator.serviceWorker
+        .register("/sw.js", { scope: "/", updateViaCache: "none" })
+        .then((reg) => reg.update().catch(() => {}))
+        .catch(() => {});
     }
     return () => {
+      navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
       navigator.serviceWorker.removeEventListener("message", onMessage);
     };
   }, []);

@@ -59,7 +59,7 @@ const worker = {
       if (rscRes.ok) {
         return withSecurityHeaders(rscRes, {
           "Content-Type": "text/x-component; charset=utf-8",
-          "Cache-Control": "public, max-age=300, stale-while-revalidate=86400",
+          "Cache-Control": "public, max-age=0, must-revalidate",
           Vary: "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Url",
         });
       }
