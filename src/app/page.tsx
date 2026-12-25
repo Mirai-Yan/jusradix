@@ -6,7 +6,15 @@ import { EXAMPLES } from "@/lib/examples";
 import { WIKI_RE } from "@/lib/graph";
 import { AREA_LABEL, AREA_ORDER } from "@/lib/schema";
 
-const plain = (s?: string) => (s ?? "").replace(WIKI_RE, (_m, _k, id, label) => label ?? id);
+const plain = (ix: ReturnType<typeof getIndex>, s?: string) =>
+  (s ?? "").replace(WIKI_RE, (_m, kind, id, label) => {
+    if (label) return label;
+    if (kind === "concept") return ix.concept.get(id)?.name ?? id;
+    if (kind === "scholar") return ix.scholar.get(id)?.name ?? id;
+    if (kind === "theory") return ix.theory.get(id)?.name ?? id;
+    if (kind === "crime") return ix.crime.get(id)?.name ?? id;
+    return id;
+  });
 
 export default function Home() {
   const ix = getIndex();
@@ -24,7 +32,7 @@ export default function Home() {
         name: c.name,
         foundation: c.kind === "foundation",
         questionCount: ix.questionsOfConcept.get(c.id)?.length ?? 0,
-        summary: plain(c.summary),
+        summary: plain(ix, c.summary),
       })),
   }));
 

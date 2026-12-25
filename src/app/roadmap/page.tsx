@@ -9,7 +9,15 @@ export const metadata: Metadata = {
   description: "从刑法方法论、构成不法、责任未遂、共犯竞合到分论深水的五阶系统修炼路线图。",
 };
 
-const plain = (s?: string) => (s ?? "").replace(WIKI_RE, (_m, _k, id, label) => label ?? id);
+const plain = (ix: ReturnType<typeof getIndex>, s?: string) =>
+  (s ?? "").replace(WIKI_RE, (_m, kind, id, label) => {
+    if (label) return label;
+    if (kind === "concept") return ix.concept.get(id)?.name ?? id;
+    if (kind === "scholar") return ix.scholar.get(id)?.name ?? id;
+    if (kind === "theory") return ix.theory.get(id)?.name ?? id;
+    if (kind === "crime") return ix.crime.get(id)?.name ?? id;
+    return id;
+  });
 
 export default function RoadmapPage() {
   const ix = getIndex();
@@ -31,7 +39,7 @@ export default function RoadmapPage() {
         name: c.name,
         foundation: c.kind === "foundation",
         questionCount: ix.questionsOfConcept.get(c.id)?.length ?? 0,
-        summary: plain(c.summary),
+        summary: plain(ix, c.summary),
       }));
 
     const spectra = def.spectra

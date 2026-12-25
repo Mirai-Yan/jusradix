@@ -32,6 +32,7 @@ spectra:
       - entity: scholar:otsuka
         x: 0.34
         y: 0.42
+        year: 1968
         rationale: 日本折中相当因果关系说代表，立足行为时一般人可认识的事实判断相当性。
         needsSource: true
       - entity: scholar:honig
@@ -43,6 +44,7 @@ spectra:
       - entity: scholar:yamaguchi
         x: 0.58
         y: 0.62
+        year: 2001
         rationale: 力主「危险现实化说」，在不照搬德国全部客观归责标签下实质吸收风险实现逻辑。
         needsSource: true
       - entity: scholar:roxin
@@ -54,31 +56,37 @@ spectra:
       - entity: scholar:frisch
         x: 0.78
         y: 0.68
+        year: 1988
         rationale: 提出「构成要件合致行为论」，将风险制造抽离为行为不法独立前提，使客观归责更紧凑。
         needsSource: true
       - entity: scholar:puppe
         x: 0.74
         y: 0.56
+        year: 1980
         rationale: 以合法则条件公式与最小充分条件重构因果证明，批判部分模糊的风险升高说。
         needsSource: true
       - entity: scholar:jakobs
         x: 0.96
         y: 0.92
+        year: 1983
         rationale: 将客观归责彻底规范化为社会角色管辖、信赖原则、禁止溯及与被害人自我答责四大支柱。
         needsSource: true
       - entity: scholar:lin-yuxiong
         x: 0.85
         y: 0.74
+        year: 2006
         rationale: 系统引介罗克辛客观归责与自我答责框架，使之成为台湾刑法教学与实务核心工具。
         needsSource: true
       - entity: scholar:zhou-guangquan
         x: 0.80
         y: 0.66
+        year: 2012
         rationale: 积极推动客观归责论在中国大陆的本土适用，结合行为无价值限制不法边界。
         needsSource: true
       - entity: scholar:che-hao
         x: 0.88
         y: 0.84
+        year: 2015
         rationale: 深耕被害人自陷风险与自我答责教义学，以规范管辖清晰界定介入因素归责。
         needsSource: true
       - entity: scholar:hart
