@@ -12,16 +12,25 @@ export type CrimeRow = {
   pages?: string;
   done: boolean;
   hasStatute?: boolean;
+  interpCount?: number;
+  disputeCount?: number;
 };
 
-/** 罪名索引：按分则章、节分组，可按罪名或条文号筛选 */
+/** 罪名索引：按分则章、节分组，可按罪名、条文号或是否含深度争议焦点筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [q, setQ] = useState("");
+  const [onlyDisputes, setOnlyDisputes] = useState(false);
+
+  const disputeTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) > 0).length, [rows]);
+
   const filtered = useMemo(() => {
     const s = q.trim().replace(/^第|条$/g, "");
-    if (!s) return rows;
-    return rows.filter((r) => r.name.includes(s) || r.article?.includes(s));
-  }, [q, rows]);
+    return rows.filter((r) => {
+      if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) return false;
+      if (!s) return true;
+      return r.name.includes(s) || r.article?.includes(s);
+    });
+  }, [q, rows, onlyDisputes]);
 
   const groups = useMemo(() => {
     const m = new Map<string, Map<string, CrimeRow[]>>();
@@ -52,8 +61,26 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
             className="bare-input min-w-0 flex-1 text-sm text-ink placeholder:text-ink-3"
           />
         </div>
-        <span className="text-sm text-ink-3">
-          {filtered.length} / {rows.length} 个罪名
+        {disputeTotal > 0 && (
+          <div className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1 text-xs">
+            <button
+              type="button"
+              onClick={() => setOnlyDisputes(false)}
+              className={`rounded-full px-3 py-1 transition-colors ${!onlyDisputes ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+            >
+              全部 {rows.length} 罪
+            </button>
+            <button
+              type="button"
+              onClick={() => setOnlyDisputes(true)}
+              className={`rounded-full px-3 py-1 transition-colors ${onlyDisputes ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+            >
+              重点争议与实务 ({disputeTotal})
+            </button>
+          </div>
+        )}
+        <span className="font-mono text-xs tabular-nums text-ink-3">
+          {filtered.length} / {rows.length}
         </span>
       </div>
       <div className="space-y-10">
@@ -65,19 +92,21 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
                 <div key={sec}>
                   {sec && <h3 className="mb-1.5 text-sm font-semibold text-ink-2">{sec}</h3>}
                   <ul className="flex flex-wrap gap-1.5">
-                    {list.map((r) => (
-                      <li key={r.id}>
-                        <Link
-                          href={`/crime/${r.id}/`}
-                          prefetch={false}
-                          className={`chip hover:bg-surface-2 ${r.hasStatute ? "border-border-2 text-ink" : ""}`}
-                          title={`${r.article ? `刑法${r.article} ` : ""}《刑法学》第 ${r.pages} 页${r.hasStatute ? " 已录条文与解释" : r.done ? "" : " 要点待整理"}`}
-                        >
-                          {!r.done && <span aria-hidden className="text-ink-3">·</span>}
-                          {r.name}
-                        </Link>
-                      </li>
-                    ))}
+                    {list.map((r) => {
+                      const rich = (r.disputeCount ?? 0) > 0;
+                      return (
+                        <li key={r.id}>
+                          <Link
+                            href={`/crime/${r.id}/`}
+                            prefetch={false}
+                            className={`chip hover:bg-surface-2 ${rich ? "border-border-2 font-medium text-ink" : ""}`}
+                            title={`${r.article ? `刑法${r.article} ` : ""}${r.interpCount ? `${r.interpCount}件解释 ` : ""}${rich ? `${r.disputeCount}项争议焦点 ` : ""}《刑法学》第 ${r.pages} 页`}
+                          >
+                            {r.name}
+                          </Link>
+                        </li>
+                      );
+                    })}
                   </ul>
                 </div>
               ))}

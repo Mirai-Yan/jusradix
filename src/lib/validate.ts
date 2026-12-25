@@ -100,7 +100,7 @@ export function validateDb(db: Db): Finding[] {
     c.issues.forEach((q) => ref(w, "question", q));
     for (const d of c.disputes) ref(w, "question", d.questionId);
     for (const r of c.related) if (!crimeIds.has(r.crime)) err(w, `引用了不存在的罪名「${r.crime}」`);
-    if (c.article && !/^第\d+条/.test(c.article)) warn(w, `条文写法应为「第N条」：${c.article}`);
+    if (c.article && !/^(?:单行刑法)?第\d+条/.test(c.article)) warn(w, `条文写法应为「第N条」：${c.article}`);
     claimRules(w, c);
     links(
       w,

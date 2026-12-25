@@ -16,14 +16,16 @@ export default function CrimesPage() {
     article: c.article,
     pages: c.sources[0]?.pages,
     done: c.elements.length > 0 || !!c.legalInterest,
-    hasStatute: Boolean(c.statuteText || c.interpretations.length > 0 || c.disputes.length > 0),
+    hasStatute: Boolean(c.statuteText),
+    interpCount: c.interpretations.length,
+    disputeCount: c.disputes.length,
   }));
   return (
     <>
       <ExploreSubNav />
       <PageHeader title="刑法分则罪名">
         <p className="max-w-3xl text-ink-2">
-          按刑法分则十章排列，共 {rows.length} 个罪名。章节与教材页码对应{workCitation(ix, "zmk-xingfaxue-7")}，可按罪名或刑法条文号直接检索。
+          按刑法分则十章排列，共 {rows.length} 个罪名，已全量录齐现行《中华人民共和国刑法（2023修正）》条文原文及单行刑法，并配套现行有效司法解释、部门规定与重点罪名争议焦点。教材页码对应{workCitation(ix, "zmk-xingfaxue-7")}。
         </p>
       </PageHeader>
       <CrimeIndex rows={rows} />
