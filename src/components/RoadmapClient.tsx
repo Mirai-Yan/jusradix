@@ -2,6 +2,8 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import { buildObsidianRoadmapMd, downloadTextFile } from "@/lib/export-notes";
+import { readSrsStore } from "@/lib/srs";
 
 export type RoadmapConceptItem = {
   id: string;
@@ -46,6 +48,7 @@ export default function RoadmapClient({
   const [hydrated, setHydrated] = useState(false);
   const [activeStage, setActiveStage] = useState<string>("all");
   const [onlyTodo, setOnlyTodo] = useState(false);
+  const [srsDue, setSrsDue] = useState(0);
 
   useEffect(() => {
     try {
@@ -54,6 +57,9 @@ export default function RoadmapClient({
         const arr = JSON.parse(raw);
         if (Array.isArray(arr)) setDone(new Set(arr.filter((x) => typeof x === "string")));
       }
+      const srs = readSrsStore();
+      const now = Date.now();
+      setSrsDue(Object.values(srs).filter((c) => c.due <= now).length);
     } catch {
       // ignore storage errors
     }
@@ -124,6 +130,27 @@ export default function RoadmapClient({
             <span>{stats.theories} 学说</span>
             <span>{stats.scholars} 学者</span>
             <span>{stats.crimes} 罪名</span>
+            <button
+              type="button"
+              onClick={() =>
+                downloadTextFile(
+                  "jusradix-master-roadmap.md",
+                  buildObsidianRoadmapMd(stages, done),
+                  "text/markdown;charset=utf-8",
+                )
+              }
+              className="rounded-full border border-border px-2.5 py-0.5 font-sans text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
+            >
+              导出 Obsidian 路线
+            </button>
+            {hydrated && srsDue > 0 && (
+              <Link
+                href="/practice/"
+                className="rounded-full bg-accent px-2.5 py-0.5 font-sans font-medium text-[var(--primary-ink)]"
+              >
+                {srsDue} 题待复习
+              </Link>
+            )}
             {hydrated && completedCount > 0 && (
               <button
                 type="button"

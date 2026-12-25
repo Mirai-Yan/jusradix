@@ -20,7 +20,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     goal: "立稳罪刑法定、法益批判与刑罚正当化的根基，掌握形式解释、实质解释与犯罪论阶层体系。",
     areas: ["foundations", "system"],
     spectra: ["sp-interpretation", "sp-school", "sp-punishment"],
-    dialogues: ["dlg-roxin-jakobs-task", "dlg-formal-material-cn", "dlg-hart-devlin-husak", "dlg-cn-system"],
+    dialogues: ["dlg-roxin-jakobs-task", "dlg-formal-material-cn", "dlg-retroactivity-cn", "dlg-hart-devlin-husak", "dlg-cn-system"],
   },
   {
     id: "stage-2",
@@ -30,7 +30,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     goal: "打通客观归责、不作为保证人、被害人同意与自陷风险、危险犯、结果加重犯及容许构成要件错误。",
     areas: ["tatbestand", "mens", "unrecht"],
     spectra: ["sp-imputation", "sp-unrecht"],
-    dialogues: ["dlg-imputation-critique", "dlg-causal-deviation", "dlg-putative-justification", "dlg-cn-zhang-zhou"],
+    dialogues: ["dlg-imputation-critique", "dlg-ai-liability", "dlg-causal-deviation", "dlg-putative-justification", "dlg-cn-zhang-zhou"],
   },
   {
     id: "stage-3",

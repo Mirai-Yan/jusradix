@@ -121,21 +121,25 @@ spectra:
       - entity: scholar:huang-rongjian
         x: 0.16
         y: 0.18
+        year: 2003
         rationale: 质疑犯罪支配论的边界模糊，主张从纯粹因果贡献与构成要件出发审慎界定正犯。
         needsSource: true
       - entity: scholar:liu-mingxiang
         x: 0.18
         y: 0.22
+        year: 2012
         rationale: 严守形式客观说与责任原则，反对借组织支配或共谋共同正犯随意突破正犯定型。
         needsSource: true
       - entity: scholar:hirano
         x: 0.34
         y: 0.42
+        year: 1972
         rationale: 在形式客观说基础上重视因果惹起，审慎划定间接正犯与教唆犯界限。
         needsSource: true
       - entity: scholar:zhang-mingkai
         x: 0.38
         y: 0.48
+        year: 2011
         rationale: 坚持形式客观说为主线，否认组织支配间接正犯，但例外肯定核心共谋共同正犯。
         needsSource: true
       - entity: scholar:welzel
@@ -153,31 +157,37 @@ spectra:
       - entity: scholar:schuenemann
         x: 0.90
         y: 0.90
+        year: 1979
         rationale: 进一步将组织支配拓展至企业犯罪领域，提出「对结果原因的支配」统一解释正犯与不作为。
         needsSource: true
       - entity: scholar:lin-yuxiong
         x: 0.84
         y: 0.82
+        year: 2006
         rationale: 全面采纳罗克辛犯罪支配与组织支配理论，清晰区分共同正犯与幕后操纵者。
         needsSource: true
       - entity: scholar:chen-xingliang
         x: 0.80
         y: 0.78
+        year: 2010
         rationale: 在中国大陆积极引进犯罪支配论，支持以组织支配解决涉黑首要分子与幕后主使正犯化问题。
         needsSource: true
       - entity: scholar:nishida
         x: 0.66
         y: 0.74
+        year: 1998
         rationale: 采「重要作用说」肯定共谋共同正犯，以对实行是否发挥不可或缺的关键作用作为实质基准。
         needsSource: true
       - entity: scholar:yamaguchi
         x: 0.62
         y: 0.68
+        year: 2001
         rationale: 以因果共犯论为底座，在正犯性判断中注重对法益侵害结果的实质控制与重要作用。
         needsSource: true
       - entity: scholar:simester
         x: 0.45
         y: 0.30
+        year: 2016
         overlay: true
         rationale: 英美共犯教义学强调区分实行者与协助者，推动废除过宽的共同犯罪预见连坐规则。
         needsSource: true
@@ -212,16 +222,19 @@ spectra:
       - entity: scholar:otsuka
         x: 0.22
         y: 0.28
+        year: 1968
         rationale: 日本形式解释论代表，主张先以日常文义作形式过滤，再作实质合理性检验。
         needsSource: true
       - entity: scholar:chen-xingliang
         x: 0.20
         y: 0.24
+        year: 2010
         rationale: 中国大陆形式解释论领军者，强调形式先于实质、实质判断原则上仅用于出罪。
         needsSource: true
       - entity: scholar:liu-mingxiang
         x: 0.16
         y: 0.18
+        year: 2014
         rationale: 坚守日常语言可能文义与构成要件定型，强烈批判借实质解释变相类推入罪。
         needsSource: true
       - entity: scholar:husak
@@ -240,16 +253,19 @@ spectra:
       - entity: scholar:maeda
         x: 0.84
         y: 0.68
+        year: 1988
         rationale: 日本实质解释论旗手，直接以处罚必要性与国民规范意识为指引展开构成要件实质判断。
         needsSource: true
       - entity: scholar:zhang-mingkai
         x: 0.82
         y: 0.60
+        year: 2011
         rationale: 中国实质解释论核心代表，主张在可能文义射程内以保护法益为冠，兼顾实质出罪与必要入罪。
         needsSource: true
       - entity: scholar:fu-liqing
         x: 0.76
         y: 0.52
+        year: 2010
         rationale: 推进温和实质解释立场，强调客观目的解释与可能文义边界的良性互动。
         needsSource: true
       - entity: scholar:lao-dongyan
@@ -261,6 +277,7 @@ spectra:
       - entity: scholar:jakobs
         x: 0.94
         y: 0.86
+        year: 1983
         rationale: 彻底的功能规范主义者，以维护社会规范效力与角色期待作为概念重构的最高准则。
         needsSource: true
 
@@ -282,61 +299,73 @@ spectra:
       - entity: scholar:ono-seiichiro
         x: 0.10
         y: 0.14
+        year: 1932
         rationale: 日本古典本权说代表，强调盗窃罪旨在维护民法上的所有权等合法本权。
         needsSource: true
       - entity: scholar:otsuka
         x: 0.18
         y: 0.22
+        year: 1968
         rationale: 坚持本权说基调，否定不法原因给付物成立侵占罪，重视法秩序统一性。
         needsSource: true
       - entity: scholar:liu-mingxiang
         x: 0.16
         y: 0.18
+        year: 2000
         rationale: 在中国财产罪教义学中坚守本权说与法律财产观，注重盗窃、诈骗与民法权属边界的严密衔接。
         needsSource: true
       - entity: scholar:wang-huangyu
         x: 0.28
         y: 0.30
+        year: 2014
         rationale: 强调财产犯罪须与民法所有权及债法清偿规则协调，反对脱离民事权限滥用财产罪名。
         needsSource: true
       - entity: scholar:che-hao
         x: 0.44
         y: 0.36
+        year: 2017
         rationale: 注重以民法债权清偿与处分权限精细析解二维码调包、三角诈骗等新型交易财产案。
         needsSource: true
       - entity: scholar:yamaguchi
         x: 0.56
         y: 0.52
+        year: 2005
         rationale: 采「平稳占有说」（中间说），保护非明显违法、具有平稳外观的占有，但排除对真正本权人的对抗。
         needsSource: true
       - entity: scholar:bai-langtao
         x: 0.62
         y: 0.60
+        year: 2019
         rationale: 兼顾占有事实与本权基础，在新型移动支付与二维码调包案中精细化区分盗窃与诈骗结构。
         needsSource: true
       - entity: scholar:hirano
         x: 0.84
         y: 0.80
+        year: 1972
         rationale: 日本现代占有说重要推手，主张刑法直接维护现实占有秩序以禁绝私力夺回。
         needsSource: true
       - entity: scholar:nishida
         x: 0.80
         y: 0.74
+        year: 1999
         rationale: 立足占有说与事实支配秩序，对权利行使型恐吓与窃回己物持较严厉的违法评价。
         needsSource: true
       - entity: scholar:maeda
         x: 0.90
         y: 0.86
+        year: 1988
         rationale: 彻底占有说与经济财产说代表，主张刑法独立评价事实占有与不法原因给付侵占。
         needsSource: true
       - entity: scholar:zhang-mingkai
         x: 0.86
         y: 0.84
+        year: 2006
         rationale: 主张占有说与相对独立的刑法财产秩序，肯定虚拟财产盗窃、公开盗窃与不法原因委托侵占。
         needsSource: true
       - entity: scholar:simester
         x: 0.72
         y: 0.68
+        year: 2000
         overlay: true
         rationale: 英国 1968 年盗窃法传统将「占有或控制」纳入属于他人的财产（如 Turner 案窃回送修汽车），与占有说高度接近。
         needsSource: true

@@ -14,17 +14,28 @@ export type Bundle = Pick<
   jurisdictions: Db["jurisdictions"];
 };
 
+/** 去掉仅用于静态构建/编辑审校、客户端交互无需消费的冗余元数据字段，控制 /bundle.json 体积 */
+function stripClaim<T extends { status: Db["questions"][number]["status"]; sources: unknown[]; needsSource?: boolean; editorNote?: string; origin?: unknown }>(
+  item: T,
+): T {
+  const copy = { ...item, sources: [] as T["sources"] };
+  delete copy.needsSource;
+  delete copy.editorNote;
+  delete copy.origin;
+  return copy;
+}
+
 export function makeBundle(ix: Index): Bundle {
   const { db } = ix;
   return {
-    questions: db.questions,
-    prerequisites: db.prerequisites,
-    theories: db.theories,
-    positions: db.positions,
-    scholarPositions: db.scholarPositions,
-    concepts: db.concepts,
-    relations: db.relations,
-    terms: db.terms,
+    questions: db.questions.map(stripClaim),
+    prerequisites: db.prerequisites.map(stripClaim),
+    theories: db.theories.map(stripClaim),
+    positions: db.positions.map(stripClaim),
+    scholarPositions: db.scholarPositions.map(stripClaim),
+    concepts: db.concepts.map((c) => ({ ...stripClaim(c), summary: c.summary?.slice(0, 140) })),
+    relations: db.relations.map(stripClaim),
+    terms: db.terms.map(stripClaim),
     jurisdictions: db.jurisdictions,
     scholars: db.scholars.map((s) => ({ id: s.id, name: s.name, jurisdiction: s.jurisdiction })),
   };

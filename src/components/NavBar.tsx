@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { GlobalSearchEntry } from "@/app/search-index.json/route";
+import { scoreSearchMatch } from "@/lib/pinyin-lite";
 import { warmSharedBundle } from "./useBundle";
 
 const PRIMARY = [
@@ -15,6 +16,7 @@ const PRIMARY = [
 
 const MORE = [
   { href: "/roadmap/", label: "大师路线", hint: "五阶修炼" },
+  { href: "/compare/", label: "六法域对照", hint: "横向矩阵" },
   { href: "/concepts/", label: "专题目录", hint: "按犯罪论体系" },
   { href: "/crimes/", label: "罪名卡片", hint: "刑法分则" },
   { href: "/lens/", label: "根据论透镜", hint: "按学说推演" },
@@ -120,14 +122,13 @@ export default function NavBar() {
       }
       return pool.slice(0, 8);
     }
-    const out: GlobalSearchEntry[] = [];
+    const scored: { e: GlobalSearchEntry; s: number }[] = [];
     for (const e of pool) {
-      if (e.t.toLowerCase().includes(s) || e.m.toLowerCase().includes(s) || e.a?.toLowerCase().includes(s)) {
-        out.push(e);
-        if (out.length >= 16) break;
-      }
+      const sc = scoreSearchMatch(e, s);
+      if (sc > 0) scored.push({ e, s: sc });
     }
-    return out;
+    scored.sort((a, b) => b.s - a.s);
+    return scored.slice(0, 16).map((x) => x.e);
   }, [entries, query, cat]);
 
   const navigate = (href: string) => {
@@ -257,7 +258,7 @@ export default function NavBar() {
                     else if (query.trim()) navigate(`/ask/?q=${encodeURIComponent(query.trim())}`);
                   }
                 }}
-                placeholder="搜问题、专题、罪名或学者"
+                placeholder="搜问题、专题、罪名、学者或拼音缩写（如 jxfw）"
                 className="bare-input min-w-0 flex-1 text-[15px] text-ink placeholder:text-ink-3"
               />
               {query && (

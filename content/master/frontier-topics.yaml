@@ -1,0 +1,939 @@
+# 顶尖大师级终极扩充 · 5 大前沿高阶专题 + 15 道核心问题 + 30 条先决边 + 2 场经典对话 + 16 词条
+# 严守 status: draft + needsSource: true 学术诚信原则，杜绝编造页码。
+
+concepts:
+  - id: temporal-spatial-scope
+    name: 刑法的时间与空间效力
+    original:
+      de: Zeitlicher und räumlicher Geltungsbereich
+      ja: 刑法の時間的・場所的適用範囲
+      en: Temporal and Territorial Scope of Criminal Law
+    kind: problem
+    area: foundations
+    tradition: both
+    summary: 围绕 [[concept:legality|罪刑法定原则]] 在时间与空间维度的核心展开：探讨从旧兼从轻的轻重比较基准、不利司法解释能否溯及既往，以及跨国网络犯罪中的属地管辖边界。
+    needsSource: true
+
+  - id: objective-punishment-conditions
+    name: 客观处罚条件与阻却刑罚事由
+    original:
+      de: Objektive Bedingungen der Strafbarkeit
+      ja: 客観的処罰条件
+    kind: problem
+    area: unrecht
+    tradition: civil
+    summary: 位于不法与责任三阶层之外的第四评价维度：检验「客观处罚条件」与「一身专属阻却刑罚事由」如何兼顾刑事政策谦抑与责任主义底线，以及我国分则「数额较大」「情节严重」的体系定位。
+    needsSource: true
+
+  - id: sentencing-dogmatics
+    name: 量刑教义学：自首、立功与累犯
+    original:
+      de: Strafzumessungsdogmatik
+      ja: 量刑論
+      en: Sentencing Jurisprudence
+    kind: problem
+    area: sanctions
+    tradition: both
+    summary: 连接犯罪论与刑罚论的桥梁：剖析自首与立功减免的实质根据、累犯从重是否违背禁止重复评价原则，以及数罪并罚限制加重背后的整体罪责均衡逻辑。
+    needsSource: true
+
+  - id: corporate-compliance
+    name: 企业刑事合规与单位归责边界
+    original:
+      de: Criminal Compliance
+      en: Corporate Criminal Compliance
+    kind: problem
+    area: special
+    tradition: both
+    summary: 当代公司刑法最前沿命题：探明事前有效合规计划能否在实体法上排除单位组织过错或客观归责、如何切割越权员工与合规企业的责任防火墙，以及事后合规整改宽宥的实体法根基。
+    needsSource: true
+
+  - id: ai-autonomous-liability
+    name: 人工智能与自动驾驶刑事归责
+    original:
+      de: Strafrechtliche Verantwortlichkeit für KI
+      en: Criminal Liability for AI and Autonomous Systems
+    kind: problem
+    area: tatbestand
+    tradition: both
+    summary: 面向算法与具身智能时代的教义学革新：重塑自动驾驶中的信赖原则与分层注意义务、破解深度神经网络黑箱对过失预见可能性的挑战，以及界定生成式 AI 滥用的正犯与平台责任。
+    needsSource: true
+
+events:
+  - id: ev-origin-temporal-scope
+    year: 1789
+    jurisdiction: de
+    type: origin
+    originOf: temporal-spatial-scope
+    originType: statute
+    title: 禁止溯及既往与从旧兼从轻原则确立为近代成文刑法铁律
+    description: 自法国《人权宣言》第8条与费尔巴哈确立罪刑法定以来，刑法不得溯及既往加重处罚（但允许有利新法溯及）成为限制国家刑罚权的时间边界。
+    concepts: [temporal-spatial-scope, legality]
+    scholars: [feuerbach]
+    needsSource: true
+
+  - id: ev-cn-judicial-interp-2001
+    year: 2001
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《关于适用刑事司法解释时间效力问题的规定》
+    description: 明确司法解释原则上自发布之日起施行、效力适用于法律施行期间，但对已有旧解释的改弦更张采从旧兼从轻，引发「无旧解释时新解释能否不利溯及」的持久争鸣。
+    concepts: [temporal-spatial-scope]
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-opc
+    year: 1906
+    jurisdiction: de
+    type: origin
+    originOf: objective-punishment-conditions
+    originType: term
+    title: 贝林在《犯罪论》中将客观处罚条件独立于构成要件之外
+    description: 贝林区分构成要件要素与客观处罚条件，后者作为纯刑事政策过滤阀门无需行为人故意认识；当代教义学则警惕其沦为规避责任主义的后门。
+    concepts: [objective-punishment-conditions, crime-system]
+    scholars: [beling, roxin]
+    needsSource: true
+
+  - id: ev-origin-sentencing-dogmatics
+    year: 1954
+    jurisdiction: de
+    type: origin
+    originOf: sentencing-dogmatics
+    originType: problem
+    title: 德国联邦最高法院确立「幅的理论」开启现代量刑教义学
+    description: 量刑不再被视作法官不可言说的自由裁量艺术，而是围绕责任刑上限、预防调节、禁止重复评价与从宽从重事由展开的可检验教义学。
+    concepts: [sentencing-dogmatics, punishment-justification]
+    scholars: [roxin, von-hirsch, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-corporate-compliance
+    year: 1991
+    jurisdiction: us
+    type: origin
+    originOf: corporate-compliance
+    originType: statute
+    title: 《美国联邦组织量刑指南》首创「有效合规与伦理计划」减刑机制
+    description: 首次将企业内部合规治理制度直接转化为可量化的刑罚宽宥激励，此后席卷欧洲大陆与中国企业刑事合规改革。
+    concepts: [corporate-compliance, corporate-liability]
+    works: [w-ussg-1991]
+    scholars: [chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - id: ev-cn-compliance-reform-2020
+    year: 2020
+    jurisdiction: cn
+    type: development
+    title: 中国检察机关启动涉案企业合规改革试点并推向全国
+    description: 推动学界围绕事前合规出罪与事后合规不起诉的实体法教义学定位展开热烈论辩。
+    concepts: [corporate-compliance, corporate-liability]
+    scholars: [chen-xingliang, lao-dongyan, che-hao]
+    needsSource: true
+
+  - id: ev-origin-ai-liability
+    year: 2018
+    jurisdiction: us
+    type: origin
+    originOf: ai-autonomous-liability
+    originType: case
+    title: 亚利桑那州自动驾驶测试车致死案引爆全球算法刑事归责大讨论
+    description: 首次在刑事司法中正面拷问：当辅助或自动驾驶系统接管控制权时，安全员的接管注意义务、车企测试风险容许度与算法黑箱可预见性如何划界。
+    concepts: [ai-autonomous-liability, negligence-structure, causation]
+    scholars: [roxin, lao-dongyan, che-hao]
+    needsSource: true
+
+relations:
+  - from: temporal-spatial-scope
+    to: legality
+    type: derived_from
+    description: 禁止不利溯及与明确管辖边界是罪刑法定自由保障机能的直接展开。
+    needsSource: true
+
+  - from: objective-punishment-conditions
+    to: crime-system
+    type: part_of
+    description: 客观处罚条件与阻却刑罚事由位于不法与责任之外的需罚性补充层。
+    needsSource: true
+
+  - from: sentencing-dogmatics
+    to: punishment-justification
+    type: derived_from
+    description: 自首从宽、累犯从重与数罪并罚均受报应责任上限与预防目的双重支配。
+    needsSource: true
+
+  - from: corporate-compliance
+    to: corporate-liability
+    type: derived_from
+    description: 组织体责任论为有效合规计划排除单位自身组织过错提供了教义学支点。
+    needsSource: true
+
+  - from: ai-autonomous-liability
+    to: negligence-structure
+    type: derived_from
+    description: 自动驾驶与算法事故的核心难题在于重塑新过失论下的允许风险与信赖原则。
+    needsSource: true
+
+  - from: ai-autonomous-liability
+    to: causation
+    type: derived_from
+    description: 算法黑箱与人机接管交织迫使客观归责在多主体风险管辖中划清界限。
+    needsSource: true
+
+questions:
+  # ==================== 1. 刑法的时间与空间效力 ====================
+  - id: q-retroactivity-judicial-interp
+    concept: temporal-spatial-scope
+    text: 最高司法机关出台新的不利于被告人的司法解释时，能否溯及适用于解释发布前实施的行为？
+    aliases:
+      - 司法解释溯及力
+      - 不利司法解释能否溯及既往
+    level: applied
+    summary: 传统「附随说」认为司法解释只是阐明既有法律原意故当然溯及法律生效之日；罪刑法定派则批判许多司法解释实质创设了新入罪标准，严禁溯及既往。
+    answers:
+      - id: forbid-retroactive
+        label: 禁止不利溯及说（视同新法）
+        summary: 司法解释直接左右公民对可罚性的现实预测，凡实质扩张处罚范围或提高量刑标准的新解释，均应受禁止溯及既往约束。
+      - id: distinguish-first-vs-changed
+        label: 区分首次解释与变更解释说
+        summary: 对原无解释的条文作出首次解释的，原则溯及适用；变更既有司法解释且更重时，采从旧兼从轻禁止溯及。
+      - id: allow-clarification
+        label: 附随法律效力溯及说
+        summary: 司法解释不创设新法而仅揭示条文固有含义，其效力自所解释法律施行之日起自动生效。
+    needsSource: true
+
+  - id: q-lenient-law-comparison
+    concept: temporal-spatial-scope
+    text: 适用「从旧兼从轻」原则比较新旧刑法轻重时，应按法定刑上限、具体个案宣告刑，还是整体法条综合比较？
+    aliases:
+      - 从旧兼从轻比较标准
+      - 新旧法轻重比较
+    level: applied
+    summary: 当新法提高了构成要件门槛但同时提高了法定最高刑、或缩减了罚金却延长了追诉时效时，如何确定哪一部法律对被告人「更轻」？
+    answers:
+      - id: concrete-case-result
+        label: 具体个案裁判结果整体比较说
+        summary: 立足本案全部事实分别套用旧法与新法完整推演最终宣告刑与法律后果，择取对本案被告人实际更有利的整套法条（禁止拼凑挑选）。
+      - id: statutory-range
+        label: 法定刑幅抽象比较说
+        summary: 优先比较条文对应的法定最高刑与最低刑，仅在主刑相同再比较附加刑与构成门槛。
+      - id: no-cherry-picking
+        label: 分项独立择轻说
+        summary: 在罪名定性、量刑情节与追诉时效等相对独立制度上分别适用对被告人最有利的新旧规定。
+    needsSource: true
+
+  - id: q-cyber-territorial-jurisdiction
+    concept: temporal-spatial-scope
+    text: 跨国网络犯罪（服务器在境外、被害人或数据节点在境内）如何界定属地管辖中的「犯罪地」？
+    aliases:
+      - 网络犯罪属地管辖
+      - 跨国网络犯罪地
+    level: applied
+    summary: 互联网打破了物理国界，如果只要网页可被境内访问就主张属地管辖，极易导致无限扩张管辖权与国际司法冲突。
+    answers:
+      - id: substantial-link
+        label: 实质关联与定向侵害说
+        summary: 除行为地与传统实害结果地外，境外网络行为须针对境内特定目标、境内系统或对境内法益产生实质直接影响方具属地管辖权。
+      - id: result-or-node
+        label: 宽泛节点与访问地管辖说
+        summary: 凡用于犯罪的网络服务器、传输节点、被害人受骗点击地或资金流经地位于境内的，均属犯罪地而享有属地管辖权。
+      - id: strict-conduct-target
+        label: 严格实行行为与直接结果地限定说
+        summary: 严守属地原则初衷，仅行为人物理身处境内或构成要件直接危害结果发生于境内时主张属地管辖，其余交由保护或属人管辖处理。
+    needsSource: true
+
+  # ==================== 2. 客观处罚条件与阻却刑罚事由 ====================
+  - id: q-obj-punishment-cond-legitimacy
+    concept: objective-punishment-conditions
+    text: 客观处罚条件（无需行为人故意过失认识即可触发处罚的客观要件）是否违背责任主义原则？
+    aliases:
+      - 客观处罚条件与责任主义
+      - 真正客观处罚条件
+    level: intermediate
+    summary: 若不要求行为人认识即可决定是否受罚，客观处罚条件极易沦为规避责任主义的「隐藏结果责任」；支持者则将其严格限定为「限制处罚的政策阀门」。
+    answers:
+      - id: policy-filter-compatible
+        label: 限缩性政策阀门兼容说
+        summary: 仅当行为本身已完整具备值得科刑的不法与责任、客观处罚条件纯粹用于进一步缩减处罚范围时，才与责任主义兼容。
+      - id: true-unrecht-limit
+        label: 实质不法要素还原说
+        summary: 凡实质提升行为不法分量的后果（如严重伤亡、巨额损失）均属构成要件结果而非客观处罚条件，必须受故意或过失覆盖。
+      - id: reject-as-strict
+        label: 彻底废除说
+        summary: 一切决定有罪与否的客观事实均须接受责任主义检验，刑法教义学不应容忍脱离罪过的客观处罚条件。
+    needsSource: true
+
+  - id: q-amount-element-or-opc
+    concept: objective-punishment-conditions
+    text: 我国刑法分则中「数额较大」「情节严重」究竟属于构成要件要素（须具认识），还是不要求认识的客观处罚条件？
+    aliases:
+      - 数额较大是否是客观处罚条件
+      - 情节严重的体系地位
+    level: applied
+    summary: 例如小偷误以为偷的是一枚价值数百元的普通铜戒指，实则系价值十万元的文物，是否因欠缺对「数额巨大」的认识而阻却加重故意？
+    answers:
+      - id: tatbestand-element
+        label: 构成要件要素说（须具概括认识）
+        summary: 数额与情节直接决定不法程度与法定刑档次，属于构成要件要素，要求行为人具备相应概括认识或预见可能性，防止客观归罪。
+      - id: mixed-threshold
+        label: 区分定罪门槛与升格数额说
+        summary: 入罪门槛侧重体现不法类型的下限可作适度规范化，而大幅抬高法定刑的「数额巨大 / 特别巨大」必须要求行为人具有认识或过失。
+      - id: obj-condition
+        label: 客观处罚条件说
+        summary: 立法设定数额门槛旨在过滤微罪，只需行为人具备基本犯罪故意，实际数额超出预期不影响按实际数额既遂定罪。
+    needsSource: true
+
+  - id: q-personal-exemptions
+    concept: objective-punishment-conditions
+    text: 亲属间盗窃从宽、中止免罚或自首减免等「一身专属阻却或减轻刑罚事由」，在共同犯罪中为何不及于其他共犯？
+    aliases:
+      - 一身专属阻却刑罚事由
+      - 个人刑罚阻却事由与共犯
+    level: applied
+    summary: 儿子勾结外人盗窃父亲巨额财物，儿子可能获亲属盗窃宽宥，但外人为何不能搭便车？背后体现不法连带与个人需罚性个别化的区分。
+    answers:
+      - id: individual-policy-only
+        label: 个人政策与个别预防专属说
+        summary: 此类事由并不消除行为客观上的法益侵害不法，仅针对特定行为人基于家庭伦理或个体预防需要免减刑罚，故绝不连带惠及他人。
+      - id: culpability-linked
+        label: 个别责任减损说
+        summary: 责任及个人可非难性严格依附于每个参与人自身，不适用共犯不法从属与连带规则。
+    needsSource: true
+
+  # ==================== 3. 量刑教义学：自首、立功与累犯 ====================
+  - id: q-voluntary-surrender-essence
+    concept: sentencing-dogmatics
+    text: 自首制度之所以给予大幅从宽处罚，其核心根据是责任减少（悔罪）、预防必要性下降，还是节约司法资源与鼓励揭发？
+    aliases:
+      - 自首从宽的根据
+      - 为什么自首可以从轻减轻
+    level: intermediate
+    summary: 厘清自首的教义学根据，直接决定「形迹可疑被盘问后如实交代」「投案后仅对法律性质辩解」能否成立自首。
+    answers:
+      - id: prevention-and-efficiency
+        label: 特殊预防必要性降低＋司法功利结合说
+        summary: 主动归案受审表明人身危险性与再犯可能大幅降低，同时显著节约侦查成本、鼓励犯罪人回归合法轨道。
+      - id: culpability-reduction
+        label: 责任非难减少说
+        summary: 事后真诚悔罪并主动承担后果，实质降低了行为人应受的整体规范非难程度。
+      - id: combined-policy
+        label: 不法不变、需罚性综合下降说
+        summary: 自首不改变既遂犯罪的不法分量，而是从降低预防必要性与刑事政策激励双维度显著减少需罚性。
+    needsSource: true
+
+  - id: q-recidivism-justification
+    concept: sentencing-dogmatics
+    text: 累犯从重处罚是否构成对前罪的「重复评价」？其正当化依据究竟是行为人更高的再犯预防需要，还是无视警告的加重非难？
+    aliases:
+      - 累犯从重的正当化根据
+      - 累犯是否违反禁止重复评价
+    level: intermediate
+    summary: 前罪已服刑完毕，后罪再因有前科而加重处罚，始终面临「是否对同一前罪处罚两次」的宪法与报应论质问。
+    answers:
+      - id: warning-disregard-culp
+        label: 无视刑罚警告的责任加重说
+        summary: 从重并非再次惩罚前罪，而是非难行为人在刚刚经受过严肃刑罚警示后仍公然蔑视法规范，表明对后罪的规范非难程度更高。
+      - id: special-prevention
+        label: 特殊预防必要性加重说
+        summary: 短期内再次故意犯罪证明行为人再犯危险显著升高，需要在责任刑幅度内偏上限配置刑罚以实现特殊预防。
+      - id: reject-as-double
+        label: 怀疑与严格限缩说（警惕重复评价）
+        summary: 报应论者警惕累犯制度实质滑向行为人刑法与双重评价，主张仅限同质故意重罪且严格限定从重幅度。
+    needsSource: true
+
+  - id: q-concurrence-sentencing-method
+    concept: sentencing-dogmatics
+    text: 数罪并罚中「限制加重原则」如何平衡重罪吸收带来的「附赠犯罪效应」与机械相加导致的过苛重刑？
+    aliases:
+      - 数罪并罚限制加重原则
+      - 总和刑期与最高刑期
+    level: applied
+    summary: 犯五起盗窃或数起轻罪若机械累加刑期可能超过故意杀人，而若仅按最重一罪吸收则等于鼓励「既然已犯重罪不妨再多犯几起轻罪」。
+    answers:
+      - id: normative-overall-evaluation
+        label: 整体罪责递减评估说
+        summary: 在最高单罪刑期以上、总和刑期以下，对数罪所体现的整体不法与责任作边际递减的综合裁量，避免刑罚痛苦呈指数级失衡。
+      - id: proportional-discount
+        label: 基准刑累进折算说
+        summary: 以最重之罪为基准，其余各罪按规范比例递减累加并受法定最高年限封顶，提升量刑透明度与可预测性。
+      - id: strict-cap
+        label: 严格法定封顶防线说
+        summary: 严守有期徒刑并罚法定上限作为人道主义底线，防止实质终身监禁绕过死刑与无期徒刑的严格程序门槛。
+    needsSource: true
+
+  # ==================== 4. 企业刑事合规与单位归责边界 ====================
+  - id: q-compliance-dogmatic-place
+    concept: corporate-compliance
+    text: 有效的事前企业刑事合规计划在犯罪论体系中居于何种地位：排除单位构成要件客观归责、阻却单位责任，还是仅作为量刑与程序不起诉依据？
+    aliases:
+      - 刑事合规的体系地位
+      - 事前合规出罪根据
+    level: intermediate
+    summary: 若企业已建立真正落地而非「纸面合规」的风控体系，却仍被个别越权员工拖入单位犯罪，实体刑法应在哪一阶层为合规企业打开出罪之门？
+    answers:
+      - id: exclude-org-fault
+        label: 阻却单位自身组织责任说
+        summary: 依组织体责任论，单位独立承担的是「组织管理缺陷过错」；建立并有效运转合规体系即证明单位欠缺组织过错，直接阻却单位责任。
+      - id: exclude-imputation
+        label: 排除单位客观归责（允许风险）说
+        summary: 事前有效合规表明企业已履行法规范要求的组织监督注意义务，未创设法所不允许的业务风险，直接在构成要件客观归责阶段出罪。
+      - id: procedural-sentencing-only
+        label: 程序不起诉与量刑从宽说
+        summary: 在现行法未明文增设合规出罪事由前，合规计划主要在审查起诉阶段发挥合规不起诉功能，或在审判阶段作为大幅减轻罚金的量刑情节。
+    needsSource: true
+
+  - id: q-corporate-vs-employee-boundary
+    concept: corporate-compliance
+    text: 单位员工为提升业绩实施商业贿赂或数据违规，但公司已建立并执行严密合规禁令时，应如何切割员工个人犯罪与单位犯罪？
+    aliases:
+      - 员工越权犯罪与单位犯罪切割
+      - 单位合规防火墙
+    level: applied
+    summary: 传统实务往往「只要利益归公司就定单位犯罪」，导致守法大企业动辄因基层业务员私下飞单行贿而全盘担责。
+    answers:
+      - id: compliance-firewall
+        label: 有效合规防火墙切割说
+        summary: 只要公司确立了明确禁令、实质审计与问责机制，基层员工隐蔽绕开风控实施违规即属偏离组织意志的个人犯罪，不归责于单位。
+      - id: collective-will-test
+        label: 集体决策与默许纵容检验说
+        summary: 检验违规行为是源于公司管理层集体决策、指标倒逼默许，还是纯属员工个人擅断；存在实质默许时仍成立单位犯罪。
+      - id: benefit-attribution
+        label: 利益归属决定说
+        summary: 只要犯罪所得主要归属单位且以单位名义对外实施，即构成单位犯罪，事前合规仅作量刑考量。
+    needsSource: true
+
+  - id: q-compliance-remediation
+    concept: corporate-compliance
+    text: 涉案企业事后开展合规整改并验收合格的，其宽宥处理的实体法依据是什么？
+    aliases:
+      - 事后合规整改宽宥根据
+      - 合规不起诉的实体法依据
+    level: applied
+    summary: 犯罪既已发生，事后整改何以能让企业免于起诉或大幅轻判？若缺乏清晰实体法根据，极易引发「花钱买平安」的平等性质疑。
+    answers:
+      - id: special-prevention-drop
+        label: 特殊预防必要性显著消除说
+        summary: 整改彻底修补了导致犯罪的内部治理漏洞，使企业再犯风险大幅消弭，依预防刑论不再具备科处严厉刑罚的必要。
+      - id: restorative-justice
+        label: 恢复性司法与法益修复说
+        summary: 企业通过退赃退赔、补缴税款与治理重构实质修复受损法益与社会公共利益，符合刑法谦抑性与公共利益权衡。
+      - id: statutory-leniency
+        label: 认罪认罚与法定酌定从宽框架说
+        summary: 事后整改本身不能推翻既遂犯罪构成，须严格在法定不起诉门槛、认罪认罚从宽及刑罚裁量框架内规范适用。
+    needsSource: true
+
+  # ==================== 5. 人工智能与自动驾驶刑事归责 ====================
+  - id: q-autonomous-driving-fault
+    concept: ai-autonomous-liability
+    text: L3 以上自动驾驶车辆开启智驾模式后发生致命事故，驾驶人、车企研发者与算法供应商之间的注意义务与信赖原则应如何划分？
+    aliases:
+      - 自动驾驶事故刑事责任
+      - 智驾过失归责
+    level: applied
+    summary: 随着车辆控制权逐步从人类向算法让渡，传统的「驾驶员全责」框架面临解体，如何在鼓励技术创新与守护生命安全之间重画过失归责边界？
+    answers:
+      - id: layered-role-trust
+        label: 分层角色与双向信赖原则说
+        summary: 在系统设计运行域内，驾驶人有权信赖合规智驾系统正常运行，仅负及时响应接管提示的注意义务；研发与车企则对超出允许风险的设计缺陷与夸大宣传担责。
+      - id: driver-final-guarantor
+        label: 驾驶人兜底保证人说
+        summary: 在完全无人驾驶（L5）成熟前，座舱内自然人始终是车辆危险的最终监督保证人，不得以开启智驾完全免除持续观察与避险义务。
+      - id: manufacturer-product-duty
+        label: 研发制造者核心风险管辖说
+        summary: 自动驾驶开启后实质控制危险源的是算法与硬件制造方，车企与系统商应承担更高标准的测试验证、安全冗余与缺陷召回注意义务。
+    needsSource: true
+
+  - id: q-ai-blackbox-foreseeability
+    concept: ai-autonomous-liability
+    text: 深度神经网络的「算法黑箱」特性导致研发者难以逐一预见特定异常输出时，是否阻却过失犯的预见可能性？
+    aliases:
+      - 算法黑箱与预见可能性
+      - AI不可解释性与过失犯
+    level: intermediate
+    summary: 深度学习模型参数海量且决策逻辑不透明；若要求具体预见每一次「幻觉」或误判，则研发者永远脱罪，若泛化抽象预见则可能扼杀人工智能发展。
+    answers:
+      - id: permitted-risk-standard
+        label: 行业安全标准与允许风险界定说
+        summary: 不苛求预见具体单次黑箱决策细节，而是审查部署前是否通过了符合当前科技水平的红队测试、安全护栏与置信度兜底；合规范围内属法所容许的风险。
+      - id: general-risk-foreseeable
+        label: 类型化危惧风险可预见说
+        summary: 只要研发者明知系统在特定高危场景（医疗、交通）存在不可控误判概率却仍强行上线，即具备类型化预见可能性，不能借黑箱免责。
+      - id: strict-concrete-foresee
+        label: 严格具体因果预见否定说
+        summary: 严守过失责任主义，对科学界普遍无法预测也无法经常规测试发现的偶发算法涌现错误，应否定预见可能性与结果回避可能性。
+    needsSource: true
+
+  - id: q-ai-tool-or-agent
+    concept: ai-autonomous-liability
+    text: 行为人利用大语言模型或深度伪造工具自动批量生成诈骗话术或虚假色情影像时，应按工具论（直接正犯）还是需重构网络共同犯罪与监管义务？
+    aliases:
+      - 生成式AI犯罪定性
+      - 深度伪造刑法归责
+    level: applied
+    summary: 当 AI 成为犯罪倍增器时，使用者显然是正犯，而真正棘手的教义学挑战在于开源模型作者与 API 平台在何种界限下跨过中立技术提供红线。
+    answers:
+      - id: instrument-direct-principal
+        label: AI工具论＋开源平台中立帮助限缩说
+        summary: 人工智能不具独立刑事主体资格，恶意使用者系直接正犯；通用大模型提供者原则受中立帮助与技术中立保护，仅针对专门去除安全护栏的定制黑产模型追责。
+      - id: platform-duty-framework
+        label: 平台安全护栏与不作为保证人义务说
+        summary: 除追究使用者直接正犯外，高风险生成式 AI 平台负有内容标识、防深度伪造滥用与接举报即封禁的法定义务，拒不履行的可构成不作为或拒不履行网络安全管理义务罪。
+    needsSource: true
+
+prerequisites:
+  # ---- 1. 刑法的时间与空间效力 ----
+  - question: q-retroactivity-judicial-interp
+    requires: q-legality-basis
+    kind: foundational
+    why: 禁止不利司法解释溯及既往，根植于罪刑法定保障公民行动预测可能性的自由主义基石。
+    branches:
+      - answer: liberal
+        leadsTo: 公民只能依据行为时可预见的法律与司法尺度安排行动，故严禁扩张处罚范围的新解释溯及既往
+      - answer: democratic
+        leadsTo: 司法机关本就无权越界造法，凡实质改变入罪边界的解释不得借「阐明原意」绕过禁止溯及红线
+      - answer: both
+        leadsTo: 兼顾立法权威与国民预测可能性，至少在变更既有解释加重处罚时必须严守从旧兼从轻
+    needsSource: true
+
+  - question: q-retroactivity-judicial-interp
+    requires: q-formal-material
+    kind: systematic
+    why: 形式解释论与实质解释论对司法解释是否具有「准立法」效果的敏感度截然不同。
+    branches:
+      - answer: formal
+        leadsTo: 高度警惕司法解释以实质处罚必要扩张入罪，力主将不利新解释视同新法禁止溯及
+      - answer: material
+        leadsTo: 若新解释严格落在原条文可能文义之内，往往倾向区分首次解释与变更解释处理
+    needsSource: true
+
+  - question: q-lenient-law-comparison
+    requires: q-legality-basis
+    kind: foundational
+    why: 从旧兼从轻本身是禁止溯及既往原则的有利例外，如何比较轻重必须回归保障被告人实质自由的初衷。
+    branches:
+      - answer: liberal
+        leadsTo: 强调立足个案具体裁判后果作整体比较，确保被告人切实享受有利修法且不被择重拼凑
+      - answer: both
+        leadsTo: 既尊重整体法条体系（禁止拼凑挑选），又以具体个案最终处遇为轻重裁断基准
+    needsSource: true
+
+  - question: q-cyber-territorial-jurisdiction
+    requires: q-legality-basis
+    kind: foundational
+    why: 空间效力界定了国家刑罚权的外部边界，防止跨国数字空间中属地管辖无限制膨胀侵犯合理预期。
+    branches:
+      - answer: liberal
+        leadsTo: 主张「实质关联与定向侵害」标准，拒绝仅因境外网页可被境内打开就主张属地管辖
+      - answer: both
+        leadsTo: 平衡国家法益保护主权与国际司法礼让，在实质损害境内法益时肯定属地管辖
+    needsSource: true
+
+  - question: q-cyber-territorial-jurisdiction
+    requires: q-data-rechtsgut-nature
+    kind: conceptual
+    why: 数据法益的定位决定了境外服务器或跨境数据流动在哪一环节触发境内法益侵害结果。
+    branches:
+      - answer: dual-layered-interest
+        leadsTo: 当境外操作直接损害境内公民隐私或财产时，实质侵害结果落入境内从而确立属地管辖
+      - answer: data-security-order
+        leadsTo: 只要境内网络节点或信息系统访问安全秩序受冲击即成立犯罪地
+    needsSource: true
+
+  # ---- 2. 客观处罚条件与阻却刑罚事由 ----
+  - question: q-obj-punishment-cond-legitimacy
+    requires: q-culp-essence
+    kind: foundational
+    why: 责任主义要求任何影响可罚性的实质不法事实均须经由故意或过失非难，这是审视客观处罚条件正当性的最高标尺。
+    branches:
+      - answer: normative
+        leadsTo: 严格将客观处罚条件限缩为纯政策性出罪阀门，凡加重不法的后果均须还原为构成要件要素
+      - answer: functional
+        leadsTo: 在「答责性 / 需罚性」层面容许基于预防必要性与政策过滤的有限客观处罚条件
+    needsSource: true
+
+  - question: q-obj-punishment-cond-legitimacy
+    requires: q-system-structure
+    kind: systematic
+    why: 只有在阶层式犯罪论体系中，才清晰区分「构成要件不法」「责任」与「不法责任之外的需罚性条件」。
+    branches:
+      - answer: tripartite
+        leadsTo: 在三阶层之外谨慎设置需罚性补充层，严防客观处罚条件侵蚀构成要件与责任阶层
+      - answer: four-elements
+        leadsTo: 平面体系较难界分构成要件结果与客观处罚条件，容易模糊数额认识错误的处理
+    needsSource: true
+
+  - question: q-amount-element-or-opc
+    requires: q-obj-punishment-cond-legitimacy
+    kind: logical
+    why: 对客观处罚条件能否正当存在的立场，直接决定「数额较大 / 情节严重」是否允许免除故意认识检验。
+    branches:
+      - answer: true-unrecht-limit
+        leadsTo: 数额直接体现财产不法大小，必属构成要件要素，要求行为人具备相应概括认识或预见可能
+      - answer: policy-filter-compatible
+        leadsTo: 倾向区分基本定罪门槛（具政策过滤色彩）与升格法定刑数额（严格须具认识或过失）
+    needsSource: true
+
+  - question: q-personal-exemptions
+    requires: q-comp-accessory
+    kind: systematic
+    why: 限制从属性把共犯连带限定在「不法」阶层，不法与责任之后的个人阻却刑罚事由天然仅针对个人生效。
+    branches:
+      - answer: limited
+        leadsTo: 既然正犯的盗窃或侵害行为本身完全构成不法，亲属免责或自首等个人事由绝不阻断其他共犯的从属成立
+      - answer: minimal
+        leadsTo: 同样在构成要件该当与不法之后严格切割个人政策性优待
+    needsSource: true
+
+  # ---- 3. 量刑教义学：自首、立功与累犯 ----
+  - question: q-voluntary-surrender-essence
+    requires: q-punish-basis
+    kind: foundational
+    why: 刑罚正当化究竟侧重报应还是预防，直接决定了事后投案自首为什么能够大幅减免刑罚。
+    branches:
+      - answer: retribution
+        leadsTo: 倾向从悔罪表明主观责任与规范非难减轻来解释自首从宽
+      - answer: special-prevention
+        leadsTo: 强调主动投案说明行为人再犯危险大幅下降，特殊预防必要性锐减
+      - answer: union
+        leadsTo: 结合特殊预防必要性下降与节约司法资源、激励守法回归的综合刑事政策
+    needsSource: true
+
+  - question: q-recidivism-justification
+    requires: q-punish-basis
+    kind: foundational
+    why: 报应论与预防论在累犯从重问题上张力极大：前罪既已服刑清偿，凭什么加重后罪？
+    branches:
+      - answer: retribution
+        leadsTo: 警惕重复评价，唯有把累犯重构为「无视刑罚警告导致后罪责任加重」方具报应正当性，否则主张废除或严格限缩
+      - answer: special-prevention
+        leadsTo: 将累犯视作高度再犯危险的客观表征，以强化特殊预防需要正当化从重处罚
+      - answer: union
+        leadsTo: 要求在后罪责任刑上限之内综合警告非难与特殊预防必要性谨慎从重
+    needsSource: true
+
+  - question: q-recidivism-justification
+    requires: q-double-evaluation-prohibition
+    kind: logical
+    why: 累犯从重能否经受住禁止重复评价原则的拷问，关键在于区分「再罚前罪」与「评价后罪的规范蔑视度」。
+    branches:
+      - answer: strict-ban-on-elements
+        leadsTo: 严厉质疑宽泛累犯条款，要求仅对同质故意重罪作有限度加重
+      - answer: degree-excess-allowed
+        leadsTo: 允许在后罪责任幅度内考量前科所揭示的更高规范敌意与预防需要
+    needsSource: true
+
+  - question: q-concurrence-sentencing-method
+    requires: q-desert-limit
+    kind: foundational
+    why: 责任刑上限原则既禁止因机械相加制造违背比例的畸重刑期，也要求整体宣告刑充分反映数罪累积不法。
+    branches:
+      - answer: upper-limit
+        leadsTo: 在单罪最高刑与总和刑期之间以整体罪责边际递减裁量，兼顾责任上限与防止附赠犯罪效应
+      - answer: ground
+        leadsTo: 要求并罚刑期精准匹配全部数罪的综合应得报应分量
+    needsSource: true
+
+  - question: q-concurrence-sentencing-method
+    requires: q-crime-number-standard
+    kind: systematic
+    why: 一罪与数罪的划界标准越倾向认定数罪，就越依赖合理的限制加重原则避免量刑畸重。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 侵害多法益较易成立数罪，更需依托规范整体评估与递减折算维持罪刑均衡
+      - answer: act
+        leadsTo: 行为单复数划定明确数罪基础后，由限制加重与法定上限共同守住量刑比例
+    needsSource: true
+
+  # ---- 4. 企业刑事合规与单位归责边界 ----
+  - question: q-compliance-dogmatic-place
+    requires: q-corp-model
+    kind: foundational
+    why: 只有采纳「组织体责任论」，企业才能因其自身建立并运转有效合规体系而独立阻却组织过错。
+    branches:
+      - answer: organizational
+        leadsTo: 单位独立对自身「组织管理缺陷」负责，事前有效合规直接证明欠缺组织过错而阻却单位责任或客观归责
+      - answer: vicarious
+        leadsTo: 雇主无条件替员工职务行为代位担责时，事前合规难以实体出罪，多退居量刑减轻情节
+      - answer: identification
+        leadsTo: 高管实施犯罪即视同公司亲自犯罪，事前合规仅在约束中基层员工时发挥防火墙作用
+    needsSource: true
+
+  - question: q-corporate-vs-employee-boundary
+    requires: q-compliance-dogmatic-place
+    kind: logical
+    why: 事前合规的实体法定位直接决定它能否在员工越权犯罪与公司之间构筑真正的责任防火墙。
+    branches:
+      - answer: exclude-org-fault
+        leadsTo: 肯定有效合规防火墙：基层员工绕开严密风控违规的，仅追究个人责任而不牵连公司
+      - answer: exclude-imputation
+        leadsTo: 合规企业已尽风险管控义务，员工异常越权阻断对单位的客观归责
+      - answer: procedural-sentencing-only
+        leadsTo: 实体上仍按利益归属与单位意志判断是否定单位犯罪，合规整改转由不起诉与罚金从宽处理
+    needsSource: true
+
+  - question: q-compliance-remediation
+    requires: q-punish-basis
+    kind: foundational
+    why: 事后合规整改之所以能换取不起诉或大幅轻判，核心动力来自预防刑论与恢复性司法理念。
+    branches:
+      - answer: special-prevention
+        leadsTo: 整改根除了组织漏洞、消除了再犯危险，特殊预防必要性大幅下降构成最直接宽宥理由
+      - answer: union
+        leadsTo: 兼顾责任底线、法益修复与保就业稳经济的公共利益衡平
+    needsSource: true
+
+  # ---- 5. 人工智能与自动驾驶刑事归责 ----
+  - question: q-autonomous-driving-fault
+    requires: q-neg-structure
+    kind: foundational
+    why: 自动驾驶人机分工事故的过失归责，彻底建立在新过失论「允许风险＋信赖原则＋分层注意义务」框架之上。
+    branches:
+      - answer: new
+        leadsTo: 承认在合规运行域内存在允许风险与信赖原则，按研发方、车企与接管驾驶人分层划定注意义务
+      - answer: old
+        leadsTo: 侧重结果预见而弱化风险分配，易把全部兜底注意义务不合理地压在座舱驾驶人一人身上
+    needsSource: true
+
+  - question: q-autonomous-driving-fault
+    requires: q-causation-test
+    kind: systematic
+    why: 当系统缺陷与驾驶人未及时接管交织时，必须依靠客观归责的风险管辖与自我答责厘清主次归属。
+    branches:
+      - answer: imputation
+        leadsTo: 精细区分系统是否创设了超允许风险的缺陷、以及驾驶人未响应接管警告是否开启了独立致死风险
+      - answer: adequacy
+        leadsTo: 依一般社会对当前智驾技术成熟度的经验认知，判断系统失灵或驾驶人走神是否具相当性
+    needsSource: true
+
+  - question: q-ai-blackbox-foreseeability
+    requires: q-neg-standard
+    kind: foundational
+    why: 面对深度学习黑箱的不可解释性，过失预见可能性的尺度（一般科技标准还是具体个体能力）决定了研发者的刑事红线。
+    branches:
+      - answer: objective
+        leadsTo: 以当前人工智能行业通行安全评测与允许风险标准为基准，合规通过红队测试后偶发黑箱失误阻却过失
+      - answer: individual
+        leadsTo: 若顶尖研发团队凭借特殊专长已知悉高危涌现风险却隐瞒上线，依其个人更高能力肯定预见可能性
+    needsSource: true
+
+  - question: q-ai-tool-or-agent
+    requires: q-neutral-aiding-criterion
+    kind: systematic
+    why: 通用大模型与开源算法被下游用于电信诈骗或深度伪造时，模型提供者的责任界限正是中立帮助理论在 AI 时代的延续。
+    branches:
+      - answer: roxin-recognizable-purpose
+        leadsTo: 通用开源模型具合法主流用途，原则受中立帮助与信赖原则保护；专门去除安全护栏供黑产使用的则可罚
+      - answer: objective-risk-escalation
+        leadsTo: 聚焦模型架构是否具备恶意定制化属性及平台是否违反法定防滥用安全护栏义务
+      - answer: jakobs-social-role
+        leadsTo: 只要开源发布者处于标准科研与通用技术提供角色内，触发禁止溯及而不对下游恶意使用负责
+    needsSource: true
+
+dialogues:
+  # ==================== 21. 司法解释溯及力争鸣 ====================
+  - id: dlg-retroactivity-cn
+    title: 不利于被告人的新司法解释能否溯及既往？
+    concept: temporal-spatial-scope
+    jurisdictions: [cn]
+    summary: 围绕「两高」2001 年时间效力规定，中国刑法学界在形式罪刑法定保障与司法解释附随性之间展开了针锋相对的交锋。
+    turns:
+      - id: t1
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 司法解释在中国司法实践中实际发挥着直接决定定罪量刑的规范功能。当最高司法机关出台新的、明显扩张入罪范围或压低数额门槛的司法解释时，如果允许溯及适用于发布前的行为，实质上就是让公民为行为时根本无法预测的「事后法」买单，违背罪刑法定精神。
+      - id: t2
+        scholar: zhang-mingkai
+        work: zmk-shizhixing
+        year: 2011
+        claim: 必须区分「正确的文本解释」与「超越文义的造法」。如果首次出台的司法解释严格落在刑法条文原本的可能文义之内，只是澄清了法律原本就包含的含义，当然自法律施行之日起适用；唯有推翻旧解释、改采更严新解释时，因破坏了公民对旧解释的合理信赖，才必须禁止溯及既往。
+        respondsTo: t1
+      - id: t3
+        scholar: lao-dongyan
+        work: lao-gongnengzhuyi
+        year: 2020
+        claim: 关键不在于抽象争论司法解释是不是立法，而在于「国民预测可能性与信赖保护」是否实质受损。只要新的司法解释改变了社会一般人对特定行为边界的长期共识并显著加重处罚，哪怕此前没有明文旧解释，也应本着从旧兼从轻精神不予溯及。
+        respondsTo: t2
+      - id: t4
+        scholar: fu-liqing
+        work: fu-keguanguize
+        year: 2016
+        claim: 罪刑法定的核心在于保障自由而非便利追诉。在存疑的过渡案件中，对实质扩张可罚性的新司法解释坚持不溯及既往原则，不仅捍卫了法安定性，更能倒逼司法解释恪守解释边界、审慎克制。
+        respondsTo: t3
+    needsSource: true
+
+  # ==================== 22. 自动驾驶与人工智能刑事归责 ====================
+  - id: dlg-ai-liability
+    title: 自动驾驶致死与算法黑箱：谁来承担过失刑责？
+    concept: ai-autonomous-liability
+    jurisdictions: [de, cn]
+    summary: 当 L3/L4 级自动驾驶系统在复杂路况中做出致命误判，传统过失论、信赖原则与允许风险如何在人类驾驶人与算法研发者之间重新切分？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970b
+        year: 1970
+        claim: 现代科技社会不可能实现零风险。正如铁路、航空与现代医疗一样，只要自动驾驶技术总体上显著降低了交通事故死亡率并严格遵守经科学验证的安全研发标准，其残余的极小概率事故就属于「法所容许的风险」，不应事后以结果责任追究研发者过失。
+      - id: t2
+        scholar: lao-dongyan
+        work: lao-fengxianshehui
+        year: 2015
+        claim: 允许风险绝不等于放任企业把未经充分验证的半成品推上公共道路当「活体实验场」。针对深度神经网络的算法黑箱，刑法必须倒逼车企履行严格的前置安全护栏、场景限速与真实告知义务；凡以虚假宣传诱导驾驶人过度信赖而放弃监控的，研发与运营方即创设了法所不允许的风险。
+        respondsTo: t1
+      - id: t3
+        scholar: che-hao
+        work: che-beihairentongyi
+        year: 2017
+        claim: 在人机协同的 L3 阶段，关键是精准界定分层注意义务与双向信赖边界：系统正常接管期间驾驶人无需像人工驾驶般紧盯每一帧画面，但一旦系统发出清晰接管警示，风险管辖便重新切回驾驶人手中；而对于开源大模型被用于诈骗或深度伪造，则应坚持工具论与中立帮助防线，防止无边界株连基础研发者。
+        respondsTo: t2
+      - id: t4
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 从新过失论的行为规范视角看，刑法对自动驾驶与 AI 事故的介入必须保持高度谦抑：优先由行业准入规范、强制产品责任险与高额民事惩罚性赔偿消化技术试错成本，刑罚仅保留给明知重大致命缺陷仍拒不召回或刻意规避安全审查的严重失范行为。
+        respondsTo: t3
+    needsSource: true
+
+terms:
+  - id: term-from-old-lenient
+    term: 从旧兼从轻
+    original:
+      de: lex mitior
+    short: 行为后法律变更时原则适用旧法、但新法处罚更轻时适用新法的原则
+    definition: 罪刑法定原则在时间效力上的核心规则：禁止新法溯及既往加重处罚，但如果行为后裁判前生效的新法不认为是犯罪或处刑更轻，则基于谦抑与不再具预防必要而适用更轻的新法。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-judicial-interp-retro
+    term: 溯及既往
+    aliases: [司法解释溯及力]
+    original:
+      de: Rückwirkungsverbot
+    short: 新刑法或不利司法解释适用于其生效前已经实施行为的效力问题
+    definition: 罪刑法定原则禁止不利于被告人的法律及实质扩张入罪的新司法解释溯及既往；仅当新法更轻或去罪化时，依从旧兼从轻原则例外溯及适用。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-territorial-jurisdiction
+    term: 属地管辖
+    original:
+      de: Territorialitätsprinzip
+      en: Territorial Principle
+    short: 国家对凡在自己领域内发生犯罪行为或结果的案件享有刑事管辖的原则
+    definition: 刑法空间效力的基础原则。在跨国网络犯罪时代，如何防止将境内任何服务器节点或网页访问地无限扩张为「犯罪地」，需借助实质关联与定向侵害标准加以合理限定。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-personal-exemption
+    term: 一身专属阻却刑罚事由
+    original:
+      de: persönlicher Strafausschließungsgrund
+    short: 仅因特定人身份或事后态度而免除其本人刑罚、不及于共犯的事由
+    definition: 位于不法与责任之外的个人需罚性排除情形（如亲属间盗窃从宽、外交豁免或特定自首中止优待）。因不消除行为本身的客观不法，依限制从属性原则绝不惠及其他共同犯罪人。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-need-for-punishment
+    term: 需罚性
+    original:
+      de: Strafbedürftigkeit
+    short: 行为具备不法与责任后，从刑事政策与预防视角衡量是否需要科刑的尺度
+    definition: 当代阶层犯罪论与量刑教义学中的关键概念，用以解释客观处罚条件、一身专属阻却刑罚事由、自首大幅从宽与事后合规整改不起诉背后的政策过滤机能。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-voluntary-surrender
+    term: 自首
+    original:
+      ja: 自首
+    short: 犯罪后自动投案并如实供述自己罪行，依法可以从轻或减轻处罚的制度
+    definition: 量刑教义学的核心从宽事由，理论根据涵盖特殊预防必要性降低、悔罪减轻非难与节约国家侦查司法资源，实践中重点审查投案自动性与如实供述的范围边界。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-recidivism
+    term: 累犯
+    original:
+      de: Rückfall
+      ja: 累犯
+      en: Recidivism
+    short: 前罪刑罚执行完毕一定期限内再犯应当判处有期徒刑以上故意罪的从重制度
+    definition: 一般累犯要求前后均系故意重罪且间隔五年内；因前罪业已服刑完毕，其从重正当性须以「无视严肃刑罚警告所体现的更高规范敌意与再犯危险」加以解释，严防演变为重复评价。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-restricted-aggravation
+    term: 限制加重原则
+    original:
+      de: Asperationsprinzip
+    short: 数罪并罚时在数罪最高单刑以上、总和刑期以下并受上限封顶的量刑原则
+    definition: 既克服纯吸收原则纵容多犯轻罪的「附赠犯罪效应」，又避免机械相加原则酿成脱离整体罪责的畸重刑期，体现数罪整体非难边际递减的均衡逻辑。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-criminal-compliance
+    term: 企业刑事合规
+    aliases: [刑事合规]
+    original:
+      de: Criminal Compliance
+      en: Corporate Criminal Compliance
+    short: 企业为防范业务违法犯罪而建立的内部风控、审计与追责治理体系
+    definition: 在实体刑法中分为事前合规（有效合规计划可作为排除单位组织过错或客观归责的防火墙）与事后合规整改（通过修补组织漏洞消除再犯危险，获得不起诉或量刑宽宥）。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-org-fault
+    term: 组织过错
+    aliases: [组织管理缺陷]
+    original:
+      de: Organisationsverschulden
+    short: 单位因内部合规风控与监督体系存在结构性缺陷而独立承担的归责基础
+    definition: 组织体责任论的核心概念：单位并非无条件替个别越权员工代位担责，而是就自身「放任违规、缺少合规防火墙或激励扭曲」的独立组织管理过错接受刑事非难。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-permitted-risk
+    term: 允许风险
+    aliases: [法所容许的风险]
+    original:
+      de: erlaubtes Risiko
+      ja: 許された危険
+    short: 现代社会中有益于公共福祉且遵守安全规范、刑法予以容忍的残余危险
+    definition: 客观归责与新过失论的基石概念：交通出行、医疗手术、科研试验与自动驾驶均伴随固有风险；只要严格遵守行业安全注意规范，即使发生意外实害亦未创设法所不允许的风险而不构成犯罪。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-algorithm-blackbox
+    term: 算法黑箱
+    short: 深度神经网络因参数海量非线性叠加导致具体输出机理难以逐一解释的特性
+    definition: 人工智能刑事过失归责的前沿难题：当研发者难以事无巨细预见某次异常输出时，过失审查重心须转向部署前的红队安全验证、允许风险边界与高危场景兜底护栏。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-non-prosecution-compliance
+    term: 合规不起诉
+    short: 检察机关对涉案企业验收合规整改合格后依法作出的附条件不起诉决定
+    definition: 中国涉案企业合规改革的标志性机制，旨在兼顾惩治商业犯罪与挽救守法经营、维系就业与公共利益，其学理根基在于组织再犯危险消除与恢复性法益修复。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-compliance-firewall
+    term: 合规防火墙
+    short: 有效合规制度在守法企业与私自越权违规员工之间划出的刑事责任切割线
+    definition: 当企业已确立明确禁令、实质风控与惩戒机制，个别基层员工仍蓄意绕开监管实施商业贿赂或数据违规时，合规防火墙将其切割为个人犯罪，防止无辜企业陷入连坐追责。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-layered-duty
+    term: 分层注意义务
+    short: 在人机协同或多主体技术分工中依角色管辖分别配置的差异化安全义务
+    definition: 破解自动驾驶等复杂科技事故归责僵局的核心方法：研发制造方负责底层安全冗余与真实告知，驾驶人在合规智驾域内受信赖原则保护、仅负及时响应接管提示的注意义务。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-deepfake-tool
+    term: 深度伪造
+    original:
+      en: Deepfake
+    short: 利用深度学习生成高度逼真虚假音视频影像、易被滥用于诈骗或名誉侵害的技术
+    definition: 生成式人工智能滥用的典型案型：恶意制作传播者依工具论成立诈骗、诽谤或侮辱等罪的直接正犯，而通用模型与平台提供者的责任边界则依中立帮助与网络安全管理义务划定。
+    concept: ai-autonomous-liability
+    needsSource: true

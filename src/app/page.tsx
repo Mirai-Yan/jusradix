@@ -88,6 +88,9 @@ export default function Home() {
             <Link href="/roadmap/" className="ml-1 text-accent-ink hover:underline underline-offset-4">
               五阶大师路线
             </Link>
+            <Link href="/compare/" className="ml-1 text-accent-ink hover:underline underline-offset-4">
+              六法域横向对照
+            </Link>
           </div>
         </div>
       </section>
