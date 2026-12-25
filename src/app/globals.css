@@ -408,8 +408,15 @@ body::before {
   margin-top: 0.75em;
 }
 
-a {
-  color: inherit;
+@layer base {
+  a {
+    color: inherit;
+  }
+}
+.pill-active {
+  background: var(--accent);
+  color: var(--primary-ink);
+  font-weight: 500;
 }
 .link {
   color: var(--accent-ink);

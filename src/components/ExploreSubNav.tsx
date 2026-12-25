@@ -29,7 +29,7 @@ export default function ExploreSubNav() {
             aria-current={active ? "page" : undefined}
             className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
               active
-                ? "bg-accent font-medium text-[var(--primary-ink)]"
+                ? "pill-active"
                 : "text-ink-2 hover:bg-accent-soft hover:text-ink"
             }`}
           >

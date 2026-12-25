@@ -24,7 +24,7 @@ export default function AskModeSwitch() {
             aria-selected={active}
             className={`rounded-full px-3.5 py-1.5 transition-colors ${
               active
-                ? "bg-accent font-medium text-[var(--primary-ink)]"
+                ? "pill-active"
                 : "text-ink-2 hover:bg-accent-soft hover:text-ink"
             }`}
           >
