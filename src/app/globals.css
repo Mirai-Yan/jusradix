@@ -18,8 +18,9 @@
   --th-4: var(--jur-cn);
   --th-5: var(--jur-uk-ew);
   --th-6: var(--jur-us);
-  --font-serif: "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", "SimSun", serif;
-  --font-sans: "PingFang SC", "Hiragino Sans GB", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif;
+  --font-serif: "Newsreader", "Huiwen-mincho", "Songti SC", "Noto Serif SC", serif;
+  --font-sans: "Newsreader", "LXGW WenKai GB Screen", "LXGW WenKai", "PingFang SC", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
   accent-color: var(--accent);
 }
 
@@ -324,6 +325,7 @@
   --color-accent-ink: var(--accent-ink);
   --font-serif: var(--font-serif);
   --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
 }
 
 html {
@@ -336,8 +338,22 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
-  line-height: 1.65;
-  font-feature-settings: "tnum" 0;
+  line-height: 1.74;
+  font-feature-settings: "kern" 1;
+}
+
+/* 汇文明朝体自带铅印刀刻筋骨：关闭浏览器伪粗体合成，以标准字重与微调字距保留笔画摩擦力 */
+h1,
+h2,
+h3,
+.font-serif {
+  font-synthesis-weight: none;
+}
+
+h1,
+h2,
+.section-title {
+  letter-spacing: 0.018em;
 }
 body::before {
   content: "";

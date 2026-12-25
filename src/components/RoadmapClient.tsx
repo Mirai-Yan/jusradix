@@ -30,6 +30,7 @@ export type RoadmapStageData = {
   title: string;
   subtitle: string;
   goal: string;
+  primaryArea?: string;
   concepts: RoadmapConceptItem[];
   spectra: RoadmapSpectrumLink[];
   dialogues: RoadmapDialogueLink[];
@@ -286,6 +287,14 @@ export default function RoadmapClient({
                   <span className="font-mono tabular-nums text-ink-3">
                     {hydrated ? sDone : 0} / {s.concepts.length} ({hydrated ? sPct : 0}%)
                   </span>
+                  {s.primaryArea && (
+                    <Link
+                      href={`/practice/?area=${s.primaryArea}`}
+                      className="rounded-full border border-border px-2.5 py-0.5 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
+                    >
+                      验收本境 →
+                    </Link>
+                  )}
                   <button
                     type="button"
                     onClick={() => toggleStageAll(s)}
@@ -386,28 +395,6 @@ export default function RoadmapClient({
           );
         })}
       </div>
-
-      {/* 底部实战验收入口 */}
-      <section className="grid gap-4 border-t border-border pt-10 sm:grid-cols-3">
-        <Link href="/lens/" className="glass-card rounded-xl p-5 transition-transform hover:-translate-y-0.5">
-          <div className="font-serif text-base font-semibold text-ink">根据论透镜</div>
-          <p className="mt-1.5 text-xs leading-relaxed text-ink-2">
-            任选 {stats.theories} 个核心学说阵营之一，观察它如何在 {stats.questions} 道问题中推演出一套自洽结论。
-          </p>
-        </Link>
-        <Link href="/practice/" className="glass-card rounded-xl p-5 transition-transform hover:-translate-y-0.5">
-          <div className="font-serif text-base font-semibold text-ink">学说推演自测</div>
-          <p className="mt-1.5 text-xs leading-relaxed text-ink-2">
-            隐去结论自行推演立场，把被动记忆转化为真正的教义学推理肌肉。
-          </p>
-        </Link>
-        <Link href="/case/" className="glass-card rounded-xl p-5 transition-transform hover:-translate-y-0.5">
-          <div className="font-serif text-base font-semibold text-ink">实战案情解剖</div>
-          <p className="mt-1.5 text-xs leading-relaxed text-ink-2">
-            输入真实疑难案情，让系统定位争点并对照结果无价值、行为无价值与客观归责各说。
-          </p>
-        </Link>
-      </section>
     </div>
   );
 }

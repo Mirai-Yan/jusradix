@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ExploreSubNav from "@/components/ExploreSubNav";
 import { PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
@@ -8,6 +9,7 @@ export default function SpectraPage() {
   const ix = getIndex();
   return (
     <>
+      <ExploreSubNav />
       <PageHeader eyebrow="学术光谱" title="把学者放到一条轴上">
         <p className="text-ink-2">光谱上的每一个位置都是编者的解释性判断，不是事实陈述；每个位置都附有理由，可以逐条检验。</p>
       </PageHeader>

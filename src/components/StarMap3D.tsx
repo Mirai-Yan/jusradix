@@ -26,8 +26,7 @@ function makeSerifLabelSprite(
   anisotropy: number,
 ) {
   const fontSize = emphasized ? 52 : 44;
-  const weight = emphasized ? 600 : 400;
-  const font = `${weight} ${fontSize}px "Songti SC", "Noto Serif SC", "Source Han Serif SC", "STSong", serif`;
+  const font = `400 ${fontSize}px "Huiwen-mincho", "LXGW WenKai GB Screen", "Songti SC", "Noto Serif SC", serif`;
   const padX = 28;
   const padY = 20;
 

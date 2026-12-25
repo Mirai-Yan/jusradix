@@ -1,14 +1,14 @@
 import PracticeClient from "@/components/PracticeClient";
 import { PageHeader } from "@/components/ui";
 
-export const metadata = { title: "练习与自测" };
+export const metadata = { title: "检验" };
 
 export default function PracticePage() {
   return (
     <>
-      <PageHeader eyebrow="练习与自测" title="按学说推演，检验自己是否真的懂了">
-        <p className="max-w-3xl text-ink-2">
-          题目全部由知识库自动生成，不经过大模型：给定学说推结论、给定结论找学说、识别先决问题、判断学者的学说归属。每道题只有一个正确答案，答完附推演链与出处页面。
+      <PageHeader title="检验是不是真的学会了">
+        <p className="max-w-2xl text-sm text-ink-2">
+          用学说推演与记忆曲线揪出知识盲区；每个专题页内也能随时随堂自测。
         </p>
       </PageHeader>
       <PracticeClient />

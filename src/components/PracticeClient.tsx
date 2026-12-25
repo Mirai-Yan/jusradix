@@ -6,7 +6,6 @@ import type { Bundle } from "@/lib/bundle";
 import { allQuizItems, filterQuiz, pickQuiz, QUIZ_KIND_LABEL, type QuizItem } from "@/lib/quiz";
 import { AREA_LABEL, AREA_ORDER, type Area } from "@/lib/schema";
 import { readLocal, setSynced, SYNC_EVENT } from "@/lib/account";
-import { ONLINE_DEMO } from "@/lib/deploy";
 import {
   buildAreaHeatmap,
   countDue,
@@ -58,11 +57,11 @@ function record(item: QuizItem, ok: boolean) {
   }
 }
 
-const RATING_LABELS: { rating: SrsRating; label: string; hint: string }[] = [
-  { rating: 1, label: "重来", hint: "完全忘了" },
-  { rating: 2, label: "模糊", hint: "勉强想起" },
-  { rating: 3, label: "熟练", hint: "清晰推演" },
-  { rating: 4, label: "精通", hint: "一眼直觉" },
+const RATING_LABELS: { rating: SrsRating; label: string }[] = [
+  { rating: 1, label: "重来" },
+  { rating: 2, label: "模糊" },
+  { rating: 3, label: "熟练" },
+  { rating: 4, label: "精通" },
 ];
 
 export default function PracticeClient({ bundle }: { bundle?: Bundle }) {
@@ -72,10 +71,10 @@ export default function PracticeClient({ bundle }: { bundle?: Bundle }) {
 function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const ix = useBundleIndex(bundle);
   const all = useMemo(() => allQuizItems(ix), [ix]);
-  const [mode, setMode] = useState<PracticeMode>("srs");
   const [area, setArea] = useState<Area | "all">("all");
   const [foundation, setFoundation] = useState<string>("all");
-  const [verifiedOnly, setVerifiedOnly] = useState(false);
+  const [showCustom, setShowCustom] = useState(false);
+  const [showHeatmap, setShowHeatmap] = useState(false);
   const [round, setRound] = useState<QuizItem[] | null>(null);
   const [i, setI] = useState(0);
   const [chosen, setChosen] = useState<string | null>(null);
@@ -84,6 +83,20 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const [stats, setStats] = useState<PracticeStats | null>(null);
   const [srs, setSrs] = useState<SrsStore>({});
   const [nowTs, setNowTs] = useState<number>(0);
+
+  // 支持从「循序」路线带 ?area=xxx 一键验收本境
+  useEffect(() => {
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const a = sp.get("area");
+      if (a && AREA_ORDER.includes(a as Area)) {
+        setArea(a as Area);
+        setShowCustom(true);
+      }
+    } catch {
+      /* ignore */
+    }
+  }, []);
 
   useEffect(() => {
     setStats(readStats());
@@ -97,23 +110,18 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
     return () => window.removeEventListener(SYNC_EVENT, on);
   }, []);
 
-  const pool = useMemo(
-    () => filterQuiz(all, { area, foundation, verifiedOnly }),
-    [all, area, foundation, verifiedOnly],
-  );
+  const pool = useMemo(() => filterQuiz(all, { area, foundation, verifiedOnly: false }), [all, area, foundation]);
   const foundations = useMemo(() => [...new Set(ix.db.theories.map((t) => t.question))], [ix.db.theories]);
-  const dueCount = useMemo(() => (nowTs ? countDue(pool, srs, nowTs) : 0), [pool, srs, nowTs]);
+  const dueCount = useMemo(() => (nowTs ? countDue(all, srs, nowTs) : 0), [all, srs, nowTs]);
   const heatmap = useMemo(
     () => buildAreaHeatmap(all, srs, stats?.byArea ?? {}, nowTs || Date.now()),
     [all, srs, stats, nowTs],
   );
 
-  const startWith = (customMode?: PracticeMode, customArea?: Area | "all") => {
-    const useMode = customMode ?? mode;
-    const useArea = customArea ?? area;
+  const startWith = (useMode: PracticeMode, customArea?: Area | "all") => {
+    const targetArea = customArea ?? area;
     if (customArea !== undefined) setArea(customArea);
-    if (customMode !== undefined) setMode(customMode);
-    const targetPool = filterQuiz(all, { area: useArea, foundation, verifiedOnly });
+    const targetPool = filterQuiz(all, { area: targetArea, foundation, verifiedOnly: false });
     const now = Date.now();
     const nextRound =
       useMode === "srs"
@@ -140,9 +148,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   };
 
   const advance = (item: QuizItem, wasCorrect: boolean) => {
-    if (!rated) {
-      commitRating(item, wasCorrect ? 3 : 1);
-    }
+    if (!rated) commitRating(item, wasCorrect ? 3 : 1);
     setI((prev) => prev + 1);
     setChosen(null);
     setRated(false);
@@ -151,149 +157,185 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   if (!round)
     return (
       <div className="space-y-8">
-        {/* 练习模式切换（FSRS 间隔复习 / 薄弱专攻 / 自由推演） */}
-        <div className="glass-card space-y-5 rounded-2xl p-5 sm:p-6">
-          <div className="flex flex-wrap items-center gap-2 text-xs">
-            {(
-              [
-                { id: "srs", label: "间隔复习", badge: dueCount > 0 ? `${dueCount} 待复习` : "智能排程" },
-                { id: "weak", label: "薄弱专攻", badge: "易错优先" },
-                { id: "random", label: "自由推演", badge: "随机抽题" },
-              ] as const
-            ).map((m) => {
-              const on = mode === m.id;
-              return (
-                <button
-                  key={m.id}
-                  type="button"
-                  onClick={() => setMode(m.id)}
-                  className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-1.5 transition-colors ${
-                    on ? "bg-accent font-medium text-[var(--primary-ink)]" : "glass-pill text-ink-2 hover:text-ink"
-                  }`}
-                >
-                  <span>{m.label}</span>
-                  <span className={`font-mono text-[10px] ${on ? "opacity-80" : "text-ink-3"}`}>{m.badge}</span>
-                </button>
-              );
-            })}
-          </div>
-
-          <div className="flex flex-wrap items-center gap-3">
-            <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
-              <span className="shrink-0 text-ink-2">体系位置</span>
-              <GlassSelect
-                value={area}
-                onChange={(v) => setArea(v as Area | "all")}
-                ariaLabel="体系位置"
-                options={[
-                  { value: "all", label: "全部" },
-                  ...AREA_ORDER.map((a) => ({ value: a, label: AREA_LABEL[a] })),
-                ]}
-              />
-            </div>
-            <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
-              <span className="shrink-0 text-ink-2">根据论</span>
-              <GlassSelect
-                value={foundation}
-                onChange={(v) => setFoundation(v)}
-                ariaLabel="根据论"
-                options={[
-                  { value: "all", label: "不限" },
-                  ...foundations.map((q) => ({ value: q, label: ix.question.get(q)?.text ?? q })),
-                ]}
-                menuClassName="min-w-[18rem]"
-              />
-            </div>
-            <label className="flex items-center gap-1.5 text-sm text-ink-2">
-              <input type="checkbox" checked={verifiedOnly} onChange={(e) => setVerifiedOnly(e.target.checked)} />
-              只用已核实的内容出题
-            </label>
-          </div>
-
-          <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-4">
-            <p className="text-xs text-ink-3">
-              当前题池共 {pool.length} 道推演题，每组抽取 10 道。
-              {mode === "srs" && "依据 FSRS 遗忘曲线自动优先推送到期与未学卡片。"}
-              {mode === "weak" && "优先聚焦历史答错与难度最高的薄弱争点。"}
-              {foundation !== "all" && "（选定根据论时不出先决问题题型）"}
-            </p>
-            <div className="flex flex-wrap items-center gap-2">
-              <button
-                type="button"
-                disabled={pool.length === 0}
-                onClick={() => downloadTextFile("jusradix-anki.tsv", buildAnkiTsv(pool.slice(0, 120), ix), "text/tab-separated-values;charset=utf-8")}
-                className="glass-pill rounded-full px-3 py-1.5 text-xs text-ink-2 hover:text-ink disabled:opacity-40"
-              >
-                导出 Anki 卡片
-              </button>
-              <button
-                type="button"
-                disabled={pool.length === 0}
-                onClick={() => downloadTextFile("jusradix-obsidian.md", buildObsidianQuizMd(pool.slice(0, 60), ix), "text/markdown;charset=utf-8")}
-                className="glass-pill rounded-full px-3 py-1.5 text-xs text-ink-2 hover:text-ink disabled:opacity-40"
-              >
-                导出 Obsidian 笔记
-              </button>
-              <button className="btn btn-primary !rounded-full !px-5" disabled={pool.length === 0} onClick={() => startWith()}>
-                开始本组训练
-              </button>
-            </div>
-          </div>
-          {pool.length === 0 && verifiedOnly && (
-            <p className="text-xs text-ink-3">目前还没有已核实的内容可以出题，取消勾选后即可开始全库推演。</p>
-          )}
-        </div>
-
-        {/* 体系薄弱点掌握热力图 */}
-        <section className="space-y-4">
-          <div className="flex flex-wrap items-baseline justify-between gap-3">
+        {/* 极简三张验收卡：直接点击开测，零多余控件 */}
+        <section className="grid gap-4 md:grid-cols-3">
+          <button
+            type="button"
+            onClick={() => startWith("srs", "all")}
+            className="glass-card group flex flex-col justify-between rounded-2xl p-6 text-left transition-transform hover:-translate-y-0.5"
+          >
             <div>
-              <h2 className="font-serif text-lg font-bold text-ink">各卷掌握度与薄弱热力图</h2>
-              <p className="mt-0.5 text-xs text-ink-3">
-                结合答题正确率与 FSRS 记忆稳定性实时生成，点右侧按钮直接专攻薄弱分卷
+              <div className="flex items-center justify-between font-mono text-xs text-ink-3">
+                <span>01</span>
+                <span>{dueCount > 0 ? `${dueCount} 题到期` : "FSRS 排程"}</span>
+              </div>
+              <div className="mt-3 font-serif text-xl font-normal text-ink group-hover:underline underline-offset-4">
+                今日待复习
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-ink-2">
+                按遗忘曲线自动挑出快要忘掉的推演题，每组 10 题，保持长期记忆不生锈。
               </p>
             </div>
-            {stats && stats.answered > 0 && (
-              <div className="font-mono text-xs tabular-nums text-ink-2">
-                累计 {stats.answered} 题 &nbsp; 正确率 {Math.round((stats.correct / stats.answered) * 100)}%
-                &nbsp; 已建卡 {Object.keys(srs).length}
+            <div className="mt-5 text-xs font-medium text-ink">立即开始 →</div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => startWith("weak", "all")}
+            className="glass-card group flex flex-col justify-between rounded-2xl p-6 text-left transition-transform hover:-translate-y-0.5"
+          >
+            <div>
+              <div className="flex items-center justify-between font-mono text-xs text-ink-3">
+                <span>02</span>
+                <span>易错优先</span>
               </div>
-            )}
+              <div className="mt-3 font-serif text-xl font-normal text-ink group-hover:underline underline-offset-4">
+                专攻薄弱处
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-ink-2">
+                专门把答错过、回忆模糊的高难争点拎出来反复打磨，补齐体系短板。
+              </p>
+            </div>
+            <div className="mt-5 text-xs font-medium text-ink">直击薄弱 →</div>
+          </button>
+
+          <button
+            type="button"
+            onClick={() => setShowCustom((v) => !v)}
+            className="glass-card group flex flex-col justify-between rounded-2xl p-6 text-left transition-transform hover:-translate-y-0.5"
+          >
+            <div>
+              <div className="flex items-center justify-between font-mono text-xs text-ink-3">
+                <span>03</span>
+                <span>{all.length} 题库</span>
+              </div>
+              <div className="mt-3 font-serif text-xl font-normal text-ink group-hover:underline underline-offset-4">
+                按卷抽测与导出
+              </div>
+              <p className="mt-2 text-xs leading-relaxed text-ink-2">
+                指定某一分卷或根据论学说抽题验收，并可一键导出 Anki 卡片或 Obsidian 笔记。
+              </p>
+            </div>
+            <div className="mt-5 text-xs font-medium text-ink">{showCustom ? "收起筛选" : "展开范围 →"}</div>
+          </button>
+        </section>
+
+        {/* 按需展开的自定义范围与导出 */}
+        {showCustom && (
+          <section className="glass-card space-y-4 rounded-2xl p-5">
+            <div className="flex flex-wrap items-center gap-3">
+              <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+                <span className="shrink-0 text-ink-2">体系分卷</span>
+                <GlassSelect
+                  value={area}
+                  onChange={(v) => setArea(v as Area | "all")}
+                  ariaLabel="体系分卷"
+                  options={[
+                    { value: "all", label: "全部" },
+                    ...AREA_ORDER.map((a) => ({ value: a, label: AREA_LABEL[a] })),
+                  ]}
+                />
+              </div>
+              <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+                <span className="shrink-0 text-ink-2">根据论</span>
+                <GlassSelect
+                  value={foundation}
+                  onChange={(v) => setFoundation(v)}
+                  ariaLabel="根据论"
+                  options={[
+                    { value: "all", label: "不限" },
+                    ...foundations.map((q) => ({ value: q, label: ix.question.get(q)?.text ?? q })),
+                  ]}
+                  menuClassName="min-w-[18rem]"
+                />
+              </div>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-3 border-t border-border pt-3.5 text-xs">
+              <span className="text-ink-3">当前条件共 {pool.length} 题</span>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  disabled={pool.length === 0}
+                  onClick={() => downloadTextFile("jusradix-anki.tsv", buildAnkiTsv(pool.slice(0, 120), ix), "text/tab-separated-values;charset=utf-8")}
+                  className="glass-pill rounded-full px-3 py-1.5 text-ink-2 hover:text-ink disabled:opacity-40"
+                >
+                  导出 Anki
+                </button>
+                <button
+                  type="button"
+                  disabled={pool.length === 0}
+                  onClick={() => downloadTextFile("jusradix-obsidian.md", buildObsidianQuizMd(pool.slice(0, 60), ix), "text/markdown;charset=utf-8")}
+                  className="glass-pill rounded-full px-3 py-1.5 text-ink-2 hover:text-ink disabled:opacity-40"
+                >
+                  导出 Obsidian
+                </button>
+                <button
+                  type="button"
+                  disabled={pool.length === 0}
+                  onClick={() => startWith("random")}
+                  className="btn btn-primary !rounded-full !px-5"
+                >
+                  开始抽测
+                </button>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* 精简状态栏 + 折叠式 16 卷热力图 */}
+        <section className="border-t border-border pt-6">
+          <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
+            <div className="font-mono tabular-nums text-ink-3">
+              {stats && stats.answered > 0 ? (
+                <>
+                  累计检验 {stats.answered} 题 &nbsp; 正确率 {Math.round((stats.correct / stats.answered) * 100)}%
+                  &nbsp; 已入库 {Object.keys(srs).length} 张记忆卡
+                </>
+              ) : (
+                "尚未开始检验，记录自动保存在本地浏览器"
+              )}
+            </div>
+            <button
+              type="button"
+              onClick={() => setShowHeatmap((v) => !v)}
+              className="text-ink-2 hover:text-ink hover:underline"
+            >
+              {showHeatmap ? "收起各卷掌握热力图" : "查看 16 卷掌握热力图"}
+            </button>
           </div>
 
-          <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
-            {heatmap.map((h) => (
-              <div key={h.area} className="glass-card flex flex-col justify-between gap-2.5 rounded-xl p-3.5">
-                <div className="flex items-baseline justify-between gap-2">
-                  <span className="font-serif text-sm font-semibold text-ink">{AREA_LABEL[h.area]}</span>
-                  <span className="font-mono text-[11px] tabular-nums text-ink-3">
-                    {h.accuracy !== null ? `正确 ${h.accuracy}%` : `${h.reviewed}/${h.total} 题`}
-                  </span>
+          {showHeatmap && (
+            <div className="mt-4 grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+              {heatmap.map((h) => (
+                <div key={h.area} className="glass-card flex flex-col justify-between gap-2 rounded-xl p-3.5">
+                  <div className="flex items-baseline justify-between gap-2">
+                    <span className="font-serif text-sm text-ink">{AREA_LABEL[h.area]}</span>
+                    <span className="font-mono text-[11px] tabular-nums text-ink-3">
+                      {h.accuracy !== null ? `${h.accuracy}%` : `${h.reviewed}/${h.total}`}
+                    </span>
+                  </div>
+                  <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-2">
+                    <div
+                      className="h-full rounded-full bg-accent transition-[width] duration-300"
+                      style={{ width: `${Math.max(h.reviewed > 0 ? 6 : 0, h.mastery)}%`, opacity: 0.35 + (h.mastery / 100) * 0.65 }}
+                    />
+                  </div>
+                  <div className="flex items-center justify-between text-[11px] text-ink-3">
+                    <span className="font-mono tabular-nums">
+                      {h.due > 0 ? `${h.due} 待复习` : h.lapses > 0 ? `错 ${h.lapses} 次` : `${h.total} 题`}
+                    </span>
+                    <button
+                      type="button"
+                      onClick={() => startWith("weak", h.area)}
+                      className="text-ink-2 hover:text-ink hover:underline"
+                    >
+                      测此卷 →
+                    </button>
+                  </div>
                 </div>
-                <div className="h-1.5 w-full overflow-hidden rounded-full bg-surface-2">
-                  <div
-                    className="h-full rounded-full bg-accent transition-[width] duration-300"
-                    style={{ width: `${Math.max(h.reviewed > 0 ? 6 : 0, h.mastery)}%`, opacity: 0.35 + (h.mastery / 100) * 0.65 }}
-                  />
-                </div>
-                <div className="flex items-center justify-between text-[11px] text-ink-3">
-                  <span className="font-mono tabular-nums">
-                    {h.due > 0 ? `${h.due} 待复习` : h.lapses > 0 ? `错 ${h.lapses} 次` : `共 ${h.total} 题`}
-                  </span>
-                  <button
-                    type="button"
-                    onClick={() => startWith("weak", h.area)}
-                    className="text-ink-2 hover:text-ink hover:underline"
-                  >
-                    专攻此卷 →
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-          <p className="text-xs text-ink-3">
-            学习记录与记忆曲线保存在本地浏览器{ONLINE_DEMO ? "。" : <>，<a href="/login/" className="link">登录</a>后可跨设备同步。</>}
-          </p>
+              ))}
+            </div>
+          )}
         </section>
       </div>
     );
@@ -302,48 +344,44 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
     const ok = results.filter(Boolean).length;
     const wrongItems = round.filter((_, k) => !results[k]);
     return (
-      <div className="space-y-5">
-        <div className="glass-card rounded-2xl p-6">
-          <div className="text-xs text-ink-3">本组训练完成 · FSRS 复习队列已更新</div>
-          <h2 className="mt-1 font-serif text-2xl font-bold">
-            本组答对 {ok} / {round.length}
-          </h2>
-          <ul className="mt-4 space-y-2 text-sm">
-            {round.map((it, k) => (
-              <li key={it.id} className="flex gap-2">
-                <span className="mt-0.5" style={{ color: results[k] ? "var(--status-good)" : "var(--status-serious)" }}>
-                  {results[k] ? <IconCheck size={15} /> : <IconX size={15} />}
-                </span>
-                <span className="sr-only">{results[k] ? "答对" : "答错"}</span>
-                <Link href={it.links[0].href} className="hover:underline">
-                  {it.prompt}
-                </Link>
-              </li>
-            ))}
-          </ul>
-          <div className="mt-5 flex flex-wrap gap-2 border-t border-border pt-4">
-            <button className="btn btn-primary !rounded-full !px-5" onClick={() => startWith()}>
-              再来一组
+      <div className="glass-card rounded-2xl p-6">
+        <div className="text-xs text-ink-3">本组检验完成 · 记忆曲线已更新</div>
+        <h2 className="mt-1 font-serif text-2xl font-normal">
+          答对 {ok} / {round.length}
+        </h2>
+        <ul className="mt-4 space-y-2 text-sm">
+          {round.map((it, k) => (
+            <li key={it.id} className="flex gap-2">
+              <span className="mt-0.5 text-ink-2">{results[k] ? <IconCheck size={15} /> : <IconX size={15} />}</span>
+              <span className="sr-only">{results[k] ? "答对" : "答错"}</span>
+              <Link href={it.links[0].href} className="hover:underline">
+                {it.prompt}
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <div className="mt-5 flex flex-wrap gap-2 border-t border-border pt-4">
+          <button className="btn btn-primary !rounded-full !px-5" onClick={() => startWith("srs")}>
+            再来一组
+          </button>
+          <button className="btn !rounded-full" onClick={() => setRound(null)}>
+            返回检验页
+          </button>
+          {wrongItems.length > 0 && (
+            <button
+              type="button"
+              onClick={() =>
+                downloadTextFile(
+                  "jusradix-wrong-anki.tsv",
+                  buildAnkiTsv(wrongItems, ix),
+                  "text/tab-separated-values;charset=utf-8",
+                )
+              }
+              className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
+            >
+              导出 {wrongItems.length} 道错题至 Anki
             </button>
-            <button className="btn !rounded-full" onClick={() => setRound(null)}>
-              返回仪表盘
-            </button>
-            {wrongItems.length > 0 && (
-              <button
-                type="button"
-                onClick={() =>
-                  downloadTextFile(
-                    "jusradix-wrong-anki.tsv",
-                    buildAnkiTsv(wrongItems, ix),
-                    "text/tab-separated-values;charset=utf-8",
-                  )
-                }
-                className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
-              >
-                导出本组 {wrongItems.length} 道错题至 Anki
-              </button>
-            )}
-          </div>
+          )}
         </div>
       </div>
     );
@@ -372,7 +410,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
         )}
       </div>
       {it.context && <p className="text-sm text-ink-3">{it.context}</p>}
-      <h2 className="font-serif text-xl font-bold leading-snug">{it.prompt}</h2>
+      <h2 className="font-serif text-xl font-normal leading-snug">{it.prompt}</h2>
       <ul className="space-y-2" role="list">
         {it.options.map((o) => {
           const isCorrect = o.id === it.correct;
@@ -424,10 +462,9 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
             ))}
           </div>
 
-          {/* FSRS 记忆评级条：一键记录熟练度并安排下次复习 */}
           {previews && (
             <div className="border-t border-border pt-3.5">
-              <div className="mb-2 text-xs text-ink-3">选择回忆流畅度，安排下次 FSRS 间隔复习</div>
+              <div className="mb-2 text-xs text-ink-3">选择回忆流畅度，自动排程下次复习</div>
               <div className="grid grid-cols-2 gap-2 sm:grid-cols-4">
                 {RATING_LABELS.map((r) => (
                   <button
@@ -451,7 +488,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
 
           <div className="flex justify-end pt-1">
             <button className="btn btn-primary !rounded-full !px-5" onClick={() => advance(it, ok)}>
-              {i + 1 < round.length ? "直接下一题" : "查看本组结果"}
+              {i + 1 < round.length ? "直接下一题" : "查看结果"}
             </button>
           </div>
         </div>

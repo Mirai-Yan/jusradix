@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ExploreSubNav from "@/components/ExploreSubNav";
 import { LevelBadge, PageHeader, SectionTitle } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { AREA_LABEL, AREA_ORDER } from "@/lib/schema";
@@ -16,6 +17,7 @@ export default function ConceptsPage() {
   })).filter((g) => g.list.length > 0);
   return (
     <>
+      <ExploreSubNav />
       <PageHeader eyebrow="专题" title={`全部 ${ix.db.concepts.length} 个专题`}>
         <p className="text-ink-2">每个专题都有溯源、对话、谱系、关系与光谱，并拆成若干个可以提问的问句。</p>
       </PageHeader>

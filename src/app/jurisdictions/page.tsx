@@ -1,5 +1,6 @@
 import Link from "next/link";
 import EvolutionLanes from "@/components/EvolutionLanes";
+import ExploreSubNav from "@/components/ExploreSubNav";
 import { JurDot, PageHeader, SectionTitle } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { toLaneEvents } from "@/lib/view";
@@ -11,6 +12,7 @@ export default function JurisdictionsPage() {
   const jurs = [...ix.db.jurisdictions].sort((a, b) => a.order - b.order);
   return (
     <>
+      <ExploreSubNav />
       <PageHeader eyebrow="法域" title="两大法系、六个法域">
         <p className="text-ink-2">英美法系取英格兰与威尔士、美国；大陆法系取德国、日本、台湾地区、中国大陆。下图是全部演化事件，虚线是跨法域的继受与影响。</p>
       </PageHeader>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import CompareClient from "@/components/CompareClient";
+import ExploreSubNav from "@/components/ExploreSubNav";
 
 export const metadata: Metadata = {
   title: "六法域同题对照 — 法脉 刑法学",
@@ -9,6 +10,7 @@ export const metadata: Metadata = {
 export default function ComparePage() {
   return (
     <div className="space-y-8">
+      <ExploreSubNav />
       <header className="max-w-3xl">
         <div className="text-xs text-ink-3">比较刑法同屏视野</div>
         <h1 className="mt-2 font-serif text-3xl font-bold leading-tight text-ink sm:text-[34px]">

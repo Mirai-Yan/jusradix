@@ -1,4 +1,5 @@
 import Link from "next/link";
+import ExploreSubNav from "@/components/ExploreSubNav";
 import { JurDot, PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 
@@ -9,6 +10,7 @@ export default function ScholarsPage() {
   const jurs = [...ix.db.jurisdictions].sort((a, b) => a.order - b.order);
   return (
     <>
+      <ExploreSubNav />
       <PageHeader eyebrow="学者" title={`${ix.db.scholars.length} 位学者`}>
         <p className="text-ink-2">按法域与出生年份排列。生卒年与师承关系均待核实。</p>
       </PageHeader>

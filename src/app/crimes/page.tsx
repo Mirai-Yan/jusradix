@@ -1,4 +1,5 @@
 import CrimeIndex from "@/components/CrimeIndex";
+import ExploreSubNav from "@/components/ExploreSubNav";
 import { PageHeader } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { workCitation } from "@/lib/view";
@@ -18,6 +19,7 @@ export default function CrimesPage() {
   }));
   return (
     <>
+      <ExploreSubNav />
       <PageHeader eyebrow="分论" title="罪名卡片">
         <p className="max-w-3xl text-ink-2">
           按刑法分则的章、节排列，共 {rows.length} 个罪名。罪名、章节与页码取自{workCitation(ix, "zmk-xingfaxue-7")}

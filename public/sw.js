@@ -7,16 +7,17 @@
  * - /api/、登录与后台：一律走网络、不缓存，个人数据不进缓存。
  * 改动这个文件时请把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v12";
+const VERSION = "v13";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
-const KEEP = [PAGES, STATIC, ASSETS];
+const FONTS = `fm-fonts-v1`;
+const KEEP = [PAGES, STATIC, ASSETS, FONTS];
 const OFFLINE = "/offline.html";
-// 预缓存首页与高频顶栏页面外壳，首次点按同样流畅
-const CORE = ["/", "/roadmap/", "/compare/", "/ask/", "/graph/", "/case/", "/practice/"];
+// 预缓存首页与极简四入口页面外壳，首次点按同样流畅
+const CORE = ["/", "/roadmap/", "/explore/", "/ask/", "/practice/"];
 const NETWORK_ONLY = [/^\/api\//, /^\/admin\//, /^\/login\//, /^\/review\//, /^\/account\//, /^\/library\//];
-const LIMIT = { [PAGES]: 250, [STATIC]: 600, [ASSETS]: 300 };
+const LIMIT = { [PAGES]: 250, [STATIC]: 600, [ASSETS]: 300, [FONTS]: 500 };
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
@@ -127,10 +128,34 @@ async function staleWhileRevalidate(request, event) {
   return (await update) || Response.error();
 }
 
+function cacheableFont(res) {
+  return res && (res.ok || res.type === "opaque");
+}
+
+async function cacheFontSlice(request) {
+  const cache = await caches.open(FONTS);
+  const hit = await cache.match(request);
+  if (hit) return hit;
+  const res = await fetch(request);
+  if (cacheableFont(res)) {
+    await cache.put(request, res.clone());
+    trim(FONTS);
+  }
+  return res;
+}
+
 self.addEventListener("fetch", (event) => {
   const { request } = event;
   if (request.method !== "GET") return;
   const url = new URL(request.url);
+  // 对刻本字体分片（jsDelivr / Google Fonts）采用持久缓存优先，二次访问 0ms 瞬显
+  if (
+    (url.hostname === "cdn.jsdelivr.net" || url.hostname === "fonts.gstatic.com" || url.hostname === "fonts.googleapis.com") &&
+    (/\.(woff2|woff)$/i.test(url.pathname) || url.pathname.includes("result.css") || url.hostname === "fonts.googleapis.com")
+  ) {
+    event.respondWith(cacheFontSlice(request));
+    return;
+  }
   if (url.origin !== self.location.origin) return;
   if (NETWORK_ONLY.some((re) => re.test(url.pathname))) return;
   if (url.searchParams.has("_rsc") || request.headers.get("RSC")) return;

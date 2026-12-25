@@ -394,8 +394,8 @@ export function drawLabels(ctx: CanvasRenderingContext2D, nodes: SN[], s: StarSt
   ctx.textAlign = "left";
   for (const n of pick) {
     const big = n.foundation || n.r >= 9;
-    const fs = (big ? 12.5 : 11.5) * lw;
-    ctx.font = `${big ? 600 : 400} ${fs}px "Songti SC","Noto Serif SC",serif`;
+    const fs = (big ? 13 : 11.5) * lw;
+    ctx.font = `400 ${fs}px "Huiwen-mincho","LXGW WenKai GB Screen","Songti SC",serif`;
     const w = ctx.measureText(n.label).width;
     const h = fs * 1.25;
     const r = Math.max(n.r * 0.78, 2.6) + 6 * lw;

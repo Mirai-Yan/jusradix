@@ -8,21 +8,40 @@ import { scoreSearchMatch } from "@/lib/pinyin-lite";
 import { warmSharedBundle } from "./useBundle";
 
 const PRIMARY = [
-  { href: "/ask/", label: "提问" },
-  { href: "/case/", label: "案例" },
-  { href: "/graph/", label: "繁星图" },
-  { href: "/practice/", label: "练习" },
-];
-
-const MORE = [
-  { href: "/roadmap/", label: "大师路线", hint: "五阶修炼" },
-  { href: "/compare/", label: "六法域对照", hint: "横向矩阵" },
-  { href: "/concepts/", label: "专题目录", hint: "按犯罪论体系" },
-  { href: "/crimes/", label: "罪名卡片", hint: "刑法分则" },
-  { href: "/lens/", label: "根据论透镜", hint: "按学说推演" },
-  { href: "/spectrum/", label: "学术光谱", hint: "立场分布" },
-  { href: "/jurisdictions/", label: "六个法域", hint: "学说沿革" },
-  { href: "/scholars/", label: "学者谱系", hint: "师承与对话" },
+  {
+    href: "/roadmap/",
+    label: "循序",
+    matches: ["/roadmap/"],
+  },
+  {
+    href: "/explore/",
+    label: "专题",
+    matches: [
+      "/explore/",
+      "/concepts/",
+      "/concept/",
+      "/graph/",
+      "/crimes/",
+      "/crime/",
+      "/compare/",
+      "/lens/",
+      "/spectrum/",
+      "/scholars/",
+      "/scholar/",
+      "/jurisdictions/",
+      "/jurisdiction/",
+    ],
+  },
+  {
+    href: "/ask/",
+    label: "追问",
+    matches: ["/ask/", "/case/", "/question/"],
+  },
+  {
+    href: "/practice/",
+    label: "检验",
+    matches: ["/practice/"],
+  },
 ];
 
 const SEARCH_CATS = ["全部", "专题", "问题", "罪名", "学者"] as const;
@@ -40,19 +59,16 @@ function warmUrl(href: string) {
 
 export default function NavBar() {
   const path = usePathname();
-  const [moreOpen, setMoreOpen] = useState(false);
   const [cmdOpen, setCmdOpen] = useState(false);
   const [navigating, setNavigating] = useState(false);
   const [query, setQuery] = useState("");
   const [cat, setCat] = useState<SearchCat>("全部");
   const [entries, setEntries] = useState<GlobalSearchEntry[]>(cachedIndex ?? []);
   const [activeIdx, setActiveIdx] = useState(0);
-  const moreRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
 
   const normPath = path.endsWith("/") ? path : `${path}/`;
-  const isActive = (href: string) => normPath === href || (href !== "/" && normPath.startsWith(href));
-  const moreActive = MORE.some((m) => isActive(m.href));
+  const isNavActive = (matches: string[]) => matches.some((m) => normPath === m || normPath.startsWith(m));
 
   // 加载轻量索引（首次打开 ⌘K 时拉取一次）
   useEffect(() => {
@@ -67,25 +83,14 @@ export default function NavBar() {
   }, [cmdOpen]);
 
   useEffect(() => {
-    setMoreOpen(false);
     setNavigating(false);
   }, [path]);
 
-  // 防止极端情况下进度条残留
   useEffect(() => {
     if (!navigating) return;
     const t = window.setTimeout(() => setNavigating(false), 6000);
     return () => window.clearTimeout(t);
   }, [navigating]);
-
-  useEffect(() => {
-    if (!moreOpen) return;
-    const onDown = (e: PointerEvent) => {
-      if (!moreRef.current?.contains(e.target as Node)) setMoreOpen(false);
-    };
-    document.addEventListener("pointerdown", onDown);
-    return () => document.removeEventListener("pointerdown", onDown);
-  }, [moreOpen]);
 
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
@@ -94,7 +99,6 @@ export default function NavBar() {
         setCmdOpen((o) => !o);
       } else if (e.key === "Escape") {
         setCmdOpen(false);
-        setMoreOpen(false);
       }
     };
     window.addEventListener("keydown", onKey);
@@ -115,7 +119,6 @@ export default function NavBar() {
     const pool = cat === "全部" ? entries : entries.filter((e) => e.k === cat);
     if (!s) {
       if (cat === "全部") {
-        // 默认精选：优先展示专题概念与代表问题，清晰易读
         const topics = pool.filter((e) => e.k === "专题").slice(0, 4);
         const qs = pool.filter((e) => e.k === "问题").slice(0, 4);
         return [...topics, ...qs];
@@ -139,22 +142,23 @@ export default function NavBar() {
   return (
     <>
       {navigating && <div aria-hidden className="nav-progress" />}
-      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-sm sm:gap-1.5" aria-label="主导航">
-        <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-1.5">
+      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-sm sm:gap-2" aria-label="主导航">
+        <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-2">
           {PRIMARY.map((n) => {
-            const active = isActive(n.href);
+            const active = isNavActive(n.matches);
             return (
               <Link
                 key={n.href}
                 href={n.href}
                 aria-current={active ? "page" : undefined}
                 onPointerEnter={() => {
-                  if (n.href === "/ask/" || n.href === "/case/" || n.href === "/practice/") warmSharedBundle();
+                  warmUrl(n.href);
+                  if (n.href === "/ask/" || n.href === "/practice/") warmSharedBundle();
                 }}
                 onClick={() => {
                   if (!active) setNavigating(true);
                 }}
-                className={`shrink-0 rounded-lg px-2.5 py-1 transition-colors ${
+                className={`shrink-0 rounded-lg px-3 py-1 transition-colors ${
                   active ? "bg-accent-soft font-medium text-ink" : "text-ink-2 hover:bg-surface-2/80 hover:text-ink"
                 }`}
               >
@@ -162,48 +166,6 @@ export default function NavBar() {
               </Link>
             );
           })}
-        </div>
-
-        <div ref={moreRef} className="relative shrink-0">
-          <button
-            type="button"
-            aria-haspopup="menu"
-            aria-expanded={moreOpen}
-            onClick={() => setMoreOpen((o) => !o)}
-            className={`inline-flex items-center gap-1 rounded-lg px-2.5 py-1 transition-colors ${
-              moreActive || moreOpen ? "bg-accent-soft font-medium text-ink" : "text-ink-2 hover:bg-surface-2/80 hover:text-ink"
-            }`}
-          >
-            更多
-            <svg width="11" height="11" viewBox="0 0 12 12" fill="none" aria-hidden>
-              <path d="M3 4.5L6 7.5L9 4.5" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" />
-            </svg>
-          </button>
-          {moreOpen && (
-            <div
-              role="menu"
-              className="glass-modal absolute right-0 top-full z-50 mt-2 w-52 overflow-hidden !rounded-xl py-1 text-sm sm:left-0 sm:right-auto"
-            >
-              {MORE.map((m) => (
-                <a
-                  key={m.href}
-                  href={m.href}
-                  role="menuitem"
-                  onPointerEnter={() => warmUrl(m.href)}
-                  onFocus={() => warmUrl(m.href)}
-                  onClick={() => {
-                    if (!isActive(m.href)) setNavigating(true);
-                  }}
-                  className={`flex items-baseline justify-between px-3.5 py-2 transition-colors hover:bg-accent-soft ${
-                    isActive(m.href) ? "font-medium text-ink" : "text-ink-2 hover:text-ink"
-                  }`}
-                >
-                  <span>{m.label}</span>
-                  <span className="text-xs text-ink-3">{m.hint}</span>
-                </a>
-              ))}
-            </div>
-          )}
         </div>
       </nav>
 
@@ -229,7 +191,6 @@ export default function NavBar() {
           }}
         >
           <div role="dialog" aria-modal="true" aria-label="全局检索" className="glass-modal w-full max-w-xl overflow-hidden">
-            {/* 顶部一体化无内框搜索栏 */}
             <div className="flex items-center gap-3 border-b border-border px-4 py-3.5">
               <svg width="16" height="16" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
                 <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
@@ -284,7 +245,6 @@ export default function NavBar() {
               </button>
             </div>
 
-            {/* 分类筛选胶囊 */}
             <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto border-b border-border px-4 py-2 text-xs">
               {SEARCH_CATS.map((c) => {
                 const on = cat === c;
@@ -307,7 +267,6 @@ export default function NavBar() {
               })}
             </div>
 
-            {/* 结果列表：使用原生 <a href> 确保每次点击瞬间直达，零卡死 */}
             <ul className="max-h-80 divide-y divide-border overflow-y-auto text-sm">
               {hits.length > 0 ? (
                 hits.map((h, i) => (
@@ -338,7 +297,7 @@ export default function NavBar() {
                 <li className="px-4 py-7 text-center text-xs text-ink-3">
                   {query.trim() ? (
                     <a href={`/ask/?q=${encodeURIComponent(query.trim())}`} className="link">
-                      库里没找到，去提问台交给 AI 分析
+                      库里没找到，去追问台交给 AI 分析
                     </a>
                   ) : (
                     "正在加载索引"
@@ -347,10 +306,9 @@ export default function NavBar() {
               )}
             </ul>
 
-            {/* 底部极简键盘提示 */}
             <div className="flex items-center justify-between border-t border-border px-4 py-2 text-[11px] text-ink-3">
               <span>↑↓ 选择 &nbsp;&nbsp; ↵ 打开</span>
-              <span>点击条目直接跳转</span>
+              <span>支持拼音缩写与跨字模糊匹配</span>
             </div>
           </div>
         </div>
