@@ -4,10 +4,10 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const SUB_ITEMS = [
-  { href: "/schools/", label: "六法域对比", match: ["/schools/", "/compare/"] },
+  { href: "/schools/", label: "法域", match: ["/schools/", "/compare/"] },
   { href: "/lens/", label: "按学说推演", match: ["/lens/"] },
   { href: "/spectrum/", label: "学术光谱", match: ["/spectrum/"] },
-  { href: "/scholars/", label: "学者与法域", match: ["/scholars/", "/scholar/", "/jurisdictions/", "/jurisdiction/"] },
+  { href: "/scholars/", label: "学者", match: ["/scholars/", "/scholar/", "/jurisdictions/", "/jurisdiction/"] },
 ];
 
 export default function SchoolsSubNav() {
