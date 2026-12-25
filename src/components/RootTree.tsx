@@ -933,6 +933,7 @@ function NodeCard({
   return (
     <div
       ref={cardRef}
+      data-nodrag
       role="button"
       tabIndex={0}
       onClick={(e) => {
