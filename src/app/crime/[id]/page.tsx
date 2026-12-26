@@ -1,6 +1,7 @@
-import ReportLink from "@/components/ReportLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import CopyStatuteButton from "@/components/CopyStatuteButton";
+import ReportLink from "@/components/ReportLink";
 import { InlineRich, termScope } from "@/components/RichText";
 import TocLayout from "@/components/TocLayout";
 import { LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
@@ -76,11 +77,12 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
             <section id="statute">
               <SectionTitle sub={c.statuteNote ?? "现行《中华人民共和国刑法》条文原文"}>现行刑法条文</SectionTitle>
               <blockquote className="rounded-xl border border-border bg-surface-2/70 px-5 py-4">
-                {c.article && (
-                  <div className="mb-2 font-mono text-xs font-medium text-ink-3">
-                    中华人民共和国刑法 {c.article}
+                <div className="mb-2 flex items-center justify-between gap-2">
+                  <div className="font-mono text-xs font-medium text-ink-3">
+                    中华人民共和国刑法 {c.article ?? ""}
                   </div>
-                )}
+                  <CopyStatuteButton article={c.article} text={c.statuteText} />
+                </div>
                 <div className="whitespace-pre-line font-serif text-[15px] leading-relaxed text-ink">
                   {c.statuteText.trim()}
                 </div>
@@ -239,11 +241,6 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               </p>
             ))}
           </div>
-          {!c.statuteText && (
-            <div className="card p-4 text-xs leading-relaxed text-ink-3">
-              本罪的现行刑法条文原文、司法解释、部门规定与实务争议焦点，将在接入北大法宝法规库后逐条核验补全。
-            </div>
-          )}
           <nav className="flex justify-between gap-2" aria-label="相邻罪名">
             {prev ? (
               <Link href={`/crime/${prev.id}/`} className="btn !text-[13px]">

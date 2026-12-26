@@ -1,0 +1,684 @@
+# 补充经 Wikidata / Wikipedia API 实测核验的学者基本信息卡（CC0）
+scholarWiki:
+  - scholar: alexander
+    qid: Q29918952
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Larry Alexander
+    born: '1943-09-23'
+    employers:
+      - 圣地亚哥大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      en: https://en.wikipedia.org/wiki/Lawrence_A._Alexander
+  - scholar: arthur-kaufmann
+    qid: Q125599
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Arthur Kaufmann
+    born: '1923-05-10'
+    died: '2001-04-11'
+    employers:
+      - 慕尼黑大学
+      - 萨尔大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Arthur_Kaufmann_(Jurist)
+      ja: >-
+        https://ja.wikipedia.org/wiki/%E3%82%A2%E3%83%AB%E3%83%88%E3%82%A5%E3%83%BC%E3%83%AB%E3%83%BB%E3%82%AB%E3%82%A6%E3%83%95%E3%83%9E%E3%83%B3_(%E6%B3%95%E5%AD%A6%E8%80%85)
+  - scholar: blackstone
+    qid: Q332449
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: William Blackstone
+    born: '1723-07-10'
+    died: '1780-02-14'
+    employers:
+      - 牛津大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E5%A8%81%E5%BB%89%C2%B7%E5%B8%83%E8%8E%B1%E5%85%8B%E6%96%AF%E9%80%9A
+      de: https://de.wikipedia.org/wiki/William_Blackstone
+      ja: >-
+        https://ja.wikipedia.org/wiki/%E3%82%A6%E3%82%A3%E3%83%AA%E3%82%A2%E3%83%A0%E3%83%BB%E3%83%96%E3%83%A9%E3%83%83%E3%82%AF%E3%82%B9%E3%83%88%E3%83%B3
+      en: https://en.wikipedia.org/wiki/William_Blackstone
+  - scholar: cai-dunming
+    qid: Q17500771
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 蔡墩铭
+    born: '1932-10-17'
+    died: '2014-10-17'
+    employers:
+      - 台湾大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E8%94%A1%E5%A2%A9%E9%8A%98
+  - scholar: devlin
+    qid: Q1033286
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Patrick Devlin (Lord Devlin)
+    born: '1905-11-25'
+    died: '1992-08-09'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: >-
+        https://zh.wikipedia.org/wiki/%E5%BE%B7%E5%AF%8C%E6%9E%97%E7%94%B7%E7%88%B5%E6%B4%BE%E7%BF%A0%E5%85%8B%C2%B7%E5%BE%B7%E5%AF%8C%E6%9E%97
+      de: https://de.wikipedia.org/wiki/Patrick_Devlin%2C_Baron_Devlin
+      ja: >-
+        https://ja.wikipedia.org/wiki/%E3%83%91%E3%83%88%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%87%E3%83%B4%E3%83%AA%E3%83%B3
+      en: https://en.wikipedia.org/wiki/Patrick_Devlin%2C_Baron_Devlin
+  - scholar: dressler
+    qid: Q112554354
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Joshua Dressler
+    born: '1947-03-30'
+    employers:
+      - 俄亥俄州立大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      en: https://en.wikipedia.org/wiki/Joshua_Dressler
+  - scholar: feng-jun
+    qid: Q51885090
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 冯军
+    born: 1963-09
+    employers:
+      - 中国人民大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E5%86%AF%E5%86%9B_(1963%E5%B9%B4)
+  - scholar: frisch
+    qid: Q20742766
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Wolfgang Frisch
+    born: '1943-05-16'
+    employers:
+      - 弗莱堡大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Wolfgang_Frisch_(Jurist)
+  - scholar: fukuda
+    qid: Q11594144
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 福田平
+    born: '1923-11-04'
+    died: '2019-01-08'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E7%A6%8F%E7%94%B0%E5%B9%B3
+  - scholar: greco
+    qid: Q77329921
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Luís Greco
+    born: '1978-03-27'
+    employers:
+      - 柏林洪堡大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Lu%C3%ADs_Greco
+  - scholar: han-zhongmo
+    qid: Q15914088
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 韓忠謨
+    born: '1915-07-28'
+    died: '1993-07-24'
+    employers:
+      - 台湾大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E9%9F%93%E5%BF%A0%E8%AC%A8
+  - scholar: hashizume
+    qid: Q11544112
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 橋爪隆
+    born: '1970-01-01'
+    employers:
+      - 东京大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E6%A9%8B%E7%88%AA%E9%9A%86
+  - scholar: hassemer
+    qid: Q105358
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Winfried Hassemer
+    born: '1940-02-17'
+    died: '2014-01-09'
+    employers:
+      - 法兰克福大学
+      - 德国联邦宪法法院
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Winfried_Hassemer
+      ja: >-
+        https://ja.wikipedia.org/wiki/%E3%83%B4%E3%82%A3%E3%83%B3%E3%83%95%E3%83%AA%E3%83%BC%E3%83%88%E3%83%BB%E3%83%8F%E3%83%83%E3%82%BB%E3%83%9E%E3%83%BC
+      en: https://en.wikipedia.org/wiki/Winfried_Hassemer
+  - scholar: hegler
+    qid: Q15549903
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: August Hegler
+    born: '1873-03-11'
+    died: '1937-11-04'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/August_Hegler
+  - scholar: hilgendorf
+    qid: Q96182
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Eric Hilgendorf
+    born: '1960-12-03'
+    employers:
+      - 维尔茨堡大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Eric_Hilgendorf
+      ja: >-
+        https://ja.wikipedia.org/wiki/%E3%82%A8%E3%83%AA%E3%83%83%E3%82%AF%E3%83%BB%E3%83%92%E3%83%AB%E3%82%B2%E3%83%B3%E3%83%89%E3%83%AB%E3%83%95
+      en: https://en.wikipedia.org/wiki/Eric_Hilgendorf
+  - scholar: hruschka
+    qid: Q1690196
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Joachim Hruschka
+    born: '1935-12-10'
+    died: '2017-12-10'
+    employers:
+      - 埃尔朗根—纽伦堡大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Joachim_Hruschka
+  - scholar: hsu-yuhsiu
+    qid: Q9430701
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 許玉秀
+    born: '1956-01-01'
+    employers:
+      - 政治大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E8%A8%B1%E7%8E%89%E7%A7%80
+      en: https://en.wikipedia.org/wiki/Hsu_Yu-hsiu
+  - scholar: husak
+    qid: Q102107036
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Douglas Husak
+    born: '1948-06-11'
+    employers:
+      - 罗格斯大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      en: https://en.wikipedia.org/wiki/Douglas_Husak
+  - scholar: kindhaeuser
+    qid: Q126437
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Urs Kindhäuser
+    born: '1949-05-28'
+    employers:
+      - 波恩大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Urs_Kindh%C3%A4user
+  - scholar: lao-dongyan
+    qid: Q113987060
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 劳东燕
+    born: '1974-01-01'
+    employers:
+      - 清华大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E5%8A%B3%E4%B8%9C%E7%87%95
+  - scholar: lin-shantian
+    qid: Q7224963
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 林山田
+    born: '1937-09-01'
+    died: '2007-11-05'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E6%9E%97%E5%B1%B1%E7%94%B0
+  - scholar: lin-yuxiong
+    qid: Q9294266
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 林钰雄
+    born: '1964-01-01'
+    employers:
+      - 台湾大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E6%9E%97%E9%88%BA%E9%9B%84
+  - scholar: ma-kechang
+    qid: Q15929837
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 马克昌
+    born: '1926-08-12'
+    died: '2011-06-22'
+    employers:
+      - 武汉大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E9%A9%AC%E5%85%8B%E6%98%8C
+  - scholar: matsumiya
+    qid: Q11529538
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 松宮孝明
+    born: '1958-03-11'
+    employers:
+      - 立命馆大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E6%9D%BE%E5%AE%AE%E5%AD%9D%E6%98%8E
+  - scholar: maurach
+    qid: Q2141234
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Reinhart Maurach
+    born: '1902-03-25'
+    died: '1976-06-11'
+    employers:
+      - 慕尼黑大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Reinhart_Maurach
+  - scholar: naito
+    qid: Q11394561
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 内藤謙
+    born: '1923-01-01'
+    died: '2016-01-17'
+    employers:
+      - 东京大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E5%86%85%E8%97%A4%E8%AC%99
+  - scholar: nakayama
+    qid: Q11364242
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 中山研一
+    born: '1927-01-09'
+    died: '2011-07-31'
+    employers:
+      - 京都大学
+      - 大阪市立大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E7%A0%94%E4%B8%80
+  - scholar: nishida
+    qid: Q11629204
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 西田典之
+    born: '1947-03-02'
+    died: '2013-06-14'
+    employers:
+      - 东京大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E8%A5%BF%E7%94%B0%E5%85%B8%E4%B9%8B
+  - scholar: nishihara
+    qid: Q11627360
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 西原春夫
+    born: '1928-03-13'
+    died: '2023-01-26'
+    employers:
+      - 早稻田大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E8%A5%BF%E5%8E%9F%E6%98%A5%E5%A4%AB
+  - scholar: okoshi
+    qid: Q11439274
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 大越義久
+    born: '1949-03-27'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B6%8A%E7%BE%A9%E4%B9%85
+  - scholar: otani-minoru
+    qid: Q11439049
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 大谷實
+    born: '1934-10-25'
+    died: '2026-01-06'
+    employers:
+      - 同志社大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E5%A4%A7%E8%B0%B7%E5%AF%A6
+  - scholar: otsuka
+    qid: Q11433950
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 大塚仁
+    born: '1923-07-21'
+    died: '2020-12-23'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E5%A4%A7%E5%A1%9A%E4%BB%81
+  - scholar: pawlik
+    qid: Q25205792
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Michael Pawlik
+    born: '1965-07-11'
+    employers:
+      - 弗莱堡大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Michael_Pawlik
+  - scholar: puppe
+    qid: Q1662920
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Ingeborg Puppe
+    born: '1941-01-11'
+    employers:
+      - 波恩大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E8%8B%B1%E6%A0%BC%E5%8D%9A%E6%A0%BC%C2%B7%E6%99%AE%E7%8F%80
+      de: https://de.wikipedia.org/wiki/Ingeborg_Puppe
+  - scholar: qu-xinjiu
+    qid: Q11090649
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 曲新久
+    born: '1964-01-01'
+    employers:
+      - 中国政法大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E6%9B%B2%E6%96%B0%E4%B9%85
+  - scholar: saeki-chihiro
+    qid: Q11382795
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 佐伯千仞
+    born: '1907-12-11'
+    died: '2006-09-01'
+    employers:
+      - 京都大学
+      - 立命馆大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E5%8D%83%E4%BB%AD
+  - scholar: saeki-hitoshi
+    qid: Q11382786
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 佐伯仁志
+    born: '1958-03-02'
+    employers:
+      - 东京大学
+      - 中央大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E4%BD%90%E4%BC%AF%E4%BB%81%E5%BF%97
+  - scholar: schuenemann
+    qid: Q824223
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Bernd Schünemann
+    born: '1944-11-01'
+    employers:
+      - 慕尼黑大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E8%A8%B1%E8%BF%BA%E6%9B%BC_(%E5%BE%B7%E5%9C%8B)
+      de: https://de.wikipedia.org/wiki/Bernd_Sch%C3%BCnemann
+      en: https://en.wikipedia.org/wiki/Bernd_Sch%C3%BCnemann
+  - scholar: sone
+    qid: Q11515328
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 曽根威彦
+    born: '1944-03-06'
+    employers:
+      - 早稻田大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E6%9B%BD%E6%A0%B9%E5%A8%81%E5%BD%A6
+  - scholar: stephen
+    qid: Q680631
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: James Fitzjames Stephen
+    born: '1829-03-03'
+    died: '1894-03-11'
+    employers:
+      - 英格兰高等法院
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: >-
+        https://zh.wikipedia.org/wiki/%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E8%8F%B2%E8%8C%A8%E8%A9%B9%E5%A7%86%E6%96%AF%C2%B7%E6%96%AF%E8%92%82%E8%8A%AC
+      de: https://de.wikipedia.org/wiki/James_Fitzjames_Stephen
+      en: https://en.wikipedia.org/wiki/James_Fitzjames_Stephen
+  - scholar: stratenwerth
+    qid: Q1561115
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Günter Stratenwerth
+    born: '1924-01-31'
+    died: '2015-04-15'
+    employers:
+      - 巴塞尔大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/G%C3%BCnter_Stratenwerth
+  - scholar: takahashi-norio
+    qid: Q11671054
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 高橋則夫
+    born: '1951-01-01'
+    employers:
+      - 早稻田大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      ja: https://ja.wikipedia.org/wiki/%E9%AB%98%E6%A9%8B%E5%89%87%E5%A4%AB
+  - scholar: wang-zuofu
+    qid: Q110106198
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 王作富
+    born: '1928-12-26'
+    died: '2022-12-15'
+    employers:
+      - 中国人民大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E7%8E%8B%E4%BD%9C%E5%AF%8C
+  - scholar: zhao-bingzhi
+    qid: Q17499580
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 赵秉志
+    born: '1956-06-01'
+    employers:
+      - 北京师范大学
+      - 中国人民大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E8%B5%B5%E7%A7%89%E5%BF%97
+  - scholar: zhou-guangquan
+    qid: Q10920163
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: 周光权
+    born: '1968-01-01'
+    employers:
+      - 清华大学
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      zh: https://zh.wikipedia.org/wiki/%E5%91%A8%E5%85%89%E6%9D%83
+  - scholar: zielinski
+    qid: Q27851298
+    matchedBy: confirmed
+    retrieved: '2026-12-26'
+    label: Diethart Zielinski
+    born: '1941-08-30'
+    citizenship: []
+    education: []
+    advisors: []
+    students: []
+    links:
+      de: https://de.wikipedia.org/wiki/Diethart_Zielinski

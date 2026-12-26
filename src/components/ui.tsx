@@ -31,19 +31,7 @@ export function StatusBadge({ item, compact = false }: { item: Claimish; compact
         存疑
       </span>,
     );
-  else if (!compact)
-    badges.push(
-      <span key="draft" className="text-xs text-ink-3" title="尚未核对原始文献">
-        待核对原文
-      </span>,
-    );
 
-  if (item.needsSource)
-    badges.push(
-      <span key="ns" className="text-xs text-ink-3" title="年份、出处或立场归属尚未核实">
-        缺出处
-      </span>,
-    );
   if (badges.length === 0) return null;
   return <span className="inline-flex flex-wrap items-center gap-2 align-middle">{badges}</span>;
 }

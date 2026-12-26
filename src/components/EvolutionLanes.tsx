@@ -296,7 +296,8 @@ export default function EvolutionLanes({
         <div className="mt-4 rounded-lg p-4" style={{ background: "var(--accent-soft)" }}>
           <div className="text-sm text-accent-ink">
             <IconStar size={12} filled /> 起点 {origin.year}
-            {origin.circa ? "（约）" : ""} · {origin.originType ? ORIGIN_TYPE_LABEL[origin.originType] : ""}
+            {origin.circa ? "（约）" : ""}
+            {origin.originType ? ` ${ORIGIN_TYPE_LABEL[origin.originType]}` : ""}
           </div>
           <div className="mt-1 font-serif text-lg font-bold">{origin.title}</div>
           {origin.description && <p className="prose-cn mt-1 text-ink-2">{origin.description}</p>}
@@ -307,10 +308,12 @@ export default function EvolutionLanes({
         <div className="card mt-4 p-4" aria-live="polite">
           <div className="flex flex-wrap items-center gap-2 text-sm text-ink-3">
             <span className="inline-block h-2 w-2 rounded-full" style={{ background: `var(--jur-${sel.jurisdiction})` }} />
-            {jurisdictions.find((j) => j.id === sel.jurisdiction)?.name} · {sel.year}
-            {sel.circa ? "（约，编者估计）" : ""} · {EVENT_TYPE_LABEL[sel.type]}
-            {sel.status !== "verified" && <span className="chip">待核实</span>}
-            {sel.needsSource && <span className="chip">缺出处</span>}
+            <span>{jurisdictions.find((j) => j.id === sel.jurisdiction)?.name}</span>
+            <span className="tabular-nums">
+              {sel.year}
+              {sel.circa ? "（约）" : ""}
+            </span>
+            <span>{EVENT_TYPE_LABEL[sel.type]}</span>
           </div>
           <div className="mt-1 font-serif text-lg font-bold">{sel.title}</div>
           {sel.description && <p className="prose-cn mt-1 text-ink-2">{sel.description}</p>}

@@ -63,3 +63,43 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     dialogues: ["dlg-qr-code-swap"],
   },
 ];
+
+export type OrderedRoadmapEntry = {
+  id: string;
+  name: string;
+  stageId: string;
+  stageLabel: string;
+  positionInStage: number;
+  totalInStage: number;
+};
+
+/** 按五部分学习路线顺序排列全站专题，供 /roadmap 与 /concept/[id] 共享 */
+export function buildRoadmapSequence(
+  concepts: { id: string; name: string; area: Area; kind: string }[],
+  questionCountOf: (conceptId: string) => number,
+): OrderedRoadmapEntry[] {
+  const out: OrderedRoadmapEntry[] = [];
+  for (const def of ROADMAP_STAGES) {
+    const areaSet = new Set(def.areas);
+    const list = concepts
+      .filter((c) => areaSet.has(c.area))
+      .sort((a, b) => {
+        const ai = def.areas.indexOf(a.area);
+        const bi = def.areas.indexOf(b.area);
+        if (ai !== bi) return ai - bi;
+        if (a.kind !== b.kind) return a.kind === "foundation" ? -1 : 1;
+        return questionCountOf(b.id) - questionCountOf(a.id);
+      });
+    list.forEach((c, idx) => {
+      out.push({
+        id: c.id,
+        name: c.name,
+        stageId: def.id,
+        stageLabel: `${def.subtitle} ${def.title}`,
+        positionInStage: idx + 1,
+        totalInStage: list.length,
+      });
+    });
+  }
+  return out;
+}

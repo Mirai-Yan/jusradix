@@ -1,3 +1,4 @@
+import { articleSearchAliases } from "@/lib/article-num";
 import { getIndex } from "@/lib/content";
 import { pinyinInitials } from "@/lib/pinyin-lite";
 import { AREA_LABEL } from "@/lib/schema";
@@ -5,7 +6,7 @@ import { AREA_LABEL } from "@/lib/schema";
 export const dynamic = "force-static";
 
 export type GlobalSearchEntry = {
-  k: "问题" | "专题" | "罪名" | "学者" | "词条";
+  k: "问题" | "专题" | "罪名" | "学者" | "著作" | "术语";
   t: string;
   m: string;
   h: string;
@@ -49,6 +50,7 @@ export function GET() {
       t: cr.name,
       m: cr.article ? `刑法${cr.article}` : cr.chapter,
       h: `/crime/${cr.id}/`,
+      a: articleSearchAliases(cr.article),
       p: pinyinInitials(cr.name, 16) || undefined,
     });
   }
@@ -61,6 +63,33 @@ export function GET() {
       h: `/scholar/${s.id}/`,
       a: s.nameOriginal,
       p: pinyinInitials(s.name, 12) || undefined,
+    });
+  }
+  for (const w of db.works) {
+    if (w.type === "case" || w.type === "statute") continue;
+    const authorNames = w.authors.map((aid) => ix.scholar.get(aid)?.name).filter(Boolean).join("、");
+    const primaryScholar = w.authors.find((aid) => ix.scholar.has(aid));
+    const displayTitle = w.titleZh && w.titleZh !== w.title ? w.titleZh : w.title;
+    const aliases = [w.titleZh && w.titleZh !== w.title ? w.title : "", authorNames].filter(Boolean).join(" ");
+    items.push({
+      k: "著作",
+      t: displayTitle,
+      m: authorNames ? `${authorNames} ${w.year}` : `${w.year}`,
+      h: primaryScholar ? `/scholar/${primaryScholar}/#works` : `/jurisdiction/${w.jurisdiction}/#people`,
+      a: aliases || undefined,
+      p: pinyinInitials(displayTitle, 16) || undefined,
+    });
+  }
+  for (const tm of db.terms) {
+    const orig = [tm.original.de, tm.original.ja, tm.original.en].filter(Boolean);
+    const aliases = [...tm.aliases, ...orig].filter(Boolean).join(" ");
+    items.push({
+      k: "术语",
+      t: tm.term,
+      m: tm.short,
+      h: tm.concept && ix.concept.has(tm.concept) ? `/concept/${tm.concept}/` : `/ask/?q=${encodeURIComponent(tm.term)}`,
+      a: aliases || undefined,
+      p: pinyinInitials(tm.term, 14) || undefined,
     });
   }
 

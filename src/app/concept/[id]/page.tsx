@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import BookmarkButton from "@/components/BookmarkButton";
 import ConceptGraph from "@/components/ConceptGraph";
+import ConceptProgressBar from "@/components/ConceptProgressBar";
 import ConceptQuickCheck from "@/components/ConceptQuickCheck";
 import DialogueThread from "@/components/DialogueThread";
 import EvolutionLanes from "@/components/EvolutionLanes";
@@ -15,6 +16,7 @@ import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/comp
 import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
 import { WIKI_RE, answerLabel } from "@/lib/graph";
+import { buildRoadmapSequence } from "@/lib/roadmap";
 import { AREA_LABEL, RELATION_LABEL } from "@/lib/schema";
 import { conceptGraphData, conceptLaneEvents, conceptScholarIds, genealogyData, spectrumEntities } from "@/lib/view";
 import { IconStar } from "@/components/icons";
@@ -71,6 +73,11 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
   }
 
   const orig = [c.original.de && `德 ${c.original.de}`, c.original.ja && `日 ${c.original.ja}`, c.original.en && `英 ${c.original.en}`].filter(Boolean);
+  const seq = buildRoadmapSequence(ix.db.concepts, (cid) => ix.questionsOfConcept.get(cid)?.length ?? 0);
+  const seqIdx = seq.findIndex((item) => item.id === id);
+  const curStep = seqIdx >= 0 ? seq[seqIdx] : undefined;
+  const prevStep = seqIdx > 0 ? seq[seqIdx - 1] : undefined;
+  const nextStep = seqIdx >= 0 && seqIdx < seq.length - 1 ? seq[seqIdx + 1] : undefined;
 
   return (
     <>
@@ -86,15 +93,6 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           <ReportLink target={`concepts:${c.id}`} />
         </div>
         <RichText text={c.summary} ix={ix} terms={termScope()} className="prose-cn mt-3 max-w-3xl text-ink-2" />
-        {!origin && c.originPending && (
-          <p className="mt-3 text-sm text-ink-3">
-            <span className="inline-flex items-center gap-1 text-accent-ink">
-              <IconStar size={13} />
-              起源待考
-            </span>{" "}
-            这个专题的学说史起点尚未考证，暂不标注。
-          </p>
-        )}
         {origin && (
           <p className="mt-3 text-sm">
             <span className="inline-flex items-center gap-1 text-accent-ink">
@@ -306,6 +304,15 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           />
         </section>
       </Tabs>
+
+      <ConceptProgressBar
+        conceptId={id}
+        stageLabel={curStep?.stageLabel}
+        position={curStep?.positionInStage}
+        totalInStage={curStep?.totalInStage}
+        prev={prevStep ? { id: prevStep.id, name: prevStep.name } : undefined}
+        next={nextStep ? { id: nextStep.id, name: nextStep.name } : undefined}
+      />
     </>
   );
 }

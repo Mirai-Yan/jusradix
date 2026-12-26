@@ -281,14 +281,14 @@ export default function SpectrumView({
           <div className="viz-tooltip" style={{ left: Math.min(hover.x + 12, width - 330), top: hover.y + 12 }}>
             <div className="font-semibold">
               {hov.info.label}
-              {hov.year ? ` · ${hov.year}` : ""}
+              {hov.year ? `（${hov.year}）` : ""}
             </div>
             <div className="text-xs text-ink-3">
               {jurName(hov.info.jurisdiction)}
-              {hov.overlay ? " · 跨法系类比" : ""} · 位置 {Math.round(hov.x * 100)}/100
+              {hov.overlay ? "，跨法系类比" : ""}，位置 {Math.round(hov.x * 100)}/100
             </div>
             <div className="mt-1">{hov.rationale}</div>
-            {(hov.needsSource || hov.status !== "verified") && <div className="mt-1 text-xs text-ink-3">编者定位 · 待核实</div>}
+            {(hov.needsSource || hov.status !== "verified") && <div className="mt-1 text-xs text-ink-3">编者定位</div>}
           </div>
         )}
       </div>

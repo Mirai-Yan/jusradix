@@ -45,7 +45,7 @@ const PRIMARY = [
   },
 ];
 
-const SEARCH_CATS = ["全部", "专题", "问题", "罪名", "学者"] as const;
+const SEARCH_CATS = ["全部", "专题", "问题", "罪名", "学者", "著作", "术语"] as const;
 type SearchCat = (typeof SEARCH_CATS)[number];
 
 let cachedIndex: GlobalSearchEntry[] | null = null;
@@ -220,7 +220,7 @@ export default function NavBar() {
                     else if (query.trim()) navigate(`/ask/?q=${encodeURIComponent(query.trim())}`);
                   }
                 }}
-                placeholder="搜问题、专题、罪名、学者或拼音缩写（如 jxfw）"
+                placeholder="搜问题、专题、罪名、条文号、学者、著作或术语（支持拼音缩写）"
                 className="bare-input min-w-0 flex-1 text-[15px] text-ink placeholder:text-ink-3"
               />
               {query && (

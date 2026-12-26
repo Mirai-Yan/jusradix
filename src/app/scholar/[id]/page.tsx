@@ -1,13 +1,14 @@
-import ReportLink from "@/components/ReportLink";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import Genealogy from "@/components/Genealogy";
+import ReportLink from "@/components/ReportLink";
 import { RichText } from "@/components/RichText";
 import ScholarWikiCard from "@/components/ScholarWikiCard";
 import TocLayout from "@/components/TocLayout";
 import { JurChip, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { getIndex } from "@/lib/content";
 import { answerLabel } from "@/lib/graph";
-import { workCitation } from "@/lib/view";
+import { genealogyData, workCitation } from "@/lib/view";
 
 export const dynamicParams = false;
 
@@ -35,6 +36,22 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
   const deviations = db.scholarPositions.filter((sp) => sp.scholar === id);
   const turns = db.dialogues.flatMap((d) => d.turns.filter((t) => t.scholar === id).map((t) => ({ d, t })));
   const placements = db.spectra.flatMap((sp) => sp.placements.filter((p) => p.entity === `scholar:${id}`).map((p) => ({ sp, p })));
+
+  // 收集 2 跳正式师承邻域（祖师/老师/本人/学生/再传弟子），有正式师承边时展示局部谱系图
+  const localIds = new Set<string>([id]);
+  for (const tid of s.teachers) {
+    localIds.add(tid);
+    const t = ix.scholar.get(tid);
+    if (t) for (const gtid of t.teachers) localIds.add(gtid);
+  }
+  for (const st of students) {
+    localIds.add(st.id);
+    for (const gst of db.scholars.filter((x) => x.teachers.includes(st.id))) {
+      localIds.add(gst.id);
+    }
+  }
+  const localGen = genealogyData(ix, localIds);
+  const showLocalGen = localGen.edges.some((e) => e.kind === "teacher");
 
   const People = ({ ids }: { ids: string[] }) =>
     ids.length === 0 ? (
@@ -154,7 +171,7 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
                   <li key={i}>
                     <Link href={`/spectrum/${sp.id}/`} className="link">{sp.title}</Link>
                     <span className="text-ink-3">
-                      ：{p.year ?? ""} 年 · {Math.round(p.x * 100)}/100 · {p.rationale}
+                      ：{p.year ? `${p.year} 年，` : ""}位置 {Math.round(p.x * 100)}/100，{p.rationale}
                     </span>
                   </li>
                 ))}
@@ -163,6 +180,18 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
           )}
         </section>
       </div>
+
+      {showLocalGen && (
+        <section className="mt-10">
+          <SectionTitle sub="该学者的师门上下两代正式师承与学术影响，点击任意节点跳转">师门谱系图</SectionTitle>
+          <Genealogy
+            scholars={localGen.scholars}
+            edges={localGen.edges}
+            theories={localGen.theories}
+            jurisdictions={ix.db.jurisdictions}
+          />
+        </section>
+      )}
 
       <section id="works" className="mt-10">
         <SectionTitle sub="经核验的代表性专著、教科书与经典论文">著作与文献</SectionTitle>

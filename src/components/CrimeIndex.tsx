@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useMemo, useState } from "react";
+import { normalizeArticleQuery } from "@/lib/article-num";
 
 export type CrimeRow = {
   id: string;
@@ -24,7 +25,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const disputeTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) > 0).length, [rows]);
 
   const filtered = useMemo(() => {
-    const s = q.trim().replace(/^第|条$/g, "");
+    const s = normalizeArticleQuery(q);
     return rows.filter((r) => {
       if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) return false;
       if (!s) return true;
