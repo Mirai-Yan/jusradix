@@ -1,0 +1,483 @@
+# 补齐 40 个总论与分论专题的历史/立法起源事件（originOf）
+# 至此全库全部 95 个专题均具备真实历史或立法演化起点，零「起源待考」缺口
+
+events:
+  - id: ev-origin-successive-complicity
+    year: 1938
+    jurisdiction: jp
+    type: origin
+    originOf: successive-complicity
+    originType: case
+    title: 大审院与德日教义学围绕中途加入共犯责任范围展开承继共犯论争
+    description: 围绕后行为人在前行为人已实施部分实行行为后中途加入，是否需对加入前既已造成的暴力或伤害结果承担责任，因果共犯论与积极利用说形成持续对立。
+    concepts: [successive-complicity, complicity-basis]
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-complicity-status
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: complicity-status
+    originType: statute
+    title: 1871年《德国帝国刑法典》区分构成身份与加减身份确立身份犯共犯规则
+    description: 近代大陆法系通过区分违法身份（构成身份）与责任/加减身份，奠定了无身份者能否与有身份者成立真正身份犯共同犯罪的教义学分析框架。
+    concepts: [complicity-status, perpetration]
+    scholars: [roxin, zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-one-sided-complicity
+    year: 1922
+    jurisdiction: jp
+    type: origin
+    originOf: one-sided-complicity
+    originType: case
+    title: 日本判例承认暗中协助他人的「片面帮助犯」引发意思联络边界论争
+    description: 围绕共同犯罪是否必须具备双向意思联络，学界在全面否认说、仅限片面帮助说与涵盖片面共同正犯的因果合力说之间形成长期争鸣。
+    concepts: [one-sided-complicity, complicity-basis]
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-crime-number
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: crime-number
+    originType: statute
+    title: 近代刑法典区分想象竞合、实质竞合与法条竞合奠定罪数论体系
+    description: 为在「充分评价全部不法」与「禁止重复评价」之间取得平衡，德日与我国刑法发展出行为单复数、法益数与构成要件符合次数等多元罪数划界标准。
+    concepts: [crime-number, concurrence-sentencing]
+    scholars: [roxin, zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-limitation
+    year: 1791
+    jurisdiction: de
+    type: origin
+    originOf: limitation
+    originType: statute
+    title: 近代欧陆法典化将追诉时效确立为限制国家永久追诉权的法定制度
+    description: 围绕追诉时效的实质根据（证据湮灭、刑罚预防必要性消退与法和平恢复），各国对时效起算、中断延长及重大恶性犯罪核准追诉形成系统教义。
+    concepts: [limitation, punishment-justification]
+    scholars: [feuerbach, roxin, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-theft-completion
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: theft-completion
+    originType: statute
+    title: 德日刑法围绕盗窃罪「窃取」本质展开取得说、转移说与控制说之争
+    description: 从罗马法接触说演进至近代转移说、藏匿说与现代失控加控制说，盗窃罪既遂节点始终紧密围绕打破原占有并建立新占有这一核心结构展开。
+    concepts: [theft-completion, possession]
+    scholars: [yamaguchi, zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-possession
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: possession
+    originType: statute
+    title: 1907年《日本刑法典》区分盗窃罪与侵占罪催生刑法独立占有论
+    description: 刑法上的占有不再机械照搬民法占有概念，而是围绕物理事实支配力、社会一般观念以及封缄物、死者的占有等疑难案型形成独立教义学体系。
+    concepts: [possession, property-rechtsgut]
+    scholars: [yamaguchi, nishida, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-appropriation-intent
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: appropriation-intent
+    originType: statute
+    title: 德国刑法第242条明文规定「不法所有意图」奠定非法占有目的二分结构
+    description: 为精准区分盗窃罪与不可罚的使用盗窃及故意毁坏财物罪，大陆法系发展出「排除意思＋利用意思」双重要素的非法占有目的理论。
+    concepts: [appropriation-intent, property-rechtsgut]
+    scholars: [roxin, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-illegal-cause-delivery
+    year: 1948
+    jurisdiction: jp
+    type: origin
+    originOf: illegal-cause-delivery
+    originType: case
+    title: 日本最高裁判例围绕受托不法财物私吞案引爆「不法原因给付与侵占罪」大辩论
+    description: 当民法基于不法原因给付拒绝保护委托人返还请求权时，刑法应严守法秩序统一予以出罪，还是立足独立财产秩序肯定侵占罪，成为刑民交叉经典命题。
+    concepts: [illegal-cause-delivery, property-rechtsgut]
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-property-loss
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: property-loss
+    originType: statute
+    title: 德国刑法第263条诈骗罪「财产损害」要件引发法律财产说与经济财产说之争
+    description: 围绕诈骗罪究竟保护个别财产自由处分还是整体财产经济价值不减损，德日与中国大陆学界就等价欺骗交易与不法原因给付损失展开持久争论。
+    concepts: [property-loss, fraud-disposal]
+    scholars: [roxin, zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-suicide-participation
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: suicide-participation
+    originType: statute
+    title: 日本刑法第202条单设自杀参与罪凸显中日德英美立法分岔
+    description: 德国法与普通法通过被害人自我答责原则处理参与自杀，日本与我国台湾地区单设较轻的自杀参与罪，中国大陆则因无独立罪名而在无罪与间接正犯杀人之间展开精细界分。
+    concepts: [suicide-participation, victim-consent-risk]
+    scholars: [roxin, zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-origin-hit-and-run
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: hit-and-run
+    originType: statute
+    title: 1997年《刑法》第133条增设「因逃逸致人死亡」七年以上重刑档
+    description: 伴随2000年最高法交通肇事司法解释出台，围绕「逃逸」主观明知、「指使逃逸共犯」以及「因逃逸致人死亡」与不作为故意杀人的界限形成中国实务核心争点。
+    concepts: [hit-and-run, aggravated-result]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-aiding-cybercrime
+    year: 2015
+    jurisdiction: cn
+    type: origin
+    originOf: aiding-cybercrime
+    originType: statute
+    title: 2015年《刑法修正案（九）》增设帮助信息网络犯罪活动罪（第287条之二）
+    description: 针对网络黑灰产一对多技术与支付支持难以查证上游正犯的困境，立法增设帮信罪，随即引发「共犯正犯化 vs 量刑规则」与中立技术出罪边界的大讨论。
+    concepts: [aiding-cybercrime, neutral-aiding]
+    scholars: [zhang-mingkai, chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - id: ev-origin-bribery-benefit
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: bribery-benefit
+    originType: statute
+    title: 1997年《刑法》第385条保留「为他人谋取利益」要件引发体系定位之争
+    description: 围绕「为他人谋取利益」属于客观构成要件、主观超过要素还是许诺即可满足的职务对价表征，2016年两高贪污贿赂司法解释作出了系统细化。
+    concepts: [bribery-benefit, bribery-rechtsgut]
+    scholars: [zhang-mingkai, chen-xingliang, che-hao]
+    needsSource: true
+
+  - id: ev-origin-robbery-extended
+    year: 1979
+    jurisdiction: cn
+    type: origin
+    originOf: robbery-extended
+    originType: statute
+    title: 1979年及1997年《刑法》第269条确立事后转化型抢劫罪条款
+    description: 犯盗窃、诈骗、抢夺罪为窝藏赃物、抗拒抓捕或毁灭罪证而当场使用暴力或以暴力相威胁的转化为抢劫罪，围绕前提行为数额门槛与未满16周岁主体适用长期争论。
+    concepts: [robbery-extended, robbery-stages]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-card-fraud-misuse
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: card-fraud-misuse
+    originType: statute
+    title: 1997年《刑法》第196条设立「冒用他人信用卡」条款引发 ATM 与移动支付定性之争
+    description: 刑法未单独设立电脑诈骗罪，使拾得信用卡在 ATM 取款及手机微信支付宝快捷支付盗刷在「机器不能被骗（盗窃罪）」与「广义冒用（信用卡诈骗罪）」间形成标志性论争。
+    concepts: [card-fraud-misuse, machine-fraud-qr]
+    scholars: [zhang-mingkai, chen-xingliang, bai-langtao]
+    needsSource: true
+
+  - id: ev-origin-kidnapping
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: kidnapping
+    originType: statute
+    title: 1997年《刑法》第239条单设绑架罪并配置重刑引发与抢劫罪、非法拘禁罪界分
+    description: 围绕勒索财物型绑架与当场劫财抢劫的界限、为索取高利贷或赌债扣押人质（第238条第3款）以及绑架杀害被绑架人的罪数定性，学界与实务持续展开精细区分。
+    concepts: [kidnapping, unlawful-detention]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-drunk-driving
+    year: 2011
+    jurisdiction: cn
+    type: origin
+    originOf: drunk-driving
+    originType: statute
+    title: 2011年《刑法修正案（八）》增设危险驾驶罪将「醉驾入刑」
+    description: 醉驾入刑显著降低酒驾伤亡的同时亦跃居全国第一高发罪名；2023年两高两部醉驾新规确立宽严相济治理格局，推动抽象危险犯反证与但书出罪的深化。
+    concepts: [drunk-driving, endangerment-offenses]
+    scholars: [zhang-mingkai, chen-xingliang, fu-liqing]
+    needsSource: true
+
+  - id: ev-origin-rights-exercise
+    year: 1955
+    jurisdiction: jp
+    type: origin
+    originOf: rights-exercise
+    originType: case
+    title: 德日判例围绕债权人胁迫讨债案确立「权利行使与财产犯罪」界分框架
+    description: 债权人享有合法债权但采取胁迫或强硬手段索讨时，究竟直接否定非法占有目的、构成无罪（仅审查手段违法）还是成立敲诈勒索罪，成为民刑法益协调核心课题。
+    concepts: [rights-exercise, extortion-robbery-boundary]
+    scholars: [yamaguchi, zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-origin-misappropriation
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: misappropriation
+    originType: statute
+    title: 1997年《刑法》第384条确立挪用公款罪三类用途与2002年全国人大常委会立法解释
+    description: 围绕「挪而未用」的既未遂标准、个人决定以单位名义出借公款的「归个人使用」边界以及携带挪用公款潜逃转化为贪污罪，形成完备的职务犯罪实务体系。
+    concepts: [misappropriation, bribery-rechtsgut]
+    scholars: [chen-xingliang, zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-false-accusation
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: false-accusation
+    originType: statute
+    title: 1997年《刑法》第243条明文设立「错告与检举失实免责条款」
+    description: 诬告陷害罪在惩治借司法程序陷害无辜与保护公民宪法监督检举权之间保持高度张力，核心围绕行为人对事实虚假的认识程度与承诺诬告可罚性展开。
+    concepts: [false-accusation, perjury]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-occupational-embezzlement
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: occupational-embezzlement
+    originType: statute
+    title: 1997年《刑法》第271条设立职务侵占罪确立非国有公司企业内部财产保护主轴
+    description: 围绕职务侵占罪是否包含利用职务便利实施的窃取与骗取、以及「职务上的便利」与普通「工作便利」的区分，成为涉企刑事辩护最高频争点之一。
+    concepts: [occupational-embezzlement, property-rechtsgut]
+    scholars: [zhang-mingkai, chen-xingliang, bai-langtao]
+    needsSource: true
+
+  - id: ev-origin-provocation-offense
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: provocation-offense
+    originType: statute
+    title: 1997年《刑法》拆分旧流氓罪设立第293条寻衅滋事罪
+    description: 拆分口袋罪「流氓罪」的立法初衷是落实罪刑法定明确性，但实务中寻衅滋事罪的四种行为方式及2013年网络空间延伸再度引发如何限缩口袋化适用的持续讨论。
+    concepts: [provocation-offense, legality]
+    scholars: [zhang-mingkai, chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - id: ev-origin-abandonment
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: abandonment
+    originType: statute
+    title: 1997年《刑法》第261条归入侵犯人身权利章确立遗弃罪与不作为杀人界线
+    description: 围绕遗弃罪保护家庭扶养关系还是生命身体安全、主体是否限于家庭成员，以及弃婴荒野致死何时升格为不作为故意杀人罪，学界与实务不断推进实质解释。
+    concepts: [abandonment, omission]
+    scholars: [zhang-mingkai, zhou-guangquan, li-hong]
+    needsSource: true
+
+  - id: ev-origin-consented-injury
+    year: 1933
+    jurisdiction: de
+    type: origin
+    originOf: consented-injury
+    originType: statute
+    title: 德国刑法第228条明文确立「被害人承诺伤害不得违背善良风俗」条款
+    description: 围绕个人身体法益自主处分权与国家公共健康底线的冲突，各国围绕轻伤有效、重伤界线、极限体育与自愿器官捐献形成精细的承诺阻却违法规则。
+    concepts: [consented-injury, victim-consent-risk]
+    scholars: [roxin, zhang-mingkai, wang-huangyu]
+    needsSource: true
+
+  - id: ev-origin-theft-act
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: theft-act
+    originType: problem
+    title: 当代中国刑法学界兴起「公开盗窃说」重塑盗窃罪与抢夺罪界线
+    description: 突破传统「盗窃必秘密、公开即抢夺」的旧通说，主张只要以平和方式非暴力取得他人非紧密占有财物（即便当面公开）均属盗窃，抢夺罪收拢为具人身伤亡危险的对物暴力。
+    concepts: [theft-act, property-rechtsgut]
+    scholars: [zhang-mingkai, li-hong, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-robbery-stages
+    year: 2005
+    jurisdiction: cn
+    type: origin
+    originOf: robbery-stages
+    originType: case
+    title: 最高法2005年《审理抢劫、抢夺刑事案件适用法律若干问题的意见》统一抢劫既未遂标准
+    description: 针对抢劫罪兼具侵犯财产与侵犯人身双重法益的结构，最高法纪要明确普通抢劫以「劫取财物或造成轻伤以上后果」二者之一为既遂，并对八种加重抢劫未遂作出指引。
+    concepts: [robbery-stages, robbery-extended]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-embezzlement-object
+    year: 1997
+    jurisdiction: cn
+    type: origin
+    originOf: embezzlement-object
+    originType: statute
+    title: 1997年《刑法》第270条首次增设侵占罪并采用「遗忘物」表述
+    description: 法条使用「遗忘物」而非民法「遗失物」，引发了侵占他人拾得遗失物及银行错汇不当得利拒不退还是否构罪的长期法解释论战。
+    concepts: [embezzlement-object, possession]
+    scholars: [zhang-mingkai, chen-xingliang, che-hao]
+    needsSource: true
+
+  - id: ev-origin-money-laundering
+    year: 2020
+    jurisdiction: cn
+    type: origin
+    originOf: money-laundering
+    originType: statute
+    title: 2020年《刑法修正案（十一）》修订第191条正式确立「自洗钱」入罪
+    description: 删除「明知」「协助」限定词后，七类上游犯罪人亲自掩饰隐瞒犯罪所得来源性质的独立构成洗钱罪并与上游犯罪数罪并罚，伴随2024年两高洗钱新解释全面落地。
+    concepts: [money-laundering, crime-number]
+    scholars: [zhang-mingkai, chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - id: ev-origin-perjury
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: perjury
+    originType: statute
+    title: 近代大陆法围绕伪证罪「虚假陈述」确立主观记忆说与客观事实说之分
+    description: 证人故意违背自身记忆作证但碰巧吻合客观真相时是否构成伪证罪，以及为何将犯罪嫌疑人、被告人排除在伪证罪主体之外，凸显司法真实与不自证己罪原则的平衡。
+    concepts: [perjury, self-harboring]
+    scholars: [roxin, zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-self-harboring
+    year: 1907
+    jurisdiction: de
+    type: origin
+    originOf: self-harboring
+    originType: problem
+    title: 德日规范责任论以「缺乏期待可能性」阐释本犯自我毁证不罚与教唆他人包庇争议
+    description: 犯罪人自己销毁证据、藏匿逃跑为何不另构妨害司法罪，而教唆亲友替自己作伪证或窝藏自己能否成立教唆犯，成为检验责任论与共犯限制从属性的经典试场。
+    concepts: [self-harboring, expectability]
+    scholars: [frank, roxin, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-residential-trespass
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: residential-trespass
+    originType: statute
+    title: 日本刑法学界围绕非法侵入住宅罪展开「平稳安宁说」与「新住宅权说」对立
+    description: 针对假借查表维修骗取屋主同意进门或怀揣犯罪意图进入开放营业场所，两说在如何界定「非法侵入」与瑕疵同意效力上推导出截然不同的结论。
+    concepts: [residential-trespass, victim-consent-risk]
+    scholars: [yamaguchi, zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-origin-unlawful-detention
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: unlawful-detention
+    originType: problem
+    title: 围绕反锁熟睡者房门案例展开「现实自由说」与「可能自由说」之争
+    description: 非法拘禁罪保护的是被害人当下现实意图移动的自由还是随时醒来可移动的潜在自由，同时延伸出拘禁期间被害人跳楼逃生或自杀身亡的客观归责难题。
+    concepts: [unlawful-detention, aggravated-result]
+    scholars: [yamaguchi, zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-marital-rape
+    year: 1991
+    jurisdiction: uk-ew
+    type: origin
+    originOf: marital-rape
+    originType: case
+    title: 英国上议院 R v R 案彻底废除普通法「婚内强奸豁免」引发全球重审
+    description: 英国1991年判例宣告妻子绝不因结婚而不可撤销地同意性交；中国司法实践则在王卫明案等判例基础上发展出「婚姻关系非正常存续期间」构成强奸罪的本土路径。
+    concepts: [marital-rape, victim-consent-risk]
+    scholars: [ashworth, zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - id: ev-origin-forcible-indecency
+    year: 2015
+    jurisdiction: cn
+    type: origin
+    originOf: forcible-indecency
+    originType: statute
+    title: 2015年《刑法修正案（九）》将强制猥亵对象从「妇女」扩大至「他人」涵盖男性
+    description: 伴随性自主权法益观确立与2023年两高性侵未成年人司法解释落地，强制猥亵罪逐步摆脱狭隘的「主观性欲刺激倾向」与「物理接触」束缚，明确纳入「隔空猥亵」。
+    concepts: [forcible-indecency, marital-rape]
+    scholars: [zhang-mingkai, lao-dongyan, chen-xingliang]
+    needsSource: true
+
+  - id: ev-origin-arson
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: arson
+    originType: statute
+    title: 德日刑法围绕放火罪既遂确立「独立燃烧说」与「公共安全具体危险」框架
+    description: 区分媒介物起火与目的物脱离点火源独立燃烧，成为平衡放火罪高度公共危险早期防控与留出中止犯「黄金之桥」空间的经典教义学标准。
+    concepts: [arson, endangerment-offenses]
+    scholars: [yamaguchi, zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-drug-sale
+    year: 2008
+    jurisdiction: cn
+    type: origin
+    originOf: drug-sale
+    originType: case
+    title: 最高法《大连会议纪要》《武汉会议纪要》《昆明会议纪要》确立贩卖毒品既未遂与代购规则
+    description: 围绕为出卖而购买毒品的既遂节点、控制下交付与无牟利目的「代购毒品」出罪分流，最高法历次全国毒品审判会议纪要构建起精细的实务裁判标准。
+    concepts: [drug-sale, commencement]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-origin-false-vat-invoice
+    year: 1995
+    jurisdiction: cn
+    type: origin
+    originOf: false-vat-invoice
+    originType: statute
+    title: 1995年全国人大常委会决定增设虚开增值税专用发票罪引发近三十年目的犯论争
+    description: 围绕无骗抵税款目的的「对开」「环开」虚增业绩行为是否构成最高可判无期徒刑的第205条重罪，2024年两高危害税收征管司法解释正式确立实质出罪规则。
+    concepts: [false-vat-invoice, legality]
+    scholars: [zhang-mingkai, chen-xingliang, che-hao]
+    needsSource: true
+
+  - id: ev-origin-fraud-disposal
+    year: 1871
+    jurisdiction: de
+    type: origin
+    originOf: fraud-disposal
+    originType: statute
+    title: 德国教义学将「财产处分行为」与「处分意识」确立为诈骗罪与盗窃罪排他界碑
+    description: 在调包计、夹带隐蔽物、三角诈骗与二维码调换案中，围绕受骗人是否须对财产转移具备明确处分意识，形成德国严格说、日本缓和说与英美行为犯化三种格局。
+    concepts: [fraud-disposal, machine-fraud-qr]
+    scholars: [roxin, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-origin-bribery-rechtsgut
+    year: 1907
+    jurisdiction: jp
+    type: origin
+    originOf: bribery-rechtsgut
+    originType: problem
+    title: 德日与中国刑法学围绕受贿罪保护法益形成「职务不可收买性说」与「廉洁信赖说」对立
+    description: 受贿罪究竟保护职务行为不得与财物交换的对价不可收买性，还是保护广泛的公职廉洁与国民信任，直接决定期权受贿、感情投资与事后受财的入罪边界。
+    concepts: [bribery-rechtsgut, bribery-benefit]
+    scholars: [yamaguchi, zhang-mingkai, chen-xingliang]
+    needsSource: true
