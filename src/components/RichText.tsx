@@ -28,17 +28,38 @@ function withTerms(text: string, ix: Index, scope: TermScope, key: string): Reac
   return out;
 }
 
+const BOLD_RE = /\*\*([^*]+)\*\*/g;
+
 /**
  * 把 [[kind:id|label]] 渲染为链接；解析不了的退化为纯文本。服务端、客户端都可用（无 hooks）。
- * 传入 terms 时，链接以外的文字里出现的基础词条会加下划线。
+ * 支持行内 **加粗** 语法；传入 terms 时，链接以外的文字里出现的基础词条会加下划线。
  */
 export function renderWiki(text: string, ix: Index, terms?: TermScope): ReactNode[] {
   const out: ReactNode[] = [];
   let last = 0;
   let i = 0;
-  const plain = (s: string) => {
+  const emitSegment = (s: string) => {
     if (terms) out.push(...withTerms(s, ix, terms, `p${i++}`));
     else out.push(s);
+  };
+  const plain = (s: string) => {
+    if (!s.includes("**")) {
+      emitSegment(s);
+      return;
+    }
+    let pos = 0;
+    for (const bm of s.matchAll(BOLD_RE)) {
+      const bStart = bm.index ?? 0;
+      if (bStart > pos) emitSegment(s.slice(pos, bStart));
+      const inner = bm[1];
+      out.push(
+        <strong key={`b${i++}`} className="font-semibold text-ink">
+          {terms ? withTerms(inner, ix, terms, `bt${i++}`) : inner}
+        </strong>,
+      );
+      pos = bStart + bm[0].length;
+    }
+    if (pos < s.length) emitSegment(s.slice(pos));
   };
   for (const m of text.matchAll(WIKI_RE)) {
     const start = m.index ?? 0;
