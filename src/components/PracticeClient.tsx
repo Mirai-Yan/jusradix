@@ -23,7 +23,7 @@ import { useBundleIndex } from "./QuestionWorkbench";
 import { BundleGate } from "./useBundle";
 import GlassSelect from "./GlassSelect";
 import { InlineRich } from "./RichText";
-import { IconCheck, IconClock, IconX } from "./icons";
+import { IconCheck, IconX } from "./icons";
 
 const LEGACY_STORE = "crimlaw-practice";
 
@@ -153,6 +153,60 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
     setChosen(null);
     setRated(false);
   };
+
+  // 键盘快捷键：答题前 1-4 选选项；答题后 1-4 选 FSRS 熟练度，Enter/Space 下一题
+  useEffect(() => {
+    if (!round || i >= round.length) return;
+    const cur = round[i];
+    const onKey = (e: KeyboardEvent) => {
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (chosen === null) {
+        const idx = Number(e.key) - 1;
+        if (idx >= 0 && idx < cur.options.length) {
+          e.preventDefault();
+          const opt = cur.options[idx];
+          setChosen(opt.id);
+          const good = opt.id === cur.correct;
+          setResults((r) => [...r, good]);
+          record(cur, good);
+        }
+      } else {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          const good = chosen === cur.correct;
+          const now = Date.now();
+          if (!rated) {
+            const nextStore: SrsStore = {
+              ...srs,
+              [cur.id]: scheduleSrsCard(srs[cur.id], cur.id, good ? 3 : 1, now, cur.area),
+            };
+            setSrs(nextStore);
+            writeSrsStore(nextStore);
+          }
+          setI((prev) => prev + 1);
+          setChosen(null);
+          setRated(false);
+        } else if (["1", "2", "3", "4"].includes(e.key)) {
+          e.preventDefault();
+          const rVal = Number(e.key) as SrsRating;
+          const now = Date.now();
+          const nextStore: SrsStore = {
+            ...srs,
+            [cur.id]: scheduleSrsCard(srs[cur.id], cur.id, rVal, now, cur.area),
+          };
+          setSrs(nextStore);
+          writeSrsStore(nextStore);
+          setI((prev) => prev + 1);
+          setChosen(null);
+          setRated(false);
+        }
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [round, i, chosen, rated, srs]);
 
   if (!round)
     return (
@@ -345,7 +399,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
     const wrongItems = round.filter((_, k) => !results[k]);
     return (
       <div className="glass-card rounded-2xl p-6">
-        <div className="text-xs text-ink-3">本组检验完成 · 记忆曲线已更新</div>
+        <div className="text-xs text-ink-3">本组检验完成，记忆曲线已更新</div>
         <h2 className="mt-1 font-serif text-2xl font-normal">
           答对 {ok} / {round.length}
         </h2>
@@ -394,25 +448,21 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
 
   return (
     <div className="space-y-4">
-      <div className="flex flex-wrap items-center gap-2 text-sm text-ink-3">
-        <span className="font-mono tabular-nums">
-          第 {i + 1} / {round.length} 题
-        </span>
-        <span className="chip">{QUIZ_KIND_LABEL[it.kind]}</span>
-        {!it.verified && (
-          <span
-            className="chip"
-            style={{ background: "var(--status-warning-soft)", borderColor: "transparent", color: "var(--status-warning)" }}
-          >
-            <IconClock size={13} />
-            依据的内容待核实
+      <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-ink-3">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="font-mono tabular-nums">
+            第 {i + 1} / {round.length} 题
           </span>
-        )}
+          <span className="chip">{QUIZ_KIND_LABEL[it.kind]}</span>
+        </div>
+        <span className="hidden font-mono text-[11px] text-ink-3 sm:inline">
+          {answered ? "按 1–4 评分，回车下一题" : "按数字键 1–4 快速作答"}
+        </span>
       </div>
       {it.context && <p className="text-sm text-ink-3">{it.context}</p>}
       <h2 className="font-serif text-xl font-normal leading-snug">{it.prompt}</h2>
       <ul className="space-y-2" role="list">
-        {it.options.map((o) => {
+        {it.options.map((o, idx) => {
           const isCorrect = o.id === it.correct;
           const isChosen = o.id === chosen;
           const style = answered
@@ -432,11 +482,11 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
                   setResults((r) => [...r, good]);
                   record(it, good);
                 }}
-                className="flex w-full items-start gap-2 rounded-xl border border-border bg-surface px-4 py-3 text-left font-serif transition-colors hover:bg-surface-2 disabled:cursor-default"
+                className="flex w-full items-start gap-2.5 rounded-xl border border-border bg-surface px-4 py-3 text-left font-serif transition-colors hover:bg-surface-2 disabled:cursor-default"
                 style={style}
               >
-                <span aria-hidden className="w-4 shrink-0 text-ink-3">
-                  {answered && isCorrect ? <IconCheck size={15} /> : answered && isChosen ? <IconX size={15} /> : null}
+                <span aria-hidden className="mt-0.5 w-4 shrink-0 font-mono text-xs text-ink-3">
+                  {answered && isCorrect ? <IconCheck size={15} /> : answered && isChosen ? <IconX size={15} /> : idx + 1}
                 </span>
                 {o.label}
               </button>

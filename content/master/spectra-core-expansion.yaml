@@ -1,0 +1,293 @@
+# 4 张核心刑法总论二维学术光谱扩充
+# 补齐：未遂与不能犯光谱、不作为保证人义务光谱、认识错误与故意归责光谱、正当防卫与紧急权光谱
+
+spectra:
+  # ==================== 9. 未遂与不能犯光谱 ====================
+  - id: sp-attempt
+    title: 未遂与不能犯光谱
+    concept: impossible-attempt
+    description: 比较大陆法系与英美法系对「向空床开枪」「误把白糖当砒霜」等不能未遂的处罚边界与判断基准。
+    axes:
+      - id: x
+        label: 危险判断基准
+        left: 事后科学客观危险
+        right: 行为人主观法敌对意思
+      - id: y
+        label: 处罚范围宽严
+        left: 严格限缩（不能犯不罚）
+        right: 宽泛处罚（仅迷信犯除外）
+    placements:
+      - entity: scholar:feuerbach
+        x: 0.08
+        y: 0.14
+        year: 1801
+        rationale: 客观未遂论先驱，对象或手段绝对不能时客观上无侵害法益之可能，属不可罚的不能犯。
+        needsSource: true
+      - entity: scholar:huang-rongjian
+        x: 0.14
+        y: 0.12
+        year: 2003
+        rationale: 修正客观危险说：以事后全部科学客观事实判断，向空床开枪自始无致死可能，一律不罚。
+        needsSource: true
+      - entity: scholar:hirano
+        x: 0.36
+        y: 0.38
+        year: 1972
+        rationale: 具体危险说：立足行为时一般人可认识的事实判断是否存在法益侵害具体危险。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.28
+        y: 0.30
+        year: 2021
+        rationale: 修正的客观危险说：以行为时全部客观事实为判断基础，并结合科学一般经验考察侵害危险。
+        needsSource: true
+      - entity: scholar:duff
+        x: 0.32
+        y: 0.35
+        year: 1996
+        rationale: 英美客观主义未遂论代表，主张未遂须体现行动与外部危害世界的现实接触。
+        overlay: true
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.64
+        y: 0.62
+        year: 1970
+        rationale: 折中印象说：以行为人的犯罪计划为基础，检视行为是否动摇一般公众对法秩序效力的信赖。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.58
+        y: 0.54
+        year: 2012
+        rationale: 新行为无价值论立场下的抽象/具体危险综合审查，强调行为是否制造了规范所禁止的危险。
+        needsSource: true
+      - entity: scholar:welzel
+        x: 0.86
+        y: 0.84
+        year: 1939
+        rationale: 目的行为论框架下的主观未遂论：法敌对意思的外部显现本身即构成未遂不法。
+        needsSource: true
+      - entity: scholar:glanville-williams
+        x: 0.90
+        y: 0.88
+        year: 1953
+        rationale: 英国主观主义泰斗，主张应以行为人自以为存在的事实为基准追究不能未遂责任。
+        overlay: true
+        needsSource: true
+      - entity: scholar:wechsler
+        x: 0.88
+        y: 0.86
+        year: 1962
+        rationale: 《模范刑法典》原则上取消事实不能抗辩，且未遂与既遂同等量刑。
+        overlay: true
+        needsSource: true
+
+  # ==================== 10. 不作为犯保证人义务光谱 ====================
+  - id: sp-omission
+    title: 不作为犯保证人义务光谱
+    concept: omission
+    description: 梳理不真正不作为犯的作为义务来源，从传统形式三分说走向实质法益保护、原因支配与制度管辖的理论分化。
+    axes:
+      - id: x
+        label: 义务建构路径
+        left: 形式法源（法律/合同/先行行为）
+        right: 实质支配与社会角色管辖
+      - id: y
+        label: 等价性限制严格度
+        left: 相对宽泛承认作为义务
+        right: 严格要求与作为犯支配等价
+    placements:
+      - entity: scholar:feuerbach
+        x: 0.10
+        y: 0.65
+        year: 1801
+        rationale: 最早从法律明文规定与契约出发确立作为义务的形式法源论，严守罪刑法定底线。
+        needsSource: true
+      - entity: scholar:otsuka
+        x: 0.28
+        y: 0.44
+        year: 1963
+        rationale: 在形式义务来源基础上引入社会常理与诚实信用原则，相对缓和地认定作为义务。
+        needsSource: true
+      - entity: scholar:armin-kaufmann
+        x: 0.56
+        y: 0.60
+        year: 1959
+        rationale: 提出影响深远的「功能二分说」：将保证人区分为保护法益的保证人与监督危险源的保证人。
+        needsSource: true
+      - entity: scholar:schuenemann
+        x: 0.78
+        y: 0.86
+        year: 1971
+        rationale: 创立「对结果原因的支配理论」，要求不作为人对危险源或被害人无助状态具有与作为犯等价的实质支配。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.72
+        y: 0.74
+        year: 1970
+        rationale: 将不真正不作为犯归入「义务犯」，兼顾保证人功能类型与规范义务边界。
+        needsSource: true
+      - entity: scholar:jakobs
+        x: 0.90
+        y: 0.58
+        year: 1983
+        rationale: 彻底规范化为「组织管辖」（风险控制）与「制度管辖」（家庭、国家机关等基本社会制度）二分法。
+        needsSource: true
+      - entity: scholar:hsu-yuhsiu
+        x: 0.74
+        y: 0.82
+        year: 1997
+        rationale: 吸收实质支配原理并重构保证人地位，批判脱离实质依赖关系的纯形式身份义务。
+        needsSource: true
+      - entity: scholar:li-hong
+        x: 0.68
+        y: 0.78
+        year: 2012
+        rationale: 主张以排他性支配与法益脆弱性依赖作为中国刑法不真正不作为犯等价性的核心标准。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.62
+        y: 0.72
+        year: 2021
+        rationale: 采实质的作为义务论，强调对危险源的支配与对法益脆弱状态的排他性控制，严格限制先行行为范围。
+        needsSource: true
+
+  # ==================== 11. 认识错误与故意归责光谱 ====================
+  - id: sp-mistake
+    title: 认识错误与故意归责光谱
+    concept: mistake-of-fact
+    description: 横向对比事实认识错误（打击错误）中具体符合说与法定符合说的分歧，纵向呈现违法性认识错误从故意说到责任说的转向。
+    axes:
+      - id: x
+        label: 事实错误标准
+        left: 具体符合说（重具体对象一致）
+        right: 法定符合说（重构成要件重合）
+      - id: y
+        label: 违法性认识定位
+        left: 故意说（属故意要素）
+        right: 责任说（属独立责任要素）
+    placements:
+      - entity: scholar:binding
+        x: 0.20
+        y: 0.14
+        year: 1872
+        rationale: 经典严格故意说代表：违法性认识是故意的必要组成部分，欠缺违法性认识即阻却故意。
+        needsSource: true
+      - entity: scholar:mezger
+        x: 0.34
+        y: 0.28
+        year: 1931
+        rationale: 限制故意说与生活引导责任论，试图缓和严格故意说导致的处罚漏洞。
+        needsSource: true
+      - entity: scholar:welzel
+        x: 0.22
+        y: 0.90
+        year: 1939
+        rationale: 创立严格责任说：故意仅要求事实认识，违法性认识可能性独立归入有责性，且误想防卫亦按禁止错误论。
+        needsSource: true
+      - entity: scholar:fukuda
+        x: 0.26
+        y: 0.86
+        year: 1960
+        rationale: 将严格责任说系统引入日本，坚持事实错误与违法性错误彻底分立。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.24
+        y: 0.74
+        year: 1970
+        rationale: 限制责任说（法效果限制责任说）：区分禁止错误与容许构成要件错误，后者排除故意责难但保留过失评价。
+        needsSource: true
+      - entity: scholar:hirano
+        x: 0.16
+        y: 0.62
+        year: 1972
+        rationale: 在打击错误上主张具体符合说（对目标未遂＋对误击者过失想象竞合），在违法性认识上采折中责任说。
+        needsSource: true
+      - entity: scholar:nishida
+        x: 0.82
+        y: 0.72
+        year: 2006
+        rationale: 在打击错误上坚持法定符合说，并主张限制责任说区分事实认识与违法性认识可能性。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.86
+        y: 0.76
+        year: 2021
+        rationale: 主张法定符合说（反对数故意犯结论），同时主张违法性认识可能性作为独立责任要素（限制责任说）。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.30
+        y: 0.78
+        year: 2012
+        rationale: 兼顾行为规范指引与责任主义，在事实错误上更重视具体行为危险的规范对应，在违法性错误上采限制责任说。
+        needsSource: true
+
+  # ==================== 12. 正当防卫与紧急权光谱 ====================
+  - id: sp-self-defense
+    title: 正当防卫与紧急权光谱
+    concept: self-defense
+    description: 比较各家学说在「法确证原理（强防卫权）」与「社会伦理及利益均衡限制」之间的权重配置，以及对防卫意思的要求。
+    axes:
+      - id: x
+        label: 防卫权扩张与限制
+        left: 强法确证（法无须向不法让步）
+        right: 强化社会伦理与比例限制
+      - id: y
+        label: 主观防卫意思要求
+        left: 防卫意思不要说
+        right: 防卫意思必要说
+    placements:
+      - entity: scholar:berner
+        x: 0.08
+        y: 0.60
+        year: 1848
+        rationale: 提出名言「法无须向不法让步」，确立最强硬的正当防卫法确证传统。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.22
+        y: 0.56
+        year: 2018
+        rationale: 呼吁激活沉睡的正当防卫条款，纠正实务「唯结果论」，重申法不能向不法让步。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.26
+        y: 0.16
+        year: 2021
+        rationale: 立足法益保护与结果无价值论，主张充分保障防卫权并采防卫意思不要说（偶然防卫不构成既遂）。
+        needsSource: true
+      - entity: scholar:nishida
+        x: 0.34
+        y: 0.14
+        year: 2006
+        rationale: 结果无价值论代表，强调客观上存在急迫不正侵害即成立防卫状况，不以防卫意思为必要。
+        needsSource: true
+      - entity: scholar:hashizume
+        x: 0.44
+        y: 0.48
+        year: 2007
+        rationale: 以侵害者自我答责与优越利益说明正当防卫根据，主张审慎划定急迫性与相当性边界。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.68
+        y: 0.72
+        year: 1970
+        rationale: 提出「自我保护＋法确证」二元根据，并系统建立针对无责任能力人、轻微挑拨与极微财产侵害的社会伦理限制。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.52
+        y: 0.80
+        year: 2012
+        rationale: 坚持防卫意思必要说（偶然防卫按未遂论），同时主张在中国实务语境下合理放宽防卫限度审查。
+        needsSource: true
+      - entity: scholar:ida
+        x: 0.62
+        y: 0.84
+        year: 2005
+        rationale: 二元行为无价值论代表，要求正当防卫必须具备防卫认识与意思，并受行为规范相当性约束。
+        needsSource: true
+      - entity: scholar:ashworth
+        x: 0.82
+        y: 0.74
+        year: 1993
+        rationale: 从人权法与生命权视角强调防卫武力必须符合严格必要性与合理比例原则。
+        overlay: true
+        needsSource: true

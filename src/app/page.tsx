@@ -1,8 +1,10 @@
 import Link from "next/link";
+import HomeContinueBanner from "@/components/HomeContinueBanner";
 import HomeDirectory, { type DirectoryGroup } from "@/components/HomeDirectory";
 import { getIndex } from "@/lib/content";
 import { EXAMPLES } from "@/lib/examples";
 import { WIKI_RE } from "@/lib/graph";
+import { buildRoadmapSequence } from "@/lib/roadmap";
 import { AREA_LABEL, AREA_ORDER } from "@/lib/schema";
 
 const plain = (ix: ReturnType<typeof getIndex>, s?: string) =>
@@ -33,6 +35,11 @@ export default function Home() {
         summary: plain(ix, c.summary),
       })),
   }));
+
+  const orderedConcepts = buildRoadmapSequence(
+    db.concepts,
+    (cid) => ix.questionsOfConcept.get(cid)?.length ?? 0,
+  ).map((c) => ({ id: c.id, name: c.name }));
 
   return (
     <div>
@@ -120,6 +127,8 @@ export default function Home() {
           </Link>
         </div>
       </section>
+
+      <HomeContinueBanner orderedConcepts={orderedConcepts} />
 
       {/* 按卷翻阅目录：保留高效直达，去掉多余底栏重复 */}
       <section className="py-12">
