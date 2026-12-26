@@ -57,12 +57,12 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
       </head>
       <body className="min-h-screen">
         <header className="glass-header sticky top-0 z-40">
-          <div className="mx-auto flex h-14 max-w-5xl items-center gap-2.5 px-4 sm:gap-4">
+          <div className="mx-auto flex h-14 max-w-5xl items-center gap-1.5 px-2.5 sm:gap-4 sm:px-4">
             <BackButton />
-            <Link href="/" className="flex shrink-0 items-center gap-2.5 font-serif text-[17px] font-bold tracking-[0.06em]">
+            <Link href="/" className="flex shrink-0 items-center gap-1.5 font-serif text-[16px] font-bold tracking-[0.06em] sm:gap-2.5 sm:text-[17px]">
               <span aria-hidden className="inline-block h-3.5 w-[3px] rounded-full bg-accent" />
               <span>法脉</span>
-              <span className="text-xs font-normal tracking-normal text-ink-3">刑法学</span>
+              <span className="hidden text-xs font-normal tracking-normal text-ink-3 sm:inline">刑法学</span>
             </Link>
             <NavBar />
             <ThemePicker />

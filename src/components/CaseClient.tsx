@@ -14,7 +14,7 @@ import { InlineRich } from "./RichText";
 import { LevelBadge, StatusBadge } from "./ui";
 import { IconAlert, IconCheck, IconChevron, IconSparkle } from "./icons";
 
-type Demo = { id: string; title: string; text: string };
+type Demo = { id: string; title: string; text: string; result?: CaseResult };
 type Out = { source: "ai" | "cache" | "demo"; model?: string; result: CaseResult };
 type BriefReply = { source: "ai" | "cache" | "demo"; model?: string; brief: Brief };
 type Stage = "input" | "brief" | "result";
@@ -64,7 +64,12 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
     const d = id ? demos.find((x) => x.id === id) : undefined;
     if (d) {
       setText(d.text);
-      analyze({ text: d.text });
+      if (d.result) {
+        setOut({ source: "demo", result: d.result });
+        setStage("result");
+      } else {
+        analyze({ text: d.text });
+      }
     } else {
       // 刷新页面时接着上次的进度
       try {
@@ -198,7 +203,14 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
                   setText(d.text);
                   setBrief(null);
                   setTurns([]);
-                  analyze({ text: d.text });
+                  if (d.result) {
+                    setConfirmed(null);
+                    setError(null);
+                    setOut({ source: "demo", result: d.result });
+                    go("result");
+                  } else {
+                    analyze({ text: d.text });
+                  }
                 }}
               >
                 {d.title}

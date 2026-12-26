@@ -75,7 +75,7 @@ export default function BackButton() {
       onClick={handleBack}
       aria-label="返回上一页"
       title="返回上一页"
-      className="glass-pill inline-flex shrink-0 items-center gap-1 rounded-full px-2.5 py-1.5 text-xs text-ink-2 transition-colors hover:text-ink"
+      className="glass-pill inline-flex shrink-0 items-center gap-1 rounded-full px-2 py-1.5 text-xs text-ink-2 transition-colors hover:text-ink sm:px-2.5"
     >
       <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.75} strokeLinecap="round" strokeLinejoin="round" aria-hidden>
         <path d="M15 18l-6-6 6-6" />

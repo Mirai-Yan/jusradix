@@ -19,6 +19,7 @@ export default function CrimesPage() {
     hasStatute: Boolean(c.statuteText),
     interpCount: c.interpretations.length,
     disputeCount: c.disputes.length,
+    issueCount: c.issues.length,
   }));
   return (
     <>

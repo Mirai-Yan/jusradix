@@ -143,7 +143,7 @@ export default function NavBar() {
   return (
     <>
       {navigating && <div aria-hidden className="nav-progress" />}
-      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-sm sm:gap-2" aria-label="主导航">
+      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-[13px] sm:gap-2 sm:text-sm" aria-label="主导航">
         <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-2">
           {PRIMARY.map((n) => {
             const active = isNavActive(n.matches);
@@ -159,7 +159,7 @@ export default function NavBar() {
                 onClick={() => {
                   if (!active) setNavigating(true);
                 }}
-                className={`shrink-0 rounded-lg px-3 py-1 transition-colors ${
+                className={`shrink-0 rounded-lg px-2 py-1 transition-colors sm:px-3 ${
                   active ? "bg-accent-soft font-medium text-ink" : "text-ink-2 hover:bg-surface-2/80 hover:text-ink"
                 }`}
               >
@@ -173,7 +173,7 @@ export default function NavBar() {
       <button
         type="button"
         onClick={() => setCmdOpen(true)}
-        className="glass-pill inline-flex shrink-0 items-center gap-2 rounded-full px-3 py-1.5 text-xs text-ink-2 hover:text-ink"
+        className="glass-pill inline-flex shrink-0 items-center gap-2 rounded-full px-2 py-1.5 text-xs text-ink-2 hover:text-ink sm:px-3"
         aria-label="全局检索"
       >
         <svg width="13" height="13" viewBox="0 0 16 16" fill="none" aria-hidden>

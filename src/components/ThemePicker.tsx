@@ -125,13 +125,17 @@ export default function ThemePicker() {
     <div ref={rootRef} className="relative shrink-0">
       <button
         type="button"
-        className="btn !px-2.5 !py-1 !text-xs"
+        className="btn !px-2 !py-1.5 !text-xs sm:!px-2.5 sm:!py-1"
         aria-haspopup="menu"
         aria-expanded={open}
         onClick={() => setOpen((o) => !o)}
         title="切换界面主题"
       >
-        <span aria-hidden className="inline-block size-2.5 rounded-full border border-border-2" style={{ background: current.ramp[0] }} />
+        <span
+          aria-hidden
+          className="inline-block size-3 rounded-full border border-ink/45"
+          style={{ background: `linear-gradient(135deg, ${current.ramp[0]} 50%, ${current.ramp[2] ?? current.ramp[1]} 50%)` }}
+        />
         <span className="hidden sm:inline">{current.label}</span>
         <span className="sr-only sm:hidden">主题 {current.label}</span>
       </button>

@@ -15,18 +15,19 @@ export type CrimeRow = {
   hasStatute?: boolean;
   interpCount?: number;
   disputeCount?: number;
+  issueCount?: number;
 };
 
-type CrimeFilter = "all" | "interp" | "deep";
+type CrimeFilter = "all" | "interp" | "issues";
 
-/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与司法解释/核心高频罪名筛选 */
+/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与司法解释/关联先决问题筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [q, setQ] = useState("");
   const [mode, setMode] = useState<CrimeFilter>("all");
   const [activeChapter, setActiveChapter] = useState<string>("all");
 
   const interpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) > 0).length, [rows]);
-  const deepTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) >= 2).length, [rows]);
+  const issueTotal = useMemo(() => rows.filter((r) => (r.issueCount ?? 0) > 0).length, [rows]);
 
   // 全部章节顺序及在当前搜索/筛选模式下的命中数
   const chapters = useMemo(() => {
@@ -39,7 +40,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
         counts.set(r.chapter, 0);
       }
       if (mode === "interp" && !((r.interpCount ?? 0) > 0)) continue;
-      if (mode === "deep" && !((r.disputeCount ?? 0) >= 2)) continue;
+      if (mode === "issues" && !((r.issueCount ?? 0) > 0)) continue;
       if (s && !r.name.includes(s) && !r.article?.includes(s)) continue;
       counts.set(r.chapter, (counts.get(r.chapter) ?? 0) + 1);
     }
@@ -51,7 +52,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
     return rows.filter((r) => {
       if (activeChapter !== "all" && r.chapter !== activeChapter) return false;
       if (mode === "interp" && !((r.interpCount ?? 0) > 0)) return false;
-      if (mode === "deep" && !((r.disputeCount ?? 0) >= 2)) return false;
+      if (mode === "issues" && !((r.issueCount ?? 0) > 0)) return false;
       if (!s) return true;
       return r.name.includes(s) || r.article?.includes(s);
     });
@@ -112,13 +113,13 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
               含司法解释 ({interpTotal})
             </button>
           )}
-          {deepTotal > 0 && (
+          {issueTotal > 0 && (
             <button
               type="button"
-              onClick={() => setMode("deep")}
-              className={`rounded-full px-3 py-1 transition-colors ${mode === "deep" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+              onClick={() => setMode("issues")}
+              className={`rounded-full px-3 py-1 transition-colors ${mode === "issues" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
             >
-              高频核心争议 ({deepTotal})
+              关联先决问题 ({issueTotal})
             </button>
           )}
         </div>
