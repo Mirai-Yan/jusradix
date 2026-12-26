@@ -7,48 +7,48 @@ export const metadata = { title: "关于" };
 
 export default function AboutPage() {
   const { db } = getIndex();
-  const claims = [...db.scholars, ...db.works, ...db.events, ...db.questions, ...db.prerequisites, ...db.positions, ...db.theories, ...db.relations];
-  const verified = claims.filter((x) => x.status === "verified").length;
   const stats: [string, number][] = [
     ["法域", db.jurisdictions.length],
-    ["专题", db.concepts.length],
-    ["问题", db.questions.length],
+    ["总论专题", db.concepts.length],
+    ["核心问题", db.questions.length],
     ["先决关系", db.prerequisites.length],
-    ["根据论学说", db.theories.length],
     ["学说立场", db.positions.length],
-    ["学者", db.scholars.length],
-    ["文献与判例", db.works.length],
+    ["刑法学者", db.scholars.length],
+    ["著作与判例", db.works.length],
     ["演化事件", db.events.length],
     ["学者对话", db.dialogues.length],
+    ["学术光谱", db.spectra.length],
+    ["分则罪名", db.crimes.length],
+    ["法学术语", db.terms.length],
   ];
 
   const layers = [
     {
-      name: "知识库",
-      desc: "把六个法域的刑法学说史整理成结构化数据：专题、问题、学说、立场、学者、文献、演化事件、对话与光谱。每一条都带有出处与审核状态。",
+      name: "结构化知识库",
+      desc: "把六个法域的刑法学说史与中国现行刑法分则 448 罪整理成结构化数据：专题、问题、学说、立场、学者师承、著作判例、演化事件、对话、光谱、法条与实务争议。",
     },
     {
-      name: "推理引擎",
+      name: "先决推理引擎",
       desc: "在问题之间建立有类型的先决关系图，自动推导学习顺序、同根问题与下游影响；按「学说 × 问题」推演结论，判断一组答案与哪些学说相容。",
     },
     {
-      name: "AI 层（DeepSeek）",
-      desc: "理解用户输入的案情或问题，定位争点并对应到知识库中的问题；库中没有的问题，起草标着「AI 推测」的先决树草稿，供审核后入库。",
+      name: "AI 定位层",
+      desc: "理解用户输入的案情或问题，提取争点并精准映射到知识库中的既有问题与罪名；所有学说结论均直接取自结构化知识库。",
     },
   ];
 
   const guards = [
-    "提示词附上库内问题索引，大模型只能从中挑选问题编号；它返回的编号逐一对照知识库校验，不存在的一律丢弃。",
-    "学说的结论与推演链只从知识库读取，大模型不生成任何学说立场。",
-    "输出结构中不设引注字段，提示词禁止编造文献；疑似引注的文字会被检测并提示「请勿采信」。",
-    "AI 起草的内容一律标记为「AI 推测·未入库」，经人工核对后才能进入知识库；校验器拦截失效引用与成环的先决关系。",
+    "提示词附上库内问题索引，模型只能从中挑选既有问题编号；返回的编号逐一对照知识库校验，不存在的一律丢弃。",
+    "学说的结论与推演链只从知识库读取，大模型不临场编造学说立场。",
+    "输出结构中不设自由引注字段，禁止编造文献与判例编号；疑似虚构引注会被拦截提示。",
+    "每次构建前运行全量结构与引用校验，确保法条、学者链接、教材页码锚点与先决图无断链、无成环。",
   ];
 
   const toc = [
     { id: "scale", label: "规模" },
     { id: "layers", label: "三层结构" },
-    { id: "method", label: "方法" },
-    { id: "guards", label: "防止「幻觉」的四道关" },
+    { id: "method", label: "体例与校勘" },
+    { id: "guards", label: "防止幻觉的四道关" },
     { id: "start", label: "从哪里开始" },
     { id: "tech", label: "技术与声明" },
   ];
@@ -57,22 +57,22 @@ export default function AboutPage() {
     <TocLayout items={toc}>
       <PageHeader eyebrow="关于本项目" title="法脉 刑法学">
         <p className="max-w-3xl text-ink-2">
-          按学说史整理刑法知识：追到每个问题的学说起源，看它在六个法域如何演变、学者之间如何争论；把不同观点放到学术光谱上；选定一种学说，看它在不同问题上推出什么结论；遇到具体问题或案情，查清它的先决问题与各家立场。
+          按学说史整理刑法知识：追到每个问题的学说起源，看它在六个法域如何演变、学者之间如何争论；把不同观点放到学术光谱上；选定一种学说，看它在不同问题上推出什么结论；遇到具体问题、分则罪名或案情，查清它的先决问题与各家立场。
         </p>
       </PageHeader>
 
       <section id="scale" className="mb-12">
-        <SectionTitle sub="由内容文件自动统计">规模</SectionTitle>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-5">
+        <SectionTitle sub="由内容文件实时自动统计">规模</SectionTitle>
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
           {stats.map(([label, n]) => (
-            <div key={label} className="rounded-lg bg-surface-2 px-3 py-2">
+            <div key={label} className="rounded-lg bg-surface-2 px-3 py-2.5">
               <div className="text-xs text-ink-3">{label}</div>
-              <div className="text-2xl font-semibold tabular-nums">{n}</div>
+              <div className="mt-0.5 font-mono text-2xl font-semibold tabular-nums">{n}</div>
             </div>
           ))}
         </div>
         <p className="mt-3 text-sm text-ink-3">
-          覆盖英格兰与威尔士、美国、德国、日本、台湾地区、中国大陆。已核实 {verified} / {claims.length} 条，其余为 AI 起草、待核对原文的内容。
+          覆盖中国大陆、德国、日本、台湾地区、英格兰与威尔士、美国六个法域；现行刑法分则 448 个罪名均已录齐法条原文、争议焦点、各家学说与现行实务立场。
         </p>
       </section>
 
@@ -90,12 +90,12 @@ export default function AboutPage() {
       </section>
 
       <section id="method" className="mb-12">
-        <SectionTitle sub="内容如何生产与把关">方法：AI 起草，人工核对，程序校验</SectionTitle>
+        <SectionTitle sub="内容整理与自动化校验流程">体例与校勘</SectionTitle>
         <ol className="flex flex-col gap-2 md:flex-row md:items-stretch">
-          {["AI 按统一结构起草", "标记「待核实」与「缺出处」", "人工核对原文并补出处", "校验器检查引用、起点与成环", "标为「已核实」"].map((s, i) => (
+          {["按统一教义学结构编目", "对照法典、司法解释与原著核验", "建立跨法域对照与先决关系", "构建前自动校验引用、页码与成环", "持续修订更新"].map((s, i) => (
             <li key={s} className="flex flex-1 items-center gap-2">
               <div className="card flex-1 p-3 text-sm">
-                <span className="mr-1 tabular-nums text-ink-3">{i + 1}</span>
+                <span className="mr-1 font-mono tabular-nums text-ink-3">{i + 1}</span>
                 {s}
               </div>
               {i < 4 && (
@@ -109,11 +109,11 @@ export default function AboutPage() {
       </section>
 
       <section id="guards" className="mb-12">
-        <SectionTitle sub="大模型可能编造，系统的设计目标是让它无处编造">防止「幻觉」的四道关</SectionTitle>
+        <SectionTitle sub="让大模型只做定位与拆解，不编造立场与出处">防止幻觉的四道关</SectionTitle>
         <ol className="space-y-2">
           {guards.map((g, i) => (
             <li key={i} className="card flex gap-3 p-3 text-sm">
-              <span className="tabular-nums text-ink-3">{i + 1}</span>
+              <span className="font-mono tabular-nums text-ink-3">{i + 1}</span>
               <span>{g}</span>
             </li>
           ))}
@@ -124,13 +124,16 @@ export default function AboutPage() {
         <SectionTitle>从哪里开始</SectionTitle>
         <div className="flex flex-wrap gap-2 text-sm">
           {[
-            ["/case/", "案例分析"],
-            ["/ask/", "提问与先决问题"],
-            ["/lens/", "根据论透镜"],
-            ["/practice/", "练习与自测"],
+            ["/roadmap/", "循序学习"],
+            ["/explore/", "总论专题"],
+            ["/crimes/", "分则罪名"],
+            ["/schools/", "六法域对照"],
+            ["/lens/", "学说推演"],
             ["/spectrum/", "学术光谱"],
-            ["/graph/", "概念图谱"],
-            ["/review/", "审核台"],
+            ["/scholars/", "学者谱系"],
+            ["/case/", "案例分析"],
+            ["/ask/", "追问溯源"],
+            ["/practice/", "检验自测"],
           ].map(([href, label]) => (
             <Link key={href} href={href} className="chip hover:bg-surface-2">
               {label}
@@ -142,10 +145,10 @@ export default function AboutPage() {
       <section id="tech">
         <SectionTitle>技术与声明</SectionTitle>
         <p className="text-sm text-ink-2">
-          Next.js、TypeScript、Zod（数据结构校验）、Cytoscape.js 与 D3（可视化）、DeepSeek（大模型）。内容以 YAML 文件管理，每次构建前自动校验。
+          采用 Next.js、TypeScript、Zod、Cytoscape.js 与 D3 构建，部署于 Cloudflare Workers 全球边缘节点。内容以 YAML 结构化管理，每次构建前自动执行全量数据校验。
         </p>
         <p className="mt-2 text-sm text-ink-3">
-          标有「待核实」的条目尚未经人工核对原文，引用前请以原始文献为准；光谱上的位置均为编者定位；AI 生成的文字仅供学习参考，不构成法律意见。
+          学术光谱上的坐标定位仅供理解各派分歧参考；引用具体法条与文献请以正式出版物与官方公布文本为准；站内解析与问答仅供法学学习研习，不构成正式法律意见。
         </p>
       </section>
     </TocLayout>

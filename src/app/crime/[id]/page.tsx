@@ -241,17 +241,23 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               </p>
             ))}
           </div>
-          <nav className="flex justify-between gap-2" aria-label="相邻罪名">
-            {prev ? (
-              <Link href={`/crime/${prev.id}/`} className="btn !text-[13px]">
-                ← {prev.name}
+          <nav className="space-y-2" aria-label="相邻罪名">
+            {prev && (
+              <Link href={`/crime/${prev.id}/`} className="card block px-3.5 py-2.5 transition-colors hover:bg-surface-2">
+                <div className="flex items-center justify-between text-[11px] text-ink-3">
+                  <span>← 上一罪</span>
+                  {prev.article && <span className="font-mono">{prev.article}</span>}
+                </div>
+                <div className="mt-0.5 font-serif text-sm font-medium text-ink">{prev.name}</div>
               </Link>
-            ) : (
-              <span />
             )}
             {next && (
-              <Link href={`/crime/${next.id}/`} className="btn !text-[13px]">
-                {next.name} →
+              <Link href={`/crime/${next.id}/`} className="card block px-3.5 py-2.5 transition-colors hover:bg-surface-2">
+                <div className="flex items-center justify-between text-[11px] text-ink-3">
+                  <span>下一罪 →</span>
+                  {next.article && <span className="font-mono">{next.article}</span>}
+                </div>
+                <div className="mt-0.5 font-serif text-sm font-medium text-ink">{next.name}</div>
               </Link>
             )}
           </nav>
