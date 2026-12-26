@@ -1,0 +1,257 @@
+# 补强学说透镜（/lens/）中 5 个基础学派的核心推演立场（+32 条立场，总计达 590 条）
+# 覆盖：心理责任论、特别预防论、一般预防论、相当因果关系说、形式客观说
+
+positions:
+  # ==================== 1. psychological-culp（心理责任论） ====================
+  - theory: psychological-culp
+    question: q-culp-ground
+    answer: moral
+    derivation:
+      - 传统心理责任论以行为人具备正常意志自由并形成故意或过失心理状态作为非难前提
+      - 心理连结缺失（如纯意外事件）即意味着欠缺责任基础
+    scholars: [beling, binding]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-expectability-system-place
+    answer: inside-mens-rea
+    derivation:
+      - 心理责任论仅以故意与过失界定责任，难以在故意过失之外独立安放免责紧急避险或超法规期待不可能
+      - 正是这一体系困境最终促成了弗兰克提出规范责任论
+    scholars: [beling, frank]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-excusing-necessity-basis
+    answer: psychological-pressure
+    derivation:
+      - 早期心理责任视角下，陷入生死绝境时的紧急避险只能从极端心理压迫导致意志控制力受损来解释
+      - 无法从规范期待角度阐明「具备故意却无责任」正是心理责任论的历史局限
+    scholars: [beling, liszt]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-alic-model
+    answer: tatbestand
+    derivation:
+      - 坚持行为与心理责任状态同时存在，只能将原因设定行为提前纳入实行行为范围以维系责任连结
+      - 避免在实行阶段无责任能力状态下强行套用例外责任
+    scholars: [beling, roxin]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-insanity-method
+    answer: psychological
+    derivation:
+      - 责任能力被理解为形成故意与过失心理联系的前提能力，聚焦行为时是否具备辨认与控制心理机能
+    scholars: [beling, liszt]
+    needsSource: true
+
+  # ==================== 2. special-prevention（特别预防论 / 目的刑论） ====================
+  - theory: special-prevention
+    question: q-voluntary-surrender-essence
+    answer: prevention-and-efficiency
+    derivation:
+      - 犯罪人主动投案并如实供述，直接表征其人身危险性与再犯可能性显著下降
+      - 既然特殊预防必要性大幅减弱，依法从轻、减轻或免除处罚完全符合目的刑原则
+    scholars: [liszt, roxin]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-compliance-dogmatic-place
+    answer: exclude-org-fault
+    derivation:
+      - 企业事前建立并运转有效合规体系，表明企业内部风险治理健全、无需借重刑改造或消除组织再犯隐患
+      - 特殊预防必要性缺位构成支持企业合规实体出罪或大幅宽宥的重要动力
+    scholars: [liszt, lao-dongyan, chen-xingliang]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-corporate-vs-employee-boundary
+    answer: compliance-firewall
+    derivation:
+      - 当企业自身无组织缺陷且积极防止违规、仅个别员工蓄意越权作案时，惩罚企业本身无助于预防个别员工再犯
+      - 应借合规防火墙精准隔离企业与越权个人责任
+    scholars: [chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-concurrence-sentencing-method
+    answer: proportional-discount
+    derivation:
+      - 刑罚旨在矫正再犯而非追求绝对数学累加报应，机械并科易导致过长监禁破坏复归社会可能
+      - 采取限制加重与递减折算更能匹配行为人实际再社会化改造所需刑期
+    scholars: [liszt, zhou-guangquan]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-statutory-vs-ideal-concurrence
+    answer: logical-inclusion-plus-clarity
+    derivation:
+      - 竞合处理应以准确反映行为人人身危险性与教育矫治需要为依归，避免繁琐罪名叠加重复处刑
+    scholars: [liszt, zhang-mingkai]
+    needsSource: true
+
+  # ==================== 3. deterrence（一般预防论 / 威慑） ====================
+  - theory: deterrence
+    question: q-voluntary-surrender-essence
+    answer: combined-policy
+    derivation:
+      - 自首从宽通过降低破案成本、瓦解犯罪同盟并提升查获确定性，从整体上增强刑法威慑效能
+      - 须设定合理从宽幅度以防止过度免罚削弱事前一般预防威慑力
+    scholars: [feuerbach, bentham]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-abstract-danger-rebuttal
+    answer: irrebuttable
+    derivation:
+      - 抽象危险犯划定清晰刚性的行为禁令（如血液酒精法定阈值），正是为了向全体社会成员传递不容侥幸的一般预防信号
+      - 若允许个案轻易反证出罪，极易诱发潜在行为人高估自身技术而普遍心存侥幸
+    scholars: [feuerbach, jakobs]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-drunk-driving-no-danger
+    answer: strict-per-se-guilty
+    derivation:
+      - 醉驾入刑之所以显著压降酒驾事故率，核心依靠「喝酒不开车」的刚性一般预防威慑效果
+      - 倾向严守法定酒精阈值底线，谨慎控制免责口子以维持普遍守法习惯
+    scholars: [feuerbach, zhou-guangquan]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-compliance-dogmatic-place
+    answer: procedural-sentencing-only
+    derivation:
+      - 保持对单位违法的严厉定罪威慑，促使所有市场主体不敢心存侥幸
+      - 通过事后合规整改减免罚金与暂缓起诉发挥引导示范作用，同时避免事前合规沦为规避追责的空壳借口
+    scholars: [bentham, zhou-guangquan]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-concurrence-sentencing-method
+    answer: strict-cap
+    derivation:
+      - 强调并罚规则必须消除「实施一重罪后再犯轻罪几乎零额外成本」的附赠犯罪效应
+      - 确保每新增一罪均带来可感知的边际刑罚威慑
+    scholars: [bentham, feuerbach]
+    needsSource: true
+
+  # ==================== 4. adequate-causation（相当因果关系说） ====================
+  - theory: adequate-causation
+    question: q-adequacy-basis
+    answer: eclectic
+    derivation:
+      - 折中相当因果关系说以行为时一般人可认识的事实加上行为人特别认识的事实作为经验判断基础
+      - 既克服纯粹主观说放纵过失的缺陷，又避免客观事后说将全知视角苛责于普通行为人
+    scholars: [kries, otsuka]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-aggravated-mens-rea
+    answer: negligence-min
+    derivation:
+      - 基本行为与加重结果之间不仅须具备相当因果关系，还要求行为人对加重结果至少具备一般生活经验上的预见可能性（过失）
+    scholars: [otsuka, chen-xingliang]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-aggravated-attempt-complicity
+    answer: affirm-if-direct
+    derivation:
+      - 只要基本实行行为本身已按一般经验高度相当地引发了加重结果，即便基本犯最终未遂（如强奸未遂致重伤），仍肯定结果加重犯因果关联
+    scholars: [otsuka, zhou-guangquan]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-dolus-antecedens-subsequens
+    answer: normative-unity
+    derivation:
+      - 在事前故意抛尸溺亡案中，重击致昏后误以为已死抛尸入河处于一般生活经验的相当偏离范围之内
+      - 因果流程的轻微偏差不阻却第一行为的故意既遂归责
+    scholars: [otsuka, chen-xingliang]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-deceptive-consent
+    answer: rechtsgut-error
+    derivation:
+      - 检验欺骗与法益受损之间的经验相当性，仅当欺骗直接引发被害人对法益放弃核心事实的错误时认定归责成立
+    scholars: [otsuka, zhang-mingkai]
+    needsSource: true
+
+  # ==================== 5. formal-objective（形式客观说） ====================
+  - theory: formal-objective
+    question: q-perpetrator-concept
+    answer: differentiated
+    derivation:
+      - 坚定捍卫区分制，通过构成要件实行行为的形式界碑将正犯与狭义共犯严格区隔
+      - 防止共犯处罚范围向远离实行行为的外围任意扩散
+    scholars: [beling, birkmeyer]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-comp-accessory
+    answer: limited
+    derivation:
+      - 教唆犯与帮助犯自身未实施构成要件实行行为，其可罚性必须严格从属于正犯已着手实施的构成要件该当且违法行为
+    scholars: [beling, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-one-sided-complicity
+    answer: aid-only
+    derivation:
+      - 共同正犯要求各参与者均分担实行行为并具双向共同故意，故否认片面共同正犯
+      - 仅在帮助犯从属框架内有限讨论暗中助力问题
+    scholars: [chen-xingliang, lin-yuxiong]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-one-sided-coprincipal
+    answer: aid-only-limit
+    derivation:
+      - 欠缺共同实行意思联络时，即便暗中同步实施攻击亦属各自独立的同时犯，不适用共同正犯「部分实行全部责任」
+    scholars: [chen-xingliang, lin-yuxiong]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-negligent-co-perpetration
+    answer: deny-concurrent-negligence
+    derivation:
+      - 共同正犯必须基于共同实行故意相互补充实行行为；过失犯罪欠缺共同实行意思，一律按各自独立的同时过失犯处理
+    scholars: [beling, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-complicity-excess-boundary
+    answer: strict-outside-intent
+    derivation:
+      - 严守共同实行行为与共同故意的重合边界，某参与人超出共同计划单独实施的过限实行行为仅由过限者本人负责
+    scholars: [beling, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-successive-liability
+    answer: "no"
+    derivation:
+      - 中途加入者对加入之前前行为人已独立完成的实行行为及其既成结果不存在任何实行分担与因果贡献，依法不承担先前加重结果责任
+    scholars: [beling, chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-joint-nature
+    answer: crime-joint
+    derivation:
+      - 共同正犯之「共同」限于共同实现同一特定犯罪的构成要件实行行为（部分犯罪共同说）
+    scholars: [beling, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-instigation-attempt
+    answer: not-punishable
+    derivation:
+      - 既然教唆犯的可罚性严格从属于正犯的实行行为，被教唆人根本未着手实行犯罪时，原则上缺乏可罚实行基础
+    scholars: [beling, birkmeyer]
+    needsSource: true
