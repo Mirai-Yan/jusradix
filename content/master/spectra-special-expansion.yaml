@@ -1,0 +1,243 @@
+# 3 张刑法分则重点领域二维学术光谱扩充（总计达 15 张光谱）
+# 补齐：网络犯罪与数据法益光谱、受贿法益与企业合规光谱、财产犯罪占有与诈骗界分光谱
+
+spectra:
+  # ==================== 13. 网络犯罪与数据法益光谱 ====================
+  - id: sp-cybercrime
+    title: 网络犯罪与数据法益光谱
+    concept: data-cybercrime-rechtsgut
+    description: 定位中外学者在帮信罪扩张、数据爬虫入罪、虚拟财产属性与中立技术服务出罪边界上的核心立场分化。
+    axes:
+      - id: x
+        label: 入罪克制与前置防控
+        left: 严守中立技术与谦抑出罪
+        right: 前置拦截网络黑灰产风险
+      - id: y
+        label: 数据法益定位
+        left: 还原为个人财产/隐私法益
+        right: 承认独立公共数据安全秩序
+    placements:
+      - entity: scholar:che-hao
+        x: 0.14
+        y: 0.22
+        year: 2021
+        rationale: 主张从个人法益与中立帮助教义学严格限缩帮信罪、侵犯公民个人信息罪与爬虫入罪范围，反对动辄以抽象数据秩序入刑。
+        needsSource: true
+      - entity: scholar:fu-liqing
+        x: 0.18
+        y: 0.18
+        year: 2022
+        rationale: 鲜明批判网络领域的积极主义刑法观与预防性轻罪泛化，力主以实质法益侵害与客观业务异常守住罪刑法定底线。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.26
+        y: 0.32
+        year: 2020
+        rationale: 强调形式解释底线与中立帮助免责防线，警惕帮信罪「共犯正犯化」架空传统共犯从属性规则。
+        needsSource: true
+      - entity: scholar:zhang-mingkai
+        x: 0.34
+        y: 0.28
+        year: 2021
+        rationale: 主张将虚拟财产与具有财产价值的数据纳入财产罪保护框架，同时在帮信罪明知与情节严重判断上坚持实质法益侵害限缩。
+        needsSource: true
+      - entity: scholar:lao-dongyan
+        x: 0.42
+        y: 0.62
+        year: 2021
+        rationale: 立足功能主义与风险社会治理，承认网络空间存在新型集体安全法益与平台分层注意义务，但同时反对无节制口袋化追诉底层人员。
+        needsSource: true
+      - entity: scholar:liang-genlin
+        x: 0.56
+        y: 0.58
+        year: 2020
+        rationale: 主张统筹刑事政策与教义学，理性回应网络犯罪代际演变，在维护网络安全底线与防止过度犯罪化之间寻求平衡。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.62
+        y: 0.68
+        year: 2021
+        rationale: 从规范违反与积极刑法观视角肯定网络空间新型行为规范与前置规制的必要性，同时主张细化企业合规与合理技术中立边界。
+        needsSource: true
+      - entity: scholar:roxin
+        x: 0.22
+        y: 0.30
+        year: 2003
+        rationale: 提出中立帮助行为二分折中说与信赖原则，为通用网络技术服务与开源软件提供核心出罪教义学工具。
+        needsSource: true
+      - entity: scholar:jakobs
+        x: 0.48
+        y: 0.78
+        year: 1996
+        rationale: 社会角色与禁止溯及理论一方面保护标准商业技术角色，另一方面在规范效力论下为重塑集体网络秩序规范提供理论资源。
+        needsSource: true
+      - entity: scholar:hilgendorf
+        x: 0.36
+        y: 0.52
+        year: 2018
+        rationale: 德国数字刑法与人工智能刑法权威，系统探索数据权属保护、算法归责与网络平台刑事合规的合理边界。
+        needsSource: true
+      - entity: scholar:husak
+        x: 0.12
+        y: 0.16
+        year: 2008
+        rationale: 反过度犯罪化代表学者，强烈质疑脱离具体个人伤害的前置监管型与持有型网络轻罪扩张。
+        needsSource: true
+
+  # ==================== 14. 受贿法益与企业合规光谱 ====================
+  - id: sp-bribery-duty
+    title: 受贿法益与企业合规光谱
+    concept: bribery-rechtsgut
+    description: 对照学者在受贿罪保护法益（「不可收买性」vs「廉洁信任」）与企业事前合规能否实体出罪上的立场坐标。
+    axes:
+      - id: x
+        label: 受贿罪法益界定
+        left: 严格限定职务不可收买性（对价）
+        right: 宽泛保护廉洁性与公众信赖
+      - id: y
+        label: 企业刑事合规定位
+        left: 程序不起诉与量刑从宽为主
+        right: 实体法组织过错出罪防火墙
+    placements:
+      - entity: scholar:zhang-mingkai
+        x: 0.18
+        y: 0.46
+        year: 2021
+        rationale: 坚定主张受贿罪保护法益是「职务行为的不可收买性」，严守权钱对价关系，反对把无对价单纯人情馈赠纳入受贿罪。
+        needsSource: true
+      - entity: scholar:che-hao
+        x: 0.22
+        y: 0.78
+        year: 2022
+        rationale: 主张以职务对价关系精准划定受贿罪边界，并在企业犯罪领域积极探讨通过有效合规机制界定单位与员工责任防火墙。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.34
+        y: 0.82
+        year: 2021
+        rationale: 大力推动将企业事前有效刑事合规纳入实体法出罪根据（排除单位组织过错），同时审慎把握职务犯罪的构成要件文义边界。
+        needsSource: true
+      - entity: scholar:lao-dongyan
+        x: 0.46
+        y: 0.86
+        year: 2021
+        rationale: 从功能归责与组织体责任论出发，深入建构事前有效合规阻却单位客观归责或组织过错的实体教义学路径。
+        needsSource: true
+      - entity: scholar:li-hong
+        x: 0.30
+        y: 0.74
+        year: 2020
+        rationale: 长期深耕单位犯罪组织体责任论，为我国企业刑事合规从程序试点走向实体出罪提供坚实理论支撑。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.62
+        y: 0.68
+        year: 2021
+        rationale: 重视公职廉洁信任秩序维护，同时力主通过制度化企业合规改革实现民营企业治理优化与刑罚谦抑双赢。
+        needsSource: true
+      - entity: scholar:fu-liqing
+        x: 0.26
+        y: 0.42
+        year: 2021
+        rationale: 在受贿罪法益上坚持限缩对价解释，对合规改革则提醒警惕选择性司法，主张坚守罪刑法定与平等适用底线。
+        needsSource: true
+      - entity: scholar:yamaguchi
+        x: 0.20
+        y: 0.56
+        year: 2011
+        rationale: 日本刑法学界力主受贿罪保护职务行为不可收买性，严格要求贿赂与具体职务行为之间具备对价关系。
+        needsSource: true
+      - entity: scholar:schuenemann
+        x: 0.54
+        y: 0.76
+        year: 2014
+        rationale: 深入剖析企业内部层级支配与组织归责缺陷，推动通过企业监督义务与合规治理防范经济腐败犯罪。
+        needsSource: true
+      - entity: scholar:lin-yuxiong
+        x: 0.38
+        y: 0.60
+        year: 2020
+        rationale: 兼顾公职信赖秩序与严格对价证明，并在企业特别刑法两罚规定中探讨引入有效监督合规抗辩。
+        needsSource: true
+
+  # ==================== 15. 财产犯罪占有与诈骗界分光谱 ====================
+  - id: sp-property-crimes
+    title: 财产犯罪占有与诈骗界分光谱
+    concept: fraud-disposal
+    description: 展示学者在盗窃与诈骗界分（处分意识、调换二维码、机器不能被骗）以及刑民财产法益关系上的核心分歧。
+    axes:
+      - id: x
+        label: 盗窃与诈骗界分倾向
+        left: 严格处分意识＋机器不能被骗（盗窃优位）
+        right: 缓和处分意识＋扩大三角诈骗
+      - id: y
+        label: 刑民财产法益立场
+        left: 严格法秩序统一与民刑协调
+        right: 刑法独立实质经济财产保护
+    placements:
+      - entity: scholar:zhang-mingkai
+        x: 0.16
+        y: 0.86
+        year: 2021
+        rationale: 坚定坚持「机器不能被骗」「严格处分意识必要说」与「公开盗窃」，调换二维码、ATM 冒用取款及黑吃黑取财均立足独立实质财产保护分析。
+        needsSource: true
+      - entity: scholar:li-hong
+        x: 0.22
+        y: 0.80
+        year: 2019
+        rationale: 采实质经济财产观与严格盗窃诈骗界分，肯定封缄物区分占有及平和公开取财成立盗窃罪。
+        needsSource: true
+      - entity: scholar:bai-langtao
+        x: 0.28
+        y: 0.72
+        year: 2022
+        rationale: 在调换二维码、移动支付盗刷与死者的占有等财产罪疑难案型中，精密贯彻处分意识与对物暴力区分标准。
+        needsSource: true
+      - entity: scholar:che-hao
+        x: 0.36
+        y: 0.42
+        year: 2018
+        rationale: 以「民法所有权＋刑法占有」体系协调剖析三角诈骗、封缄物占有与银行错汇案，反对过度突破文义扩张侵占罪。
+        needsSource: true
+      - entity: scholar:chen-xingliang
+        x: 0.48
+        y: 0.24
+        year: 2019
+        rationale: 强调罪刑法定形式底线与法秩序统一性，在秘密窃取传统、不法原因给付与银行错汇出罪问题上高度重视民刑衔接。
+        needsSource: true
+      - entity: scholar:zhou-guangquan
+        x: 0.64
+        y: 0.48
+        year: 2020
+        rationale: 倾向结合实务交易外观判断处分行为与三角诈骗成立范围，主张调换二维码等案应顾及顾客实际支付处分结构。
+        needsSource: true
+      - entity: scholar:yamaguchi
+        x: 0.58
+        y: 0.74
+        year: 2011
+        rationale: 日本刑法财产罪权威，在处分意识问题上采缓和必要说，同时支持以平稳事实占有建构盗窃罪保护法益。
+        needsSource: true
+      - entity: scholar:nishida
+        x: 0.52
+        y: 0.66
+        year: 2012
+        rationale: 深度发展日本占有说与缓和处分意识判例解释，系统梳理盗窃、诈骗与电子计算机使用诈骗罪的边界。
+        needsSource: true
+      - entity: scholar:lin-yuxiong
+        x: 0.30
+        y: 0.34
+        year: 2021
+        rationale: 深度继受德国严格处分意识说与电脑诈骗特别立法体系，严守盗窃与诈骗排他界线并注重民刑法秩序统一。
+        needsSource: true
+      - entity: scholar:cai-shengwei
+        x: 0.26
+        y: 0.38
+        year: 2019
+        rationale: 以严密德国财产罪教义学剖析处分意识、直接性要件与不法所有意图，精准划清盗窃、侵占与诈欺边界。
+        needsSource: true
+      - entity: scholar:ashworth
+        x: 0.78
+        y: 0.54
+        year: 2013
+        rationale: 立足英国《2006年欺诈法》行为犯化模式，评论英格兰摆脱传统处分意识与机器不能被骗技术困境后的过度入罪隐患。
+        needsSource: true

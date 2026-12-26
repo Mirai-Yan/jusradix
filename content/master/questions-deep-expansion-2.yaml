@@ -1,0 +1,845 @@
+# 核心单问专题清零扩充：补齐其余 18 个专题的第二道高阶争点 + 18 条先决关系 + 36 项学说立场推演
+# 至此全库全部 95 个专题均具备两道以上多学派核心问题（0 单问专题）
+
+questions:
+  - id: q-cl-legal-vs-factual-impossibility
+    concept: impossible-attempt-cl
+    text: 英美刑法在原则处罚「事实不能未遂」的前提下，为何仍坚持对「纯法律不能」（Pure Legal Impossibility）免予处罚？
+    aliases:
+      - 事实不能与法律不能
+      - 英美纯法律不能
+    level: intermediate
+    summary: 行为人误把白糖当海洛因购买（事实不能）与行为人误以为满十八岁合意性行为属犯罪而实施（纯法律不能），在英美制定法与《模范刑法典》下命运截然相反。
+    answers:
+      - id: legality-distinction
+        label: 罪刑法定红线区分说（事实不能罚、法律不能不罚）
+        summary: 事实不能中行为人意图实现的事实确属制定法明文禁止的犯罪；纯法律不能则是法律根本未规定该行为为罪，按罪刑法定原则，个人臆想不能凭空创设新罪（对应大陆法幻觉犯）。
+      - id: abolish-mixed-label
+        label: 废除混乱「混合不能」标签说（MPC 主观路径）
+        summary: 除纯粹法律根本不存在该罪名外，凡涉及对象性质、所有权归属或赃物属性误认的所谓「混合法律不能」（如误将警方钓鱼合法物品当赃物收买），一律归入可罚未遂。
+      - id: objective-danger-limit
+        label: 实质危险限缩说（客观主义批判）
+        summary: 即使在事实不能场合，若手段荒诞绝无可能危及法益（如扎纸人诅咒），亦应借客观危险门槛排除处罚，而非仅靠纯法律不能一条底线。
+    needsSource: true
+
+  - id: q-theft-store-supermarket-exit
+    concept: theft-completion
+    text: 在大型自助超市内将小件贵重商品藏入贴身衣兜但尚未走出收银台或防盗门时被当场截获，盗窃罪是否已经既遂？
+    aliases:
+      - 超市盗窃既遂标准
+      - 藏匿衣兜是否既遂
+    level: applied
+    summary: 面对体积大小不同的财物（如一枚金戒指 vs 一台冰箱）与开放自助卖场空间，如何将抽象的「失控加控制说」落地为清晰可操作的既遂节点？
+    answers:
+      - id: size-dependent-control
+        label: 依财物体积与空间性质类型化控制说（通说）
+        summary: 对于手掌大小易藏匿的珠宝、手机、化妆品，一旦藏入贴身口袋或手提包，通常已现实脱离超市排他掌控并建立行为人实际控制，即告既遂；大件家电或成箱商品则须运出收银防盗门方成立既遂。
+      - id: exit-checkout-line
+        label: 统一以通过收银防盗门为准说
+        summary: 大型卖场出口设有收银结算区与电子防盗门禁系统，在走出门禁之前财物仍处于商场整体监控与拦截射程之内，未过出口原则上仅成立未遂。
+      - id: loss-of-control-first
+        label: 被害人失控优先说
+        summary: 只要藏匿或移动导致超市工作人员无法按常态发现并继续支配该商品，即已造成占有丧失而成立既遂。
+    needsSource: true
+
+  - id: q-illegal-cause-delegated-bribe
+    concept: illegal-cause-delivery
+    text: 委托人交付巨额现金请托中间人转交官员行贿，中间人收到后根本未转交而私吞据为己有，应定侵占罪、诈骗罪还是无罪？
+    aliases:
+      - 请托行贿被中间人私吞
+      - 不法委托财物私吞定性
+    level: applied
+    summary: 「花钱找人捞人/行贿却被中间人黑吃黑」是司法实践极高发案型，关键区分在于中间人收钱时究竟是一开始就蓄意行骗，还是事后临时起意私吞。
+    answers:
+      - id: distinguish-fraud-vs-embezzlement
+        label: 事前骗财论诈骗罪、事后私吞论侵占罪（实务主流）
+        summary: 如果中间人根本不认识相关领导、一开始就虚构人脉骗走「活动经费」，直接构成诈骗罪；若原本确打算转交贿赂，事后因故未送成而临时起意拒不退还占为己有，构成侵占罪。
+      - id: no-embezzlement-illegal-cause
+        label: 事后私吞因不法原因给付不构侵占罪说
+        summary: 委托人交付行贿款属于民法不予保护返还请求权的不法原因给付，若中间人无事前诈骗故意，事后截留不构成侵占罪（应依法没收违法所得，防止刑法替行贿人保驾护航）。
+      - id: affirm-both-property-order
+        label: 无论事前事后均须肯定财产犯罪说
+        summary: 刑法独立保护和平占有秩序与财产安全，既不能放纵行贿人（另行按行贿未遂处理），也不能放纵中间人借不法委托名义白吞巨款。
+    needsSource: true
+
+  - id: q-hit-and-run-unaware-victim
+    concept: hit-and-run
+    text: 肇事司机在漆黑雨夜撞人后确实误以为只撞到路边护栏或动物而驾车离开（主观未认识到撞人），事后被害人失血死亡，能否认定「交通肇事逃逸」？
+    aliases:
+      - 不知撞人离开算逃逸吗
+      - 交通肇事逃逸主观明知
+    level: applied
+    summary: 「交通运输肇事后逃逸」直接将法定刑从三年以下骤升至三至七年乃至七年以上，能否脱离主观明知仅凭客观离开现场定性逃逸，直接关乎责任主义底线。
+    answers:
+      - id: require-awareness-of-accident
+        label: 必须明知发生交通事故且具逃避追究故意说（通说）
+        summary: 逃逸是故意加重情节，要求行为人客观上明知已发生撞人或重大车祸仍为逃避法律追究而擅离现场；若结合撞击痕迹、车内噪音、光线雨雾确证其不知撞人，仅成立普通交通肇事罪而不构成逃逸。
+      - id: normative-duty-to-stop
+        label: 异常撞击停车核查义务违反说
+        summary: 只要车辆发生明显异常剧烈震动或异响，驾驶人即负有立即停车查看义务，明知可能撞到人畜仍放任不管疾驰离去的，具备间接故意而构成逃逸。
+    needsSource: true
+
+  - id: q-card-fraud-bound-wechat-alipay
+    concept: card-fraud-misuse
+    text: 拾得或窃取他人手机后，猜出或偷看密码通过手机微信、支付宝绑定的银行卡快捷支付将卡内资金转走，构成盗窃罪还是信用卡诈骗罪？
+    aliases:
+      - 盗刷微信支付宝绑定银行卡
+      - 手机快捷支付盗刷定性
+    level: applied
+    summary: 传统刑法第196条针对实体银行卡或卡信息本身；当犯罪行为通过第三方支付 App（微信、支付宝）间接扣划绑定银行卡资金时，实务在盗窃罪与信用卡诈骗罪间长期摇摆。
+    answers:
+      - id: theft-mobile-payment
+        label: 构成盗窃罪说（主流趋向与实务新动向）
+        summary: 行为人并未直接出示或冒用信用卡卡片及银行柜面系统，而是借他人手机秘密操作第三方支付软件指令系统自动划款，符合「机器不能被骗」与秘密窃取他人电子债权特征，应定盗窃罪。
+      - id: credit-card-fraud-extended
+        label: 构成信用卡诈骗罪说（广义冒用说）
+        summary: 微信、支付宝快捷支付底层扣款通道仍直连银行借记卡/信用卡账户，冒充持卡人身份发出支付指令属于互联网时代「冒用他人信用卡」的延伸形态，适用刑法第196条第1款第3项。
+      - id: distinguish-balance-vs-card
+        label: 区分零钱余额（盗窃）与绑卡扣款（信用卡诈骗）说
+        summary: 盗转微信零钱、支付宝余额宝等非银行账户资金定盗窃罪；直接通过快捷支付扣划绑定银行卡内资金的定信用卡诈骗罪（两行为并存时择一重或综合评价）。
+    needsSource: true
+
+  - id: q-debt-collection-excess-amount
+    concept: rights-exercise
+    text: 债权人借真实合法债权向债务人施压索债，但顺势漫天要价索取远超本息的「精神损失费」「违约赔偿」时，应如何计算敲诈勒索罪的犯罪数额？
+    aliases:
+      - 索债超额部分定性
+      - 合法债权与超额勒索数额计算
+    level: applied
+    summary: 在实务常见的工程款纠纷、人身损害赔偿谈判与消费者维权案件中，主张权利的「合理区间」与构成敲诈勒索的「超出部分」究竟是全额计罪还是仅就超额部分计罪？
+    answers:
+      - id: deduct-legitimate-claim
+        label: 扣除合法债权仅就明显超额部分计罪说（通说）
+        summary: 行为人对其享有合法请求权的本金与法定利息不具备「非法占有目的」，应当从索取总额中扣除合法债权部分，仅将明显缺乏依据、蓄意敲诈的超出金额计入犯罪数额（若未超合理协商浮动空间则出罪）。
+      - id: whole-amount-if-violent
+        label: 手段严重违法时整体否定权利行使说
+        summary: 如果债权人纠集黑恶人员采取严重暴力威胁强行逼签巨额虚高欠条，手段本身彻底突破社会容忍底线，部分实务倾向按实际勒索总额评价社会危害性。
+    needsSource: true
+
+  - id: q-misappropriation-unit-vs-personal
+    concept: misappropriation
+    text: 国有单位领导个人决定将公款挪用给其他私营企业或民营公司使用（未谋取个人私利），在何种条件下才构成挪用公款罪中的「归个人使用」？
+    aliases:
+      - 挪用公款给其他单位使用
+      - 归个人使用立法解释
+    level: applied
+    summary: 针对国企高管私自将巨额公款借给民营企业周转牟利现象，2002年全国人大常委会立法解释确立了三条刚性判断标准，精准划定单位拆借违规与挪用公款重罪界线。
+    answers:
+      - id: npc-2002-three-prongs
+        label: 2002年全国人大常委会立法解释三项标准（实务铁律）
+        summary: 凡将公款供本人、亲友或其他自然人使用，或者「以个人名义」将公款供其他单位使用，或者「个人决定以单位名义将公款供其他单位使用、谋取个人利益的」，均属「归个人使用」构成挪用公款罪。
+      - id: collective-no-personal-gain-exempt
+        label: 经单位集体研究且未谋私利出罪说
+        summary: 若系经单位领导班子集体决策、以单位名义出借公款给合作单位纾困且相关负责人未收取回扣私利，属于违规财务拆借或国有公司人员失职审查范围，不构成挪用公款罪。
+    needsSource: true
+
+  - id: q-false-accusation-consent-or-exaggeration
+    concept: false-accusation
+    text: 举报人确实掌握某人存在轻微违法事实，但为引起重视而添油加醋夸大情节举报，或者经被害人同意而「虚构事实告发对方」（如合谋假举报骗保），是否构成诬告陷害罪？
+    aliases:
+      - 夸大事实举报与诬告陷害
+      - 承诺诬告
+    level: applied
+    summary: 既要严惩借司法机器陷害无辜的恶意诬告，又要避免公民因缺乏法律知识、检举失实或夸大其词而陷入「告错就坐牢」的寒蝉效应。
+    answers:
+      - id: core-fact-fabrication-only
+        label: 核心犯罪事实无中生有方构罪（区分夸大失实）
+        summary: 仅对真实存在的违法违规行为夸大数额、措辞激烈或法律定性判断错误，不构成诬告陷害罪；唯有将根本未犯重罪者无中生有捏造足以引起刑事追究的核心犯罪事实，才构成本罪；至于被害人同意的「虚假自招诬告」，因仍严重浪费司法资源并破坏司法秩序，学界通说仍倾向肯定构罪或按妨害作证评价。
+      - id: strict-mens-rea-mistake-exempt
+        label: 错告与检举失实绝对豁免说（刑法第243条第3款）
+        summary: 刑法第243条第3款明文规定「不是有意诬陷，而是错告，或者检举失实的，不适用前两款的规定」，严守保障公民宪法监督控告权的法治底线。
+    needsSource: true
+
+  - id: q-occupational-embezzlement-convenience
+    concept: occupational-embezzlement
+    text: 民营企业普通员工（如工厂流水线工人、超市理货员、保安、快递分拣员）趁上班之机偷走公司货物，究竟属于「利用职务上的便利」（职务侵占罪）还是「利用工作环境便利」（盗窃罪）？
+    aliases:
+      - 职务便利与工作便利区分
+      - 员工偷公司财物定盗窃还是职务侵占
+    level: applied
+    summary: 职务侵占罪入罪门槛（三万元）远高于普通盗窃罪（一至三千元），准确区分「职务上的便利」与单纯「熟悉环境、易于接近的工作便利」，直接决定涉案员工有罪无罪及量刑轻重。
+    answers:
+      - id: authority-control-standard
+        label: 主管、管理、经手支配权限标准（通说）
+        summary: 「利用职务上的便利」要求行为人基于岗位职责对涉案财物享有一定管理、经手、支配或处分权限（如仓库保管员、财务出纳、采购经理、拥有货品签收管控权的快递员）；仅因上班熟悉地形、值夜班顺手偷拿车间成品或仓库货物的普通工人、保安，系利用「工作便利」，应按盗窃罪处理。
+      - id: broader-custody-duty
+        label: 广义劳务看管义务纳入说
+        summary: 对负有直接看护、分拣配送具体包裹职责的一线人员监守自盗，若其对特定批次财物已形成事实经手占有关系，部分裁判倾向纳入职务侵占罪评价。
+    needsSource: true
+
+  - id: q-provocation-online-speech-limit
+    concept: provocation-offense
+    text: 网络言论型寻衅滋事罪（2013年两高网络诽谤解释第5条）在公共空间适用时，如何防止「起哄闹事造成公共秩序严重混乱」沦为口袋罪？
+    aliases:
+      - 网络寻衅滋事边界
+      - 寻衅滋事口袋罪限缩
+    level: applied
+    summary: 2013年两高司法解释将网络空间视同「公共场所」，将编造散布虚假信息起哄闹事造成公共秩序严重混乱纳入寻衅滋事罪。如何在治理网络暴力造谣与严守罪刑法定、防止过度扩张间保持平衡？
+    answers:
+      - id: strict-real-world-disorder
+        label: 严格限定现实社会公共秩序严重混乱说（学界主流）
+        summary: 不能仅因一条网帖点击转发量高、评论区吵架激烈就认定「公共秩序严重混乱」，必须查证虚假言论实际引发了线下重大停工停课、恐慌挤兑、大规模警力无效耗费或严重扰乱具体单位正常运转；同时对公民基于事实的批评监督与维权吐槽坚决出罪。
+      - id: statutory-special-crime-first
+        label: 特别罪名优先分流说（2015年刑九后体系立场）
+        summary: 《刑法修正案（九）》增设第291条之一第2款编造、故意传播虚假信息罪（限定险情疫情灾情警情）后，涉突发事件网络谣言应优先严格适用该特别罪名而非动辄回退兜底的寻衅滋事罪。
+    needsSource: true
+
+  - id: q-abandonment-vs-omission-homicide
+    concept: abandonment
+    text: 父母将尚无任何生存能力的刚出生婴儿遗弃在偏僻荒野、寒冬垃圾桶或密闭野外致其冻饿死亡，究竟构成遗弃罪（最高刑五年）还是不作为的故意杀人罪？
+    aliases:
+      - 遗弃婴儿定遗弃罪还是故意杀人罪
+      - 遗弃罪与不作为杀人界分
+    level: applied
+    summary: 同样是扔下无自救能力的婴儿或瘫痪老人不管，为什么扔在医院门口、派出所旁通常定遗弃罪，扔在深山枯井、零下荒野则直接定故意杀人罪？核心在于生命紧迫危险与主观杀人故意。
+    answers:
+      - id: rescue-possibility-intent
+        label: 客观救助可能性＋主观放任死亡二分说（通说）
+        summary: 将婴儿放置在医院大厅、福利院门口、繁华街道等人流密集极易迅速获救之处，说明行为人仅意图推卸抚养义务而非剥夺生命，构成遗弃罪；反之，遗弃在荒无人烟的荒野、寒冬公厕垃圾桶或深山密林，客观上切断了一切及时获救可能、直指生命剥夺且主观上希望或放任死亡发生的，直接构成故意杀人罪。
+      - id: life-danger-imminence
+        label: 生命法益侵害紧迫程度实质区分说
+        summary: 遗弃罪规制的是使被害人陷入抽象或持续性生活困难与生命健康危险的拒不扶养行为；一旦行为直接制造了高度紧迫、几乎必然致死的现实杀伤危险，即越过遗弃罪边界升格为故意杀人罪。
+    needsSource: true
+
+  - id: q-robbery-aggravated-attempt
+    concept: robbery-stages
+    text: 抢劫罪的八种法定加重情形（如入户抢劫、持枪抢劫、抢劫银行、抢劫数额巨大）中，行为人已经实施暴力但分文未抢到（既未劫财亦未致轻伤），是否成立加重抢劫罪的未遂？
+    aliases:
+      - 加重抢劫未遂
+      - 入户抢劫未遂
+    level: applied
+    summary: 例如甲深夜撬门入户持刀威逼被害人交钱，被害人奋起反抗将甲制服，甲一分钱没抢到也未伤人。此时究竟应在「十年以上」加重档内适用未遂减轻，还是回退至普通抢劫未遂？
+    answers:
+      - id: aggravated-attempt-mitigate
+        label: 成立加重抢劫未遂（十年以上起算并依未遂减轻）
+        summary: 依据最高法2005年两抢会议纪要与通说，入户抢劫、持枪抢劫等属于抢劫罪的加重构成要件，只要已经具备「入户」「持枪」等加重情节并着手实行抢劫但未得财未伤人，即构成加重抢劫未遂，以十年以上法定刑为基准结合刑法第23条未遂犯从轻或者减轻处罚。
+      - id: aggravated-result-no-attempt
+        label: 区分行为加重（有未遂）与结果加重（无未遂）说
+        summary: 入户、在公共交通工具上、持枪、冒充军警抢劫属于行为加重型，存在未遂形态；而「抢劫致人重伤、死亡」属于结果加重犯，唯实际出现重伤死亡结果方适用加重档，不存在未遂；「抢劫数额巨大」则仅在意图明确指向巨额特定目标（如运钞车）未得逞时探讨加重未遂。
+    needsSource: true
+
+  - id: q-perjury-defendant-lying
+    concept: perjury
+    text: 刑事案件中的犯罪嫌疑人、被告人在庭审中编造谎言作虚假供述（甚至伪造不在场证明为自己脱罪），为何不构成伪证罪？
+    aliases:
+      - 被告人说谎构成伪证罪吗
+      - 伪证罪主体排除被告人
+    level: intermediate
+    summary: 证人作假证要坐牢，为什么被告人当庭矢口否认犯罪、编造虚假辩解却不构成伪证罪？背后是「不得强迫自证己罪」与证人、被告人诉讼角色的根本制度区隔。
+    answers:
+      - id: subject-exclusion-defense-right
+        label: 法定主体严格限定＋辩护权与不自证己罪保障（通说）
+        summary: 刑法第305条明文将伪证罪主体限定为「证人、鉴定人、记录人、翻译人」，刻意排除了犯罪嫌疑人与被告人；基于不得强迫自证己罪原则与宪法辩护权，被告人单纯撒谎否认己罪不构成伪证罪（仅影响认罪认罚与坦白从宽量刑）；但若被告人反向蓄意捏造事实陷害无辜第三人犯罪，则构成第243条诬告陷害罪。
+      - id: expectability-normative-shield
+        label: 期待可能性缺位阻却责任说
+        summary: 处于刑事追诉核心的被告人趋利避害乃人之本能，法律无法期待其如实招供自陷囹圄，但不得突破底线通过贿买证人或伪造物证拉拢第三人妨害司法（后者可另涉第307条妨害作证罪）。
+    needsSource: true
+
+  - id: q-trespass-consent-by-fraud
+    concept: residential-trespass
+    text: 行为人冒充水电维修工、快递员或以骗取信任的方式让屋主主动开门允许其进入住宅，随后在屋内窃取财物或偷拍隐私，是否构成非法侵入住宅罪？
+    aliases:
+      - 欺骗进入住宅
+      - 瑕疵同意与非法侵入住宅罪
+    level: applied
+    summary: 屋主确实口头说了「请进」，但这一同意完全建立在行为人伪造身份或隐瞒犯罪意图的欺骗之上。刑法上如何评价这种「受骗瑕疵同意」对住宅安宁权的阻却效力？
+    answers:
+      - id: distinguish-identity-vs-motive
+        label: 区分「根本违背法益核心的欺骗」与「单纯动机隐瞒」（折中说）
+        summary: 如果行为人冒充公职人员查水表、警察办案等欺骗使屋主对进入者身份与进入性质产生根本错误，该承诺因重大瑕疵无效，构成非法侵入住宅罪；如果熟人怀揣盗窃或偷情隐秘念头应邀正常做客进门，屋主对其身份与进入本身并无误认，则不因隐瞒动机而自动成立非法侵入住宅罪（实务盗窃场合常与「入户盗窃」审查联动）。
+      - id: peace-undisturbed-no-trespass
+        label: 居住平稳安宁说（经允许平和进入不构罪）
+        summary: 只要进入瞬间获得了居住者外在有效许可且未打破住宅和平安宁秩序，原则上不构成非法侵入住宅罪；入室后实施的盗窃、诈骗、强奸等行为直接按相应实体犯罪处罚。
+    needsSource: true
+
+  - id: q-detention-escape-suicide-death
+    concept: unlawful-detention
+    text: 被害人在被非法拘禁期间不堪忍受，试图从高楼窗户跳楼逃生或绝望自杀身亡，非法拘禁者是否应当承担刑法第238条第2款「致人死亡」（十年以上）的结果加重犯责任？
+    aliases:
+      - 非法拘禁跳楼逃生死亡
+      - 拘禁期间被害人自杀归责
+    level: applied
+    summary: 同样是非法拘禁期间被害人坠楼身亡，如何运用客观归责与结果加重犯直接性要件，精准区分「冒死逃生坠亡」与「异常自杀」的刑事归责？
+    answers:
+      - id: distinguish-escape-vs-suicide
+        label: 区分「合理紧迫逃生坠亡（归责）」与「非强迫性自杀（慎重断链）」（通说）
+        summary: 当被害人因遭到严密看守、持续殴打或绝境威胁而别无他法、冒险攀窗逃生不幸坠亡时，该逃生举动系非法拘禁行为高度紧迫危险的直接现实化，应归责于拘禁者成立「致人死亡」结果加重犯；反之，若拘禁本身平和短暂、无虐待逼迫，被害人因自身极端脆弱情绪意外轻生自杀的，通常不宜机械归入十年以上结果加重档。
+      - id: strict-direct-violence-only
+        label: 严格限定拘禁行为直接物理致死说
+        summary: 警惕结果加重犯沦为客观归责扩大器，主张仅当捆绑窒息、断水断粮、恶劣密闭环境或直接暴力造成死亡时适用「致人死亡」，被害人自主决定的自杀行为原则上切断因果归责。
+    needsSource: true
+
+  - id: q-marital-rape-divorce-period
+    concept: marital-rape
+    text: 最高人民法院司法实践确立的「婚姻关系非正常存续期间」（如提起离婚诉讼期间、离婚冷静期、已分居决裂）丈夫违背妻子意志强行性交构成强奸罪，应否进一步废除婚姻豁免例外？
+    aliases:
+      - 离婚冷静期婚内强奸
+      - 婚内强奸婚姻关系非正常存续
+    level: applied
+    summary: 面对《民法典》增设离婚冷静期后多发的「冷静期内丈夫暴力强行发生性关系」案，学界围绕维持「非正常存续期折中说」还是全面肯定「任何婚内违背意志均构强奸罪」持续争论。
+    answers:
+      - id: full-sexual-autonomy-no-immunity
+        label: 全面肯定说（性自主权绝不因结婚让渡）
+        summary: 强奸罪保护的是妇女独立的性自主决定权，结婚绝不意味着妻子永久丧失拒绝性行为的自由；只要丈夫使用暴力、胁迫等手段公然违背妻子明确意志强行性交，无论婚姻是否进入离婚程序均应构成强奸罪（仅在日常普通夫妻感情纠纷中严守证据确实充分标准）。
+      - id: abnormal-marriage-pragmatic
+        label: 非正常存续期间有限入罪说（中国实务现行主流）
+        summary: 立足中国传统家庭伦理与刑事证明现实，正常稳定共同生活的夫妻关系中公权力不宜轻易介入私密领域；但在已起诉离婚、协议离婚冷静期、长期感情破裂分居等「婚姻关系非正常存续期间」，夫妻同居基础已实质瓦解，丈夫施暴强奸依法构成强奸罪。
+    needsSource: true
+
+  - id: q-indecency-online-remote
+    concept: forcible-indecency
+    text: 行为人通过网络聊天软件胁迫、诱骗被害人（尤其是未成年人）自拍发送裸照、隐私部位视频或在线视频裸聊（无任何线下物理身体接触，俗称「隔空猥亵」），能否构成强制猥亵罪或猥亵儿童罪？
+    aliases:
+      - 隔空猥亵
+      - 网络非接触猥亵儿童
+    level: applied
+    summary: 互联网彻底打破了传统猥亵犯罪必须「面对面物理接触身体」的时空局限，最高检指导性案例与2023年两高性侵未成年人司法解释正式确认了「隔空猥亵」的入罪标准。
+    answers:
+      - id: affirm-remote-indecency
+        label: 肯定成立隔空猥亵说（2023年两高司法解释确立）
+        summary: 强制猥亵罪与猥亵儿童罪保护的是被害人性羞耻心与性自主权（未成年人身心健康），而非仅限于物理触碰；通过网络胁迫、欺骗被害人裸露隐私部位、自慰拍摄传输视频供行为人实时观看或传播，实质侵害程度等同乃至重于线下物理猥亵，明确构成相应猥亵犯罪。
+      - id: distinguish-minor-vs-adult-coercion
+        label: 区分未成年人（诱骗即构罪）与成年人（须具强制胁迫手段）说
+        summary: 对不满十四周岁儿童，只要诱骗其发送裸照视频即构成猥亵儿童罪；对成年人，则必须具备暴力、胁迫（如以散布既往私密照片要挟）等违背意志的「强制」手段方构成强制猥亵罪，单纯成年人自愿网恋裸聊不构罪。
+    needsSource: true
+
+  - id: q-arson-burning-own-property
+    concept: arson
+    text: 行为人故意放火焚烧「自己独有」的房屋、车辆或庄稼，在何种情形下构成放火罪（危害公共安全），何种情形下无罪或构成其他犯罪？
+    aliases:
+      - 烧毁自家财物构成放火罪吗
+      - 放火烧自己房子
+    level: applied
+    summary: 财物所有权归自己所有，公民原则上有权处分；但一旦动用「放火」这一极易蔓延失控的危险手段，只要足以危及周边邻居房屋、公共道路或他人生命安全，个人所有权绝不能阻却放火罪！
+    answers:
+      - id: public-danger-determines-arson
+        label: 以是否足以危害公共安全为唯一界线（通说）
+        summary: 放火罪保护的是不特定或者多数人的生命、健康和重大公私财产安全（公共安全），而非单纯财物所有权；若在居民楼、连排住宅区、加油站旁或林区旁焚烧自家房屋车辆，火势极易蔓延危及周边不特定人安全，即构成放火罪；若在荒无人烟的空旷水泥地上安全焚烧自家废弃破车且绝对不可能殃及他人，则不构成放火罪（若以此骗保，另论保险诈骗罪）。
+      - id: strict-concrete-danger-check
+        label: 须具体审查火源可控性与周边隔离条件说
+        summary: 绝不能机械地一见「在屋内点火」就定放火罪，必须结合建筑防火结构、可燃物规模、灭火条件与紧邻住户距离，实质检验是否产生足以危及公共安全的现实具体危险。
+    needsSource: true
+
+prerequisites:
+  - question: q-cl-legal-vs-factual-impossibility
+    requires: q-cl-impossible
+    kind: logical
+    why: 决定原则上处罚事实不能未遂之后，必须借由「纯法律不能」守住罪刑法定原则的最后底线。
+    branches:
+      - answer: punish
+        leadsTo: 全面处罚事实不能未遂，但严守纯法律不能（行为根本不为法所禁）绝对无罪红线
+      - answer: distinguish
+        leadsTo: 同时区分事实不能、客观危险与纯法律不能，多层次过滤不可罚行为
+    needsSource: true
+
+  - question: q-theft-store-supermarket-exit
+    requires: q-theft-completion
+    kind: conceptual
+    why: 抽象的盗窃罪既遂标准（控制说 vs 失控加控制说）必须结合卖场空间与商品体积具体落地。
+    branches:
+      - answer: control
+        leadsTo: 小件商品藏入贴身衣兜已脱离卖场实际支配并归行为人控制，即告既遂；大件须搬出门禁
+      - answer: loss-and-control
+        leadsTo: 兼顾被害人失控与行为人控制，对出口设严密电子门禁的高值大件商品倾向以走出防盗门为既遂
+    needsSource: true
+
+  - question: q-illegal-cause-delegated-bribe
+    requires: q-illegal-cause-embezzlement
+    kind: foundational
+    why: 对民法不法原因给付物能否成为侵占罪对象的立场，直接决定了中间人临时起意私吞行贿款是否构成侵占罪。
+    branches:
+      - answer: affirm
+        leadsTo: 肯定事后私吞不法委托行贿款构成侵占罪（事前虚构人脉骗财则直接论诈骗罪）
+      - answer: deny
+        leadsTo: 否定事后私吞构成侵占罪，仅在事前存在欺诈故意时审查诈骗罪并依法追缴违法所得
+    needsSource: true
+
+  - question: q-hit-and-run-unaware-victim
+    requires: q-hit-and-run-death
+    kind: logical
+    why: 逃逸加重犯的本质在于明知肇事仍故意逃避法律追究与救助义务，主观明知是不可逾越的责任主义前提。
+    branches:
+      - answer: evade-law
+        leadsTo: 既然以「为逃避法律追究」为核心要件，确不知撞人的驾驶人欠缺逃避故意，绝不认定逃逸
+      - answer: failure-to-rescue
+        leadsTo: 同样要求行为人认识到已发生致人伤亡事故，不知情离开不成立故意不救助型逃逸
+    needsSource: true
+
+  - question: q-card-fraud-bound-wechat-alipay
+    requires: q-atm-misuse
+    kind: systematic
+    why: 面对无自然人核验的电子支付通道（ATM 或手机快捷支付），是否坚持「机器不能被骗」决定了盗窃罪与信用卡诈骗罪的分流。
+    branches:
+      - answer: theft
+        leadsTo: 坚持机器不能被骗，盗刷手机微信支付宝绑定银行卡统一归入盗窃罪
+      - answer: card-fraud
+        leadsTo: 延续刑法第196条冒用信用卡特别规定，将快捷支付扣划绑定银行卡纳入信用卡诈骗罪评价
+    needsSource: true
+
+  - question: q-debt-collection-excess-amount
+    requires: q-debt-collection-threat
+    kind: logical
+    why: 承认行使合法债权在合理范围内阻却敲诈勒索的非法占有目的，自然引出超额索赔部分的数额扣减规则。
+    branches:
+      - answer: no-crime
+        leadsTo: 合法本息部分无非法占有目的应予扣除，仅对明显无据的漫天超额部分计入敲诈勒索数额
+      - answer: extortion
+        leadsTo: 若手段严重暴力且远超合法数额，倾向严格审查整体非法占有目的与手段不法
+    needsSource: true
+
+  - question: q-misappropriation-unit-vs-personal
+    requires: q-misappropriation-unused
+    kind: systematic
+    why: 明确挪用公款罪保护公款占有使用收益权与职务廉洁性，有助于理解2002年立法解释如何区分「公对公违规拆借」与「个人名义/谋私利归个人使用」。
+    branches:
+      - answer: not-misappropriation
+        leadsTo: 严格遵循2002年全国人大常委会立法解释三项标准，将单位集体决策且未谋私利的公款拆借排除在挪用公款罪之外
+      - answer: misappropriation
+        leadsTo: 只要个人擅自越权动用公款转交他人使用或谋取私利即严厉入罪
+    needsSource: true
+
+  - question: q-false-accusation-consent-or-exaggeration
+    requires: q-false-accusation-knowledge
+    kind: logical
+    why: 诬告陷害罪要求对「虚假犯罪事实」具备故意，由此清晰划出「无中生有捏造罪名」与「夸大失实/错告」的法治界限。
+    branches:
+      - answer: certain
+        leadsTo: 严格限定明知纯属捏造无中生有方构罪，对基于部分事实夸大其词或错告失实坚决豁免
+      - answer: possible
+        leadsTo: 虽容许概括明知，仍须核实核心犯罪事实系凭空捏造而非合理怀疑检举
+    needsSource: true
+
+  - question: q-occupational-embezzlement-convenience
+    requires: q-occupational-embezzlement-acts
+    kind: conceptual
+    why: 在肯定职务侵占罪涵盖窃取骗取方式后，准确界定「职务便利」（管理经手支配权）与普通「工作便利」成为区分本罪与盗窃罪的唯一闸门。
+    branches:
+      - answer: broad
+        leadsTo: 正因为职务侵占包含职务窃取，必须严密区分具管理支配权的职务便利与普通工人顺手牵羊的工作便利
+      - answer: narrow
+        leadsTo: 将职务侵占收窄于侵吞代管财物时，员工偷窃未直接经手保管财物直接归入盗窃罪
+    needsSource: true
+
+  - question: q-provocation-online-speech-limit
+    requires: q-hooliganism-motive
+    kind: foundational
+    why: 寻衅滋事罪边界极易泛化，在网络空间适用时更须通过严格「实质秩序混乱」要件与特别罪名优先原则遏制口袋化倾向。
+    branches:
+      - answer: required
+        leadsTo: 强调无事生非、恶意破坏公共秩序的主观动机，坚决将公民正常批评、投诉维权排除在本罪之外
+      - answer: not-required
+        leadsTo: 虽不固守抽象流氓动机标签，仍须以线下现实公共秩序严重混乱作为客观刚性出罪门槛
+    needsSource: true
+
+  - question: q-abandonment-vs-omission-homicide
+    requires: q-abandonment-rechtsgut
+    kind: foundational
+    why: 遗弃罪保护生命身体安全这一实质法益定位，决定了必须依据获救可能性与死亡紧迫危险精准划分遗弃罪与不作为故意杀人罪。
+    branches:
+      - answer: life-body
+        leadsTo: 以生命危险紧迫度与获救可能性为轴心：置于易获救场所论遗弃罪，弃于荒野断绝生路论故意杀人罪
+      - answer: family
+        leadsTo: 将遗弃罪定位于家庭扶养义务违反，凡故意制造必死险境者直接脱离遗弃罪转入故意杀人罪
+    needsSource: true
+
+  - question: q-robbery-aggravated-attempt
+    requires: q-robbery-completion
+    kind: systematic
+    why: 抢劫罪的既未遂判断标准直接决定了在具备「入户」「持枪」等加重情节却未得财未伤人时如何适用未遂规则。
+    branches:
+      - answer: either
+        leadsTo: 既未劫得财物亦未致人轻伤时成立加重抢劫未遂，在十年以上法定刑基础上依未遂犯减轻或从轻处罚
+      - answer: property
+        leadsTo: 未取得财物即属未遂，入户持枪等行为加重型在加重档内按未遂处理
+    needsSource: true
+
+  - question: q-perjury-defendant-lying
+    requires: q-perjury-falsity
+    kind: systematic
+    why: 伪证罪规制客观或主观虚假陈述以维护审判真实，但必须与刑事诉讼中被告人「不得强迫自证己罪」原则划清主体边界。
+    branches:
+      - answer: subjective
+        leadsTo: 仅对依法负有如实作证义务的证人、鉴定人等处罚违背记忆的虚假陈述，被告人否认己罪依法免于伪证追责
+      - answer: objective
+        leadsTo: 同样严守刑法第305条主体清单，绝不将被告人虚假辩解类推纳入伪证罪
+    needsSource: true
+
+  - question: q-trespass-consent-by-fraud
+    requires: q-trespass-rechtsgut
+    kind: foundational
+    why: 住宅罪保护「居住平稳安宁」还是「住宅许可权」，直接决定受骗开门的瑕疵同意是否阻却非法侵入住宅罪。
+    branches:
+      - answer: new-right
+        leadsTo: 聚焦居住权人真实自由的许可意思，身份或性质欺骗导致的重大瑕疵同意无效，成立非法侵入住宅罪
+      - answer: peace
+        leadsTo: 侧重进入瞬间是否扰乱事实居住安宁，平和受邀进门原则上不成立本罪，另评价入室后实害犯罪
+    needsSource: true
+
+  - question: q-detention-escape-suicide-death
+    requires: q-detention-liberty
+    kind: foundational
+    why: 非法拘禁侵害身体自由的危险性质，决定了被害人冒死跳楼逃生与非强迫自杀能否归责为本罪「致人死亡」结果加重犯。
+    branches:
+      - answer: actual
+        leadsTo: 结合拘禁控制强度与逃生紧迫性，合理冒险逃生坠亡归责为致人死亡，异常自主自杀慎重断链
+      - answer: potential
+        leadsTo: 同样依托结果加重犯直接危险性要件区分被迫逃生坠亡与独立自杀
+    needsSource: true
+
+  - question: q-marital-rape-divorce-period
+    requires: q-marital-rape
+    kind: logical
+    why: 对婚内强奸原则态度的不同，直接延伸到「离婚诉讼期与离婚冷静期」这一现代高频场景的入罪边界。
+    branches:
+      - answer: always
+        leadsTo: 性自主权绝对独立于婚姻状态，无论是否在离婚冷静期均全面肯定成立强奸罪
+      - answer: abnormal-only
+        leadsTo: 婚姻已进入离婚诉讼、冷静期或长期分居决裂属典型「非正常存续期」，明确以强奸罪追究刑事责任
+    needsSource: true
+
+  - question: q-indecency-online-remote
+    requires: q-indecency-tendency
+    kind: conceptual
+    why: 摆脱狭隘的物理触碰与主观性欲倾向旧框架，转向保护被害人性羞耻心与未成年人身心健康，是确立「隔空猥亵」入罪的教义学基础。
+    branches:
+      - answer: not-required
+        leadsTo: 只要客观上通过网络胁迫诱骗被害人实施裸露自慰等严重侵害性羞耻心行为即构猥亵罪，无需物理接触
+      - answer: required
+        leadsTo: 行为人在线实时观看或索取裸露视频同样满足刺激满足性欲的倾向特征，肯定构成隔空猥亵
+    needsSource: true
+
+  - question: q-arson-burning-own-property
+    requires: q-arson-completion
+    kind: foundational
+    why: 放火罪的核心保护法益是公共安全而非财物所有权，决定焚烧自有财物以是否制造公共安全危险为唯一入罪标尺。
+    branches:
+      - answer: independent
+        leadsTo: 只要火势独立燃烧且客观上足以蔓延危及周边他人房屋生命，哪怕烧的是自家独有财产亦构成放火罪既遂
+      - answer: danger
+        leadsTo: 直接以是否产生公共安全具体危险划界：居民区纵火构罪，旷野绝对安全焚烧自家废品无罪
+    needsSource: true
+
+positions:
+  - theory: cl-subjectivism
+    question: q-cl-legal-vs-factual-impossibility
+    answer: abolish-mixed-label
+    derivation:
+      - 坚持英美制定法（CAA 1981 / MPC）主观主义未遂路线，全面消除「事实不能」免责漏洞
+      - 除法律根本未规定该罪名的纯法律不能外，其余误认均按行为人相信的事实论未遂
+    scholars: [glanville-williams, wechsler, dressler]
+    needsSource: true
+
+  - theory: cl-objectivism
+    question: q-cl-legal-vs-factual-impossibility
+    answer: legality-distinction
+    derivation:
+      - 严守罪刑法定底线，纯法律不能绝不能凭行为人主观幻觉创设刑事责任
+      - 对事实不能亦强调结合实质危险与可非难性审慎界定边界
+    scholars: [ashworth, duff, husak]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-theft-store-supermarket-exit
+    answer: size-dependent-control
+    derivation:
+      - 依社会一般观念与物理控制难易区分财物体积：小件藏入衣兜即脱离卖场控制而既遂
+      - 大件商品在未通过收银防盗门前仍在商场严密支配射程之内，尚未既遂
+    scholars: [zhang-mingkai, yamaguchi, nishida]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-theft-store-supermarket-exit
+    answer: exit-checkout-line
+    derivation:
+      - 现代自助卖场以收银结账区与电子防盗门作为明确的占有空间边界
+      - 以走出收银防盗门作为统一既遂节点，更具可预期性且有利于保护未遂中止空间
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-illegal-cause-delegated-bribe
+    answer: distinguish-fraud-vs-embezzlement
+    derivation:
+      - 刑法财产罪独立保护现实财产支配与委托关系，不因委托目的非法即放任中间人私吞巨款
+      - 事前虚构关系骗钱定诈骗罪，事后临时起意拒不退还定侵占罪
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-illegal-cause-delegated-bribe
+    answer: no-embezzlement-illegal-cause
+    derivation:
+      - 维持刑民法秩序统一，民法既已否定行贿委托款的返还请求权，事后截留不宜动用侵占罪替行贿人保底
+      - 依法对涉案违禁行贿资金予以没收收缴，仅在事前蓄意欺诈时按诈骗罪追责
+    scholars: [chen-xingliang, lin-yuxiong]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-hit-and-run-unaware-victim
+    answer: require-awareness-of-accident
+    derivation:
+      - 责任主义禁止脱离主观明知科处三至七年乃至七年以上逃逸重刑
+      - 必须查证驾驶人明知发生撞人事故仍为逃避法律追究而擅离现场
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-hit-and-run-unaware-victim
+    answer: normative-duty-to-stop
+    derivation:
+      - 驾驶高速机动车辆负有严格事故核查与停车救助行为规范
+      - 发生明显剧烈异常撞击仍放任不管驶离现场的，足以认定具备逃逸的概括故意
+    scholars: [lao-dongyan, bai-langtao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-card-fraud-bound-wechat-alipay
+    answer: theft-mobile-payment
+    derivation:
+      - 坚持「机器与支付程序不能被骗」原则，秘密操作他人手机经第三方支付平台划走绑定银行卡资金本质是盗窃
+      - 避免把刑法第196条冒用信用卡条款无限扩张至整个移动互联网支付领域
+    scholars: [zhang-mingkai, che-hao, bai-langtao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-card-fraud-bound-wechat-alipay
+    answer: credit-card-fraud-extended
+    derivation:
+      - 手机快捷支付直接扣划底层绑定银行卡资金，功能上等同于无卡冒用他人信用卡交易
+      - 适用刑法第196条第1款第3项信用卡诈骗罪符合既有司法解释逻辑
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-debt-collection-excess-amount
+    answer: deduct-legitimate-claim
+    derivation:
+      - 合法债权本息受法秩序保护，债权人对此不具有敲诈勒索罪的非法占有目的
+      - 仅将缺乏依据、蓄意敲诈的明显超额部分计入犯罪数额，保障正当维权与商业谈判空间
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-debt-collection-excess-amount
+    answer: whole-amount-if-violent
+    derivation:
+      - 当索债手段演变为暴力拘禁、严重胁迫等高度破坏社会秩序的行为时，权利行使外观丧失正当化效力
+      - 需全面评价暴力胁迫手段与勒索金额的社会危害性
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-misappropriation-unit-vs-personal
+    answer: npc-2002-three-prongs
+    derivation:
+      - 严守2002年全国人大常委会立法解释确立的「归个人使用」三条法定红线
+      - 精准区分个人名义借贷、谋私利出借与单位集体合规外借
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-misappropriation-unit-vs-personal
+    answer: collective-no-personal-gain-exempt
+    derivation:
+      - 挪用公款罪重在惩罚公权私用；单位班子集体研究出借公款且无人谋取私利时，欠缺公权私用不法核心
+      - 交由党纪政务处分或国有公司人员失职规则处理，守住刑法谦抑底线
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-false-accusation-consent-or-exaggeration
+    answer: core-fact-fabrication-only
+    derivation:
+      - 诬告陷害罪保护公民人身自由与正常司法秩序，仅惩罚无中生有捏造核心犯罪事实的恶意陷害
+      - 公民基于客观线索举报但措辞夸大或定性不准的，依第243条第3款坚决出罪以保障监督权
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-false-accusation-consent-or-exaggeration
+    answer: strict-mens-rea-mistake-exempt
+    derivation:
+      - 严密核查「意图使他人受刑事追究」与明知捏造虚假事实的主观要件
+      - 杜绝把信访申诉失实或普通民事纠纷报案错划为诬告陷害罪
+    scholars: [zhou-guangquan, fu-liqing]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-occupational-embezzlement-convenience
+    answer: authority-control-standard
+    derivation:
+      - 严格界分「主管、管理、经手支配权限」（职务便利）与「熟悉环境、易于接触」（工作便利）
+      - 无财物管理职权的普通工人、保安盗窃公司货物的按盗窃罪处理，具保管经手职权者论职务侵占罪
+    scholars: [zhang-mingkai, chen-xingliang, bai-langtao]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-occupational-embezzlement-convenience
+    answer: broader-custody-duty
+    derivation:
+      - 立足刑法占有分配，判断员工是否已基于岗位职责对特定批次财物形成现实经手看管占有
+      - 经手占有后非法据为己有者优先纳入职务侵占罪评价
+    scholars: [li-hong, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-provocation-online-speech-limit
+    answer: strict-real-world-disorder
+    derivation:
+      - 反对以网络点击转发数机械替代「公共秩序严重混乱」的实质法益侵害检验
+      - 唯有造谣起哄实际引发线下严重社会混乱且无特别罪名适用时方审慎考量寻衅滋事罪
+    scholars: [zhang-mingkai, lao-dongyan, che-hao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-provocation-online-speech-limit
+    answer: statutory-special-crime-first
+    derivation:
+      - 遵循特别法优先原则，涉险情疫情灾情警情谣言优先严格适用刑法第291条之一第2款
+      - 严格抑制寻衅滋事罪在网络言论领域的兜底扩张
+    scholars: [chen-xingliang, fu-liqing]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-abandonment-vs-omission-homicide
+    answer: rescue-possibility-intent
+    derivation:
+      - 遗弃罪与不作为故意杀人罪的界限在于行为制造的生命紧迫危险与客观获救可能性
+      - 弃婴于医院福利院门口易获救处论遗弃罪，弃于寒冬荒野断绝生路论故意杀人罪
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-abandonment-vs-omission-homicide
+    answer: life-danger-imminence
+    derivation:
+      - 检验作为义务人创设并放任的风险究竟是一般扶养缺位风险，还是直接指向生命剥夺的致死风险
+      - 制造高度紧迫致死风险并放任死亡发生的，依法归责为不作为故意杀人罪
+    scholars: [zhou-guangquan, che-hao]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-robbery-aggravated-attempt
+    answer: aggravated-attempt-mitigate
+    derivation:
+      - 入户抢劫、持枪抢劫等属于加重构成要件，具备加重行为特征但未得财未伤人时成立加重抢劫未遂
+      - 以十年以上法定刑为基准依法适用未遂犯减轻或从轻处罚，兼顾重罪评价与罪刑均衡
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-robbery-aggravated-attempt
+    answer: aggravated-result-no-attempt
+    derivation:
+      - 精细区分行为加重型（入户、持枪，成立加重未遂）与结果加重型（致人重伤死亡，无未遂）
+      - 避免混淆不同性质的法定刑升格条件
+    scholars: [zhou-guangquan, bai-langtao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-perjury-defendant-lying
+    answer: subject-exclusion-defense-right
+    derivation:
+      - 刑法第305条明文列举伪证罪主体不包含犯罪嫌疑人、被告人，严格遵循罪刑法定与不自证己罪原则
+      - 被告人单纯虚假供述不构成伪证罪，蓄意捏造事实陷害他人则另论诬告陷害罪
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-perjury-defendant-lying
+    answer: expectability-normative-shield
+    derivation:
+      - 不能期待面临定罪风险的被告人履行与中立证人同等的如实作证义务
+      - 责任阶层认可防御本能，但严禁越界贿买证人或伪造证据破坏司法公正
+    scholars: [zhou-guangquan, lin-yuxiong]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-trespass-consent-by-fraud
+    answer: distinguish-identity-vs-motive
+    derivation:
+      - 冒充公职人员或维修人员等涉及身份与进入性质的根本欺骗使屋主承诺无效，成立非法侵入住宅罪
+      - 熟人隐瞒私密动机应邀正常进门则不因单纯动机错误自动成立本罪
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-trespass-consent-by-fraud
+    answer: peace-undisturbed-no-trespass
+    derivation:
+      - 立足居住平稳安宁法益，外在获许可平和进门未直接扰乱居住安宁的，不轻易扩大非法侵入住宅罪
+      - 进门后实施的侵财或人身犯罪直接按相应罪名从重处罚
+    scholars: [li-hong, yamaguchi]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-detention-escape-suicide-death
+    answer: distinguish-escape-vs-suicide
+    derivation:
+      - 非法拘禁制造了压迫逃生的固有高危风险，被害人无奈攀窗逃生坠亡属于该风险的直接现实化，应归责为致人死亡
+      - 若无严重虐待威逼而被害人独立选择自杀，则基于自主答责审慎切断结果加重归责
+    scholars: [roxin, zhou-guangquan, che-hao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-detention-escape-suicide-death
+    answer: strict-direct-violence-only
+    derivation:
+      - 对法定刑高达十年以上的结果加重犯须严守直接因果关联与过失预见可能性
+      - 防止将被害人高度异常的自残行为机械转嫁为拘禁者的十年重刑责任
+    scholars: [zhang-mingkai, fu-liqing]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-marital-rape-divorce-period
+    answer: full-sexual-autonomy-no-immunity
+    derivation:
+      - 强奸罪保护妇女独立的性自主决定权，婚姻登记绝不创设丈夫使用暴力强迫性交的特权
+      - 无论是否处于离婚诉讼期或冷静期，违背意志暴力强行性交均应构成强奸罪
+    scholars: [zhang-mingkai, lao-dongyan, wang-huangyu]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-marital-rape-divorce-period
+    answer: abnormal-marriage-pragmatic
+    derivation:
+      - 兼顾性自主权保障与家庭关系现实边界，将入罪重点聚焦于离婚诉讼、离婚冷静期与分居决裂等非正常存续期间
+      - 在确保严惩婚内性暴力的同时避免刑罚过度介入一般家庭情感纠纷
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-indecency-online-remote
+    answer: affirm-remote-indecency
+    derivation:
+      - 猥亵罪核心法益是被害人性羞耻心与未成年人身心健康，不以物理接触为绝对要件
+      - 通过网络胁迫诱骗发送裸照视频或在线裸聊构成「隔空猥亵」，获2023年两高司法解释确认
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-indecency-online-remote
+    answer: distinguish-minor-vs-adult-coercion
+    derivation:
+      - 对未满十四周岁儿童从严保护，诱骗实施隔空裸露即构猥亵儿童罪
+      - 对成年人则严守「强制」构成要件，必须查实存在暴力、胁迫等压制意志手段方构罪
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-arson-burning-own-property
+    answer: public-danger-determines-arson
+    derivation:
+      - 放火罪保护的是公共安全而非单纯财物所有权，在居民楼或周边有可燃建筑处焚烧自家财物极易失控危及公众，构成放火罪
+      - 在荒野空旷无蔓延风险之处烧毁自有废旧物品欠缺公共危险，不构成放火罪
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-arson-burning-own-property
+    answer: strict-concrete-danger-check
+    derivation:
+      - 须结合建筑防火隔离、火势蔓延物理条件实质检验是否创设了危及不特定多数人的公共安全风险
+      - 严防把在可控隔离环境中烧毁少量私物机械定性为十年起步的放火重罪
+    scholars: [zhou-guangquan, fu-liqing]
+    needsSource: true

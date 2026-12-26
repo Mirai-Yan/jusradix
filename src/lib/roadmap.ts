@@ -83,7 +83,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     subtitle: "第五部分",
     goal: "运用总论原理分析侵犯人身、财产、公共安全、经济秩序、社会管理秩序与贪污贿赂等重点罪名。",
     areas: ["special", "sp-person", "sp-property", "sp-public", "sp-economy", "sp-order", "sp-duty"],
-    spectra: ["sp-property-interest"],
+    spectra: ["sp-property-interest", "sp-property-crimes", "sp-cybercrime", "sp-bribery-duty"],
     dialogues: [
       "dlg-qr-code-swap",
       "dlg-fraud-disposal-awareness",
