@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { articleSearchAliases, intToChineseNum, normalizeArticleQuery } from "@/lib/article-num";
+import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { buildIndex, plainWiki } from "@/lib/graph";
 import { loadContent } from "@/lib/load";
 import { buildRoadmapSequence } from "@/lib/roadmap";
@@ -48,5 +49,29 @@ describe("buildRoadmapSequence", () => {
     const ix = buildIndex(db);
     expect(plainWiki(ix, "[[scholar:feuerbach]]提出[[concept:rechtsgut]]前史")).toBe("费尔巴哈提出法益前史");
     expect(plainWiki(ix, "参考[[scholar:roxin|罗克辛教授]]观点")).toBe("参考罗克辛教授观点");
+  });
+});
+
+describe("knowledge-base completeness invariants", () => {
+  it("keeps 100% crime disputes, 100% multi-question & origin-backed concepts, 100% scholar works/links, and valid compare matrix", () => {
+    const { db } = loadContent("content");
+    const ix = buildIndex(db);
+
+    // 448/448 PRC Criminal Law special-part crimes have statute, disputes & practice stance
+    expect(db.crimes.length).toBe(448);
+    expect(db.crimes.every((c) => Boolean(c.statuteText) && Boolean(c.practiceStance) && c.disputes.length > 0)).toBe(true);
+
+    // 95/95 concepts have >=2 questions AND a historical/legislative origin event
+    const originSet = new Set(db.events.filter((e) => e.originOf).map((e) => e.originOf));
+    expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
+    expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
+
+    // 122/122 scholars have verified links and representative works
+    const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
+    expect(db.scholars.every((s) => (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id))).toBe(true);
+
+    // All 24 comparative matrix rows point to valid concept & question IDs
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(24);
+    expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
   });
 });
