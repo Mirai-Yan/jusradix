@@ -20,7 +20,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     goal: "掌握罪刑法定、法益概念、刑罚目的、刑法解释方法与犯罪论体系的基本框架。",
     areas: ["foundations", "system"],
     spectra: ["sp-interpretation", "sp-school", "sp-punishment"],
-    dialogues: ["dlg-roxin-jakobs-task", "dlg-formal-material-cn", "dlg-retroactivity-cn", "dlg-hart-devlin-husak", "dlg-cn-system"],
+    dialogues: ["dlg-roxin-jakobs-task", "dlg-formal-material-cn", "dlg-retroactivity-cn", "dlg-hart-devlin-husak", "dlg-cn-system", "dlg-comparative-legislative-tech"],
   },
   {
     id: "stage-2",
@@ -32,11 +32,14 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     spectra: ["sp-imputation", "sp-omission", "sp-mistake", "sp-unrecht", "sp-self-defense"],
     dialogues: [
       "dlg-imputation-critique",
+      "dlg-lawful-alternative-risk",
       "dlg-omission-garantenstellung",
       "dlg-victim-self-endangerment",
+      "dlg-victim-dogmatics-justifications",
       "dlg-abstract-endangerment-limits",
       "dlg-dolus-eventualis-boundary",
       "dlg-aberratio-ictus-debate",
+      "dlg-normative-elements-error",
       "dlg-accidental-defense-cn-jp",
       "dlg-self-defense-limits",
       "dlg-putative-honest-vs-reasonable",
@@ -72,6 +75,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     spectra: ["sp-complicity"],
     dialogues: [
       "dlg-complicity-punishment-basis",
+      "dlg-duty-offense-competence",
       "dlg-org-domination-perpetration",
       "dlg-de-tatherrschaft",
       "dlg-neutral-aiding",

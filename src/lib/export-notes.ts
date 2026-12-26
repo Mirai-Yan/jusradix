@@ -9,6 +9,8 @@ const cleanWiki = (ix: Index, s: string) =>
     if (kind === "concept") return ix.concept.get(id)?.name ?? id;
     if (kind === "scholar") return ix.scholar.get(id)?.name ?? id;
     if (kind === "theory") return ix.theory.get(id)?.name ?? id;
+    if (kind === "crime") return ix.crime.get(id)?.name ?? id;
+    if (kind === "work") return ix.work.get(id)?.title ?? id;
     return id;
   });
 
