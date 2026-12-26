@@ -2,7 +2,7 @@
  * 练习题生成：完全从知识库确定性地出题，不调用大模型。
  * 设计原则：每道题只能有一个正确答案——凡是可能同时成立的选项（阵营内另说、同结论的学说、间接先决问题）一律不作为干扰项。
  */
-import { ancestors, answerLabel, descendants, theoryAnswer, type Index } from "./graph";
+import { ancestors, answerLabel, descendants, plainWiki, theoryAnswer, type Index } from "./graph";
 import { PREREQ_KIND_LABEL, type Area, type Theory } from "./schema";
 
 export type QuizKind = "theory-conclusion" | "conclusion-theory" | "prereq" | "scholar-theory";
@@ -168,7 +168,7 @@ export function allQuizItems(ix: Index): QuizItem[] {
           context: `就「${ix.question.get(fq)?.text}」而言`,
           options: [t, ...others].map((x) => ({ id: x.id, label: x.name })),
           correct: t.id,
-          explain: [t.thesis, ...(t.status !== "verified" || s.status !== "verified" ? ["学者的学说归属为编者归纳，尚待核实。"] : [])],
+          explain: [plainWiki(ix, t.thesis)],
           links: [
             { href: `/scholar/${sid}/`, label: `${s.name}的页面` },
             { href: `/lens/?theory=${t.id}`, label: `${t.name}的透镜` },

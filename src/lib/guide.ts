@@ -3,7 +3,7 @@
  * 排成一条论证路线。纯函数，客户端与测试共用；不调用大模型。
  */
 import { termLite, termsOfQuestion, type TermLite } from "./glossary";
-import { answerLabel, learningOrder, nearestFoundations, theoryAnswer, type Index } from "./graph";
+import { answerLabel, learningOrder, nearestFoundations, plainWiki, theoryAnswer, type Index } from "./graph";
 import type { Answer, Prerequisite } from "./schema";
 
 export const MAX_STEPS = 6;
@@ -108,9 +108,9 @@ export function guideData(ix: Index, qid: string): GuideData | null {
       name: t.name,
       answer: ta.answer,
       answerLabel: answerLabel(ix, qid, ta.answer),
-      steps: ta.own ? [t.thesis] : (ta.position?.derivation ?? []),
+      steps: ta.own ? [plainWiki(ix, t.thesis)] : (ta.position?.derivation ?? []).map((s) => plainWiki(ix, s)),
       own: ta.own,
-      note: ta.position?.note,
+      note: ta.position?.note ? plainWiki(ix, ta.position.note) : undefined,
     });
   }
   const bv = (ix.bookViewsOfQuestion.get(qid) ?? [])[0];

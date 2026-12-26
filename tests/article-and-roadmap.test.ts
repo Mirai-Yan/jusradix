@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import { articleSearchAliases, intToChineseNum, normalizeArticleQuery } from "@/lib/article-num";
+import { buildIndex, plainWiki } from "@/lib/graph";
 import { loadContent } from "@/lib/load";
 import { buildRoadmapSequence } from "@/lib/roadmap";
 
@@ -40,5 +41,12 @@ describe("buildRoadmapSequence", () => {
     const ids = new Set(seq.map((s) => s.id));
     expect(ids.size).toBe(db.concepts.length);
     expect(seq[0].positionInStage).toBe(1);
+  });
+
+  it("resolves inline wiki tokens to clean Chinese display names", () => {
+    const { db } = loadContent("content");
+    const ix = buildIndex(db);
+    expect(plainWiki(ix, "[[scholar:feuerbach]]提出[[concept:rechtsgut]]前史")).toBe("费尔巴哈提出法益前史");
+    expect(plainWiki(ix, "参考[[scholar:roxin|罗克辛教授]]观点")).toBe("参考罗克辛教授观点");
   });
 });

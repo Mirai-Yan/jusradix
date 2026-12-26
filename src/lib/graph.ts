@@ -456,6 +456,12 @@ export function parseWikiLinks(text: string): { kind: string; id: string; label?
   return out;
 }
 
+/** 将内联 [[kind:id|label]] 标记解析为可读纯文本，供客户端图谱、测验解析与导读使用 */
+export function plainWiki(ix: Index, text?: string): string {
+  if (!text) return "";
+  return text.replace(WIKI_RE, (_m, kind, id, label) => label ?? wikiTarget(ix, kind, id)?.label ?? id);
+}
+
 export function wikiTarget(ix: Index, kind: string, id: string): { href: string; label: string } | null {
   switch (kind) {
     case "scholar": {

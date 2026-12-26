@@ -6,13 +6,31 @@ import { useEffect, useMemo, useState } from "react";
 import type { Bundle } from "@/lib/bundle";
 import { aiPost } from "@/lib/ai/client";
 import type { AskResult } from "@/lib/ai/schemas";
-import { EXAMPLES } from "@/lib/examples";
 import { MATCH_THRESHOLD, makeSearcher } from "@/lib/search";
 import { LibraryAskSlot } from "./LibraryAsk";
 import QuestionWorkbench from "./QuestionWorkbench";
 import { BundleGate } from "./useBundle";
 import { LevelBadge, StatusBadge } from "./ui";
 import { IconAlert, IconSparkle } from "./icons";
+
+const STARTER_GROUPS = [
+  {
+    label: "犯罪论基础",
+    items: ["行为无价值和结果无价值", "因果关系中的介入因素", "法人能否犯罪"],
+  },
+  {
+    label: "正当化与错误",
+    items: ["偶然防卫怎么处理", "防卫过当", "打击错误"],
+  },
+  {
+    label: "未遂与共犯",
+    items: ["向空床开枪是未遂还是不能犯", "中止的自动性", "陷害教唆"],
+  },
+  {
+    label: "分则与比较法",
+    items: ["污染环境罪的因果关系", "盗窃与诈骗如何区分", "Shivpuri"],
+  },
+];
 
 
 export default function AskClient({ bundle }: { bundle?: Bundle }) {
@@ -32,6 +50,33 @@ function AskClientInner({ bundle }: { bundle: Bundle }) {
   const hits = useMemo(() => (q ? search(q) : []), [q, search]);
   const matched = hits.length > 0 && hits[0].score <= MATCH_THRESHOLD;
   const selected = picked ?? (matched ? hits[0].question.id : null);
+
+  // 同步检索匹配的专题与学者，避免用户搜人名/专题名时落空
+  const directLinks = useMemo(() => {
+    const s = q.trim().toLowerCase();
+    if (!s) return [];
+    const out: { kind: "专题" | "学者" | "术语"; label: string; sub?: string; href: string }[] = [];
+    for (const c of bundle.concepts) {
+      const hay = `${c.name} ${c.original.de ?? ""} ${c.original.ja ?? ""} ${c.original.en ?? ""}`.toLowerCase();
+      if (hay.includes(s)) {
+        out.push({ kind: "专题", label: c.name, href: `/concept/${c.id}/` });
+      }
+      if (out.length >= 4) break;
+    }
+    for (const sc of bundle.scholars) {
+      if (sc.name.toLowerCase().includes(s) || sc.id.toLowerCase().includes(s)) {
+        out.push({ kind: "学者", label: sc.name, href: `/scholar/${sc.id}/` });
+      }
+      if (out.length >= 7) break;
+    }
+    for (const tm of bundle.terms) {
+      if (tm.term.toLowerCase().includes(s) && tm.concept) {
+        out.push({ kind: "术语", label: tm.term, sub: tm.short, href: `/concept/${tm.concept}/` });
+      }
+      if (out.length >= 9) break;
+    }
+    return out;
+  }, [q, bundle]);
 
   const go = (query: string, id?: string) => {
     const sp = new URLSearchParams();
@@ -62,21 +107,62 @@ function AskClientInner({ bundle }: { bundle: Bundle }) {
           autoComplete="off"
           value={draft}
           onChange={(e) => setDraft(e.target.value)}
-          placeholder="输入一个刑法问题，例如 偶然防卫怎么处理"
+          placeholder="输入一个刑法问题、概念或学者，例如 偶然防卫怎么处理"
           className="bare-input min-w-0 flex-1 font-serif text-base text-ink placeholder:text-ink-3"
           autoFocus
         />
+        {draft && (
+          <button
+            type="button"
+            onClick={() => {
+              setDraft("");
+              go("");
+            }}
+            className="rounded-md px-2 py-1 text-xs text-ink-3 hover:bg-accent-soft hover:text-ink"
+          >
+            清空
+          </button>
+        )}
         <button type="submit" className="btn btn-primary shrink-0 !rounded-xl !px-5 !py-1.5">
           提问
         </button>
       </form>
 
       {!q && (
-        <div className="flex flex-wrap gap-2">
-          {EXAMPLES.map((e) => (
-            <button key={e} className="chip hover:bg-surface-2" onClick={() => go(e)}>
-              {e}
-            </button>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {STARTER_GROUPS.map((g) => (
+            <div key={g.label} className="glass-card rounded-2xl p-4">
+              <div className="mb-2.5 text-xs font-medium text-ink-3">{g.label}</div>
+              <div className="flex flex-wrap gap-2">
+                {g.items.map((item) => (
+                  <button
+                    key={item}
+                    type="button"
+                    className="glass-pill rounded-full px-3 py-1 text-xs text-ink-2 transition-colors hover:text-ink"
+                    onClick={() => go(item)}
+                  >
+                    {item}
+                  </button>
+                ))}
+              </div>
+            </div>
+          ))}
+        </div>
+      )}
+
+      {q && directLinks.length > 0 && (
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <span className="text-ink-3">直达条目</span>
+          {directLinks.map((d) => (
+            <Link
+              key={`${d.kind}-${d.href}-${d.label}`}
+              href={d.href}
+              className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-ink-2 hover:text-ink"
+            >
+              <span className="text-[10px] text-ink-3">{d.kind}</span>
+              <span className="font-serif text-ink">{d.label}</span>
+              <span aria-hidden className="opacity-60">↗</span>
+            </Link>
           ))}
         </div>
       )}
@@ -174,7 +260,7 @@ function AiAsk({ q, bundle, onPick }: { q: string; bundle: Bundle; onPick: (id: 
   return (
     <div className="mt-4 space-y-4 border-t border-border pt-4">
       <div className="flex flex-wrap items-center gap-2 text-sm">
-        <span className="chip">{out.source === "cache" ? "AI 分析（读取自本地缓存）" : "实时 AI 分析"}{out.model ? ` · ${out.model}` : ""}</span>
+        <span className="chip">{out.source === "cache" ? "AI 分析（本地缓存）" : "实时 AI 分析"}{out.model ? ` ${out.model}` : ""}</span>
         {result.warnings.map((w, i) => (
           <span key={i} className="text-ink-3"><IconAlert size={13} className="mr-1 inline-block shrink-0 align-[-0.15em]" />{w}</span>
         ))}

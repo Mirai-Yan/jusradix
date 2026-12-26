@@ -17,21 +17,40 @@ export type CrimeRow = {
   disputeCount?: number;
 };
 
-/** 罪名索引：按分则章、节分组，可按罪名、条文号或是否含深度争议焦点筛选 */
+/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与深度争议筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [q, setQ] = useState("");
   const [onlyDisputes, setOnlyDisputes] = useState(false);
+  const [activeChapter, setActiveChapter] = useState<string>("all");
 
   const disputeTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) > 0).length, [rows]);
+
+  // 全部章节顺序及在当前搜索/争议筛选下的命中数
+  const chapters = useMemo(() => {
+    const s = normalizeArticleQuery(q);
+    const order: string[] = [];
+    const counts = new Map<string, number>();
+    for (const r of rows) {
+      if (!counts.has(r.chapter)) {
+        order.push(r.chapter);
+        counts.set(r.chapter, 0);
+      }
+      if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) continue;
+      if (s && !r.name.includes(s) && !r.article?.includes(s)) continue;
+      counts.set(r.chapter, (counts.get(r.chapter) ?? 0) + 1);
+    }
+    return order.map((name) => ({ name, count: counts.get(name) ?? 0 }));
+  }, [rows, q, onlyDisputes]);
 
   const filtered = useMemo(() => {
     const s = normalizeArticleQuery(q);
     return rows.filter((r) => {
+      if (activeChapter !== "all" && r.chapter !== activeChapter) return false;
       if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) return false;
       if (!s) return true;
       return r.name.includes(s) || r.article?.includes(s);
     });
-  }, [q, rows, onlyDisputes]);
+  }, [q, rows, onlyDisputes, activeChapter]);
 
   const groups = useMemo(() => {
     const m = new Map<string, Map<string, CrimeRow[]>>();
@@ -46,7 +65,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
 
   return (
     <div>
-      <div className="mb-6 flex flex-wrap items-center gap-3">
+      <div className="mb-4 flex flex-wrap items-center gap-3">
         <div className="glass-search flex w-full max-w-sm items-center gap-2.5 rounded-2xl px-3.5 py-2">
           <svg width="15" height="15" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
             <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
@@ -57,10 +76,19 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
             autoComplete="off"
             value={q}
             onChange={(e) => setQ(e.target.value)}
-            placeholder="搜索罪名或条文号，如 诈骗、264"
+            placeholder="搜索罪名或条文号，如 诈骗、264、第二百六十四条"
             aria-label="搜索罪名"
             className="bare-input min-w-0 flex-1 text-sm text-ink placeholder:text-ink-3"
           />
+          {q && (
+            <button
+              type="button"
+              onClick={() => setQ("")}
+              className="rounded px-1.5 py-0.5 text-xs text-ink-3 hover:bg-accent-soft hover:text-ink"
+            >
+              清空
+            </button>
+          )}
         </div>
         {disputeTotal > 0 && (
           <div className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1 text-xs">
@@ -84,37 +112,90 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
           {filtered.length} / {rows.length}
         </span>
       </div>
-      <div className="space-y-10">
-        {[...groups].map(([chapter, secs]) => (
-          <section key={chapter}>
-            <h2 className="section-title mb-3">{chapter}</h2>
-            <div className="space-y-4">
-              {[...secs].map(([sec, list]) => (
-                <div key={sec}>
-                  {sec && <h3 className="mb-1.5 text-sm font-semibold text-ink-2">{sec}</h3>}
-                  <ul className="flex flex-wrap gap-1.5">
-                    {list.map((r) => {
-                      const rich = (r.disputeCount ?? 0) > 0;
-                      return (
-                        <li key={r.id}>
-                          <Link
-                            href={`/crime/${r.id}/`}
-                            prefetch={false}
-                            className={`chip hover:bg-surface-2 ${rich ? "border-border-2 font-medium text-ink" : ""}`}
-                            title={`${r.article ? `刑法${r.article} ` : ""}${r.interpCount ? `${r.interpCount}件解释 ` : ""}${rich ? `${r.disputeCount}项争议焦点 ` : ""}《刑法学》第 ${r.pages} 页`}
-                          >
-                            {r.name}
-                          </Link>
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
-              ))}
-            </div>
-          </section>
-        ))}
+
+      {/* 分则十章快捷定位胶囊 */}
+      <div className="no-scrollbar mb-7 flex items-center gap-1.5 overflow-x-auto pb-1 text-xs" role="navigation" aria-label="按分则章节筛选">
+        <button
+          type="button"
+          onClick={() => setActiveChapter("all")}
+          className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
+            activeChapter === "all" ? "bg-accent font-medium text-[var(--primary-ink)]" : "glass-pill text-ink-2 hover:text-ink"
+          }`}
+        >
+          全部章节
+        </button>
+        {chapters.map((ch) => {
+          const active = activeChapter === ch.name;
+          const empty = ch.count === 0;
+          return (
+            <button
+              key={ch.name}
+              type="button"
+              disabled={empty && !active}
+              onClick={() => setActiveChapter(active ? "all" : ch.name)}
+              className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
+                active
+                  ? "bg-accent font-medium text-[var(--primary-ink)]"
+                  : empty
+                    ? "glass-pill text-ink-3 opacity-45"
+                    : "glass-pill text-ink-2 hover:text-ink"
+              }`}
+            >
+              {ch.name.replace(/罪$/, "")}
+              <span className="ml-1 font-mono text-[10px] opacity-70">{ch.count}</span>
+            </button>
+          );
+        })}
       </div>
+
+      {filtered.length === 0 ? (
+        <div className="card p-6 text-center text-sm text-ink-3">
+          当前筛选条件下没有匹配的罪名。
+          <button
+            type="button"
+            onClick={() => {
+              setQ("");
+              setOnlyDisputes(false);
+              setActiveChapter("all");
+            }}
+            className="link ml-2"
+          >
+            重置筛选
+          </button>
+        </div>
+      ) : (
+        <div className="space-y-10">
+          {[...groups].map(([chapter, secs]) => (
+            <section key={chapter}>
+              <h2 className="section-title mb-3">{chapter}</h2>
+              <div className="space-y-4">
+                {[...secs].map(([sec, list]) => (
+                  <div key={sec}>
+                    {sec && <h3 className="mb-1.5 text-sm font-semibold text-ink-2">{sec}</h3>}
+                    <ul className="flex flex-wrap gap-1.5">
+                      {list.map((r) => {
+                        const rich = (r.disputeCount ?? 0) > 0;
+                        return (
+                          <li key={r.id}>
+                            <Link
+                              href={`/crime/${r.id}/`}
+                              prefetch={false}
+                              className={`chip hover:bg-surface-2 ${rich ? "border-border-2 font-medium text-ink" : ""}`}
+                              title={`${r.article ? `刑法${r.article} ` : ""}${r.interpCount ? `${r.interpCount}件解释 ` : ""}${rich ? `${r.disputeCount}项争议焦点 ` : ""}《刑法学》第 ${r.pages} 页`}
+                            >
+                              {r.name}
+                            </Link>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </section>
+          ))}
+        </div>
+      )}
     </div>
   );
 }

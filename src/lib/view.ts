@@ -3,7 +3,7 @@ import type { LaneEvent } from "@/components/EvolutionLanes";
 import type { GEdge, GNode } from "@/components/ConceptGraph";
 import type { GenEdge, GenScholar, GenTheory } from "@/components/Genealogy";
 import type { EntityInfo } from "@/components/SpectrumView";
-import type { Index } from "./graph";
+import { plainWiki, type Index } from "./graph";
 import { RELATION_LABEL, type LawEvent, type Spectrum } from "./schema";
 
 export function toLaneEvents(ix: Index, events: LawEvent[], contextIds: Set<string> = new Set()): LaneEvent[] {
@@ -14,7 +14,7 @@ export function toLaneEvents(ix: Index, events: LawEvent[], contextIds: Set<stri
     jurisdiction: e.jurisdiction,
     type: e.type,
     title: e.title,
-    description: e.description,
+    description: e.description ? plainWiki(ix, e.description) : undefined,
     derivedFrom: e.derivedFrom,
     originOf: e.originOf,
     originType: e.originType,
@@ -46,7 +46,7 @@ export function conceptGraphData(ix: Index, focus?: string): { nodes: GNode[]; e
     target: r.to,
     type: r.type,
     label: RELATION_LABEL[r.type],
-    description: r.description,
+    description: r.description ? plainWiki(ix, r.description) : undefined,
   }));
   const agg = new Map<string, number>();
   for (const p of ix.db.prerequisites) {

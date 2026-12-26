@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import EvolutionLanes from "@/components/EvolutionLanes";
 import ExploreSubNav from "@/components/ExploreSubNav";
 import Genealogy from "@/components/Genealogy";
+import { InlineRich } from "@/components/RichText";
 import SchoolsSubNav from "@/components/SchoolsSubNav";
 import TocLayout from "@/components/TocLayout";
 import { IconStar } from "@/components/icons";
@@ -212,7 +213,11 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
                   <StatusBadge item={e} />
                 </div>
                 <div className="mt-1 font-serif font-bold">{e.title}</div>
-                {e.description && <p className="prose-cn mt-1 text-sm text-ink-2">{e.description}</p>}
+                {e.description && (
+                  <p className="prose-cn mt-1 text-sm text-ink-2">
+                    <InlineRich text={e.description} ix={ix} />
+                  </p>
+                )}
                 {e.works.length > 0 && <p className="mt-1 text-xs text-ink-3">文献：{e.works.map((w) => workCitation(ix, w)).join("；")}</p>}
               </li>
             ))}
