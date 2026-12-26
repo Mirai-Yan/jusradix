@@ -25,7 +25,7 @@ export default function CrimesPage() {
       <ExploreSubNav />
       <PageHeader title="刑法分则罪名">
         <p className="max-w-3xl text-ink-2">
-          按刑法分则十章排列，共 {rows.length} 个罪名，已全量录齐现行《中华人民共和国刑法（2023修正）》条文原文及单行刑法，并配套现行有效司法解释、部门规定与重点罪名争议焦点。教材页码对应{workCitation(ix, "zmk-xingfaxue-7")}。
+          按刑法分则十章排列，共 {rows.length} 个罪名，已全量录齐现行《中华人民共和国刑法（2023修正）》条文原文及单行刑法，全部 {rows.length} 罪均配备争议焦点、各家学说与现行实务立场，并配套司法解释与规范性文件。教材页码对应{workCitation(ix, "zmk-xingfaxue-7")}。
         </p>
       </PageHeader>
       <CrimeIndex rows={rows} />

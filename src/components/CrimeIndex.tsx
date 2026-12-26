@@ -17,15 +17,18 @@ export type CrimeRow = {
   disputeCount?: number;
 };
 
-/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与深度争议筛选 */
+type CrimeFilter = "all" | "interp" | "deep";
+
+/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与司法解释/核心高频罪名筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [q, setQ] = useState("");
-  const [onlyDisputes, setOnlyDisputes] = useState(false);
+  const [mode, setMode] = useState<CrimeFilter>("all");
   const [activeChapter, setActiveChapter] = useState<string>("all");
 
-  const disputeTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) > 0).length, [rows]);
+  const interpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) > 0).length, [rows]);
+  const deepTotal = useMemo(() => rows.filter((r) => (r.disputeCount ?? 0) >= 2).length, [rows]);
 
-  // 全部章节顺序及在当前搜索/争议筛选下的命中数
+  // 全部章节顺序及在当前搜索/筛选模式下的命中数
   const chapters = useMemo(() => {
     const s = normalizeArticleQuery(q);
     const order: string[] = [];
@@ -35,22 +38,24 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
         order.push(r.chapter);
         counts.set(r.chapter, 0);
       }
-      if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) continue;
+      if (mode === "interp" && !((r.interpCount ?? 0) > 0)) continue;
+      if (mode === "deep" && !((r.disputeCount ?? 0) >= 2)) continue;
       if (s && !r.name.includes(s) && !r.article?.includes(s)) continue;
       counts.set(r.chapter, (counts.get(r.chapter) ?? 0) + 1);
     }
     return order.map((name) => ({ name, count: counts.get(name) ?? 0 }));
-  }, [rows, q, onlyDisputes]);
+  }, [rows, q, mode]);
 
   const filtered = useMemo(() => {
     const s = normalizeArticleQuery(q);
     return rows.filter((r) => {
       if (activeChapter !== "all" && r.chapter !== activeChapter) return false;
-      if (onlyDisputes && !(r.disputeCount && r.disputeCount > 0)) return false;
+      if (mode === "interp" && !((r.interpCount ?? 0) > 0)) return false;
+      if (mode === "deep" && !((r.disputeCount ?? 0) >= 2)) return false;
       if (!s) return true;
       return r.name.includes(s) || r.article?.includes(s);
     });
-  }, [q, rows, onlyDisputes, activeChapter]);
+  }, [q, rows, mode, activeChapter]);
 
   const groups = useMemo(() => {
     const m = new Map<string, Map<string, CrimeRow[]>>();
@@ -90,24 +95,33 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
             </button>
           )}
         </div>
-        {disputeTotal > 0 && (
-          <div className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1 text-xs">
+        <div className="glass-pill inline-flex flex-wrap items-center gap-0.5 rounded-full p-1 text-xs">
+          <button
+            type="button"
+            onClick={() => setMode("all")}
+            className={`rounded-full px-3 py-1 transition-colors ${mode === "all" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+          >
+            全部 {rows.length} 罪
+          </button>
+          {interpTotal > 0 && (
             <button
               type="button"
-              onClick={() => setOnlyDisputes(false)}
-              className={`rounded-full px-3 py-1 transition-colors ${!onlyDisputes ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+              onClick={() => setMode("interp")}
+              className={`rounded-full px-3 py-1 transition-colors ${mode === "interp" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
             >
-              全部 {rows.length} 罪
+              含司法解释 ({interpTotal})
             </button>
+          )}
+          {deepTotal > 0 && (
             <button
               type="button"
-              onClick={() => setOnlyDisputes(true)}
-              className={`rounded-full px-3 py-1 transition-colors ${onlyDisputes ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+              onClick={() => setMode("deep")}
+              className={`rounded-full px-3 py-1 transition-colors ${mode === "deep" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
             >
-              重点争议与实务 ({disputeTotal})
+              高频核心争议 ({deepTotal})
             </button>
-          </div>
-        )}
+          )}
+        </div>
         <span className="font-mono text-xs tabular-nums text-ink-3">
           {filtered.length} / {rows.length}
         </span>
@@ -155,7 +169,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
             type="button"
             onClick={() => {
               setQ("");
-              setOnlyDisputes(false);
+              setMode("all");
               setActiveChapter("all");
             }}
             className="link ml-2"
