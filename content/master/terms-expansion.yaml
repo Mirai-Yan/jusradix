@@ -1,0 +1,281 @@
+# 高频刑法教义学与实务核心术语扩充（36 条）
+# 全部基于大陆法系与英美法系通行教义学概念及中国现行刑法实务体系
+
+terms:
+  - id: term-victim-dogmatics
+    term: 被害人教义学
+    original: { de: "Viktimodogmatik" }
+    short: 从被害人自我保护可能性出发限缩构成要件解释范围的教义学方法
+    definition: 主张刑法作为最后手段，不应当毫无保留地保护完全有能力且容易自我保护的被害人。在诈骗罪、胁迫罪与客观归责领域，若被害人对危险存在明确怀疑仍轻易交付财物或自陷风险，则结合刑法谦抑性审慎限定行为人的可罚性。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-norm-protective-purpose
+    term: 规范保护目的
+    original: { de: "Schutzzweck der Norm" }
+    short: 检验所发生的结果是否落入该行为规范原本旨在防止的损害类型之内
+    definition: 客观归责理论中判断风险实现的独立滤网。即便行为人违反了注意规范并与结果有条件因果关系，如果该规范的立法目的并非预防此类特定损害（例如超速驾驶仅凑巧使车辆早到达某路口而被落石砸中），结果仍不能归责于行为人。
+    concept: causation
+    needsSource: true
+
+  - id: term-lawful-alternative-behavior
+    term: 合义务替代行为
+    original: { de: "rechtmäßiges Alternativverhalten" }
+    short: 假设行为人遵守注意义务时结果是否同样会发生，用以检验规范违反与结果间的关联
+    definition: 过失归责中的核心判断工具（如卡车超车案、山羊毛案）。如果即便行为人完全遵守注意义务，危害结果仍几乎确定会发生，则规范违反与结果间缺乏义务违反关联，应排除归责；若结果回避处于不确定状态，则引发避免可能性说与风险升高说的分歧。
+    concept: causation
+    needsSource: true
+
+  - id: term-risk-increase-theory
+    term: 风险升高理论
+    original: { de: "Risikoerhöhungslehre" }
+    short: 合义务替代行为结果不明时，违规显著升高风险即可归责
+    definition: 面对“倘若守法结果是否仍会发生无法查明”的证明困境，传统避免可能性说主张依存疑有利于被告排除归责；风险升高理论则认为只要行为人的违规举动在事后看显著提升了法益受害概率，即已实现法不允许的风险，但学界批评其有将结果犯转化为危险犯之嫌。
+    concept: causation
+    needsSource: true
+
+  - id: term-duty-offense
+    term: 义务犯
+    original: { de: "Pflichtdelikt" }
+    short: 以行为人违反特定社会制度下的特别法定义务作为正犯成立核心的犯罪类型
+    definition: 罗克辛在支配犯之外确立的第二类正犯类型（如受贿罪、背信罪、不真正不作为犯）。与支配犯以对因果流程的事实掌控区分正共犯不同，义务犯中只要负有特定制度义务的保证人违反该义务，即便仅提供幕后协助也直接成立正犯，无身份者只能成立共犯。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-hand-offense
+    term: 亲手犯
+    original: { de: "eigenhändiges Delikt" }
+    short: 必须由行为人亲自实施构成要件行为、不能通过利用他人成立间接正犯的犯罪
+    definition: 如伪证罪、重婚罪以及传统观点下的强奸罪等。此类犯罪的不法核心紧密附着于行为人亲身实施的行为样态本身，因此只能由亲自实行者作为直接正犯，幕后指使者一般成立教唆犯，但在能否借由无责任能力人成立强奸罪间接正犯问题上各国学说存在争论。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-org-competence
+    term: 组织管辖
+    original: { de: "Organisationszuständigkeit" }
+    short: 个人因享有自由组织自身生活领域的权利，相应负有防止其支配范围向外输出危险的义务
+    definition: 雅科布斯功能归责论划分的两大管辖根据之一。任何公民都有权自由安排个人空间与事务，但其对价是必须管束好自己的行为、危险物及先行创设的风险源，不得将其转化为对他人的法益侵害，涵盖绝大多数作为犯与因先行行为或危险源控制产生的不作为义务。
+    concept: omission
+    needsSource: true
+
+  - id: term-institutional-competence
+    term: 制度管辖
+    original: { de: "institutionelle Zuständigkeit" }
+    short: 基于婚姻家庭、父母子女、国家公职等社会基本制度产生的积极救助与共同世界建构义务
+    definition: 与组织管辖相对，制度管辖不以行为人先前制造危险为前提，而是源于社会得以维系的核心制度（如父母对未成年子女的抚养保护、警察与消防员的法定救助职责），要求义务人不仅不得侵害，还必须积极排除外来危险以保障受保护者的法益安全。
+    concept: omission
+    needsSource: true
+
+  - id: term-exclusive-control
+    term: 排他性支配
+    original: { ja: "排他的支配" }
+    short: 行为人事实上独占了避免法益侵害的因果进程，从而确立不真正不作为犯保证人地位的标准
+    definition: 日本刑法学界（如堀内捷三、山口厚、张明楷等）在实质作为义务论中的代表性标准。当行为人通过自愿承接、先行行为或空间控制使被害人脱离其他救助渠道，结果是否发生实质上排他性地掌握在行为人手中时，其不救助行为即与作为具有等价性。
+    concept: omission
+    needsSource: true
+
+  - id: term-ingerenz
+    term: 先行行为
+    original: { de: "Ingerenz" }
+    short: 行为人先前实施的举动制造了法益受侵害的紧迫危险，由此产生防止结果发生的作为义务
+    definition: 保证人地位的重要来源之一。现代教义学普遍认为并非所有先行行为都产生作为义务，一般要求该先行行为具有违反义务性或制造了法不允许的危险；正当防卫等合法行为造成侵害者受伤时原则上不产生作为犯等价的杀人救助义务，仅在极特殊情形探讨一般救助职责。
+    concept: omission
+    needsSource: true
+
+  - id: term-defense-provocation
+    term: 防卫挑拨
+    original: { de: "Notwehrprovokation" }
+    short: 行为人故意挑动或引诱他人对自己实施不法侵害，借机以防卫名义反击加害对方的情形
+    definition: 故意防卫挑拨因缺乏正当防卫的法确证利益或构成权利滥用，彻底丧失正当防卫权，反击行为直接构成故意犯罪；对于非故意但有过失引发他人攻击的“有责挑拨”，德国及我国台湾地区通说课以三阶段社会伦理限制：先回避、再单纯防御、万不得已方可反击。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-continuing-danger
+    term: 持续性危险
+    original: { de: "Dauergefahr" }
+    short: 虽未立即爆发但长期悬而未决、随时可能转化为现实侵害的危险状态（如长期家暴）
+    definition: 紧急避险“正在发生”要件的经典拓展场景（如德国“暴君家庭案”）。面对施暴者在熟睡时并无即时攻击、但醒来随时会再度施暴且求助无门的困境，虽然不满足正当防卫的“正在进行”，但符合紧急避险的持续性危险，学理上常借此讨论正当化或免责避险的适用空间。
+    concept: necessity
+    needsSource: true
+
+  - id: term-presumed-consent
+    term: 推定的承诺
+    original: { de: "mutmaßliche Einwilligung" }
+    short: 无法及时征询同意时，依客观情势合理推定被害人必会同意
+    definition: 常见于急诊昏迷手术、邻居外出漏水破门抢修等场景。成立前提是无法及时征询本人意见，且行为完全基于被害人自身利益或合理意愿判断；只要事前有客观依据推定其会同意，即便事后被害人表示不满，一般仍可阻却行为违法性。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-proviso-decriminalization
+    term: 但书出罪
+    short: 依据中国刑法第13条“情节显著轻微危害不大的，不认为是犯罪”排除犯罪成立的机制
+    definition: 中国刑法总则特有的实质出罪条款，体现犯罪成立兼具定性与定量双重门槛。在阶层体系语境下，学界对其体系定位存在争议：部分学者主张在构成要件或违法性阶层进行实质法益侵害判断以消解但书的独立适用，实务则广泛直接援引但书处理醉驾挪车、微量违法等轻案。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-normative-elements
+    term: 规范的构成要件要素
+    original: { de: "normative Tatbestandsmerkmale" }
+    short: 不能仅凭感官认知、必须借助法律规定或社会价值规范才能理解其含义的构成要件要素
+    definition: 与记述的构成要件要素（如“人”“房屋”）相对，规范的构成要件要素包括“他人财物”“淫秽物品”“国家工作人员”“伪造货币”等。其核心教义学难题在于界分行为人对其误认究竟属于阻却故意的事实错误，还是不影响故意的禁止错误。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-parallel-evaluation
+    term: 平行评价
+    original: { de: "Parallelwertung in der Laiensphäre" }
+    short: 认定故意时只需行为人在一般外行人的生活认知层面理解了规范要素的社会意义
+    definition: 梅茨格提出、用于解决规范的构成要件要素认识标准的经典公式。行为人不必像法学家一样准确背出“财物归属”或“公文书”的民法、行政法定义，只要在普通人的日常理解范围内认识到该物属于他人或该文件具有官方证明效力，即具备构成要件故意。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-subsumption-error
+    term: 包摄错误
+    original: { de: "Subsumtionsirrtum" }
+    short: 行为人准确认识了全部事实与社会意义，仅对事实能否归入某刑法概念发生法律理解错误
+    definition: 例如行为人明知自己拿走的宠物犬属于邻居所有，却误以为刑法中的“财物”不包含动物，或者误以为某行为不构成法律意义上的“毁坏”。由于行为人已具备外行人领域的平行评价，包摄错误不阻却构成要件故意，至多作为违法性认识错误（禁止错误）在责任阶层检验。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-reverse-mistake
+    term: 反面构成要件错误
+    original: { de: "umgekehrter Tatbestandsirrtum" }
+    short: 行为人误将客观上不存在的犯罪事实当成存在，从而产生犯罪故意并付诸实施
+    definition: 正面构成要件错误导致“客观有罪而主观不知”（排除故意），反面构成要件错误则是“主观以为具备构成要件事实而客观欠缺”（如误将稻草人或尸体当活人开枪、误把白糖当砒霜投毒），这正是不能未遂的认识论结构，须按未遂犯危险判断标准审查可罚性。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-putative-offense
+    term: 幻觉犯
+    original: { de: "Wahndelikt" }
+    short: 行为人误将法律根本未规定为犯罪的合法或一般违法行为当成犯罪去实施
+    definition: 属于反面禁止错误，例如误以为通奸或自杀在现行刑法中构成犯罪而偷偷实施，或误扩大解释罪名范围以为自己触犯刑律。根据罪刑法定原则，行为人的主观误解绝不能创设法律未规定的刑罚权，幻觉犯一律无罪，须与反面构成要件错误（不能未遂）严格区分。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-unitary-perpetrator
+    term: 单一正犯体系
+    original: { de: "Einheitstätersystem" }
+    short: 构成要件阶段不区分正犯与共犯，所有参与者均视作正犯
+    definition: 以奥地利、意大利及丹麦刑法为代表（我国刑法以主从犯作用分类为主亦带有一定融合色彩）。该体系认为任何促成犯罪者均实现构成要件，参与程度差异留待量刑阶段裁量；优点是简化共犯归责，但批评者指出其易模糊实行行为定型、削弱罪刑法定与从属性限缩机能。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-differentiated-complicity
+    term: 区分制
+    original: { de: "Trennungssystem" }
+    short: 在构成要件层面严格区分正犯与狭义共犯（教唆犯、帮助犯）的共同犯罪立法体系
+    definition: 以德国、日本及我国台湾地区刑法为典范。正犯直接支配或实现构成要件，是定罪核心；教唆犯与帮助犯仅起促进作用，其可罚性原则上从属于正犯的违法行为（限制从属性），借此确保构成要件明确性并防止处罚范围向远离法益侵害的外围行为过度蔓延。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-act-community
+    term: 行为共同说
+    original: { ja: "行為共同説" }
+    short: 主张数人只要共同实施前构成要件的事实行为即可成立共同犯罪，不要求罪名完全相同
+    definition: 源自近代学派、当代由前田雅英、张明楷等在结果无价值立场上重新阐发。该说认为共犯关系是客观违法层面的因果合力，只要数人共同制造了法益侵害事实（如一人具杀人故意、一人具伤害故意共同殴打致死），即可在重合限度内或分别按各自罪名成立共犯，灵活性高但面临边界宽泛之争议。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-crime-community
+    term: 犯罪共同说
+    original: { ja: "犯罪共同説" }
+    short: 主张共同犯罪必须以数人共同实现特定同一犯罪（或重合构成要件）为前提的学说
+    definition: 早期为完全犯罪共同说（要求数人构成要件与罪名完全一致），现代通说演化为“部分犯罪共同说”：当数人故意内容存在包含或重合关系（如故意杀人与故意伤害重合于故意伤害，抢劫与盗窃重合于盗窃）时，在重合的轻罪限度内成立共同正犯，重罪故意者另单独承担重罪责任。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-partial-act-full-liability
+    term: 部分实行全部责任
+    short: 共同正犯中各参与者虽仅分担部分实行行为，但须对共同犯罪整体导致的全部结果负责
+    definition: 共同正犯归责的核心法效果。因为各共同正犯基于共同犯罪决意相互利用、补充彼此的行为，形成了功能性整体（如甲持刀威慑、乙搜身取财，或甲乙同时开枪仅一弹致命但无法查清谁射中），故每个人不仅对自身动作负责，亦须承受共同计划范围内产生的全部危害结果。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-state-offense
+    term: 状态犯
+    original: { de: "Zustandsdelikt" }
+    short: 犯罪既遂的同时行为即告终了，此后仅遗留法益受侵害的违法状态而不持续实行
+    definition: 典型如盗窃罪、诈骗罪、故意毁坏财物罪。与继续犯（如非法拘禁罪）不同，状态犯在既遂后追诉时效即开始起算，被害人不能再针对既遂后的持有状态主张正当防卫，第三人事后介入销赃也不再成立本罪的承继共犯，而应另行评价为掩饰、隐瞒犯罪所得罪。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-absorption-offense
+    term: 吸收犯
+    short: 同一犯罪进程中自然伴随的轻行为被重行为吸收而仅论一罪
+    definition: 传统罪数论中的处断一罪类型，常见如入室盗窃后的事后处分赃物（不可罚的事后行为）、制造假币后持有或运输该假币、盗窃枪支后私藏该枪支。当代教义学倾向于将吸收犯拆解归入法条竞合、共罚的事前行为与共罚的事后行为，以增强判断标准的可预测性。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-transformed-offense
+    term: 转化犯
+    short: 行为人实施较轻犯罪过程中因具备特定法定加重行为或结果，法律明文规定转化为重罪论处
+    definition: 中国刑法分则特有的立法技术。典型包括刑法第269条事后转化抢劫（犯盗窃、诈骗、抢夺罪为窝藏赃物、抗拒抓捕或者毁灭罪证而当场使用暴力或以暴力相威胁）、第238条非法拘禁使用暴力致人伤残死亡转化为故意伤害或故意杀人罪、第247条刑讯逼供致伤残死亡转化等。
+    concept: robbery-extended
+    needsSource: true
+
+  - id: term-combined-offense
+    term: 结合犯
+    short: 法律将原本两个各自独立的犯罪明文结合为一个全新独立罪名的立法形态
+    definition: 典型公式为“甲罪＋乙罪＝丙罪”，如日本刑法中的强盗强奸罪、强盗致死罪。中国刑法中严格意义上的结合犯极少（多以加重法定刑或转化犯、数罪并罚处理，学界常讨论刑法第239条绑架杀害被绑架人或第241条收买被拐卖妇女后又强奸等是否为结合犯或包容犯）。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-amount-offense
+    term: 数额犯
+    short: 刑法规定必须达到一定涉案金额标准才构成犯罪或适用升格法定刑的犯罪类型
+    definition: 广泛分布于中国刑法财产犯罪、经济犯罪与贪污贿赂犯罪中（如盗窃罪、诈骗罪、贪污罪）。围绕数额标准在体系中的定位，存在构成要件要素说与客观处罚条件说之争；数额犯的未遂形态（如意图盗窃巨额财物但分文未得）也是实务高频争点。
+    concept: theft-completion
+    needsSource: true
+
+  - id: term-circumstance-offense
+    term: 情节犯
+    short: 以“情节严重”或“情节恶劣”作为犯罪成立或法定刑升格核心要件的犯罪类型
+    definition: 反映中国刑法兼具定性与定量评价的立法特点（如寻衅滋事罪、虐待罪、侮辱罪、非法经营罪）。由于“情节严重”具有高度概括性，须严格借助最高法、最高检司法解释确立的客观量化标准，并区分反映不法程度的情节与仅影响责任或量刑的罪后态度。
+    concept: provocation-offense
+    needsSource: true
+
+  - id: term-self-laundering
+    term: 自洗钱
+    short: 七类上游犯罪行为人亲自掩饰、隐瞒其犯罪所得来源和性质
+    definition: 2020 年《刑法修正案（十一）》对刑法第191条作出重大修订，删除“明知”“协助”等限定词，正式将上游犯罪人本人实施的洗钱行为独立入罪，打破了以往将其视为不可罚的事后行为的传统，形成上游犯罪与洗钱罪数罪并罚的全新实务格局。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-concealing-proceeds-short
+    term: 掩隐罪
+    short: 掩饰、隐瞒犯罪所得、犯罪所得收益罪（刑法第312条）的实务简称
+    definition: 司法实践中最为高频的下游赃物犯罪。在电信网络诈骗与涉“两卡”治理中，掩隐罪与帮信罪（刑法第287条之二）、诈骗罪共犯的界分成为核心焦点：核心标准在于行为人介入时上游诈骗是否已既遂，以及卡主在提供银行卡后是否亲自参与刷脸转账、取现等资金转移环节。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-option-bribery
+    term: 期权受贿
+    short: 在职时为请托人谋利、约定离职后或延迟兑现收受贿赂的形态
+    definition: 针对反腐实践中权钱交易“时间差”演变出的新型受贿类型（见 2007 年“两高”《关于办理受贿刑事案件适用法律若干问题的意见》）。只要在职时存在为他人谋取利益与事后收受财物的事前约定，即便实际交付发生在退休离职之后，仍构成受贿罪而非轻刑的利用影响力受贿罪。
+    concept: bribery-benefit
+    needsSource: true
+
+  - id: term-transferred-malice
+    term: 转移犯意
+    original: { en: "Transferred Malice" }
+    short: 意图侵害甲却误伤同类法益的乙时，原犯意转移至乙论既遂
+    definition: 对应大陆法系中的打击错误（方法错误）与法定符合说结论。英国 R v Latimer (1886) 与美国 MPC §2.03 均确立该规则，但严格限定于同类犯罪之间：意图打人却砸坏他人窗户（R v Pembliton）不得转移人身伤害犯意成立故意毁损财物罪。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-felony-murder
+    term: 重罪谋杀规则
+    original: { en: "Felony Murder Rule" }
+    short: 英美普通法中在实施内在危险重罪过程中造成他人死亡，即便对死亡无故意亦论谋杀的规则
+    definition: 类似大陆法系的结果加重犯但更为严厉。英格兰已于 1957 年《杀人法》正式废除该规则，美国多数州则保留经限缩的版本（限于抢劫、纵火、强奸、绑架等内在危险重罪，且要求死亡与重罪具直接关联），但因背离主观责任原则而长期受到英美刑法学者严厉批评。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-substantial-step
+    term: 实质步骤标准
+    original: { en: "Substantial Step" }
+    short: 美国《模范刑法典》判断犯罪未遂着手的标准，要求行为构成强力佐证犯罪目的的实质举动
+    definition: 规定于美国 MPC §5.01(1)(c)。与传统普通法要求行为接近“最后一步”的严苛门槛不同，实质步骤标准重点关注行为人已经做了什么（如埋伏等待、踩点侦查、非法潜入目标建筑、持有专门作案工具），只要该步骤足以强有力地印证其坚定犯罪目的即成立未遂。
+    concept: commencement
+    needsSource: true

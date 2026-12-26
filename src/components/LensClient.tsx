@@ -36,7 +36,7 @@ function LensClientInner({ bundle }: { bundle: Bundle }) {
 
   return (
     <div className="space-y-6">
-      <div className="flex flex-wrap gap-1" role="group" aria-label="透镜模式">
+      <div className="glass-pill inline-flex flex-wrap items-center gap-0.5 rounded-full p-1 text-xs" role="group" aria-label="透镜模式">
         {(
           [
             ["single", "单一学说"],
@@ -44,7 +44,13 @@ function LensClientInner({ bundle }: { bundle: Bundle }) {
             ["matrix", "学说 × 问题矩阵"],
           ] as const
         ).map(([m, label]) => (
-          <button key={m} className="btn" aria-pressed={mode === m} onClick={() => set({ mode: m })}>
+          <button
+            key={m}
+            type="button"
+            className={`rounded-full px-3 py-1 transition-colors ${mode === m ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+            aria-pressed={mode === m}
+            onClick={() => set({ mode: m })}
+          >
             {label}
           </button>
         ))}
