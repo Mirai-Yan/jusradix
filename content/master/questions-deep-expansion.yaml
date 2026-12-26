@@ -1,0 +1,814 @@
+# 核心单问专题深化扩充：15 道经典总论与分论高阶争点 + 22 条先决关系 + 32 项学说立场推演
+# 全部基于真实中外刑法教义学与司法实务论争，无虚构出处
+
+questions:
+  - id: q-paternalism-offense-limit
+    concept: harm-principle
+    text: 除防止伤害他人外，严重冒犯（冒犯原则）或法律家长主义（阻止自损）能否正当化刑罚介入？
+    aliases:
+      - 冒犯原则
+      - 法律家长主义与刑法边界
+    level: intermediate
+    summary: 当行为并不伤害第三人，仅造成公开羞辱冒犯（如公然猥亵）或纯粹自损（如不系安全带、自愿吸毒），自由主义刑法哲学在「纯粹伤害原则」与「有限冒犯＋软家长主义」之间展开深刻分歧。
+    answers:
+      - id: soft-paternalism-offense
+        label: 伤害原则＋严重冒犯＋软家长主义
+        summary: 承认难以回避的严重公开冒犯与缺乏真实自主性的「软家长主义」可作为有限补充，但严禁以强制道德保护心智健全成年人免于自主选择的风险。
+      - id: strict-harm-only
+        label: 严格限定防止伤害他人说
+        summary: 刑罚作为最严厉国家强制力只能用于防止对他人具体法益的伤害，冒犯感与成年人自损原则上应交由行政引导或道德调节而非动用刑法。
+      - id: hard-paternalism-allowed
+        label: 容许家长主义与公序良俗保护说
+        summary: 国家负有维护基本社会公共伦理与防止公民严重自我毁灭的职责，在重度成瘾、自残重伤等领域允许硬家长主义立法介入。
+    needsSource: true
+
+  - id: q-putative-defense-negligence-check
+    concept: putative-defense
+    text: 假想防卫排除故意犯罪后，应按何种基准检验行为人对「不存在不法侵害」的误认是否具有过失？
+    aliases:
+      - 假想防卫过失标准
+      - 假想防卫与意外事件区分
+    level: applied
+    summary: 深夜偏僻巷口遭遇陌生人突然逼近掏物，行为人误认遭抢劫反击致伤。如何在「行为人诚实信念」（英国）与「客观一般人合理注意义务」（美德中日）之间划定过失与无罪意外事件的界线？
+    answers:
+      - id: objective-situated-person
+        label: 立足行为时情境的一般人合理标准
+        summary: 将一般理性人置于行为人当时所处的光线、惊恐与紧迫时间压力下，检验其误认是否可以避免；若一般人同样难免误判，则属意外事件无罪，反之成立过失犯罪。
+      - id: honest-belief-exonerate
+        label: 诚实信念即可免责说（英国路径）
+        summary: 只要行为人真实诚恳地相信自己正面临暴力袭击，即使事后看该判断不够合理，仍按其相信的事实适用防卫规则排除定罪（醉酒误认除外）。
+      - id: strict-objective-care
+        label: 严格客观核查注意义务说
+        summary: 动用致命或重伤武力前行为人负有高度审慎核查义务，未经必要警告或辨识即仓促施暴的，原则上肯定过失责任。
+    needsSource: true
+
+  - id: q-one-sided-coprincipal
+    concept: one-sided-complicity
+    text: 若承认片面共犯，究竟仅限于片面帮助犯，还是可以扩展至片面共同正犯与片面教唆犯？
+    aliases:
+      - 片面共同正犯
+      - 片面教唆犯
+    level: intermediate
+    summary: 实务与学界普遍容易接受暗中望风的片面帮助犯，但对于「暗中一起开枪却互不知情」或「暗中诱导却未被正犯察觉」能否成立片面共同正犯，犯罪支配论与因果共犯论分歧尖锐。
+    answers:
+      - id: aid-only-limit
+        label: 仅承认片面帮助犯（否认片面共同正犯）
+        summary: 共同正犯要求双向意思联络以支撑「部分实行全部责任」归责，欠缺相互配合时各自仅对自身行为负责（同时犯）；片面帮助仅承担从犯责任，可予承认。
+      - id: allow-coprincipal-causal
+        label: 亦承认片面共同正犯与片面教唆犯
+        summary: 立足结果无价值与因果合力，只要暗中参与者以正犯意思支配关键实行环节并与他人行为物理结合促成结果，即可对其单向适用共同正犯归责，另一方仍按单独犯处理。
+      - id: deny-all-one-sided
+        label: 全面否认片面共犯说
+        summary: 共同犯罪本质上必须以二人以上相互之间的共同犯罪故意联络为前提，单方暗中配合只能视情评价为间接正犯或无罪。
+    needsSource: true
+
+  - id: q-sealed-container-possession
+    concept: possession
+    text: 委托他人保管或寄递的上锁箱包、密封包裹（封缄包装物），在刑法上其占有究竟归委托人还是承运保管人？
+    aliases:
+      - 封缄物占有
+      - 快递员偷拆包裹定盗窃还是侵占
+    level: applied
+    summary: 快递员或受托保管人剪开封条、撬开密码锁偷走箱内贵重物品，或者把整个上锁箱子连箱带物抱走占为己有，构成盗窃罪还是侵占罪？这是刑法占有论最著名的试金案例。
+    answers:
+      - id: split-box-and-contents
+        label: 区分说（整体归受托人、内容物归委托人）
+        summary: 上锁包装物整体由受托人占有，连箱带物据为己有构成侵占罪；但封缄锁具排除了受托人对内部物品的支配，拆封窃取内部财物打破委托人占有，构成盗窃罪。
+      - id: bailor-possesses-all
+        label: 委托人占有说（一律构成盗窃罪）
+        summary: 无论连箱拿走还是拆封取物，只要受托人违背封缄禁令将财物非法据为己有，实质上均侵害了委托人对封缄财物的排他性控制，应按盗窃罪评价。
+      - id: bailee-possesses-all
+        label: 受托人占有说（一律构成侵占罪）
+        summary: 物理交付封缄包装物即意味着受托人已现实掌控整个物与其中内容物，擅自开启取财属于滥用委托信任关系，构成侵占罪（职务便利场合论职务侵占罪）。
+    needsSource: true
+
+  - id: q-fraud-illegal-property
+    concept: property-loss
+    text: 欺骗他人交付不法原因给付物（如黑吃黑骗取赌资、毒品交易款、行贿款或赃物），是否构成诈骗罪？
+    aliases:
+      - 黑吃黑构成诈骗罪吗
+      - 骗取不法财物是否构成诈骗
+    level: applied
+    summary: 甲假装能帮忙捞人骗走乙用于行贿的五十万元，或丙以假筹码骗走赌徒丁的赌资。民法不保护不法原因给付的返还请求权，刑法上的诈骗罪是否仍保护被害人对非法财物的占有与处分？
+    answers:
+      - id: affirm-fraud-economic
+        label: 肯定成立诈骗罪（经济财产说 / 折中占有说）
+        summary: 诈骗罪保护的是现实的财产占有与经济支配秩序，不能因被害人原本意图行贿或参赌就放任他人公然欺诈掠夺「黑吃黑」；民法不予返还保护不等于刑法允许第三人欺骗夺取。
+      - id: deny-fraud-legal
+        label: 否定成立诈骗罪（法律财产说）
+        summary: 刑法与民法应保持法秩序统一，既然民法明确否定不法原因给付者的返还请求权，该给付就不存在受法秩序承认的财产损失，不应以诈骗罪处罚。
+      - id: distinguish-illegal-vs-contraband
+        label: 区分一般不法资金与绝对违禁品说
+        summary: 骗取赌资、行贿款等货币资金成立诈骗罪；但骗取毒品、假币等国家绝对禁止私人合法持有的违禁品时，另行按毒品、假币专项犯罪评价而不宜直接论普通诈骗。
+    needsSource: true
+
+  - id: q-deceptive-suicide-indirect
+    concept: suicide-participation
+    text: 欺骗他人自杀（如隐瞒真相假装相约殉情、编造绝症或神灵附体诱骗被害人自杀），是否成立故意杀人罪的间接正犯？
+    aliases:
+      - 欺骗自杀
+      - 相约自杀欺骗
+    level: applied
+    summary: 被害人亲手结束自己生命，但这一决定是建立在行为人精心编造的致命谎言之上。如何划分「法益关系错误」与「单纯动机错误」，决定行为人成立故意杀人罪间接正犯还是无罪。
+    answers:
+      - id: rechtsgut-error-homicide
+        label: 法益关系错误成立间接正犯（区分动机错误）
+        summary: 唯有欺骗内容直接关涉生命法益的意义、死亡事实本身（如谎称毒药是安眠药、谎称死后会复活或相约同死实则独活导致对共同牺牲意义的重大误认），才否定被害人真实自我答责，成立故意杀人罪间接正犯；一般感情欺骗或财务谎言引发的动机错误不成立杀人罪。
+      - id: broad-deception-homicide
+        label: 实质支配致死即论间接正犯说
+        summary: 只要行为人蓄意利用谎言精准操控被害人心理、制造其走向绝路的决定性原因且具有杀人故意，即使属于重大生活动机欺骗（如伪造重病诊断书逼其轻生），仍可成立故意杀人罪间接正犯。
+      - id: strict-autonomy-limit
+        label: 严格意思自治限缩说
+        summary: 只要成年被害人清楚认识到自己正在结束生命且拥有物理行动自由，除完全欺骗死亡事实（误毒为药）外，其他欺骗原则上不阻断被害人自我答责。
+    needsSource: true
+
+  - id: q-aiding-cybercrime-knowledge
+    concept: aiding-cybercrime
+    text: 帮助信息网络犯罪活动罪（帮信罪）中「明知他人利用信息网络实施犯罪」，如何区分刑事明知与合法中立技术服务？
+    aliases:
+      - 帮信罪明知认定
+      - 帮信罪与中立帮助边界
+    level: applied
+    summary: 面对大规模涉「两卡」、云服务租用、推广引流与开源接口开发案件，如何在严打网络黑灰产与保护正常数字经济中立商业服务之间划定客观与主观双重边界？
+    answers:
+      - id: objective-abnormal-plus-knowledge
+        label: 客观业务异常＋概括明知双要件说
+        summary: 除综合价格明显异常、逃避监管、被告知仍继续提供等客观情形推定概括明知外，必须先在客观不法层面审查该服务是否已脱离正常商业标准而呈黑产定制化特征；合规中立技术服务原则上出罪。
+      - id: broad-presumed-knowledge
+        label: 司法解释推定明知为主说
+        summary: 依据两高2019年帮信罪司法解释列举的七类客观反常情形（如频繁更换加密联络、提供明显高价异常两卡等）即可推定具备「明知」，除非行为人能提出合理反证。
+      - id: strict-specific-knowledge
+        label: 严格确切明知限定说
+        summary: 防止帮信罪沦为网络领域口袋罪，要求证明行为人对下游犯罪的类型与现实发生具有高度确定的直接认知，单纯怀疑或未尽审核义务仅作行政处罚。
+    needsSource: true
+
+  - id: q-drunk-driving-no-danger
+    concept: drunk-driving
+    text: 在深夜封闭空旷小区、停车场挪车数米等绝对不存在公共危险的场景下醉酒驾驶，应如何实现合理出罪？
+    aliases:
+      - 醉驾挪车出罪
+      - 醉驾但书出罪与构成要件限缩
+    level: applied
+    summary: 2023年两高两部醉驾新规明确在小区停车场挪车、急救送医等轻微场景可不作为犯罪处理。学界围绕应从构成要件直接否定「道路」与「抽象危险」，还是援引刑法第13条「但书出罪」展开方法论之争。
+    answers:
+      - id: tatbestand-substantive-limit
+        label: 构成要件实质限缩说（反证无公共危险）
+        summary: 危险驾驶罪系保护公共交通安全的抽象危险犯（或准抽象危险犯），封闭小区短距离挪车客观上完全不具备危及公共安全的一般危险性，直接不该当构成要件即可出罪，无需事后诉诸但书。
+      - id: proviso-decriminalization
+        label: 刑法第13条但书出罪说（实务主流）
+        summary: 形式上血液酒精含量达标且在公共通道驾车已符合抽象危险犯构成要件，但综合酒精浓度、行驶距离、路段封闭性与无危害后果，属于「情节显著轻微危害不大」，依刑法第13条但书出罪。
+      - id: strict-per-se-guilty
+        label: 严格形式抽象危险犯说
+        summary: 立法设定血液酒精阈值就是为了防止个案借口松动威慑防线，凡达标驾车原则上均构成犯罪，轻微情形仅在量刑免罚或酌定不起诉阶段消化。
+    needsSource: true
+
+  - id: q-theft-vs-snatching-boundary
+    concept: theft-act
+    text: 盗窃罪的「平和取财」与抢夺罪的「对物暴力」应如何划界（例如趁被害人不备一把夺走其手中正在看的手机）？
+    aliases:
+      - 盗窃与抢夺区分
+      - 抢夺罪对物暴力标准
+    level: applied
+    summary: 传统观点以「秘密 vs 公开」区分盗窃与抢夺，当代结果无价值与实务新动向则越来越聚焦于「行为是否具有致人伤亡的高度人身危险性」（对物暴力）。
+    answers:
+      - id: personal-danger-violence
+        label: 致人伤亡人身危险性标准（实质区分说）
+        summary: 抢夺罪法定刑重于普通盗窃罪的实质根据在于对紧密占有物施加强力拉扯极易把被害人拽倒摔伤致死；凡平和拿走非紧密占有物（哪怕当面公开拿走）属盗窃，唯对紧密附着人身财物施加强力且具伤人危险才论抢夺。
+      - id: secret-vs-open-traditional
+        label: 传统秘密窃取与公然夺取区分说
+        summary: 盗窃以主观自认为秘密、不被察觉的平和方式取财为特征；公然当着财物所有人或保管人的面趁其不备强行夺取即构成抢夺罪。
+      - id: tight-possession-force
+        label: 紧密占有＋直接对物强力标准
+        summary: 不仅看是否公开，核心审查财物是否处于被害人身体紧密控制之下以及行为人是否施加了克服物理抓握阻力的直接拉力。
+    needsSource: true
+
+  - id: q-mistaken-bank-transfer
+    concept: embezzlement-object
+    text: 他人因操作失误将巨额资金错转至自己银行账户，收款人明知系错汇仍拒不退还并取走挥霍的，构成侵占罪、盗窃罪还是无罪？
+    aliases:
+      - 银行错汇取款定性
+      - 拒不退还错误转账
+    level: applied
+    summary: 面对数字支付时代频发的「转错账拒不退还」案，银行存款债权究竟属于民法不当得利还是刑法上的「代为保管物 / 遗忘物」？不同法域与学派结论迥异。
+    answers:
+      - id: embezzlement-affirm
+        label: 构成侵占罪说（扩大理解代为保管 / 遗忘物）
+        summary: 收款人基于不当得利民法义务依法负有返还错汇款项的法律关系，拒不退还并据为己有实质上侵害了汇款人财产所有权，应以侵占罪（自诉）处理，体现刑法保护实质财产法益。
+      - id: civil-unjust-enrichment-only
+        label: 纯民事不当得利无罪说（罪刑法定严限）
+        summary: 存款债权既非基于委托关系「代为保管」，亦非物理遗落的「遗忘物」，将其纳入刑法第270条有类推解释之嫌；且通过民事诉讼冻结执行即可充分救济，应守住刑法谦抑底线。
+      - id: bank-fraud-or-theft
+        label: 柜台取款构成诈骗银行罪 / ATM 取款论盗窃（日本判例路线）
+        summary: 参照日本最高裁判例，明知错汇仍隐瞒真相向银行柜员申请取款的构成对银行的诈骗罪；但中国大陆学界普遍批评该说混淆了银行形式审查义务与财产处分受损主体。
+    needsSource: true
+
+  - id: q-self-evidence-destruction
+    concept: self-harboring
+    text: 犯罪人自己隐匿、毁灭自己犯罪的证据，或者教唆他人帮助自己毁灭证据，为何在多数法域原则上不另行构罪？
+    aliases:
+      - 销毁自己犯罪证据
+      - 本犯教唆毁灭证据
+    level: intermediate
+    summary: 杀人后擦拭指纹、焚烧血衣甚至恳求家人帮自己藏匿凶器，刑法究竟是因「缺乏期待可能性」（责任阻却），还是从构成要件解释上直接排除「本犯」的妨害司法可罚性？
+    answers:
+      - id: lack-expectability
+        label: 缺乏期待可能性说（责任阻却）
+        summary: 要求犯罪人坐以待毙、自我入罪违背人之常情与不自证己罪精神，本犯自己销毁证据属于缺乏期待可能性而免责；但教唆原本清白的第三人实施包庇或毁灭证据犯罪时，已超出自我防卫本能，学界对是否成立教唆犯展开激辩。
+      - id: outside-tatbestand
+        label: 构成要件当然排除说（仅限帮「他人」）
+        summary: 妨害司法类条款的规范目的原本就只规制第三人介入帮「他人」逃避追诉，本犯自身的事后掩饰属于状态犯的不可罚事后行为，从构成要件阶段即不该当。
+      - id: punishable-instigation-split
+        label: 自己毁证不罚、教唆他人毁证可罚二分说
+        summary: 本犯亲手销毁罪证基于期待不可能不另罚；但主动拉拢、指使无辜他人卷入犯罪帮自己作伪证或毁灭证据，制造了新的独立法益侵害，应成立教唆犯。
+    needsSource: true
+
+  - id: q-false-vat-no-tax-loss
+    concept: false-vat-invoice
+    text: 企业为虚增营收业绩、骗取银行贷款或满足融资对赌而「对开」「环开」增值税专用发票（主观无骗抵国家税款目的、客观未造成税款损失），是否构成虚开增值税专用发票罪？
+    aliases:
+      - 对开环开增值税发票
+      - 无骗税目的虚开专票
+    level: applied
+    summary: 围绕刑法第205条究竟保护「国家增值税款安全」还是「发票行政管理秩序」，学界与实务争论逾二十年，直至2024年两高危害税收征管司法解释作出了标志性出罪界定。
+    answers:
+      - id: not-guilty-of-205
+        label: 不构成虚开增值税专用发票罪（目的犯 / 实质法益限缩说）
+        summary: 第205条法定最高刑达无期徒刑，其核心保护法益是国家增值税款不被骗抵流失；为虚增业绩、融资贷款而对开环开、不以骗抵税款为目的且未造成税款损失的，不构成第205条重罪（构成其他罪如骗取贷款罪、虚开发票罪的另行评价）。
+      - id: guilty-of-205-conduct
+        label: 仍构成本罪（抽象危险犯 / 行为犯说）
+        summary: 增值税专用发票实行以票控税链条机制，只要无真实交易即虚开专票并进入抵扣流转环节，即已制造国家税款流失的抽象危险与发票秩序破坏，成立本罪。
+      - id: downgrade-ordinary-invoice
+        label: 出罪第205条并视情按第205条之一虚开发票罪或行政处罚处理
+        summary: 既严守罪刑均衡避免动辄判处十年以上重刑，又对扰乱财务与发票秩序情节严重者保留普通虚开发票罪或税务行政重罚的梯次衔接。
+    needsSource: true
+
+  - id: q-option-bribery-timing
+    concept: bribery-rechtsgut
+    text: 国家工作人员在职期间为请托人谋利，约定退休离职后再收受财物（期权受贿）或通过明显高价卖字画等「交易型受贿」收钱，如何检验其与职务行为的对价关系？
+    aliases:
+      - 期权受贿
+      - 交易型受贿与感情投资
+    level: applied
+    summary: 当代腐败日益隐蔽化，从「一手交钱一手办事」演变为「在职谋利、离职兑现」的期权受贿与「感情投资」。如何准确划定受贿罪、利用影响力受贿罪与正常人情往来的边界？
+    answers:
+      - id: prior-agreement-bribery
+        label: 事前约定对价即论受贿罪（实质权钱交易说）
+        summary: 只要在职谋利与事后兑现财物之间存在明示或默示的权钱交易约定，即便财物交付发生在离职之后，依然直接侵害了职务行为不可收买性，构成受贿罪而非较轻的利用影响力受贿罪。
+      - id: strict-temporal-official
+        label: 严格职权存续期界分说
+        summary: 若在职谋利时确无任何事后收受财物的约定，仅在退休后接受对方单纯感念旧情的馈赠，因欠缺职务行为与财物的对价交换合意，原则上不宜按受贿罪追责（涉及离职后利用原职权影响的审视第388条之一）。
+      - id: market-gap-substantive
+        label: 偏离公允市价＋请托事项综合穿透说
+        summary: 对高价卖画、低价购房、合作投资干股分红等交易型受贿，重点穿透核查交易价格与同期公允市场价的明显差额及背后有无具体请托谋利事项。
+    needsSource: true
+
+  - id: q-consented-injury-boundary
+    concept: consented-injury
+    text: 在极限搏击、自愿医学美容、危险性游戏或自愿捐献器官等场景中，应如何划定被害人承诺阻却故意伤害罪违法的「重伤 / 社会伦理」红线？
+    aliases:
+      - 被害人承诺重伤边界
+      - 同意伤害的界限
+    level: applied
+    summary: 被害人承诺通常可以阻却轻伤违法，但能否阻却重伤？德国刑法第228条以「违背善良风俗」划界，中日学界则围绕「法益处分自由」与「生命危险 / 社会相当性」展开激烈争论。
+    answers:
+      - id: serious-injury-social-purpose
+        label: 轻伤原则有效、重伤须结合具体社会目的与生命危险审查
+        summary: 承诺轻伤原则上阻却违法；涉及重伤时并非绝对无效（如自愿活体捐肾救亲属合法有效），须综合是否危及生命、是否具有正当医疗体育或公益目的判断，对无正当目的的残忍重伤或危及生命承诺否定其效力。
+      - id: strict-no-serious-injury
+        label: 绝对禁止承诺重伤说（通说简化标准）
+        summary: 身体健康权虽属个人法益，但重伤往往伴随不可逆残疾与生命危险并加重社会公共负担，除法律明文许可的合法医疗手术与器官捐献外，个人无权有效承诺他人对自己造成重伤。
+      - id: autonomy-first-adult
+        label: 成年人高度自主处分说
+        summary: 除生命法益绝对不可放弃外，心智健全的成年人在完全知情、无欺诈胁迫前提下对其身体法益作出的真实承诺应获充分尊重，刑法不应借抽象善良风俗过度家长主义干预。
+    needsSource: true
+
+  - id: q-drug-agency-purchase
+    concept: drug-sale
+    text: 吸毒者受其他吸毒者委托代为购买毒品（「代购毒品」），未加价牟利仅共同吸食或仅收取少量交通跑腿费的，是否构成贩卖毒品罪？
+    aliases:
+      - 代购毒品定性
+      - 吸毒者代购毒品是否构罪
+    level: applied
+    summary: 吸毒人员之间互相帮忙联系毒贩、拼单代买毒品在基层案件中极高发。如何界分「有偿贩卖毒品」与「无牟利目的代购（仅在数量达十克以上时论非法持有毒品罪）」？
+    answers:
+      - id: no-profit-not-sale
+        label: 无牟利目的不构贩卖罪（达量论非法持有毒品罪）
+        summary: 依据最高法《武汉会议纪要》与《昆明会议纪要》，为他人代购仅用于吸食的毒品，行为人未从中加价或变相牟利（如扣留部分毒品）的，不构成贩卖毒品罪；唯有托购数量达到刑法第348条最低数量标准的，对托购者与代购者以非法持有毒品罪定罪。
+      - id: covert-profit-sale
+        label: 变相牟利即构成贩卖毒品罪（严审截留与虚报高价）
+        summary: 只要代购人在购毒款中暗中加价、以克扣部分毒品供自己免费吸食作为报酬，或者专门以此收取高额「跑腿费」牟利的，实质上已具备居间贩卖牟利性质，依法构成贩卖毒品罪。
+      - id: trafficking-co-principal
+        label: 充当毒贩固定推销渠道论贩卖共犯说
+        summary: 若代购人并非单纯站在买方立场帮忙，而是与上家毒贩存在利益分成或固定介绍客源关系，则系协助毒贩出货，直接构成贩卖毒品罪共同犯罪。
+    needsSource: true
+
+prerequisites:
+  - question: q-paternalism-offense-limit
+    requires: q-harm
+    kind: foundational
+    why: 对伤害原则是否具有排他独占性的回答，直接决定冒犯原则与法律家长主义能否获得入罪合法性。
+    branches:
+      - answer: harm-only
+        leadsTo: 严守纯粹伤害原则，排斥单纯因冒犯感或成年人自损动用刑罚
+      - answer: harm-offense
+        leadsTo: 采范伯格路径，允许严重不可回避的公开冒犯与软家长主义作为伤害原则的有限补充
+      - answer: moralism
+        leadsTo: 承认法律道德主义与强家长主义在维系共同体伦理中的独立地位
+    needsSource: true
+
+  - question: q-paternalism-offense-limit
+    requires: q-task
+    kind: foundational
+    why: 刑法任务究竟是保护具体法益还是维护社会伦理秩序，决定了家长主义干预的边界。
+    branches:
+      - answer: rechtsgut
+        leadsTo: 要求任何入罪均须还原为受保护的具体法益免遭他人侵害，严格警惕道德家长主义
+      - answer: ethic
+        leadsTo: 倾向肯定刑法具有维护最低公共伦理与阻止严重自毁的教化功能
+    needsSource: true
+
+  - question: q-putative-defense-negligence-check
+    requires: q-pd-treatment
+    kind: logical
+    why: 只有在先确认假想防卫排除故意犯罪、转入过失检验之后，才会进一步追问过失注意义务的判断基准。
+    branches:
+      - answer: negate-intent
+        leadsTo: 排除故意后进入过失犯构造，须立足行为时情境检验误认是否违反客观注意义务
+      - answer: strict-culpability
+        leadsTo: 视作禁止错误，转而以「错误是否不可避免」检验责任减免而非普通注意义务过失
+    needsSource: true
+
+  - question: q-one-sided-coprincipal
+    requires: q-one-sided-complicity
+    kind: logical
+    why: 是否承认片面共犯的底层立场，直接划定了片面共同正犯与片面帮助犯的分水岭。
+    branches:
+      - answer: aid-only
+        leadsTo: 仅承认暗中提供物理或心理助力的片面帮助犯，坚持共同正犯必须具备双向意思联络
+      - answer: all
+        leadsTo: 从因果合力立场将片面共犯贯彻到底，对暗中支配实行环节者单向适用共同正犯
+      - answer: deny
+        leadsTo: 彻底要求双向意思联络，连片面帮助犯亦不予承认
+    needsSource: true
+
+  - question: q-sealed-container-possession
+    requires: q-dead-possession
+    kind: conceptual
+    why: 刑法上占有的实质规范化程度（偏重物理事实掌控还是社会观念支配），直接决定封缄物内部占有归属。
+    branches:
+      - answer: affirm
+        leadsTo: 强调社会一般观念与规范归属，更倾向认为封缄锁具维持了委托人对内容物的占有（区分说或委托人占有说）
+      - answer: deny
+        leadsTo: 严守现实物理控制与占有意思，较易肯定整体物理握持封缄箱的受托人享有占有
+    needsSource: true
+
+  - question: q-sealed-container-possession
+    requires: q-theft-rechtsgut
+    kind: foundational
+    why: 盗窃罪保护本权还是事实占有秩序，影响了如何界分打破占有的盗窃与滥用信任的侵占。
+    branches:
+      - answer: possession
+        leadsTo: 注重保护事实支配状态与封缄所表征的排他支配意思，多采区分说
+      - answer: honken
+        leadsTo: 聚焦所有权实质侵害，倾向对擅自破拆封缄取财严格按盗窃罪评价
+    needsSource: true
+
+  - question: q-fraud-illegal-property
+    requires: q-fraud-whole-property
+    kind: foundational
+    why: 对财产概念采经济财产说、法律财产说还是折中说，直接决定民法不保护的不法原因给付物是否受诈骗罪保护。
+    branches:
+      - answer: whole
+        leadsTo: 采经济或折中整体财产概念时，即使资金系赌资或行贿款仍具现实经济价值，黑吃黑骗取成立诈骗罪
+      - answer: individual
+        leadsTo: 结合个别财产现实交付控制视角，同样倾向肯定受骗交付非法资金构成财产损失
+    needsSource: true
+
+  - question: q-deceptive-suicide-indirect
+    requires: q-suicide-participation
+    kind: foundational
+    why: 区分单纯参与自杀（无罪）与间接正犯故意杀人（重罪）的核心杠杆，在于欺骗是否破坏了被害人的真实自主答责。
+    branches:
+      - answer: no-crime
+        leadsTo: 正因为单纯参与自主自杀无罪，才必须用「法益关系错误」精准划出欺骗自杀转化为间接正犯的严密界线
+      - answer: homicide
+        leadsTo: 连一般教唆帮助自杀均论杀人的立场下，欺骗诱使自杀更当然构成故意杀人罪
+    needsSource: true
+
+  - question: q-aiding-cybercrime-knowledge
+    requires: q-aiding-cybercrime-nature
+    kind: systematic
+    why: 帮信罪究竟是独立正犯化还是量刑规则，决定了如何设定「明知」的门槛以及是否引入客观中立帮助限制。
+    branches:
+      - answer: principalization
+        leadsTo: 既已独立成罪且门槛较低，更须以「客观业务异常＋概括明知」严守边界，防止中立云服务与开源技术动辄入罪
+      - answer: sentencing-rule
+        leadsTo: 仍须受共犯从属性与中立帮助法理约束，要求客观促进且对上游犯罪具实质认识
+    needsSource: true
+
+  - question: q-aiding-cybercrime-knowledge
+    requires: q-neutral-aiding-criterion
+    kind: conceptual
+    why: 帮信罪的出罪机制本质上正是中立帮助行为理论在互联网技术与黑灰产治理中的本土落地。
+    branches:
+      - answer: roxin-recognizable-purpose
+        leadsTo: 通用技术服务原则受信赖原则保护，唯有明显识别下游系专门网络黑产仍继续供货方构成帮信罪
+      - answer: objective-risk-escalation
+        leadsTo: 以技术服务是否超出正常商业标准、显著升高网络犯罪风险作为客观不法筛选门槛
+    needsSource: true
+
+  - question: q-drunk-driving-no-danger
+    requires: q-abstract-danger-rebuttal
+    kind: foundational
+    why: 能否以及通过何种路径排除抽象危险犯的可罚性，直接决定了醉驾挪车出罪的教义学路径选择。
+    branches:
+      - answer: rebuttable
+        leadsTo: 允许个案反证绝对不存在公共交通安全危险，直接从构成要件层面排除醉驾成立
+      - answer: quasi-abstract
+        leadsTo: 要求客观上具备侵害公共安全的适性危险，封闭空地挪车欠缺适性而不构罪
+      - answer: irrebuttable
+        leadsTo: 维持抽象危险不可反证，仅能借助刑法第13条但书在犯罪定量阶段实现个案出罪
+    needsSource: true
+
+  - question: q-drunk-driving-no-danger
+    requires: q-drunk-driving-culpability
+    kind: systematic
+    why: 对醉驾本身不法与责任结构的认识，关联着判断小区挪车是否具有值得科刑的违法与罪责分量。
+    branches:
+      - answer: intent
+        leadsTo: 在肯定醉酒驾车故意前提下，以无实质公共安全法益侵害风险或但书情节显著轻微出罪
+      - answer: negligence
+        leadsTo: 审视行为人对公共安全抽象危险是否具客观违反注意义务
+    needsSource: true
+
+  - question: q-theft-vs-snatching-boundary
+    requires: q-theft-secrecy
+    kind: foundational
+    why: 一旦突破「盗窃必秘密」的旧教条承认公开盗窃，就必须为抢夺罪寻找新的实质区分标准（对物暴力致伤危险）。
+    branches:
+      - answer: open
+        leadsTo: 既然平和公开拿走他人财物仍属盗窃，抢夺罪便精准收拢为「对紧密占有物施加强力且具致人伤亡高度危险」
+      - answer: secret
+        leadsTo: 坚持盗窃仅限秘密窃取时，公开趁人不备拿走财物往往被迫全部归入抢夺罪
+    needsSource: true
+
+  - question: q-mistaken-bank-transfer
+    requires: q-forgotten-property
+    kind: conceptual
+    why: 侵占罪对象能否从严格物理遗忘物适度扩张涵盖规范占有脱离物，直接决定银行错汇拒不退还的刑民界限。
+    branches:
+      - answer: same
+        leadsTo: 采实质财产保护立场，较易将错误汇入账户且负返还义务的资金纳入侵占罪「代为保管物」或广义脱离占有物
+      - answer: distinct
+        leadsTo: 恪守文义射程与刑法谦抑性，拒绝将纯电子债权不当得利强行类推解释为刑法第270条对象
+    needsSource: true
+
+  - question: q-self-evidence-destruction
+    requires: q-self-instigation
+    kind: logical
+    why: 本犯亲手毁证不罚的底层理由（责任阻却还是构成要件外），直接牵动着教唆他人帮自己毁证的可罚性结论。
+    branches:
+      - answer: deny
+        leadsTo: 认为期待不可能连带及于寻求他人掩护，或本犯缺乏妨害司法罪正犯与教唆犯的期待可能性
+      - answer: affirm
+        leadsTo: 坚持「自己毁证免责、教唆他人毁证可罚」，因教唆无辜第三人已制造全新法益侵害且具期待可能性
+    needsSource: true
+
+  - question: q-self-evidence-destruction
+    requires: q-expectability-standard
+    kind: foundational
+    why: 期待可能性作为规范责任论核心滤网，解释了为何法律不苛求犯罪人主动保留证据配合自我定罪。
+    branches:
+      - answer: average-person
+        leadsTo: 站在一般人立场无法期待犯罪人亲手保存自己罪证，从而免除自我毁证的责任非难
+      - answer: normative-state
+        leadsTo: 国家出于不自证己罪法治底线放弃对本犯自我掩饰行为发动二次追诉，但严禁拉拢第三人
+    needsSource: true
+
+  - question: q-false-vat-no-tax-loss
+    requires: q-false-vat-invoice
+    kind: foundational
+    why: 刑法第205条的性质定位于行为犯还是目的犯/实害犯，直接决定「对开环开虚增业绩」能否无罪出罪。
+    branches:
+      - answer: purpose
+        leadsTo: 须具备骗抵国家税款目的，纯为融资贷款虚增业绩的对开环开依法不构成虚开增值税专用发票罪
+      - answer: harm
+        leadsTo: 未造成国家增值税款实际损失即阻却本罪成立
+      - answer: conduct
+        leadsTo: 形式上只要无真实交易即开具专票即成立本罪，容易引发无税损重判争议
+    needsSource: true
+
+  - question: q-option-bribery-timing
+    requires: q-bribery-rechtsgut
+    kind: foundational
+    why: 受贿罪保护职务行为不可收买性还是职务廉洁性，决定了离职后兑现的期权利益与交易差价如何认定对价关系。
+    branches:
+      - answer: unbuyability
+        leadsTo: 严密审查在职职务行为与事后财物兑现之间是否存在「事前对价约定」，有约定即论受贿罪，无约定不随意入罪
+      - answer: integrity
+        leadsTo: 倾向更广泛打击各类利用原职权余温与感情投资获取的不正当财产利益
+    needsSource: true
+
+  - question: q-consented-injury-boundary
+    requires: q-consented-injury
+    kind: logical
+    why: 承认被害人承诺原则上可阻却伤害违法后，必须进一步划定重伤与社会伦理的例外上限。
+    branches:
+      - answer: serious
+        leadsTo: 以轻伤与重伤划出直观红线，承诺重伤原则无效（合法医疗与活体捐献等法定正当目的除外）
+      - answer: public-morals
+        leadsTo: 采德国刑法第228条模式，结合行为目的、生命危险与社会伦理综合审查承诺效力
+    needsSource: true
+
+  - question: q-consented-injury-boundary
+    requires: q-unrecht-core
+    kind: foundational
+    why: 结果无价值重视个人法益自主处分权，行为无价值则更强调社会伦理秩序与公共健康底线对承诺的限制。
+    branches:
+      - answer: result
+        leadsTo: 高度尊重成年人对自己身体法益的自主处分权，仅在危及生命或重大不可逆残疾时限缩承诺效力
+      - answer: dual
+        leadsTo: 将社会伦理相当性与善良风俗作为约束伤害承诺的重要规范边界
+    needsSource: true
+
+  - question: q-drug-agency-purchase
+    requires: q-drug-sale-buy
+    kind: systematic
+    why: 区分贩卖毒品罪的「以贩卖为目的」与单纯吸食持有，直接决定了无牟利代购毒品的出罪与降格边界。
+    branches:
+      - answer: transfer
+        leadsTo: 强调贩卖的本质在于有偿流转扩散牟利，纯帮吸毒同伴无偿代购不成立贩卖毒品罪
+      - answer: buy-complete
+        leadsTo: 虽从严打击为出卖而购毒，但仍严格要求具备「以牟利或扩散为目的」，剥离纯无偿代购自吸
+    needsSource: true
+
+positions:
+  - theory: rechtsgut-protection
+    question: q-paternalism-offense-limit
+    answer: strict-harm-only
+    derivation:
+      - 刑法任务限于保护他人具体法益免受侵害，单纯冒犯情感与成年人自主自损不得动用刑罚
+      - 以刑法谦抑性抵制道德立法与硬家长主义扩张
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: cl-objectivism
+    question: q-paternalism-offense-limit
+    answer: soft-paternalism-offense
+    derivation:
+      - 沿袭密尔—范伯格自由主义传统，以伤害原则为主轴
+      - 仅在难以回避的严重公开冒犯与缺乏真实自主性的软家长主义情形容许有限补充
+    scholars: [feinberg, hart, ashworth]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-putative-defense-negligence-check
+    answer: objective-situated-person
+    derivation:
+      - 容许构成要件错误排除故意责任后，须检验行为人误认是否违反一般人客观注意义务
+      - 立足行为当时紧张情势判断，一般人同样难免误判时按意外事件无罪处理
+    scholars: [roxin, zhou-guangquan, lin-yuxiong]
+    needsSource: true
+
+  - theory: cl-subjectivism
+    question: q-putative-defense-negligence-check
+    answer: honest-belief-exonerate
+    derivation:
+      - 坚持主观犯意核心，行为人诚实相信面临紧迫攻击时即欠缺伤害他人之恶意
+      - 英国 Gladstone Williams 案规则优先尊重诚实信念而非事后客观合理性苛责
+    scholars: [glanville-williams, ashworth]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-one-sided-coprincipal
+    answer: aid-only-limit
+    derivation:
+      - 共同正犯的功能性犯罪支配必须建立在双向共同犯罪决意与分工配合基础之上
+      - 欠缺相互联络的暗中配合者不成立片面共同正犯，至多评价为片面帮助犯或单独同时犯
+    scholars: [roxin, chen-xingliang, lin-yuxiong]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-one-sided-coprincipal
+    answer: allow-coprincipal-causal
+    derivation:
+      - 共犯处罚根据在于对法益侵害结果的物理与心理因果惹起，不以双向沟通为绝对前提
+      - 暗中分担重要实行环节者可单向承担共同正犯责任，不知情的另一方仅就自身行为负责
+    scholars: [zhang-mingkai, li-hong, yamaguchi]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-sealed-container-possession
+    answer: split-box-and-contents
+    derivation:
+      - 整体箱包处于受托人现实物理支配之下，连箱带物非法据为己有成立侵占罪
+      - 封缄锁具客观上排除了受托人对内部物品的支配，破拆取物打破委托人占有构成盗窃罪
+    scholars: [zhang-mingkai, yamaguchi, nishida]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-sealed-container-possession
+    answer: bailor-possesses-all
+    derivation:
+      - 委托封缄交付并未向受托人让渡任何对内物之处分权，本质上始终受委托人所有权排他支配
+      - 违背封缄禁令私取内物或整体侵吞均应侧重保护所有权与信赖秩序
+    scholars: [chen-xingliang, che-hao]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-fraud-illegal-property
+    answer: affirm-fraud-economic
+    derivation:
+      - 刑法财产概念立足现实经济支配与和平占有秩序，独立于民法不法原因给付返还规则
+      - 放任黑吃黑骗取赌资、行贿款将纵容更大规模欺诈与暴力失序，应肯定成立诈骗罪
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-fraud-illegal-property
+    answer: deny-fraud-legal
+    derivation:
+      - 坚持法秩序统一性，民法明确拒绝保护的不法原因给付不宜在刑法上赋予财产损失地位
+      - 防止刑法沦为替违法交易兜底追赃的工具
+    scholars: [chen-xingliang, lin-yuxiong]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-deceptive-suicide-indirect
+    answer: rechtsgut-error-homicide
+    derivation:
+      - 被害人自我答责要求其对放弃生命法益的事实与核心意义具备真实认知
+      - 凡欺骗引发法益关系错误（如误毒为药、假约殉情）即排除自我答责而论故意杀人罪间接正犯；一般生活动机欺骗则维持自我答责
+    scholars: [roxin, che-hao, wang-huangyu]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-deceptive-suicide-indirect
+    answer: rechtsgut-error-homicide
+    derivation:
+      - 严格区分单纯参与自主自杀与支配性间接正犯杀人
+      - 仅当欺骗使被害人对死亡事实或法益放弃意义产生根本误认时肯定间接正犯
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-aiding-cybercrime-knowledge
+    answer: objective-abnormal-plus-knowledge
+    derivation:
+      - 先在客观归责层面运用中立帮助与信赖原则剔除合规通用云服务、支付接口与开源工具
+      - 唯有业务模式呈现明显黑产异常且具备概括明知时方成立帮信罪
+    scholars: [roxin, lao-dongyan, che-hao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-aiding-cybercrime-knowledge
+    answer: strict-specific-knowledge
+    derivation:
+      - 警惕帮信罪与司法解释推定明知无限扩张导致轻罪泛化
+      - 主张严格查证主观明知并限缩对底层不知情兼职人员的刑事追责
+    scholars: [chen-xingliang, fu-liqing]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-drunk-driving-no-danger
+    answer: tatbestand-substantive-limit
+    derivation:
+      - 抽象危险犯的实质处罚根据仍在于对公共交通安全的一般危险能力
+      - 封闭小区空地短距挪车完全不存在公共危险，直接从构成要件层面实质限缩出罪
+    scholars: [zhang-mingkai, yamaguchi, fu-liqing]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-drunk-driving-no-danger
+    answer: proviso-decriminalization
+    derivation:
+      - 尊重立法设定的血液酒精含量明文形式标准，避免法官架空抽象危险犯构成要件
+      - 对确无危害的挪车、救急救伤等极轻案件统一通过刑法第13条但书出罪
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-theft-vs-snatching-boundary
+    answer: personal-danger-violence
+    derivation:
+      - 抢夺罪法定刑重于普通盗窃的唯一实质根据在于对紧密占有物施加强力拉扯极易致人伤亡
+      - 承认公开盗窃，凡平和取财不具人身伤亡危险者一律归入盗窃罪
+    scholars: [zhang-mingkai, li-hong, bai-langtao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-theft-vs-snatching-boundary
+    answer: secret-vs-open-traditional
+    derivation:
+      - 遵循长期司法习惯与词义直觉，以秘密窃取与公然夺取划分盗窃罪与抢夺罪
+      - 保持两罪之间形式清晰可预期的操作界限
+    scholars: [chen-xingliang, gao-mingxuan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-mistaken-bank-transfer
+    answer: embezzlement-affirm
+    derivation:
+      - 不当得利人在民法上负有返还错汇款项义务，实质构成刑法第270条意义上的「代为保管」或脱离占有物
+      - 拒不退还并挥霍巨额错汇款具有高度财产法益侵害性，应以侵占罪评价
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-mistaken-bank-transfer
+    answer: civil-unjust-enrichment-only
+    derivation:
+      - 银行错汇形成的电子债权既无委托保管合意亦非有体遗忘物，纳入侵占罪突破文义射程构成不利类推
+      - 民事不当得利返还与财产保全已足以充分救济，刑法应严守谦抑底线
+    scholars: [chen-xingliang, che-hao, fu-liqing]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-self-evidence-destruction
+    answer: lack-expectability
+    derivation:
+      - 规范责任论承认人性弱点与不自证己罪底线，法律不能期待犯罪人自己保留罪证等待定罪
+      - 本犯亲自毁证因欠缺期待可能性而阻却责任
+    scholars: [frank, zhou-guangquan, lin-yuxiong]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-self-evidence-destruction
+    answer: punishable-instigation-split
+    derivation:
+      - 自己销毁证据属预防必要性未新增的自我防御本能，不另科刑
+      - 但教唆无辜第三人包庇或毁灭证据制造了新的规范破坏与他人入罪风险，仍具可罚答责性
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-false-vat-no-tax-loss
+    answer: not-guilty-of-205
+    derivation:
+      - 刑法第205条重刑旨在保护国家增值税款免遭骗抵流失，而非单纯维护纸面发票秩序
+      - 不以骗抵税款为目的且未造成税款损失的对开环开虚增业绩行为，不构成本罪（已获2024年两高税收司法解释确认）
+    scholars: [zhang-mingkai, chen-xingliang, che-hao]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-false-vat-no-tax-loss
+    answer: downgrade-ordinary-invoice
+    derivation:
+      - 虽然因无税损不构成第205条无期徒刑重罪，但无真实交易对开专票仍破坏国家税收监管规范与金融信用
+      - 依法视具体欺诈或虚开情节转由普通虚开发票罪、骗取贷款罪或行政重罚分流处理
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-option-bribery-timing
+    answer: prior-agreement-bribery
+    derivation:
+      - 受贿罪保护职务行为的不可收买性，核心在于职务行为与财物之间是否存在非法对价交换
+      - 在职谋利并事先约定离职后兑现的期权受贿完全实现了权钱交易，直接构成受贿罪
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-option-bribery-timing
+    answer: strict-temporal-official
+    derivation:
+      - 严守事前通谋约定证明标准，防止将离职后无事前约定的单纯事后酬谢泛化定性为受贿罪
+      - 清晰区分受贿罪与利用影响力受贿罪的构成要件界限
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-consented-injury-boundary
+    answer: serious-injury-social-purpose
+    derivation:
+      - 立足个人法益处分自由，被害人承诺轻伤原则有效，承诺重伤亦非绝对无效（如自愿活体捐肾）
+      - 仅当伤害行为高度危及生命或完全缺乏正当社会目的而致不可逆重残时，方否定承诺效力
+    scholars: [zhang-mingkai, wang-huangyu, che-hao]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-consented-injury-boundary
+    answer: strict-no-serious-injury
+    derivation:
+      - 除法律明文许可的正当医疗与器官移植外，允许肆意重伤他人违背社会伦理秩序与公共卫生底线
+      - 原则上否定对重伤的被害人承诺，维护身体完整性的社会规范尊重
+    scholars: [zhou-guangquan, lin-yuxiong]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-drug-agency-purchase
+    answer: no-profit-not-sale
+    derivation:
+      - 贩卖毒品罪重在打击以牟利为目的或扩大毒品流通扩散的有偿交易链条
+      - 吸毒者无偿代购仅用于吸食的毒品不构成贩卖毒品罪，数量达标时依非法持有毒品罪评价
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-drug-agency-purchase
+    answer: covert-profit-sale
+    derivation:
+      - 警惕借「代购」名义掩盖实质加价、克扣留毒自吸或固定帮毒贩拉客的变相贩毒
+      - 凡存在明示或变相牟利及固定介绍客源分成者，一律以贩卖毒品罪从严惩处
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true

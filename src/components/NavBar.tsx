@@ -143,7 +143,7 @@ export default function NavBar() {
   return (
     <>
       {navigating && <div aria-hidden className="nav-progress" />}
-      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-[13px] sm:gap-2 sm:text-sm" aria-label="主导航">
+      <nav className="flex min-w-0 flex-1 items-center gap-0.5 text-xs sm:gap-2 sm:text-sm" aria-label="主导航">
         <div className="no-scrollbar flex min-w-0 items-center gap-0.5 overflow-x-auto sm:gap-2">
           {PRIMARY.map((n) => {
             const active = isNavActive(n.matches);
@@ -159,7 +159,7 @@ export default function NavBar() {
                 onClick={() => {
                   if (!active) setNavigating(true);
                 }}
-                className={`shrink-0 rounded-lg px-2 py-1 transition-colors sm:px-3 ${
+                className={`shrink-0 rounded-lg px-1.5 py-1 transition-colors sm:px-3 ${
                   active ? "bg-accent-soft font-medium text-ink" : "text-ink-2 hover:bg-surface-2/80 hover:text-ink"
                 }`}
               >
