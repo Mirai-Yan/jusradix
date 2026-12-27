@@ -1,0 +1,289 @@
+# 分则罪名「此罪与彼罪」与「关联先决问题」增量补录（第四批：第七章危害国防利益罪 17 罪 + 第十章军人违反职责罪 29 罪，共 46 罪 → 全覆盖）
+crimeSupplements:
+  # ==================== 第七章 危害国防利益罪（17 / 17 全覆盖） ====================
+  - crime: crime-360
+    issues: [q-statutory-vs-ideal-concurrence, q-literal-boundary]
+    related:
+      - crime: crime-220
+        note: "以暴力、威胁方法阻碍一般国家机关工作人员依法执行职务构成妨害公务罪；阻碍军人依法执行职务的适用第368条第1款特别法条。"
+      - crime: crime-361
+        note: "故意阻碍武装部队军事行动造成严重后果的构成第368条第2款阻碍军事行动罪，不要求必须对军人使用暴力或威胁。"
+
+  - crime: crime-361
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-360
+        note: "第368条第1款针对阻碍单个或具体军人依法执行职务（暴力威胁方法）；第2款本罪针对故意阻碍武装部队演习、调动、救灾等整体军事行动并造成严重后果。"
+
+  - crime: crime-362
+    issues: [q-statutory-vs-ideal-concurrence, q-concrete-danger-test]
+    related:
+      - crime: crime-363
+        note: "二者同规定于第369条，区分在于主观罪过是故意破坏还是过失损坏（过失损坏要求造成严重后果）。"
+      - crime: crime-217
+        note: "对象为武器装备、军事设施、军事通信的优先适用本罪特别法条，不按普通故意毁坏财物罪论处。"
+
+  - crime: crime-363
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-362
+        note: "过失损坏武器装备、军事设施、军事通信必须「造成严重后果」才构成本罪；故意破坏的则无须以严重后果为入罪门槛。"
+
+  - crime: crime-364
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-247
+        note: "聚众冲击一般国家机关构成第290条第2款；聚众冲击军事禁区或聚众扰乱军事管理区秩序的适用第371条特别规定（仅罚首要分子和积极参加者）。"
+
+  - crime: crime-365
+    issues: [q-statutory-vs-ideal-concurrence, q-fraud-disposal-awareness]
+    related:
+      - crime: crime-223
+        note: "冒充一般国家机关工作人员招摇撞骗构成第279条；冒充军人招摇撞骗适用第372条特别法条。若冒充军人骗取巨额财物同时构成诈骗罪的，择一重罪处罚。"
+
+  - crime: crime-366
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-432
+        note: "军人逃离部队情节严重的构成第435条逃离部队罪；外部人员煽动军人逃离部队或明知是逃离部队军人而雇用的，构成本罪（第373条）。"
+
+  - crime: crime-367
+    issues: [q-status-complicity, q-neg-structure]
+    related:
+      - crime: crime-390
+        note: "在征兵工作中徇私舞弊接送不合格兵员情节严重的，适用第374条特别法条（主体包括地方征兵人员和部队接兵人员），不按一般滥用职权罪论处。"
+
+  - crime: crime-368
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-369
+        note: "同属第375条；非法生产、买卖武装部队制式服装情节严重的构成本罪（第2款），伪造、盗窃、买卖、非法提供或使用武装部队车辆号牌等专用标志的构成第3款之罪。"
+      - crime: crime-230
+        note: "对象为人民警察制式服装的构成第281条，对象为武装部队制式服装的构成本罪。"
+
+  - crime: crime-369
+    issues: [q-statutory-vs-ideal-concurrence, q-corp-possible]
+    related:
+      - crime: crime-368
+        note: "本罪对象为武装部队车辆号牌、军官证等专用标志（第375条第1、3款），与第2款制式服装相区分。"
+
+  - crime: crime-370
+    issues: [q-status-complicity, q-omission-equivalence]
+    related:
+      - crime: crime-371
+        note: "二者同见于第376条；预备役人员战时拒绝、逃避征召或军事训练情节严重的构成第1款本罪，普通公民战时拒绝、逃避服役情节严重的构成第2款之罪。"
+
+  - crime: crime-371
+    issues: [q-omission-equivalence, q-literal-boundary]
+    related:
+      - crime: crime-370
+        note: "主体为一般适龄应征公民，限定于「战时」拒绝、逃避服役且「情节严重」；平时逃避服兵役仅受行政处罚。"
+
+  - crime: crime-372
+    issues: [q-causation-test, q-intent-essence]
+    related:
+      - crime: crime-421
+        note: "一般公民战时故意向武装部队提供虚假敌情造成严重后果的构成本罪（第377条）；现役军人故意隐瞒、谎报军情的构成第422条军人违反职责罪。"
+
+  - crime: crime-373
+    issues: [q-abstract-danger-rebuttal, q-literal-boundary]
+    related:
+      - crime: crime-426
+        note: "非军人战时造谣惑众、动摇军心的构成本罪（第378条）；现役军人战时造谣惑众动摇军心的构成第433条战时造谣惑众罪。"
+
+  - crime: crime-374
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-285
+        note: "明知是战时逃离部队的军人而为其提供隐藏处所、财物情节严重的，适用第379条特别法条，不按一般窝藏罪论处。"
+
+  - crime: crime-375
+    issues: [q-corp-possible, q-omission-equivalence]
+    related:
+      - crime: crime-376
+        note: "战时拒绝或故意延误军事订货罪主体为单位（军工或承制企业）；战时拒绝军事征收、征用罪主体为一般公民或单位，指向临时依法下达的军事征收、征用义务。"
+
+  - crime: crime-376
+    issues: [q-omission-equivalence, q-literal-boundary]
+    related:
+      - crime: crime-375
+        note: "针对战时故意拒绝国家依法实施的交通工具、物资设施等军事征收、征用且情节严重的行为。"
+
+  # ==================== 第十章 军人违反职责罪（29 / 29 全覆盖） ====================
+  - crime: crime-420
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-424
+        note: "战时违抗命令罪（第421条）表现为公然抗拒执行作战命令并对作战造成危害；违令作战消极罪（第428条）表现为指挥人员虽未公然抗命却畏惧退缩、消极怠战造成严重后果。"
+
+  - crime: crime-421
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-372
+        note: "军人故意隐瞒、谎报军情或拒传、假传军令对作战造成危害的构成本罪；非军人战时故意提供虚假敌情的构成第377条之罪。"
+
+  - crime: crime-422
+    issues: [q-status-complicity, q-expectability-standard]
+    related:
+      - crime: crime-423
+        note: "投降罪是在战场上贪生怕死自动放下武器投降敌人；战时临阵脱逃罪是在战场上逃离战斗岗位但未投降敌方。"
+
+  - crime: crime-423
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-432
+        note: "在战斗临阵时逃离阵地或战场的构成战时临阵脱逃罪（第424条，法定刑最高死刑）；平时或战时非临阵状态下逃离部队的构成逃离部队罪（第435条）。"
+
+  - crime: crime-424
+    issues: [q-status-complicity, q-omission-equivalence]
+    related:
+      - crime: crime-420
+        note: "指挥人员违抗命令、临阵畏缩、作战消极造成严重后果的适用第428条特别规定，主体限于军事指挥人员。"
+
+  - crime: crime-425
+    issues: [q-omission-equivalence, q-duty-source]
+    related:
+      - crime: crime-424
+        note: "在战场上明知友邻部队处境危急请求救援，能救援而不救援致使友邻部队遭受重大损失的，对指挥人员适用第429条特别规定。"
+
+  - crime: crime-426
+    issues: [q-status-complicity, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-373
+        note: "主体为现役军人时构成第433条战时造谣惑众罪；非军人战时造谣动摇军心的构成第378条战时造谣扰乱军心罪。"
+
+  - crime: crime-427
+    issues: [q-status-complicity, q-su-exists]
+    related:
+      - crime: crime-423
+        note: "战时为了逃避军事义务故意自伤身体的构成本罪，属于以特定逃避军事义务为目的的犯罪；直接逃离战场的则构成战时临阵脱逃罪。"
+
+  - crime: crime-428
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-391
+        note: "指挥人员和值班、值勤人员擅离职守或者玩忽职守造成严重后果的构成本罪，是普通玩忽职守罪在军事职守领域的特别法条。"
+
+  - crime: crime-429
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-360
+        note: "非军人暴力威胁阻碍军人执行职务构成第368条阻碍军人执行职务罪；现役军人以暴力、威胁方法阻碍指挥人员或者值班、值勤人员执行职务的构成第426条本罪。"
+
+  - crime: crime-430
+    issues: [q-status-complicity, q-org-domination]
+    related:
+      - crime: crime-428
+        note: "上级军人滥用职权指使部属进行违反职责的活动造成严重后果的构成本罪；部属明知构成犯罪仍服从执行的，需审查期待可能性与共犯责任。"
+
+  - crime: crime-431
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-009
+        note: "普通国家机关工作人员叛逃构成第109条叛逃罪；现役军人在履行公务期间擅离岗位叛逃境外或在境外叛逃危害国家军事利益的构成第430条军人叛逃罪。"
+
+  - crime: crime-432
+    issues: [q-status-complicity, q-amount-element-or-opc]
+    related:
+      - crime: crime-423
+        note: "违反兵役法规逃离部队情节严重的构成本罪（战时从重）；临阵畏战直接逃离战斗岗位的构成第424条战时临阵脱逃罪。"
+
+  - crime: crime-433
+    issues: [q-status-complicity, q-intent-essence]
+    related:
+      - crime: crime-399
+        note: "司法工作人员私放在押人员构成第400条；现役军人私放俘虏的适用第447条特别法条。"
+
+  - crime: crime-434
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-231
+        note: "以窃取、刺探、收买方法非法获取一般国家秘密的构成第282条；非法获取「军事秘密」的适用第431条第1款特别法条（主体包含现役军人，非军人依刑法修正与司法解释规则区分）。"
+      - crime: crime-435
+        note: "为境外机构、组织、人员窃取、刺探、收买、非法提供军事秘密的构成第431条第2款重罪。"
+
+  - crime: crime-435
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-011
+        note: "本罪是第111条为境外窃取、刺探、收买、非法提供国家秘密罪在军事秘密领域的特别重罪规定。"
+
+  - crime: crime-436
+    issues: [q-status-complicity, q-neg-structure]
+    related:
+      - crime: crime-392
+        note: "违反保守国家秘密法规，故意或过失泄露「军事秘密」情节严重的构成本罪，是第398条泄露国家秘密罪在军队领域的特别法条。"
+
+  - crime: crime-437
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-046
+        note: "军人违反武器装备使用规定情节严重，因而发生责任事故致人重伤、死亡或造成其他严重后果的，适用第436条特别法条，不按普通重大责任事故罪处理。"
+
+  - crime: crime-438
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-440
+        note: "违反武器装备管理规定擅自改变武器装备编配用途造成严重后果的构成本罪；直接非法出卖、转让武器装备所有权或使用权的构成第439条重罪。"
+
+  - crime: crime-439
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-035
+        note: "非军人盗窃、抢夺枪支弹药构成第127条；现役军人盗窃、抢夺部队武器装备或者军用物资的适用第438条本罪。"
+
+  - crime: crime-440
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-032
+        note: "现役军人非法出卖、转让军队武器装备的适用第439条特别法条，法定刑重于一般非法买卖枪支弹药罪。"
+
+  - crime: crime-441
+    issues: [q-status-complicity, q-intent-essence]
+    related:
+      - crime: crime-442
+        note: "故意违背职责遗弃武器装备的构成遗弃武器装备罪（第440条）；因疏忽大意过失遗失武器装备且「不及时报告」或者「有其他严重情节」的构成遗失武器装备罪（第441条）。"
+
+  - crime: crime-442
+    issues: [q-omission-equivalence, q-neg-structure]
+    related:
+      - crime: crime-441
+        note: "本罪与第129条丢失枪支不报罪结构相似，属于军人过失遗失武器装备后不及时报告或酿成严重情节的特别规定。"
+
+  - crime: crime-443
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-160
+        note: "军队人员违反规定擅自出卖、转让军队房地产情节严重的适用第442条特别法条，仅处罚直接责任人员。"
+
+  - crime: crime-444
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-188
+        note: "家庭成员间虐待构成第260条虐待罪；军队中滥用职权虐待部属情节恶劣致人重伤或者造成其他严重后果的构成第443条本罪。"
+
+  - crime: crime-445
+    issues: [q-omission-equivalence, q-duty-source]
+    related:
+      - crime: crime-169
+        note: "在战场上故意遗弃伤病军人情节恶劣的构成本罪（第444条），主体为直接责任人员，是遗弃罪在战时军事职责中的特别规定。"
+      - crime: crime-446
+        note: "负有救治职责的军医等人员战时在救护治疗条件下拒不救治危重伤病军人的，构成第445条战时拒不救治伤病军人罪。"
+
+  - crime: crime-446
+    issues: [q-omission-equivalence, q-duty-source]
+    related:
+      - crime: crime-445
+        note: "第444条惩罚战场转移中的故意遗弃行为；本罪（第445条）主体限于负有救护治疗职责的人员，惩罚战时在救护治疗条件下拒不救治危重伤病军人的不作为。"
+
+  - crime: crime-447
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-209
+        note: "战时在军事行动地区残害无辜居民或者掠夺无辜居民财物的，适用第446条战时特别重罪（最高可判死刑），不按普通抢劫罪或故意伤害罪论处。"
+
+  - crime: crime-448
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-186
+        note: "监狱看守所监管人员虐待被监管人构成第248条；战时或羁押俘虏期间虐待俘虏情节恶劣的适用第448条本罪，体现国际人道法义务在国内刑法中的落实。"

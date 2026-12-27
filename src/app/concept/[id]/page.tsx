@@ -5,6 +5,7 @@ import BookmarkButton from "@/components/BookmarkButton";
 import ConceptGraph from "@/components/ConceptGraph";
 import ConceptProgressBar from "@/components/ConceptProgressBar";
 import ConceptQuickCheck from "@/components/ConceptQuickCheck";
+import CopyStatuteButton from "@/components/CopyStatuteButton";
 import DialogueThread from "@/components/DialogueThread";
 import EvolutionLanes from "@/components/EvolutionLanes";
 import Genealogy from "@/components/Genealogy";
@@ -15,7 +16,7 @@ import Tabs from "@/components/Tabs";
 import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
-import { WIKI_RE, answerLabel } from "@/lib/graph";
+import { WIKI_RE, answerLabel, plainWiki } from "@/lib/graph";
 import { buildRoadmapSequence } from "@/lib/roadmap";
 import { AREA_LABEL, RELATION_LABEL } from "@/lib/schema";
 import { conceptGraphData, conceptLaneEvents, conceptScholarIds, genealogyData, spectrumEntities } from "@/lib/view";
@@ -85,6 +86,40 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
   const prevStep = seqIdx > 0 ? seq[seqIdx - 1] : undefined;
   const nextStep = seqIdx >= 0 && seqIdx < seq.length - 1 ? seq[seqIdx + 1] : undefined;
 
+  const conceptMdLines: string[] = [
+    "---",
+    `title: ${c.name}`,
+    `area: ${AREA_LABEL[c.area]}`,
+    "tags:",
+    "  - 刑法学",
+    "  - 法脉",
+    "---",
+    "",
+    `# ${c.name}`,
+    ...(orig.length ? [`> ${orig.join(" / ")}`] : []),
+    "",
+    plainWiki(ix, c.summary),
+    ...(origin ? ["", `**学说起点**：${origin.year}${origin.circa ? "（约）" : ""} ${ix.jurisdiction.get(origin.jurisdiction)?.name ?? ""} ${origin.title}`] : []),
+    "",
+    "## 核心问题",
+    ...questions.map((q, idx) => `${idx + 1}. **${q.text}**（${q.answers.map((a) => a.label).join(" / ")}）`),
+    ...(theories.length
+      ? [
+          "",
+          "## 代表学说",
+          ...theories.map((t) => `- **${t.name}** → ${answerLabel(ix, t.question, t.answer)}：${plainWiki(ix, t.thesis)}`),
+        ]
+      : []),
+    ...(linkedCrimes.length
+      ? [
+          "",
+          "## 关联分则罪名",
+          linkedCrimes.map((cr) => `${cr.name}${cr.article ? `（${cr.article}）` : ""}`).join("、"),
+        ]
+      : []),
+  ];
+  const conceptMarkdown = conceptMdLines.join("\n");
+
   return (
     <>
       <PageHeader eyebrow={`${AREA_LABEL[c.area]}  ${c.kind === "foundation" ? "根据论" : "专题"}`} title={c.name}>
@@ -96,6 +131,11 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           ))}
           <StatusBadge item={c} />
           <BookmarkButton href={`/concept/${c.id}/`} title={c.name} kind="专题" />
+          <CopyStatuteButton
+            payload={conceptMarkdown}
+            label="复制笔记"
+            ariaLabel={`复制${c.name} Obsidian 笔记`}
+          />
           <ReportLink target={`concepts:${c.id}`} />
         </div>
         <RichText text={c.summary} ix={ix} terms={termScope()} className="prose-cn mt-3 max-w-3xl text-ink-2" />

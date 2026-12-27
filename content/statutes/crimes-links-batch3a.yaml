@@ -1,0 +1,397 @@
+# 分则罪名「此罪与彼罪」与「关联先决问题」增量补录（第三批上：第六章第1–4节剩余 56 罪）
+crimeSupplements:
+  # 第一节 扰乱公共秩序罪
+  - crime: crime-222
+    issues: [q-comp-basis, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-220
+        note: "妨害公务罪是以暴力、威胁方法直接阻碍国家机关工作人员依法执行职务；本罪是将教唆、煽动群众暴力抗拒国家法律、行政法规实施的行为独立正犯化。"
+
+  - crime: crime-225
+    issues: [q-statutory-vs-ideal-concurrence, q-theft-rechtsgut]
+    related:
+      - crime: crime-224
+        note: "同规定于第280条第1款；伪造、变造、买卖国家机关公文证件印章罪侵犯公文信用，本罪以盗窃、抢夺、毁灭手段指向已真实存在的国家机关公文、证件、印章。"
+
+  - crime: crime-226
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-224
+        note: "伪造国家机关印章构成第280条第1款重罪；伪造公司、企业、事业单位、人民团体印章的构成第2款本罪，且法条未将「买卖」非国家机关印章直接入罪。"
+
+  - crime: crime-227
+    issues: [q-statutory-vs-ideal-concurrence, q-amount-element-or-opc]
+    related:
+      - crime: crime-228
+        note: "伪造、变造、买卖居民身份证、护照、驾驶证等身份证件的构成本罪（第280条第3款）；在依照国家规定应当提供身份证明的活动中「使用」伪造变造或盗用他人身份证件情节严重的构成第280条之一之罪。"
+
+  - crime: crime-228
+    issues: [q-statutory-vs-ideal-concurrence, q-literal-boundary]
+    related:
+      - crime: crime-227
+        note: "本罪处罚使用虚假或盗用身份证件的行为；若同时实施诈骗等更重犯罪的，依照刑法第280条之一第2款从一重罪处罚。"
+
+  - crime: crime-229
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-228
+        note: "《刑法修正案（十一）》增设冒名顶替罪，专惩盗用、冒用他人身份顶替取得高等学历教育入学资格、公务员录用资格、就业安置待遇的行为；若同时组织、指使并收受贿赂的，依法与受贿罪等数罪并罚。"
+
+  - crime: crime-230
+    issues: [q-abstract-danger-rebuttal, q-corp-possible]
+    related:
+      - crime: crime-368
+        note: "非法生产、买卖人民警察制式服装、车辆号牌等专用标志、警械情节严重的构成本罪；对象为武装部队制式服装的构成第375条第2款之罪。"
+
+  - crime: crime-232
+    issues: [q-abstract-danger-rebuttal, q-omission-equivalence]
+    related:
+      - crime: crime-231
+        note: "非法获取国家秘密罪惩罚以窃取、刺探、收买方法主动获取国家秘密；本罪（第282条第2款）作为持有型兜底罪名，惩罚非法持有绝密、机密文件资料物品且拒不说明来源与用途的行为。"
+
+  - crime: crime-233
+    issues: [q-precautionary-criminalization, q-corp-possible]
+    related:
+      - crime: crime-234
+        note: "本罪针对上游非法生产、销售专用间谍器材或者窃听、窃照专用器材；下游非法使用窃听、窃照专用器材造成严重后果的构成第284条之罪。"
+
+  - crime: crime-234
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-233
+        note: "非法生产销售窃听窃照专用器材构成本罪上游的第283条；实际非法使用该器材偷拍偷录并造成严重后果的构成本罪。"
+      - crime: crime-197
+        note: "若将窃听窃照获取的公民个人信息对外出售或提供达到情节严重的，可能与侵犯公民个人信息罪形成竞合。"
+
+  - crime: crime-235
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-236
+        note: "在法律规定的国家考试中组织作弊的构成本罪（第284条之一第1款）；为实施考试作弊向他人非法出售或提供试题、答案的构成第3款非法出售、提供试题、答案罪。"
+      - crime: crime-237
+        note: "代替他人或者让他人代替自己参加法律规定的国家考试的构成第4款代替考试罪，属对向犯。"
+
+  - crime: crime-236
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-235
+        note: "出售、提供国家考试试题答案同时又组织作弊的，择一重罪或依司法解释规则处理；若试题在开考前属国家绝密、机密级秘密，还可能与故意泄露国家秘密罪、非法获取国家秘密罪竞合。"
+
+  - crime: crime-237
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-235
+        note: "代替考试罪同时处罚替考者与被替考者；组织多名枪手实施规模化替考的，对组织者应以组织考试作弊罪论处。"
+
+  - crime: crime-240
+    issues: [q-neutral-aiding-criterion, q-data-rechtsgut-nature]
+    related:
+      - crime: crime-239
+        note: "自行实施非法获取数据、非法控制系统的构成第285条第2款；专门提供用于侵入、非法控制计算机信息系统的程序、工具（含明知他人实施上述犯罪而提供技术支持）的构成第3款本罪。"
+      - crime: crime-244
+        note: "专门用于侵入非法控制计算机的程序工具构成第285条第3款特别罪名；提供通用技术支持、服务器托管或支付结算帮助各类信息网络犯罪的构成第287条之二帮信罪。"
+
+  - crime: crime-245
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-241
+        note: "擅自使用伪基站等无线电频率干扰无线电通讯秩序情节严重的构成本罪；同时利用伪基站群发诈骗短信或破坏公用电信设施的，按想象竞合择一重罪处断。"
+
+  - crime: crime-246
+    issues: [q-perpetrator-concept, q-causation-test]
+    related:
+      - crime: crime-247
+        note: "同属第290条；聚众扰乱企事业单位、学校、医院等正常生产、教学、科研、医疗秩序致使遭受严重损失的构成本罪（第1款），直接聚众冲击国家机关致使国家机关工作无法进行的构成第2款聚众冲击国家机关罪。"
+
+  - crime: crime-247
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-248
+        note: "聚众冲击国家机关罪要求「聚众」且「冲击」致使国家机关工作无法进行造成严重损失；第290条第3款扰乱国家机关工作秩序罪针对多次扰乱经行政处罚后仍不改正造成严重后果的个人反复缠访闹访行为。"
+
+  - crime: crime-248
+    issues: [q-amount-element-or-opc, q-literal-boundary]
+    related:
+      - crime: crime-247
+        note: "本罪不要求聚众冲击，但明确以「多次扰乱，经行政处罚后仍不改正，造成严重后果」为入罪前提。"
+
+  - crime: crime-249
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-246
+        note: "第290条第4款针对多次组织、资助他人非法聚集扰乱社会秩序、情节严重的行为，即便组织资助者本人未到场闹事亦可独立入罪。"
+
+  - crime: crime-250
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-256
+        note: "在车站、码头、商场、公园等公共场所聚众起哄闹事或堵塞交通、抗拒阻碍治安管理人员依法执行职务的构成本罪（仅罚首要分子）；无事生非、在公共场所起哄闹事造成严重混乱的个人或团伙行为常与寻衅滋事罪界分。"
+
+  - crime: crime-251
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-016
+        note: "投放真实毒害性、放射性、传染病病原体危害公共安全的构成投放危险物质罪；明知是面粉、食盐等「虚假」危险物质而投放制造恐慌严重扰乱社会秩序的构成本罪。"
+      - crime: crime-252
+        note: "二者同规定于第291条之一第1款，区分在于实施了投放虚假物质行为还是以言语信息编造、传播爆炸威胁、生化威胁等虚假恐怖信息。"
+
+  - crime: crime-252
+    issues: [q-causation-test, q-literal-boundary]
+    related:
+      - crime: crime-253
+        note: "编造、故意传播爆炸威胁、生化威胁、放射威胁、劫持航空器威胁等「虚假恐怖信息」严重扰乱社会秩序的构成本罪（第1款）；编造、传播虚假险情、疫情、灾情、警情的构成第2款编造、故意传播虚假信息罪。"
+
+  - crime: crime-259
+    issues: [q-perpetrator-concept, q-cyber-territorial-jurisdiction]
+    related:
+      - crime: crime-258
+        note: "境内组织、领导、参加黑社会性质组织构成第294条第1款；境外黑社会组织人员到中华人民共和国境内发展组织成员的构成第2款本罪。"
+
+  - crime: crime-260
+    issues: [q-status-complicity, q-omission-equivalence]
+    related:
+      - crime: crime-258
+        note: "国家机关工作人员包庇或纵容黑社会性质组织（充当「保护伞」）的构成本罪；若深度参与该组织领导、管理并分红的，应直接按参加、领导黑社会性质组织罪等从重或并罚处理。"
+      - crime: crime-419
+        note: "包庇、纵容黑社会性质组织罪系第417条帮助犯罪分子逃避处罚罪在涉黑领域的特别法条。"
+
+  - crime: crime-261
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-243
+        note: "直接向他人传授具体犯罪方法（无论对方是否实际去犯罪）的构成本罪；利用信息网络发布违法犯罪方法信息情节严重的，同时触犯非法利用信息网络罪，择一重罪处断。"
+
+  - crime: crime-262
+    issues: [q-literal-boundary, q-perpetrator-concept]
+    related:
+      - crime: crime-263
+        note: "未依法申请或未获许可举行集会、游行、示威拒不服从解散命令严重破坏社会秩序的构成本罪（仅罚负责人和直接责任人员）；携带武器、管制刀具、爆炸物参加的构成第297条之罪。"
+
+  - crime: crime-263
+    issues: [q-abstract-danger-rebuttal, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-040
+        note: "携带枪支弹药管制刀具进入一般公共场所或公共交通工具危及公共安全的构成第130条之罪；在参加集会、游行、示威活动中携带上述违禁品的适用第297条特别规定。"
+
+  - crime: crime-264
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-262
+        note: "本罪保护的是公民「依法举行」的合法集会、游行、示威活动不受他人暴力扰乱破坏。"
+
+  - crime: crime-265
+    issues: [q-literal-boundary, q-rechtsgut-critical]
+    related:
+      - crime: crime-266
+        note: "在公共场合以焚烧、毁损、涂划、玷污、践踏等方式故意侮辱国旗、国徽或故意篡改国歌歌词曲谱的构成本罪；侮辱、诽谤或侵害英雄烈士名誉、荣誉损害社会公共利益情节严重的构成第299条之一之罪。"
+
+  - crime: crime-266
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-193
+        note: "一般自然人名誉受损适用侮辱罪、诽谤罪（原则自诉）；侮辱诽谤英雄烈士名誉荣誉、损害社会公共利益情节严重的，适用第299条之一公诉罪名。"
+
+  - crime: crime-267
+    issues: [q-statutory-vs-ideal-concurrence, q-perpetrator-concept]
+    related:
+      - crime: crime-268
+        note: "组织、利用会道门、邪教组织或迷信破坏国家法律、行政法规实施的构成本罪（第300条第1款）；进而蒙骗他人致人重伤、死亡的构成第2款之罪。"
+
+  - crime: crime-268
+    issues: [q-causation-test, q-suicide-participation]
+    related:
+      - crime: crime-267
+        note: "本罪专门规制组织、利用邪教或迷信蒙骗他人致人重伤、死亡（例如蒙骗信徒拒医致死或自残）；若直接以暴力剥夺生命的，构成故意杀人罪。"
+
+  - crime: crime-269
+    issues: [q-perpetrator-concept, q-rechtsgut-critical]
+    related:
+      - crime: crime-270
+        note: "聚众淫乱罪（第301条第1款）仅处罚首要分子或多次参加者（三人以上自愿聚集）；引诱未成年人参加聚众淫乱活动的，依照第2款构成引诱未成年人聚众淫乱罪并从重处罚。"
+
+  - crime: crime-270
+    issues: [q-consent-vs-agreement, q-comp-basis]
+    related:
+      - crime: crime-269
+        note: "本罪对象为不满18周岁未成年人，即便行为人仅引诱一次即构成本罪，且与猥亵儿童罪或强奸罪存在竞合可能。"
+
+  - crime: crime-271
+    issues: [q-dead-possession, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-207
+        note: "秘密窃取尸体、尸骨、骨灰本身构成本罪；仅盗取墓中陪葬金银财物而未损毁尸体的构成盗窃罪，盗掘具有历史价值的古墓葬则构成第328条之罪。"
+
+  - crime: crime-274
+    issues: [q-cyber-territorial-jurisdiction, q-perpetrator-concept]
+    related:
+      - crime: crime-273
+        note: "《刑法修正案（十一）》增设本罪（第303条第3款），专惩组织中华人民共和国公民参与国（境）外赌博、数额巨大或者有其他严重情节的行为；自行设立线上线下赌局抽头渔利的构成开设赌场罪。"
+
+  - crime: crime-275
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-201
+        note: "邮政工作人员私自开拆、隐匿、毁弃邮件电报的构成第253条侵犯通信自由类犯罪；严重不负责任故意延误投递邮件致使公共财产、国家和人民利益遭受重大损失的构成本罪。"
+
+  # 第二节 妨害司法罪
+  - crime: crime-277
+    issues: [q-status-complicity, q-perjury-falsity]
+    related:
+      - crime: crime-278
+        note: "辩护人、诉讼代理人在刑事诉讼中毁灭伪造证据或威胁、引诱证人违背事实改变证言作伪证的，适用第306条特别法条；非辩护人、诉讼代理人实施妨害作证的适用第307条妨害作证罪。"
+
+  - crime: crime-281
+    issues: [q-statutory-vs-ideal-concurrence, q-intent-essence]
+    related:
+      - crime: crime-278
+        note: "妨害作证罪发生在作证之前或作证过程中，目的是阻止作证或迫使作伪证；打击报复证人罪发生在证人已经作证之后，出于报复动机实施侵害。"
+
+  - crime: crime-282
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-283
+        note: "二者同见于第308条之一；司法工作人员、辩护人、诉讼代理人或其他诉讼参与人泄露依法不公开审理案件中不应当公开信息的构成第1款本罪；将上述信息公开披露、报道的媒体人员等构成第3款披露、报道不应公开的案件信息罪。"
+
+  - crime: crime-283
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-282
+        note: "第1款处罚诉讼内部知情人的「泄露」行为，第3款本罪处罚对外公开「披露、报道」情节严重的行为。"
+
+  - crime: crime-284
+    issues: [q-statutory-vs-ideal-concurrence, q-literal-boundary]
+    related:
+      - crime: crime-220
+        note: "聚众哄闹冲击法庭、殴打或侮辱诽谤威胁司法工作人员、诉讼参与人严重扰乱法庭秩序的适用第309条特别规定，不按一般妨害公务罪论处。"
+
+  - crime: crime-288
+    issues: [q-statutory-vs-ideal-concurrence, q-theft-rechtsgut]
+    related:
+      - crime: crime-287
+        note: "隐藏、转移、变卖、故意毁损已被司法机关查封、扣押、冻结财产的构成本罪（不论判决是否已生效）；在法院判决裁定生效后有能力执行而拒不执行的构成第313条拒不执行判决、裁定罪。"
+
+  - crime: crime-289
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-290
+        note: "依法被关押的罪犯在监所内殴打监管人员、组织破坏监管秩序、殴打体罚其他被监管人情节严重的构成本罪；逃离羁押改造场所的构成脱逃罪。"
+
+  - crime: crime-291
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-290
+        note: "被押解人员自行逃跑构成脱逃罪；外部人员在押解途中暴力劫夺被押解的罪犯、被告人、犯罪嫌疑人的构成第316条第2款本罪。"
+
+  - crime: crime-292
+    issues: [q-perpetrator-concept, q-commencement]
+    related:
+      - crime: crime-290
+        note: "脱逃罪针对单个或零星在押人员逃离监管；组织越狱罪针对在押罪犯有组织、有计划地策划集体越狱，法定刑显著更重。"
+      - crime: crime-293
+        note: "组织越狱不以暴力暴动为必要；以暴力冲击监所或外部聚众持械劫狱的构成第317条第2款暴动越狱罪、聚众持械劫狱罪。"
+
+  - crime: crime-293
+    issues: [q-perpetrator-concept, q-commencement]
+    related:
+      - crime: crime-292
+        note: "暴动越狱罪主体为在押罪犯，聚众持械劫狱罪主体通常为监所外部人员，均以暴力暴动或持械为特征，最高刑可达死刑。"
+
+  # 第三节 妨害国（边）境管理罪
+  - crime: crime-294
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-297
+        note: "组织他人偷越国（边）境罪主导策划、招募、联系、安排全流程；运送他人偷越国（边）境罪仅负责交通运送环节，未参与整体组织策划。"
+
+  - crime: crime-295
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-294
+        note: "以劳务输出、经贸往来等名义弄虚作假骗取护照、签证等出境证件，且目的在于「为组织他人偷越国（边）境使用」的构成本罪；实际已组织偷越出境的，与第318条存在牵连竞合。"
+
+  - crime: crime-296
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-224
+        note: "为他人提供伪造、变造的护照、签证等出入境证件或者出售真实出入境证件的适用第320条特别规定，不按普通买卖国家机关证件罪论处。"
+
+  - crime: crime-297
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-294
+        note: "明知他人偷越国（边）境而提供车船运送服务的构成本罪；若既组织又亲自运送的，按组织他人偷越国（边）境罪一罪论处。"
+
+  - crime: crime-298
+    issues: [q-amount-element-or-opc, q-literal-boundary]
+    related:
+      - crime: crime-294
+        note: "自行偷越国（边）境情节严重的构成第322条本罪；组织他人偷越的构成第318条重罪。"
+
+  - crime: crime-299
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-300
+        note: "同规定于第323条，区分在于故意破坏的是国家边境的界碑、界桩还是永久性测量标志（三角点、水准点等）。"
+
+  - crime: crime-300
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-299
+        note: "故意破坏国家永久性测量标志的构成本罪，过失损毁的不构成本罪。"
+
+  # 第四节 妨害文物管理罪
+  - crime: crime-301
+    issues: [q-statutory-vs-ideal-concurrence, q-intent-essence]
+    related:
+      - crime: crime-303
+        note: "故意损毁国家保护的珍贵文物或全国、省级文物保护单位的文物构成第324条第1款本罪；过失损毁国家保护的珍贵文物造成严重后果的构成第3款过失损毁文物罪。"
+      - crime: crime-302
+        note: "对象为国家保护的名胜古迹且情节严重的，构成第2款故意损毁名胜古迹罪。"
+
+  - crime: crime-302
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-301
+        note: "本罪（第324条第2款）针对风景名胜与自然人文名胜古迹，要求「情节严重」，与第1款珍贵文物相区别。"
+
+  - crime: crime-303
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-301
+        note: "过失损毁文物罪限于「珍贵文物」且要求「造成严重后果」，过失损毁一般文物或名胜古迹的不构成本罪。"
+
+  - crime: crime-304
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-069
+        note: "在境内向外国人出售或私自赠送国家禁止出口的珍贵文物的构成本罪；逃避海关监管将禁止出口的文物运输出境的构成走私文物罪。"
+
+  - crime: crime-305
+    issues: [q-su-exists, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-306
+        note: "以牟利为目的倒卖国家禁止经营的文物情节严重的构成本罪（一般主体）；国有博物馆、图书馆等单位违反文物保护法规将国有文物藏品出售或私赠给非国有单位或个人的构成第327条之罪。"
+
+  - crime: crime-306
+    issues: [q-corp-possible, q-status-complicity]
+    related:
+      - crime: crime-305
+        note: "主体限于国有博物馆、图书馆等国有单位（单位犯罪），非法出售或私自赠送国有文物藏品给非国有单位或个人。"
+
+  - crime: crime-307
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-207
+        note: "盗掘具有历史、艺术、科学价值的古文化遗址、古墓葬（含盗掘同时窃取其中珍贵文物）的构成本罪；盗窃博物馆已收藏展出文物的构成盗窃罪。"
+
+  - crime: crime-308
+    issues: [q-theft-rechtsgut, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-309
+        note: "同属第329条；外部人员抢夺、窃取国家所有的档案的构成本罪（第1款），违反档案法规定擅自出卖、转让国家所有档案情节严重的构成第2款之罪。"
+
+  - crime: crime-309
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-308
+        note: "擅自出卖、转让国有档案情节严重的构成第329条第2款本罪，区别于第1款抢夺窃取行为。"

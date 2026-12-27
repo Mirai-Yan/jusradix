@@ -57,14 +57,25 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, disputes & practice stance
+    // 448/448 PRC Criminal Law special-part crimes have statute, disputes, practice stance, related crimes & linked issues
     expect(db.crimes.length).toBe(448);
-    expect(db.crimes.every((c) => Boolean(c.statuteText) && Boolean(c.practiceStance) && c.disputes.length > 0)).toBe(true);
+    expect(
+      db.crimes.every(
+        (c) =>
+          Boolean(c.statuteText) &&
+          Boolean(c.practiceStance) &&
+          c.disputes.length > 0 &&
+          c.related.length > 0 &&
+          c.issues.length > 0,
+      ),
+    ).toBe(true);
 
-    // 95/95 concepts have >=2 questions AND a historical/legislative origin event
+    // 95/95 concepts have >=2 questions, a historical/legislative origin event, AND >=1 direct graph relation
     const originSet = new Set(db.events.filter((e) => e.originOf).map((e) => e.originOf));
+    const connectedConcepts = new Set(db.relations.flatMap((r) => [r.from, r.to]));
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
+    expect(db.concepts.every((c) => connectedConcepts.has(c.id))).toBe(true);
 
     // 122/122 scholars have verified links and representative works
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));

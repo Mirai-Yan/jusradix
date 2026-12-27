@@ -1,0 +1,284 @@
+# 分则罪名「此罪与彼罪」与「关联先决问题」增量补录（第三批下：第六章第5–9节剩余 45 罪 → 全典 448/448 全覆盖）
+crimeSupplements:
+  # 第五节 危害公共卫生罪
+  - crime: crime-311
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-310
+        note: "妨害传染病防治罪主体为一般自然人或单位；本罪主体限于从事实验、保藏、携带、运输传染病菌种、毒种的特定从业人员，系违反规章过失造成扩散导致严重后果。"
+
+  - crime: crime-312
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-310
+        note: "违反国境卫生检疫规定引起检疫传染病传播或有传播严重危险的适用第332条特别法条；在境内违反传染病防治法的适用第330条妨害传染病防治罪。"
+
+  - crime: crime-313
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-314
+        note: "同规定于第333条；非法组织他人出卖血液的构成本罪（第1款），以暴力、威胁方法强迫他人出卖血液的构成强迫卖血罪（第2款），法定刑更重；造成伤害的均依第234条故意伤害罪定罪处罚。"
+
+  - crime: crime-314
+    issues: [q-statutory-vs-ideal-concurrence, q-aggravated-basis]
+    related:
+      - crime: crime-313
+        note: "使用暴力、威胁手段强迫他人卖血的构成第333条第2款本罪；若在强迫过程中造成被害人轻伤以上结果的，直接转化为故意伤害罪定罪处罚。"
+
+  - crime: crime-315
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-316
+        note: "同属第334条；非法采集、供应血液或制作、供应血液制品不符合国家规定标准「足以危害人体健康」的构成本罪（第1款，故意具体危险犯）；经国家批准部门不按规定检测或违章操作造成危害他人身体健康后果的构成第2款事故罪（过失实害犯）。"
+
+  - crime: crime-316
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-315
+        note: "本罪（第334条第2款）主体限于经国家主管部门批准采集、供应血液或制作、供应血液制品的合法部门，主观为过失且要求造成危害他人身体健康后果。"
+
+  - crime: crime-317
+    issues: [q-corp-possible, q-precautionary-criminalization]
+    related:
+      - crime: crime-072
+        note: "《刑法修正案（十一）》增设本罪，专门保护国家生物安全与人类遗传资源；非法采集或走私人类遗传资源材料危害公众健康或者社会公共利益情节严重的，优先适用第334条之一。"
+
+  - crime: crime-318
+    issues: [q-neg-structure, q-neg-standard]
+    related:
+      - crime: crime-319
+        note: "医疗事故罪主体限于已取得医师执业资格的医务人员，因严重不负责任造成就诊人死亡或严重损害身体健康（过失）；未取得医生执业资格擅自非法行医情节严重的构成第336条非法行医罪。"
+
+  - crime: crime-320
+    issues: [q-status-complicity, q-aggravated-basis]
+    related:
+      - crime: crime-319
+        note: "二者同规定于第336条，均以「未取得医生执业资格」为前提；本罪特指擅自为他人进行节育复通手术、假节育手术、终止妊娠手术或者摘取宫内节育器且情节严重。"
+
+  - crime: crime-321
+    issues: [q-precautionary-criminalization, q-rechtsgut-critical]
+    related:
+      - crime: crime-317
+        note: "《刑法修正案（十一）》同步增设第334条之一与第336条之一，本罪专门规制将基因编辑、克隆的人类胚胎植入人体或动物体内，或者将基因编辑、克隆的动物胚胎植入人体内情节严重的行为，守住人类生物伦理底线。"
+
+  - crime: crime-322
+    issues: [q-concrete-danger-test, q-causation-test]
+    related:
+      - crime: crime-312
+        note: "妨害国境卫生检疫罪保护人类传染病防控；本罪针对违反进出境动植物检疫或国内动物防疫规定，引起重大动植物疫情或有引起重大动植物疫情危险、情节严重的行为。"
+
+  # 第六节 破坏环境资源保护罪
+  - crime: crime-324
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-323
+        note: "将境外的固体废物进境倾倒、堆放、处置的适用第339条第1款本罪；在境内排放、倾倒或处置有害物质的构成第338条污染环境罪。"
+      - crime: crime-325
+        note: "未经批准擅自进口固体废物用作原料造成重大环境污染事故的构成第339条第2款之罪。"
+
+  - crime: crime-325
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-074
+        note: "逃避海关监管将境外废物运进境内的构成第152条第2款走私废物罪；未经批准擅自进口可用作原料的固体废物造成重大环境污染事故的构成第339条第2款本罪（我国已全面禁止洋垃圾入境）。"
+
+  - crime: crime-326
+    issues: [q-literal-boundary, q-amount-element-or-opc]
+    related:
+      - crime: crime-327
+        note: "在禁渔区、禁渔期或使用禁用工具方法捕捞普通水产品情节严重的构成本罪；捕捞对象属于国家重点保护的珍贵、濒危水生野生动物的，构成危害珍贵、濒危野生动物罪。"
+
+  - crime: crime-327
+    issues: [q-mistake-of-law, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-328
+        note: "非法猎捕、杀害或收购、运输、出售国家重点保护的珍贵、濒危野生动物及其制品的构成第341条第1款本罪；违反狩猎法规在禁猎区、禁猎期或使用禁用工具方法狩猎「三有」等普通野生动物破坏资源情节严重的构成第2款非法狩猎罪。"
+      - crime: crime-329
+        note: "以食用为目的非法猎捕、收购、运输、出售第1款以外的在野外环境自然生长繁殖的陆生野生动物情节严重的，构成第3款本罪。"
+
+  - crime: crime-328
+    issues: [q-amount-element-or-opc, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-327
+        note: "非法狩猎罪保护国家重点保护野生动物以外的野生动物资源（如「三有」保护动物）；若猎捕对象为国家一、二级重点保护野生动物，构成第341条第1款危害珍贵、濒危野生动物罪。"
+
+  - crime: crime-329
+    issues: [q-su-exists, q-precautionary-criminalization]
+    related:
+      - crime: crime-328
+        note: "《刑法修正案（十一）》增设第341条第3款，以「以食用为目的」为主观超过要素，打击野外自然生长繁殖陆生野生动物的非法食用链条；非以食用为目的在禁猎区狩猎则归属非法狩猎罪。"
+
+  - crime: crime-330
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-331
+        note: "违反土地管理法规非法占用耕地、林地等农用地改变用途数量较大造成大量毁坏的构成第342条本罪；违反自然保护地管理法规在国家公园、国家级自然保护区进行开垦开发建设等活动造成严重后果的构成第342条之一破坏自然保护地罪。"
+
+  - crime: crime-331
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-330
+        note: "《刑法修正案（十一）》增设本罪，专门保护国家公园与国家级自然保护区生态完整性，与非法占用农用地罪、非法采矿罪存在竞合时从一重罪处断。"
+
+  - crime: crime-332
+    issues: [q-statutory-vs-ideal-concurrence, q-theft-rechtsgut]
+    related:
+      - crime: crime-333
+        note: "同属第343条；未取得采矿许可证擅自采矿或擅自进入国家规划矿区等采矿情节严重的构成本罪（第1款），虽有采矿权但采取破坏性开采方法造成矿产资源严重破坏的构成第2款破坏性采矿罪。"
+
+  - crime: crime-333
+    issues: [q-causation-test, q-corp-possible]
+    related:
+      - crime: crime-332
+        note: "破坏性采矿罪通常由已取得采矿权的主体违反规定采取破坏性方法开采造成资源严重破坏，区别于无证擅自采矿的非法采矿罪。"
+
+  - crime: crime-334
+    issues: [q-mistake-of-law, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-336
+        note: "非法采伐、毁坏、收购、运输、加工、出售国家重点保护的珍贵树木或者其他国家重点保护植物的构成本罪；盗伐普通林木的构成盗伐林木罪，二者竞合时择一重罪处罚。"
+
+  - crime: crime-335
+    issues: [q-precautionary-criminalization, q-literal-boundary]
+    related:
+      - crime: crime-327
+        note: "《刑法修正案（十一）》增设本罪，专门规制违反国家规定非法引进、释放或者丢弃外来入侵物种情节严重的行为，防范本土生态系统遭受不可逆破坏。"
+
+  - crime: crime-336
+    issues: [q-appropriation-intent-required, q-theft-rechtsgut]
+    related:
+      - crime: crime-337
+        note: "盗伐林木罪以非法占有为目的擅自砍伐国家、集体或他人所有的林木；滥伐林木罪是违反森林法规定未经许可或超限额砍伐本单位或本人所有及管理的林木。"
+      - crime: crime-207
+        note: "盗伐生长在林地上的活立木构成本罪；盗窃已经砍伐堆放于林场或宅院内的木材则构成盗窃罪。"
+
+  - crime: crime-337
+    issues: [q-mistake-of-law, q-amount-element-or-opc]
+    related:
+      - crime: crime-336
+        note: "滥伐林木罪侵犯的是国家森林采伐许可管理制度，行为人通常对林木具有所有权或合法经营权（超证采伐或无证采伐自留山林木），区别于侵犯他人所有权的盗伐林木罪。"
+
+  - crime: crime-338
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-286
+        note: "明知是盗伐、滥伐的林木而在林区非法收购、运输情节严重的，适用第345条第3款特别规定，不按普通掩饰、隐瞒犯罪所得罪论处。"
+
+  # 第七节 走私、贩卖、运输、制造毒品罪
+  - crime: crime-341
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-285
+        note: "本罪是窝藏、包庇罪与掩饰、隐瞒犯罪所得罪在毒品犯罪领域的特别法条；但依照第349条第3款，事前与走私、贩卖、运输、制造毒品犯罪分子通谋的，以第347条共犯论处。"
+      - crime: crime-339
+        note: "事后窝藏、转移、隐瞒毒品毒赃构成本罪；事前通谋参与保管或转移毒品的，直接成立走私、贩卖、运输、制造毒品罪共犯。"
+
+  - crime: crime-342
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-339
+        note: "违反国家规定非法生产、买卖、运输醋酸酐、麻黄碱等制毒物品进出境或境内流转的构成本罪；明知他人制造毒品而为其生产、买卖、运输制毒物品的，以制造毒品罪的共犯论处。"
+
+  - crime: crime-343
+    issues: [q-commencement, q-amount-element-or-opc]
+    related:
+      - crime: crime-344
+        note: "非法种植罂粟、大麻等毒品原植物达到法定株数（如罂粟500株以上）构成本罪；非法买卖、运输、携带、持有未经灭活的毒品原植物种子或幼苗数量较大的构成第352条之罪。"
+
+  - crime: crime-344
+    issues: [q-abstract-danger-rebuttal, q-amount-element-or-opc]
+    related:
+      - crime: crime-343
+        note: "本罪对象必须是「未经灭活」仍具有发芽繁殖能力的毒品原植物种子或幼苗，处于非法种植毒品原植物罪的上游环节。"
+
+  - crime: crime-345
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-346
+        note: "同属第353条；引诱、教唆、欺骗他人吸食注射毒品构成本罪（第1款），以暴力、胁迫等强制手段强迫他人吸毒的构成第2款强迫他人吸毒罪，法定刑更重。"
+
+  - crime: crime-346
+    issues: [q-consent-vs-agreement, q-aggravated-basis]
+    related:
+      - crime: crime-345
+        note: "强迫他人吸毒违背被害人意志，侵犯他人身体健康与意思自由；若向被害人强行注射过量毒品致死且具有杀害故意的，构成故意杀人罪。"
+
+  - crime: crime-348
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-339
+        note: "依法从事生产、运输、管理、使用国家管制的麻醉药品、精神药品的人员，违反规定向吸食注射毒品的人提供国家管制麻精药品的构成本罪；若以牟利为目的向走私贩卖毒品的犯罪分子或吸毒人员贩卖的，依照第355条第1款按贩卖毒品罪定罪处罚。"
+
+  - crime: crime-349
+    issues: [q-precautionary-criminalization, q-status-complicity]
+    related:
+      - crime: crime-345
+        note: "《刑法修正案（十一）》增设妨害兴奋剂管理罪，专门打击引诱、教唆、欺骗、强迫运动员在国内国际重大体育竞赛中使用兴奋剂，或者组织、强迫运动员使用兴奋剂以及向其提供兴奋剂的严重行为。"
+
+  # 第八节 组织、强迫、引诱、容留、介绍卖淫罪
+  - crime: crime-350
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-351
+        note: "组织卖淫罪核心在于招募、雇佣、纠集、控制三人以上形成卖淫组织；明知他人组织卖淫而为其招募、运送人员、充当保镖打手、管账收银的，依照第358条第4款独立定性为协助组织卖淫罪（共犯正犯化，不适用一般从犯条款）。"
+      - crime: crime-352
+        note: "组织卖淫具有对卖淫人员人身或业务上的管理控制；单纯为卖淫嫖娼提供场所或牵线搭桥而不管理控制卖淫人员的，构成容留、介绍卖淫罪。"
+
+  - crime: crime-351
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-350
+        note: "协助组织卖淫罪是将组织卖淫罪的帮助行为独立设置法定刑的典型「共犯正犯化」立法，因此在量刑时不再重复适用总则第27条从犯减轻规定。"
+
+  - crime: crime-352
+    issues: [q-statutory-vs-ideal-concurrence, q-comp-basis]
+    related:
+      - crime: crime-350
+        note: "引诱、容留、介绍卖淫罪无组织化管理控制特征；若长期固定招募、抽成并统一管理多名卖淫人员的，则升格为组织卖淫罪。"
+      - crime: crime-353
+        note: "引诱不满14周岁幼女卖淫的，适用第359条第2款引诱幼女卖淫罪独立重罪。"
+
+  - crime: crime-353
+    issues: [q-mistake-standard, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-352
+        note: "引诱幼女卖淫罪保护不满14周岁幼女身心健康，法定刑起刑点高达五年有期徒刑，远重于普通引诱卖淫罪。"
+
+  - crime: crime-354
+    issues: [q-concrete-danger-test, q-intent-essence]
+    related:
+      - crime: crime-166
+        note: "明知自己患有梅毒、淋病等严重性病而卖淫、嫖娼的构成本罪（抽象危险犯，不要求实际传染）；明知自己感染艾滋病病毒而故意通过性交等方式意欲传染不特定或特定他人的，可构成故意伤害罪或以危险方法危害公共安全罪。"
+
+  # 第九节 制作、贩卖、传播淫秽物品罪
+  - crime: crime-355
+    issues: [q-su-exists, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-357
+        note: "本罪（第363条第1款）以「牟利目的」为核心主观超过要素；不以牟利为目的传播淫秽书刊、影片、音像、图片或者其他淫秽物品情节严重的，构成第364条第1款传播淫秽物品罪。"
+
+  - crime: crime-356
+    issues: [q-comp-basis, q-status-complicity]
+    related:
+      - crime: crime-355
+        note: "出版单位或人员为他人提供书号出版淫秽书刊的构成本罪；若明知他人用于出版淫秽书刊而提供书号的，依照第363条第2款直接以出版淫秽物品牟利罪定罪处罚。"
+
+  - crime: crime-357
+    issues: [q-literal-boundary, q-amount-element-or-opc]
+    related:
+      - crime: crime-355
+        note: "不以牟利为目的在微信群、网盘等传播淫秽物品达到情节严重标准的构成本罪；以收取群费、广告费、会员费等牟利方式传播的构成第363条牟利型重罪。"
+      - crime: crime-358
+        note: "不以牟利为目的组织播放淫秽电影、录像等音像制品的构成第364条第2款组织播放淫秽音像制品罪。"
+
+  - crime: crime-358
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-357
+        note: "第364条第2款专惩在公共场所或聚众场合组织播放淫秽音像制品行为，不要求牟利目的且不设「情节严重」入罪门槛。"
+
+  - crime: crime-359
+    issues: [q-perpetrator-concept, q-literal-boundary]
+    related:
+      - crime: crime-358
+        note: "组织播放淫秽音像制品罪针对电子音像载体播放；本罪针对组织真人现场或网络直播进行淫秽表演（仅处罚组织者）。"

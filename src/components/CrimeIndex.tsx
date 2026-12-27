@@ -18,16 +18,17 @@ export type CrimeRow = {
   issueCount?: number;
 };
 
-type CrimeFilter = "all" | "interp" | "issues";
+type CrimeFilter = "all" | "interp" | "core";
 
-/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与司法解释/关联先决问题筛选 */
+/** 罪名索引：按分则章、节分组，支持按罪名/条文号、分则章节与司法解释/核心高频罪名筛选 */
 export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [q, setQ] = useState("");
   const [mode, setMode] = useState<CrimeFilter>("all");
   const [activeChapter, setActiveChapter] = useState<string>("all");
 
+  const isCore = (r: CrimeRow) => (r.disputeCount ?? 0) >= 2 || (r.issueCount ?? 0) >= 3;
   const interpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) > 0).length, [rows]);
-  const issueTotal = useMemo(() => rows.filter((r) => (r.issueCount ?? 0) > 0).length, [rows]);
+  const coreTotal = useMemo(() => rows.filter(isCore).length, [rows]);
 
   // 全部章节顺序及在当前搜索/筛选模式下的命中数
   const chapters = useMemo(() => {
@@ -40,7 +41,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
         counts.set(r.chapter, 0);
       }
       if (mode === "interp" && !((r.interpCount ?? 0) > 0)) continue;
-      if (mode === "issues" && !((r.issueCount ?? 0) > 0)) continue;
+      if (mode === "core" && !isCore(r)) continue;
       if (s && !r.name.includes(s) && !r.article?.includes(s)) continue;
       counts.set(r.chapter, (counts.get(r.chapter) ?? 0) + 1);
     }
@@ -52,7 +53,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
     return rows.filter((r) => {
       if (activeChapter !== "all" && r.chapter !== activeChapter) return false;
       if (mode === "interp" && !((r.interpCount ?? 0) > 0)) return false;
-      if (mode === "issues" && !((r.issueCount ?? 0) > 0)) return false;
+      if (mode === "core" && !isCore(r)) return false;
       if (!s) return true;
       return r.name.includes(s) || r.article?.includes(s);
     });
@@ -113,13 +114,13 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
               含司法解释 ({interpTotal})
             </button>
           )}
-          {issueTotal > 0 && (
+          {coreTotal > 0 && (
             <button
               type="button"
-              onClick={() => setMode("issues")}
-              className={`rounded-full px-3 py-1 transition-colors ${mode === "issues" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+              onClick={() => setMode("core")}
+              className={`rounded-full px-3 py-1 transition-colors ${mode === "core" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
             >
-              关联先决问题 ({issueTotal})
+              核心高频罪名 ({coreTotal})
             </button>
           )}
         </div>
