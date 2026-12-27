@@ -16,6 +16,7 @@ import Tabs from "@/components/Tabs";
 import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
+import { findConceptPlacement } from "@/lib/crime-system-tree";
 import { WIKI_RE, answerLabel, plainWiki } from "@/lib/graph";
 import { buildRoadmapSequence } from "@/lib/roadmap";
 import { AREA_LABEL, RELATION_LABEL } from "@/lib/schema";
@@ -67,6 +68,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
   const gen = genealogyData(ix, conceptScholarIds(ix, id));
   const local = conceptGraphData(ix, id);
   const origin = ix.db.events.find((e) => e.originOf === id);
+  const placement = findConceptPlacement(id);
   const directRelations = ix.db.relations.filter((r) => r.from === id || r.to === id);
 
   const upstream = new Map<string, number>();
@@ -148,6 +150,24 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
             <span className="font-mono text-xs">{origin.year}{origin.circa ? "（约）" : ""}</span>{" "}
             {ix.jurisdiction.get(origin.jurisdiction)?.name} {origin.title}
           </p>
+        )}
+        {placement && (
+          <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
+            <Link
+              href={`/system/?focus=${c.id}`}
+              className="glass-pill inline-flex flex-wrap items-center gap-1.5 rounded-full px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+            >
+              <span className="font-medium text-ink">罗克辛阶层定位</span>
+              <span className="font-mono text-[11px] opacity-70">{placement.tierNumeral}</span>
+              <span>{placement.tierTitle.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}</span>
+              <span className="opacity-50">›</span>
+              <span>{placement.branchCode} {placement.branchTitle}</span>
+              <span className="ml-0.5 text-ink">查看阶层树 →</span>
+            </Link>
+            {placement.disputeNote && (
+              <span className="text-ink-3">（{placement.disputeNote}）</span>
+            )}
+          </div>
         )}
       </PageHeader>
 

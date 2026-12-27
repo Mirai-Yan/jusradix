@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { articleSearchAliases, intToChineseNum, normalizeArticleQuery } from "@/lib/article-num";
 import { COMPARE_MATRIX } from "@/lib/compare-matrix";
+import { SYSTEM_EVOLUTION, allTreeConceptIds, findConceptPlacement } from "@/lib/crime-system-tree";
 import { buildIndex, plainWiki } from "@/lib/graph";
 import { loadContent } from "@/lib/load";
 import { buildRoadmapSequence } from "@/lib/roadmap";
@@ -84,5 +85,11 @@ describe("knowledge-base completeness invariants", () => {
     // All 24 comparative matrix rows point to valid concept & question IDs
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(24);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
+
+    // Roxin hierarchy knowledge tree maps 100% of all 95 concepts & evolution timeline points to valid scholars
+    const treeIds = new Set(allTreeConceptIds());
+    expect(treeIds.size).toBe(db.concepts.length);
+    expect(db.concepts.every((c) => Boolean(findConceptPlacement(c.id)))).toBe(true);
+    expect(SYSTEM_EVOLUTION.every((e) => e.scholars.every((sid) => ix.scholar.has(sid)))).toBe(true);
   });
 });

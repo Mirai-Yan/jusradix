@@ -25,6 +25,9 @@ export default function GraphPage() {
           <Link href="/explore/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
             列表
           </Link>
+          <Link href="/system/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
+            阶层树
+          </Link>
           <Link href="/graph/" aria-current="page" className="pill-active rounded-full px-3 py-1">
             关系图
           </Link>

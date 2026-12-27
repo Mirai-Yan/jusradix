@@ -4,7 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 
 const ITEMS = [
-  { href: "/explore/", label: "总论专题", match: ["/explore/", "/concepts/", "/graph/"] },
+  { href: "/explore/", label: "总论专题", match: ["/explore/", "/system/", "/concepts/", "/graph/"] },
   { href: "/crimes/", label: "分则罪名", match: ["/crimes/", "/crime/"] },
   {
     href: "/schools/",

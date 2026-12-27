@@ -55,6 +55,9 @@ export default function ExplorePage() {
             <Link href="/explore/" aria-current="page" className="pill-active rounded-full px-3 py-1">
               列表
             </Link>
+            <Link href="/system/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
+              阶层树
+            </Link>
             <Link href="/graph/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
               关系图
             </Link>
