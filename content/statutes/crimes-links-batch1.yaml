@@ -1,0 +1,681 @@
+# 分则罪名「此罪与彼罪」与「关联先决问题」增量补录（第一批：第1、2、4、5、8、9章全覆盖，共 92 罪）
+crimeSupplements:
+  # ==================== 第一章 危害国家安全罪（补齐剩余 10 罪） ====================
+  - crime: crime-001
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-002
+        note: "背叛国家罪要求勾结外国、危害国家主权与领土完整；分裂国家罪不以勾结外国为必要，侧重组织、策划分裂国家、破坏国家统一。"
+      - crime: crime-012
+        note: "战时向敌人提供武器装备、军用物资的，构成资敌罪，与背叛国家罪在行为对象与战时前提上相区分。"
+
+  - crime: crime-002
+    issues: [q-perpetrator-concept, q-commencement]
+    related:
+      - crime: crime-003
+        note: "分裂国家罪是组织、策划、实施分裂行为；煽动分裂国家罪仅实施公然煽动行为，若煽动者同时参与组织实施的，应按分裂国家罪论处。"
+      - crime: crime-005
+        note: "分裂国家罪侵犯国家统一与领土完整；颠覆国家政权罪指向推翻人民民主专政政权与社会主义制度。"
+
+  - crime: crime-003
+    issues: [q-abstract-danger-rebuttal, q-comp-basis]
+    related:
+      - crime: crime-002
+        note: "煽动分裂国家罪是将教唆煽动行为独立正犯化；若行为人实际组织、策划分裂活动的，适用重罪分裂国家罪。"
+      - crime: crime-006
+        note: "二者均属煽动型犯罪，区分关键在于煽动指向的内容是分裂国家还是颠覆国家政权。"
+
+  - crime: crime-004
+    issues: [q-perpetrator-concept, q-joint-nature]
+    related:
+      - crime: crime-005
+        note: "武装叛乱、暴乱罪以武装暴力形式组织、策划、实施叛乱或暴乱；颠覆国家政权罪不限于武装手段。"
+      - crime: crime-022
+        note: "二者均涉及有组织暴力活动，但武装叛乱、暴乱罪以危害国家政权与安全为核心目的，恐怖组织罪侵犯不特定公共安全。"
+
+  - crime: crime-005
+    issues: [q-commencement, q-perpetrator-concept]
+    related:
+      - crime: crime-006
+        note: "颠覆国家政权罪要求组织、策划、实施实际颠覆活动；煽动颠覆国家政权罪仅限于以造谣、诽谤等方式进行言语煽动。"
+      - crime: crime-004
+        note: "以武装方式实施颠覆国家政权活动的，符合武装叛乱、暴乱罪构成要件，应按重罪处理。"
+
+  - crime: crime-006
+    issues: [q-abstract-danger-rebuttal, q-literal-boundary]
+    related:
+      - crime: crime-005
+        note: "单纯发表煽动言论的构成煽动颠覆国家政权罪；进一步组织、策划具体颠覆行动的则构成颠覆国家政权罪。"
+      - crime: crime-003
+        note: "煽动内容指向推翻国家政权的构成本罪，指向分裂国家、破坏统一的构成煽动分裂国家罪。"
+
+  - crime: crime-007
+    issues: [q-comp-basis, q-neutral-aiding-criterion]
+    related:
+      - crime: crime-023
+        note: "本罪资助的是刑法第102至105条危害国家安全犯罪；资助恐怖活动组织或人员的则构成帮助恐怖活动罪。"
+      - crime: crime-012
+        note: "本罪不限于战时且资助对象为境内危害国家安全组织或个人；资敌罪限于战时向敌方提供军用物资或武器装备。"
+
+  - crime: crime-008
+    issues: [q-status-complicity, q-commencement]
+    related:
+      - crime: crime-009
+        note: "投敌叛变罪要求投奔敌方阵营或叛变投敌，主体为一般中国公民（国家机关工作人员从重）；叛逃罪主体限于国家机关工作人员等特殊身份，不要求投奔敌方。"
+      - crime: crime-010
+        note: "投敌后又参加间谍组织或接受间谍任务的，应区分牵连与数罪并罚界限。"
+
+  - crime: crime-011
+    issues: [q-statutory-vs-ideal-concurrence, q-mistake-of-law]
+    related:
+      - crime: crime-010
+        note: "未参加间谍组织亦未接受间谍任务，而为境外机构、组织、人员窃取、刺探、收买、非法提供国家秘密、情报的，构成本罪而非间谍罪。"
+      - crime: crime-392
+        note: "故意泄露国家秘密罪不以向境外提供为要件；明知对方是境外机构或人员而非法提供国家秘密的，构成本罪。"
+
+  - crime: crime-012
+    issues: [q-comp-basis, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-001
+        note: "战时仅提供武器装备、军用物资而未全面勾结外国危害主权的，构成资敌罪；与背叛国家罪存在特别法条竞合关系。"
+      - crime: crime-007
+        note: "资敌罪限定于战时且对象为敌方；资助危害国家安全犯罪活动罪不限于战时，资助对象为实施特定危安犯罪的组织或个人。"
+
+  # ==================== 第二章 危害公共安全罪（补齐剩余 35 罪） ====================
+  - crime: crime-014
+    issues: [q-concrete-danger-test, q-dolus-eventualis]
+    related:
+      - crime: crime-013
+        note: "同属第114条、第115条具体危险犯与实害犯并列结构，区分在于致害媒介是水流决堤还是纵火燃烧。"
+      - crime: crime-217
+        note: "制造水患仅危害特定人财物而不足以危害不特定多数人公共安全的，构成故意毁坏财物罪而非决水罪。"
+
+  - crime: crime-015
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-164
+        note: "使用爆炸手段杀害特定一人但同时危及周围不特定多数人生命安全的，属想象竞合，择一重罪（通常为爆炸罪）论处。"
+      - crime: crime-032
+        note: "非法制造、买卖、储存爆炸物后又用于实施爆炸犯罪的，应辨析吸收犯、牵连犯与数罪并罚的界限。"
+
+  - crime: crime-016
+    issues: [q-concrete-danger-test, q-causation-test]
+    related:
+      - crime: crime-061
+        note: "在食品中掺入有毒、有害非食品原料销售的，构成生产、销售有毒、有害食品罪；若向公共水源或向不特定人群投放毒害性物质危及公共安全的，构成投放危险物质罪。"
+      - crime: crime-164
+        note: "仅针对特定被害人碗中投毒、不会波及不特定他人的，构成故意杀人罪而非投放危险物质罪。"
+
+  - crime: crime-018
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-019
+        note: "本罪破坏对象是正在使用中的火车、汽车、电车、船只、航空器本身；破坏轨道、桥梁、隧道、公路、灯塔等外部设施的构成破坏交通设施罪。"
+      - crime: crime-217
+        note: "破坏尚未投入使用、已报废或仅破坏交通工具次要部件而不足以发生倾覆、毁坏危险的，构成故意毁坏财物罪。"
+
+  - crime: crime-019
+    issues: [q-concrete-danger-test, q-causation-test]
+    related:
+      - crime: crime-018
+        note: "破坏交通设施罪指向道路、桥梁、航标等交通运输基础设施，与破坏交通工具罪按犯罪对象划分。"
+      - crime: crime-207
+        note: "盗窃正在使用中的铁路轨件、桥梁构件足以危及交通安全的，构成盗窃罪与破坏交通设施罪的想象竞合，择一重罪处断。"
+
+  - crime: crime-020
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-207
+        note: "盗窃正在使用中的电力设备并危害公共安全的，与盗窃罪成立想象竞合；盗窃库存或尚未通电的电力设备的，仅构成盗窃罪。"
+      - crime: crime-021
+        note: "二者均见于第118条，按所破坏的是电力设备还是燃气等易燃易爆设备区分。"
+
+  - crime: crime-021
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-020
+        note: "破坏燃气、输油管道等易燃易爆设备构成本罪；破坏输变电等电力设备构成破坏电力设备罪。"
+      - crime: crime-015
+        note: "通过引爆易燃易爆设备直接危害公共安全的，需依手段特征与特别法条关系区分本罪与爆炸罪。"
+
+  - crime: crime-022
+    issues: [q-perpetrator-concept, q-concurrence-sentencing-method]
+    related:
+      - crime: crime-023
+        note: "组织、领导、参加恐怖组织罪以成员资格为核心；组织外部人员为恐怖组织提供资金、人员或物资帮助的，构成帮助恐怖活动罪。"
+      - crime: crime-024
+        note: "尚未组建或加入恐怖组织而为实施恐怖活动准备凶器、进行培训的，构成准备实施恐怖活动罪。"
+
+  - crime: crime-023
+    issues: [q-comp-basis, q-neutral-aiding-criterion]
+    related:
+      - crime: crime-022
+        note: "资助、招募、运送人员帮助恐怖活动而未加入该组织的构成本罪；已成为组织成员并实施资助行为的，按参加恐怖组织罪等从一重或并罚规则处理。"
+      - crime: crime-007
+        note: "帮助恐怖活动罪针对恐怖活动组织与个人；资助危害国家安全犯罪活动罪针对危安类犯罪。"
+
+  - crime: crime-024
+    issues: [q-precautionary-criminalization, q-commencement]
+    related:
+      - crime: crime-022
+        note: "本罪将恐怖活动预备行为独立正犯化；若已加入恐怖组织并实施预备行为，按特别条款或数罪关系处理。"
+      - crime: crime-015
+        note: "已着手实施爆炸等恐怖袭击实行的，按爆炸罪、故意杀人罪等实害或具体危险犯处理，不再仅停留在准备实施恐怖活动罪。"
+
+  - crime: crime-025
+    issues: [q-abstract-danger-rebuttal, q-literal-boundary]
+    related:
+      - crime: crime-028
+        note: "本罪要求制作、散发、讲授、信息网络发布等宣扬或煽动行为；仅单纯非法持有相关物品而未对外传播、情节严重的，构成非法持有宣扬恐怖主义、极端主义物品罪。"
+      - crime: crime-026
+        note: "利用极端主义煽动、胁迫群众破坏国家法律确立的婚姻、司法、教育、社会管理等制度实施的，适用第120条之四。"
+
+  - crime: crime-026
+    issues: [q-precautionary-criminalization, q-rechtsgut-critical]
+    related:
+      - crime: crime-025
+        note: "第120条之三侧重宣扬思想与煽动恐怖活动；本罪侧重利用极端主义煽动、胁迫群众对抗国家法律制度实施。"
+      - crime: crime-027
+        note: "以暴力、胁迫等方式强制他人在公共场所穿戴相关服饰、标志的，适用更为具体的第120条之五。"
+
+  - crime: crime-027
+    issues: [q-literal-boundary, q-precautionary-criminalization]
+    related:
+      - crime: crime-026
+        note: "本罪是利用极端主义干涉公共生活秩序的具体化罪名，限定于公共场所强制穿戴服饰、标志且以暴力、胁迫等方式实施。"
+      - crime: crime-025
+        note: "本罪侵犯他人行动自由与公共场所秩序，不同于一般性宣扬极端主义言论。"
+
+  - crime: crime-028
+    issues: [q-abstract-danger-rebuttal, q-precautionary-criminalization]
+    related:
+      - crime: crime-025
+        note: "明知是宣扬恐怖主义、极端主义的图书、音视频资料而单纯非法持有、情节严重的构成本罪；若有散发、传播行为的，构成第120条之三之罪。"
+      - crime: crime-037
+        note: "二者均为持有型犯罪，均涉及持有状态是否属于刑法意义上的「行为」及抽象危险犯的实质限定。"
+
+  - crime: crime-030
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-029
+        note: "劫持航空器罪侵犯航空安全、法定刑极重；劫持船只、汽车罪针对水上与公路公共交通工具。"
+      - crime: crime-045
+        note: "抢控行驶中公共交通工具驾驶操纵装置、干扰正常行驶危及公共安全的，若无非法劫持控制整车目的，构成妨害安全驾驶罪而非劫持汽车罪。"
+
+  - crime: crime-031
+    issues: [q-concrete-danger-test, q-commencement]
+    related:
+      - crime: crime-029
+        note: "劫持航空器罪以控制航空器航向或支配航空器为目的；暴力危及飞行安全罪不以劫持控制航空器为目的，仅对飞行中的航空器上人员使用暴力危及飞行安全。"
+      - crime: crime-018
+        note: "破坏航空器设备本身的构成破坏交通工具罪；对机上人员施暴危及飞行安全的构成本罪。"
+
+  - crime: crime-032
+    issues: [q-abstract-danger-rebuttal, q-mistake-of-law]
+    related:
+      - crime: crime-037
+        note: "非法制造、买卖、运输、邮寄、储存枪支弹药爆炸物罪惩罚流转与增源行为；非法持有、私藏枪支弹药罪作为兜底，惩罚无法查明来源或单纯静态持有的行为。"
+      - crime: crime-066
+        note: "跨越国（边）境走私枪支弹药的，构成走私武器、弹药罪；在境内非法买卖、运输的构成本罪。"
+
+  - crime: crime-033
+    issues: [q-abstract-danger-rebuttal, q-literal-boundary]
+    related:
+      - crime: crime-032
+        note: "同属第125条，本罪犯罪对象为毒害性、放射性、传染病病原体等危险物质，且法条未列举「邮寄」方式。"
+      - crime: crime-016
+        note: "非法制造、储存危险物质后进而投放于公共场所危害公共安全的，应按投放危险物质罪或数罪并罚界分。"
+
+  - crime: crime-034
+    issues: [q-corp-possible, q-status-complicity]
+    related:
+      - crime: crime-032
+        note: "违规制造、销售枪支罪主体限于依法被指定、确定的枪支制造或销售企业（特殊主体）；无资质主体非法制造、买卖枪支的构成第125条之罪。"
+
+  - crime: crime-035
+    issues: [q-mistake-standard, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-036
+        note: "本罪以盗窃、抢夺手段获取涉枪爆及危险物质；使用暴力、胁迫等抢劫手段的构成抢劫枪支、弹药、爆炸物、危险物质罪。"
+      - crime: crime-207
+        note: "明知是枪支弹药而盗窃的构成本罪；不知所窃箱包内藏有枪支而误窃的，按抽象事实认识错误仅成立盗窃罪与后续可能成立的非法持有枪支罪。"
+
+  - crime: crime-038
+    issues: [q-status-complicity, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-037
+        note: "非法持有枪支罪针对无合法持枪资格者；非法出租、出借枪支罪主体为依法配备或配置公务用枪的人员或单位。"
+      - crime: crime-039
+        note: "主动违规出租、出借公务用枪构成本罪；因疏忽丢失枪支且不及时报告造成严重后果的构成丢失枪支不报罪。"
+
+  - crime: crime-039
+    issues: [q-omission-equivalence, q-duty-source]
+    related:
+      - crime: crime-038
+        note: "丢失枪支不报罪属于真正不作为犯，要求「丢失后不及时报告」且「造成严重后果」；主动将枪支交由他人使用的构成非法出租、出借枪支罪。"
+      - crime: crime-391
+        note: "依法配备公务用枪的人员丢失枪支不报造成严重后果的，适用本罪特别规定，不另论玩忽职守罪。"
+
+  - crime: crime-040
+    issues: [q-concrete-danger-test, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-037
+        note: "非法持有枪支弹药罪只要静态持有达标即既遂；本罪对象涵盖管制刀具及危险物品，且要求携带进入公共场所或公共交通工具并「危及公共安全，情节严重」。"
+
+  - crime: crime-041
+    issues: [q-neg-structure, q-neg-standard]
+    related:
+      - crime: crime-042
+        note: "二者均属交通运输领域业务过失犯罪，按主体为航空人员还是铁路职工以及事故发生的运输领域区分。"
+      - crime: crime-046
+        note: "重大飞行事故罪是重大责任事故罪在民航飞行领域的特别法条。"
+
+  - crime: crime-042
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-041
+        note: "主体限于铁路职工，违反规章制度致使发生铁路运营安全事故造成严重后果。"
+      - crime: crime-043
+        note: "公路、水路交通运输肇事构成交通肇事罪；铁路运营安全事故适用本罪特别法条。"
+
+  - crime: crime-045
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-017
+        note: "乘客抢夺方向盘、殴打正在驾驶的公交司机，一般危及公共安全的构成妨害安全驾驶罪；若在高速、桥梁等极端危险环境下造成严重后果或具有相当高度危险的，仍可适用以危险方法危害公共安全罪。"
+      - crime: crime-044
+        note: "危险驾驶罪主体为机动车驾驶人；妨害安全驾驶罪主体涵盖乘客与擅离职守与他人互殴的驾驶人。"
+
+  - crime: crime-047
+    issues: [q-neg-structure, q-dolus-eventualis]
+    related:
+      - crime: crime-046
+        note: "重大责任事故罪涵盖一般生产作业违章过失；强令、组织他人违章冒险作业罪针对明知存在重大事故隐患仍强令或组织他人违章冒险作业的指挥者，法定刑更重。"
+      - crime: crime-048
+        note: "强令违章冒险作业未发生实际伤亡但具有发生重大伤亡事故现实危险的，需结合第134条之一评估是否构成危险作业罪。"
+
+  - crime: crime-048
+    issues: [q-concrete-danger-test, q-precautionary-criminalization]
+    related:
+      - crime: crime-046
+        note: "重大责任事故罪是实害过失犯；危险作业罪是《刑法修正案（十一）》增设的故意具体危险犯，无需实际发生伤亡结果，只要具有发生重大伤亡事故或者其他严重后果的「现实危险」即可入罪。"
+      - crime: crime-047
+        note: "若未造成实害而仅形成现实危险，且符合关闭监控设备、拒不整改等法定情形的，构成危险作业罪。"
+
+  - crime: crime-049
+    issues: [q-neg-structure, q-omission-equivalence]
+    related:
+      - crime: crime-046
+        note: "重大责任事故罪针对生产作业过程中的操作违章；重大劳动安全事故罪针对安全生产设施或安全生产条件不符合国家规定（硬件隐患），经提出仍不采取措施。"
+      - crime: crime-048
+        note: "对重大事故隐患经责令整改而拒不执行，尚未造成实害但具有现实危险的，构成危险作业罪。"
+
+  - crime: crime-050
+    issues: [q-neg-structure, q-duty-source]
+    related:
+      - crime: crime-046
+        note: "重大责任事故罪发生在生产、作业活动中；本罪发生在演唱会、体育赛事、节庆庙会等大型群众性活动中。"
+
+  - crime: crime-051
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-046
+        note: "本罪特指违反爆炸性、易燃性、放射性、毒害性、腐蚀性物品管理规定，在生产、储存、运输、使用中发生重大事故，属于重大责任事故罪的特别规定。"
+      - crime: crime-016
+        note: "过失投放危险物质罪针对特定危害行为；本罪侧重在法定生产、储运、使用环节违反危险物品管理规章。"
+
+  - crime: crime-052
+    issues: [q-neg-structure, q-corp-possible]
+    related:
+      - crime: crime-046
+        note: "工程重大安全事故罪主体限于建设、设计、施工、工程监理单位，核心行为是降低工程质量标准造成重大安全事故；施工现场违章操作酿成事故的适用重大责任事故罪。"
+
+  - crime: crime-053
+    issues: [q-omission-equivalence, q-neg-structure]
+    related:
+      - crime: crime-049
+        note: "明知校舍或教育教学设施有危险而不采取措施或不及时报告致使发生重大伤亡事故的构成本罪，是针对教育场所安全隐患的特别规定。"
+
+  - crime: crime-054
+    issues: [q-omission-equivalence, q-neg-structure]
+    related:
+      - crime: crime-013
+        note: "失火罪是一般过失引起火灾；消防责任事故罪要求违反消防管理法规，经消防监督机构通知采取改正措施而拒绝执行，造成严重后果。"
+
+  - crime: crime-055
+    issues: [q-omission-equivalence, q-causation-test]
+    related:
+      - crime: crime-046
+        note: "先因违章作业发生安全事故构成重大责任事故罪，事后负有报告职责的人员又故意不报、谎报贻误事故抢救、情节严重的，应依法数罪并罚。"
+
+  # ==================== 第四章 侵犯公民人身权利、民主权利罪（补齐剩余 15 罪） ====================
+  - crime: crime-171
+    issues: [q-consent-vs-agreement, q-deceptive-consent]
+    related:
+      - crime: crime-170
+        note: "对已满14周岁不满16周岁未成年女性，即便形式上「同意」，只要行为人负有监护、收养、看护、教育、医疗等特殊职责而与之发生性关系的，即构成负有照护职责人员性侵罪；若使用暴力、胁迫违背其意志的，构成强奸罪并从重处罚。"
+
+  - crime: crime-173
+    issues: [q-indecency-online-remote, q-indecency-tendency]
+    related:
+      - crime: crime-172
+        note: "强制猥亵、侮辱罪要求以暴力、胁迫或其他方法违背被害人意志；猥亵儿童罪对象为不满14周岁儿童，不以强制手段或违背儿童表面意愿为要件。"
+      - crime: crime-170
+        note: "与不满14周岁幼女发生性关系的构成强奸罪（奸淫幼女）；实施性交以外的猥亵行为的构成猥亵儿童罪。"
+
+  - crime: crime-177
+    issues: [q-statutory-vs-ideal-concurrence, q-comp-basis]
+    related:
+      - crime: crime-176
+        note: "拐卖妇女、儿童罪以出卖为目的实施拐骗、绑架、收买、贩卖等行为；本罪行为人主观上不以出卖为目的，而是出于自用（如收买为妻、收养）而收买。"
+      - crime: crime-174
+        note: "收买被拐卖的妇女、儿童后又非法剥夺、限制其人身自由或实施强奸、伤害行为的，依照刑法第241条第2至4款实行数罪并罚。"
+
+  - crime: crime-178
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-177
+        note: "收买人本人以暴力、威胁方法阻碍国家机关工作人员解救的，按妨害公务罪论处并与收买罪并罚；聚众阻碍解救的首要分子构成第242条第2款本罪。"
+
+  - crime: crime-180
+    issues: [q-statutory-vs-ideal-concurrence, q-detention-liberty]
+    related:
+      - crime: crime-174
+        note: "以暴力、威胁或者限制人身自由的方法强迫他人劳动的构成本罪，属于非法拘禁与强迫行为的结合犯；若伴随故意伤害致人重伤死亡的，择一重罪或并罚处理。"
+      - crime: crime-181
+        note: "强迫劳动罪侧重违背劳动者意志强迫劳动；雇用童工从事危重劳动罪侧重禁止雇佣未满16周岁未成年人从事超强度、高空、井下等危险作业，不论童工是否同意。"
+
+  - crime: crime-181
+    issues: [q-consent-vs-agreement, q-corp-possible]
+    related:
+      - crime: crime-180
+        note: "以暴力、限制人身自由强迫童工劳动的，同时触犯强迫劳动罪与本罪，应依想象竞合择一重罪处罚。"
+
+  - crime: crime-189
+    issues: [q-duty-source, q-abandonment-rechtsgut]
+    related:
+      - crime: crime-188
+        note: "虐待罪主体限于家庭成员之间；虐待被监护、看护人罪主体扩展至幼儿园教师、保姆、养老院护工、医院护工等对未成年人、老年人、患病的人、残疾人负有监护、看护职责的非家庭成员及单位。"
+      - crime: crime-166
+        note: "虐待被监护、看护人同时构成故意伤害罪等其他更重犯罪的，依照处罚较重的规定定罪处罚。"
+
+  - crime: crime-191
+    issues: [q-perpetrator-concept, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-192
+        note: "二者均保护未成年人及弱势群体身心健康，区分在于组织实施的是街头乞讨活动还是盗窃、诈骗、抢夺、敲诈勒索等违反治安管理活动。"
+      - crime: crime-176
+        note: "若为组织乞讨而先实施拐骗、拐卖儿童行为的，需结合拐骗儿童罪或拐卖儿童罪评估数罪并罚。"
+
+  - crime: crime-192
+    issues: [q-perpetrator-concept, q-org-domination]
+    related:
+      - crime: crime-191
+        note: "组织残疾人、儿童乞讨罪以暴力、胁迫手段组织乞讨；本罪针对组织未成年人实施盗窃、诈骗、抢夺、敲诈勒索等违反治安管理活动。"
+      - crime: crime-207
+        note: "组织未达刑事责任年龄的未成年人实施盗窃达到犯罪数额标准的，组织者构成盗窃罪的间接正犯，与本罪形成竞合，择一重罪处断。"
+
+  - crime: crime-196
+    issues: [q-corp-possible, q-literal-boundary]
+    related:
+      - crime: crime-195
+        note: "煽动民族仇恨、民族歧视罪主体为一般主体；本罪针对在出版物中刊载歧视、侮辱少数民族内容且情节恶劣的直接责任人员。"
+
+  - crime: crime-198
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-199
+        note: "二者同规定于第251条，主体均限于国家机关工作人员；区分在于侵犯的是公民宗教信仰自由还是少数民族风俗习惯。"
+
+  - crime: crime-199
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-198
+        note: "国家机关工作人员非法干涉少数民族风俗习惯、情节严重的构成本罪，与非法剥夺公民宗教信仰自由罪按侵害的宪法权利类型区分。"
+
+  - crime: crime-201
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-200
+        note: "侵犯通信自由罪主体为一般主体；本罪主体限于邮政工作人员利用职务便利私自开拆、隐匿、毁弃邮件、电报。"
+      - crime: crime-207
+        note: "邮政工作人员私自开拆邮件并窃取其中财物的，依照刑法第253条第2款按盗窃罪从重处罚。"
+
+  - crime: crime-203
+    issues: [q-status-complicity, q-intent-essence]
+    related:
+      - crime: crime-202
+        note: "报复陷害罪主体限于国家机关工作人员，侵害对象为控告人、申诉人、批评人、举报人；本罪主体为公司、企业、事业单位、机关、团体的领导人，侵害对象限于依法履行职责、抵制违反会计法统计法行为的会计、统计人员。"
+
+  - crime: crime-204
+    issues: [q-statutory-vs-ideal-concurrence, q-amount-element-or-opc]
+    related:
+      - crime: crime-385
+        note: "在选举各级人大代表和国家机关领导人员时，以贿赂等手段破坏选举或者妨害选民和代表自由行使选举权与被选举权、情节严重的，构成本罪，不按普通行贿罪论处。"
+
+  # ==================== 第五章 侵犯财产罪（补齐剩余 1 罪 → 13/13 100%） ====================
+  - crime: crime-211
+    issues: [q-theft-vs-snatching-boundary, q-perpetrator-concept]
+    related:
+      - crime: crime-210
+        note: "抢夺罪一般由单人或数人实施，对财物施加夺取力；聚众哄抢罪要求纠集三人以上公开哄抢公私财物，且仅处罚首要分子和积极参加人员。"
+      - crime: crime-209
+        note: "聚众哄抢过程中对财物所有人、保管人当场实施暴力、胁迫压制反抗的，转化为抢劫罪。"
+
+  # ==================== 第八章 贪污贿赂罪（补齐剩余 7 罪 → 13/13 100%） ====================
+  - crime: crime-379
+    issues: [q-corp-possible, q-corporate-vs-employee-boundary]
+    related:
+      - crime: crime-377
+        note: "贪污罪是国家工作人员个人利用职务便利非法占有公共财物；私分国有资产罪是国家机关、国有公司企业事业单位等以单位名义将国有资产集体私分给个人，由单位集体研究决定或负责人决定，仅追究直接负责的主管人员和其他直接责任人员。"
+
+  - crime: crime-381
+    issues: [q-omission-equivalence, q-status-complicity]
+    related:
+      - crime: crime-380
+        note: "巨额财产来源不明罪惩罚国家工作人员无法说明合法来源的巨额差额财产；隐瞒境外存款罪惩罚国家工作人员违反规定隐瞒不报境外数额较大的存款（即便存款来源本身合法，未申报亦构成本罪）。"
+
+  - crime: crime-383
+    issues: [q-corp-possible, q-bribery-rechtsgut]
+    related:
+      - crime: crime-382
+        note: "单位受贿罪是国有单位索取或非法收受他人财物、为他人谋取利益且财物归单位所有；若国家工作人员借单位名义收受贿赂后据为己有或私分的，构成自然人受贿罪。"
+
+  - crime: crime-386
+    issues: [q-bribery-rechtsgut, q-comp-basis]
+    related:
+      - crime: crime-385
+        note: "行贿罪的受贿对象是国家工作人员本人；本罪的行贿对象是国家工作人员的近亲属、关系密切的人或离职国家工作人员等有影响力的人，与利用影响力受贿罪形成对向犯。"
+      - crime: crime-384
+        note: "本罪与利用影响力受贿罪在客观上系贿赂给予与收受的对向关系。"
+
+  - crime: crime-387
+    issues: [q-corp-possible, q-bribery-rechtsgut]
+    related:
+      - crime: crime-385
+        note: "为谋取不正当利益给予国家工作人员个人财物的构成行贿罪；给予国家机关、国有公司企业事业单位、人民团体财物的构成对单位行贿罪。"
+      - crime: crime-383
+        note: "本罪与单位受贿罪构成对向关系，但各自独立判断构成要件。"
+
+  - crime: crime-388
+    issues: [q-corp-possible, q-corporate-vs-employee-boundary]
+    related:
+      - crime: crime-385
+        note: "单位为谋取不正当利益而行贿且违法所得归单位的构成单位行贿罪，法定刑较自然人行贿罪轻；个人为谋取个人不正当利益而行贿，或设立公司专门用于违法犯罪后行贿的，按自然人行贿罪处理。"
+      - crime: crime-387
+        note: "单位向国家工作人员个人行贿的构成单位行贿罪；单位向国有单位行贿的构成对单位行贿罪。"
+
+  - crime: crime-389
+    issues: [q-comp-basis, q-perpetrator-concept]
+    related:
+      - crime: crime-385
+        note: "居间撮合行贿人与受贿人双方达成贿赂合意的构成介绍贿赂罪；若行为人仅偏向一方、与行贿人或受贿人形成共同故意并提供实质帮助的，应成立行贿罪或受贿罪的共犯而非介绍贿赂罪。"
+      - crime: crime-384
+        note: "利用与国家工作人员的密切关系单独收受请托人财物并促成国家工作人员谋利的，构成利用影响力受贿罪而非介绍贿赂罪。"
+
+  # ==================== 第九章 渎职罪（补齐剩余 24 罪 → 30/30 100%） ====================
+  - crime: crime-392
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-011
+        note: "明知对方是境外机构、组织、人员而非法提供国家秘密的，构成第111条危害国家安全犯罪；向境内无关人员故意或过失泄露国家秘密的构成本罪。"
+      - crime: crime-390
+        note: "国家机关工作人员泄露国家秘密适用本罪特别规定，不另论一般滥用职权罪或玩忽职守罪。"
+
+  - crime: crime-393
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-391
+        note: "本罪是玩忽职守罪在国家机关签订、履行经济合同领域的特别法条。"
+      - crime: crime-088
+        note: "主体为国家机关工作人员的构成本罪；主体为国有公司、企业、事业单位直接负责的主管人员的，构成第167条签订、履行合同失职被骗罪。"
+
+  - crime: crime-394
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-390
+        note: "本罪是滥用职权罪在土地征收、征用、占用审批及国有土地使用权出让领域的特别法条；若同时收受贿赂的，依法与受贿罪数罪并罚。"
+
+  - crime: crime-395
+    issues: [q-status-complicity, q-intent-essence]
+    related:
+      - crime: crime-390
+        note: "国家机关工作人员在招收公务员、学生工作中徇私舞弊情节严重的适用本罪特别规定，不按一般滥用职权罪论处。"
+
+  - crime: crime-396
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-391
+        note: "国家机关工作人员严重不负责任造成珍贵文物损毁或流失、后果严重的，构成本罪，属于玩忽职守罪的特别法条。"
+
+  - crime: crime-399
+    issues: [q-status-complicity, q-intent-essence]
+    related:
+      - crime: crime-400
+        note: "二者均见于第400条，主体均为司法工作人员；主观上故意非法释放或放任在押人员脱逃的构成私放在押人员罪，因严重不负责任过失致使在押人员脱逃的构成失职致使在押人员脱逃罪。"
+      - crime: crime-397
+        note: "徇私枉法罪针对追诉、审判环节故意违背事实法律处理案件；私放在押人员罪针对看守、监管、押解环节非法放走在押人员。"
+
+  - crime: crime-400
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-399
+        note: "私放在押人员罪为故意犯罪；本罪为过失犯罪，且要求「致使在押人员脱逃，造成严重后果」。"
+      - crime: crime-391
+        note: "司法工作人员在押解、看管环节玩忽职守致使在押人员脱逃的，适用本罪特别法条。"
+
+  - crime: crime-401
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-397
+        note: "徇私枉法罪发生在侦查、起诉、审判阶段；本罪发生在刑罚执行阶段，针对司法工作人员对不符合法定条件的罪犯徇私舞弊予以减刑、假释或暂予监外执行。"
+      - crime: crime-382
+        note: "司法工作人员收受贿赂进而徇私舞弊办理减刑、假释、暂予监外执行的，应当以受贿罪与本罪从一重罪论处或依法认定竞合（注意司法解释关于渎职与受贿并罚的区分规定）。"
+
+  - crime: crime-402
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-398
+        note: "民事、行政枉法裁判罪主体为法院审判人员；枉法仲裁罪主体为依法承担仲裁职责的人员，在仲裁活动中故意违背事实和法律作枉法裁决、情节严重的构成本罪。"
+
+  - crime: crime-404
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-390
+        note: "本罪是滥用职权罪在公司设立登记与证券发行上市审批监管领域的特别法条。"
+
+  - crime: crime-405
+    issues: [q-status-complicity, q-omission-equivalence]
+    related:
+      - crime: crime-406
+        note: "二者主体均为税务机关工作人员；本罪针对在税款征收环节徇私舞弊不征、少征应征税款，第405条针对发票发售、税款抵扣及出口退税环节的徇私舞弊。"
+      - crime: crime-390
+        note: "税务人员在征税环节徇私舞弊不征、少征税款的，优先适用本罪特别法条。"
+
+  - crime: crime-406
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-405
+        note: "第404条针对一般税款征收不征少征；第405条第1款针对增值税发票等发票发售、抵扣税款及办理出口退税中的徇私舞弊。"
+      - crime: crime-407
+        note: "本罪主体为税务机关工作人员；其他国家机关工作人员违反规定提供出口退税凭证的构成第405条第2款违法提供出口退税凭证罪。"
+
+  - crime: crime-407
+    issues: [q-status-complicity, q-comp-basis]
+    related:
+      - crime: crime-406
+        note: "主体为税务机关以外的其他国家机关工作人员（如海关、商检、外汇管理等部门人员），违反国家规定在提供出口货物报关单、出口收汇核销单等出口退税凭证工作中徇私舞弊。"
+
+  - crime: crime-408
+    issues: [q-status-complicity, q-causation-test]
+    related:
+      - crime: crime-390
+        note: "林业主管部门工作人员违反森林法规定，超过批准的年采伐限额发放林木采伐许可证或者违反规定滥发许可证、情节严重致使森林遭受严重破坏的，适用本罪特别法条。"
+
+  - crime: crime-409
+    issues: [q-neg-structure, q-omission-equivalence]
+    related:
+      - crime: crime-391
+        note: "负有环境保护监督管理职责的国家机关工作人员严重不负责任，导致发生重大环境污染事故的，构成本罪，系玩忽职守罪的特别规定。"
+      - crime: crime-410
+        note: "环境监管失职罪针对生态环保监管过失；食品、药品监管渎职罪涵盖滥用职权与玩忽职守两种罪过形态，保护公众食品药品安全。"
+
+  - crime: crime-411
+    issues: [q-neg-structure, q-causation-test]
+    related:
+      - crime: crime-391
+        note: "从事传染病防治的政府卫生行政部门工作人员严重不负责任，导致传染病传播或者流行、情节严重的，适用本罪特别法条，不按一般玩忽职守罪论处。"
+
+  - crime: crime-412
+    issues: [q-omission-equivalence, q-comp-basis]
+    related:
+      - crime: crime-075
+        note: "海关工作人员仅徇私舞弊放纵走私、未与走私分子通谋的，构成放纵走私罪；若事前与走私分子通谋并为其通关提供帮助的，应以走私犯罪的共犯论处。"
+
+  - crime: crime-413
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-414
+        note: "商检徇私舞弊罪、商检失职罪主体为国家商检部门、商检机构工作人员，对象为一般进出口商品；动植物检疫徇私舞弊、失职罪对象为进出境动植物检疫。"
+
+  - crime: crime-414
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-413
+        note: "同属进出口检验检疫领域渎职犯罪，按检疫对象是动植物还是普通商品区分，且均分设故意徇私舞弊与过失失职两个独立罪名。"
+
+  - crime: crime-415
+    issues: [q-omission-equivalence, q-comp-basis]
+    related:
+      - crime: crime-410
+        note: "放纵制售伪劣商品犯罪行为罪涵盖市场监管等负有追究责任的国家机关工作人员放纵一般伪劣商品犯罪；涉及食品、药品监管渎职的优先适用第408条之一食品、药品监管渎职罪。"
+      - crime: crime-403
+        note: "行政执法人员徇私舞弊不移交依法应当移交司法机关追究刑事责任案件的，构成第402条之罪；对制售伪劣商品犯罪行为徇私舞弊不履行法定追究职责的适用第414条特别规定。"
+
+  - crime: crime-416
+    issues: [q-status-complicity, q-comp-basis]
+    related:
+      - crime: crime-390
+        note: "负责办理护照、签证及其他出入境证件的国家机关工作人员明知是企图偷越国（边）境人员而予以办理，或者边防、海关等人员明知而予以放行的，适用本罪特别法条。"
+
+  - crime: crime-417
+    issues: [q-omission-equivalence, q-duty-source]
+    related:
+      - crime: crime-418
+        note: "二者同规定于第416条，主体均为负有解救职责的国家机关工作人员；不作为地拒绝履行解救职责的构成不解救罪（第1款），积极利用职务阻碍解救的构成阻碍解救罪（第2款）。"
+      - crime: crime-176
+        note: "若国家机关工作人员与拐卖人通谋参与拐卖活动的，构成拐卖妇女、儿童罪共犯而非本罪。"
+
+  - crime: crime-418
+    issues: [q-status-complicity, q-comp-basis]
+    related:
+      - crime: crime-417
+        note: "第416条第1款惩罚消极不作为的不解救行为，第2款本罪惩罚积极利用职务阻碍解救的行为，法定刑更重。"
+      - crime: crime-178
+        note: "一般群众聚众阻碍解救的构成第242条聚众阻碍解救被收买的妇女、儿童罪；负有解救职责的国家机关工作人员利用职务阻碍解救的构成本罪。"
+
+  - crime: crime-419
+    issues: [q-status-complicity, q-comp-basis]
+    related:
+      - crime: crime-397
+        note: "有查禁犯罪活动职责的国家机关工作人员向犯罪分子通风报信、提供便利帮助其逃避处罚的构成本罪；司法工作人员在立案侦查审判中故意包庇使有罪人不受追诉的构成徇私枉法罪。"

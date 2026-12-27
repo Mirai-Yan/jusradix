@@ -30,6 +30,40 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
   const prev = all[i - 1];
   const next = all[i + 1];
 
+  const directRelIds = new Set(c.related.map((r) => r.crime));
+  const reverseRelated = all
+    .filter((other) => other.id !== id && !directRelIds.has(other.id) && other.related.some((r) => r.crime === id))
+    .map((other) => {
+      const hit = other.related.find((r) => r.crime === id)!;
+      return { crime: other.id, note: hit.note };
+    });
+  const hasRelated = c.related.length > 0 || reverseRelated.length > 0;
+
+  const mdLines: string[] = [
+    `# ${c.name}${c.article ? `（刑法${c.article}）` : ""}`,
+    `- 所属章节：${c.chapter}${c.section ? ` / ${c.section}` : ""}`,
+  ];
+  if (c.statuteText) mdLines.push("", "## 现行刑法条文", c.statuteText.trim());
+  if (c.legalInterest) mdLines.push("", "## 保护法益", c.legalInterest);
+  if (c.elements.length > 0) mdLines.push("", "## 构成要件", ...c.elements.map((e) => `- ${e}`));
+  if (c.interpretations.length > 0) {
+    mdLines.push(
+      "",
+      "## 司法解释与规范性文件",
+      ...c.interpretations.map((d) => `- ${d.title}${d.docNo ? `（${d.docNo}）` : ""}`),
+    );
+  }
+  if (c.practiceStance) mdLines.push("", "## 实务通行口径", c.practiceStance);
+  if (c.disputes.length > 0) {
+    mdLines.push("", "## 核心争议焦点");
+    for (const d of c.disputes) {
+      mdLines.push(`### ${d.title}`);
+      for (const v of d.views) mdLines.push(`- **${v.school}**：${v.stance}`);
+      mdLines.push(`- **实务立场**：${d.practice}`);
+    }
+  }
+  const studyMarkdown = mdLines.join("\n");
+
   const terms = termScope();
   const toc = [
     ...(c.statuteText ? [{ id: "statute", label: "现行刑法条文" }] : []),
@@ -37,7 +71,7 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
     { id: "elements", label: "构成要件" },
     ...(c.interpretations.length > 0 ? [{ id: "interpretations", label: "司法解释与规范性文件" }] : []),
     ...(c.practiceStance || c.disputes.length > 0 ? [{ id: "disputes", label: "争议焦点与实务立场" }] : []),
-    ...(c.related.length ? [{ id: "related", label: "此罪与彼罪" }] : []),
+    ...(hasRelated ? [{ id: "related", label: "此罪与彼罪" }] : []),
     ...(c.issues.length ? [{ id: "issues", label: "关联先决问题" }] : []),
   ];
 
@@ -65,6 +99,11 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
             <span className="chip font-mono">{c.disputes.length} 项争议焦点</span>
           )}
           <StatusBadge item={c} />
+          <CopyStatuteButton
+            payload={studyMarkdown}
+            label="复制罪名精要"
+            ariaLabel={`复制${c.name} Markdown 笔记`}
+          />
           <ReportLink target={`crimes:${c.id}`} />
         </div>
         {c.editorNote && <p className="mt-2 text-sm text-ink-3">编者注：{c.editorNote}</p>}
@@ -195,16 +234,25 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
           )}
 
           {/* 6. 此罪与彼罪 */}
-          {c.related.length > 0 && (
+          {hasRelated && (
             <section id="related">
-              <SectionTitle>此罪与彼罪</SectionTitle>
-              <ul className="space-y-1.5 text-sm">
+              <SectionTitle sub={reverseRelated.length > 0 ? "含双向互见辨析" : undefined}>此罪与彼罪</SectionTitle>
+              <ul className="space-y-2 text-sm">
                 {c.related.map((r) => (
-                  <li key={r.crime}>
-                    <Link href={`/crime/${r.crime}/`} className="link">
+                  <li key={r.crime} className="leading-relaxed">
+                    <Link href={`/crime/${r.crime}/`} className="link font-medium">
                       {ix.crime.get(r.crime)?.name}
                     </Link>
                     ：<InlineRich text={r.note} ix={ix} />
+                  </li>
+                ))}
+                {reverseRelated.map((r) => (
+                  <li key={`rev-${r.crime}`} className="leading-relaxed text-ink-2">
+                    <Link href={`/crime/${r.crime}/`} className="link font-medium">
+                      {ix.crime.get(r.crime)?.name}
+                    </Link>
+                    <span className="ml-1.5 text-[11px] text-ink-3">（互见）</span>：
+                    <InlineRich text={r.note} ix={ix} />
                   </li>
                 ))}
               </ul>

@@ -6,16 +6,24 @@ import { IconCheck } from "./icons";
 export default function CopyStatuteButton({
   article,
   text,
+  payload: customPayload,
+  label = "复制法条",
+  ariaLabel = "复制刑法条文",
 }: {
   article?: string;
-  text: string;
+  text?: string;
+  payload?: string;
+  label?: string;
+  ariaLabel?: string;
 }) {
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async () => {
-    const payload = article
-      ? `《中华人民共和国刑法》${article}\n${text.trim()}`
-      : text.trim();
+    const payload =
+      customPayload ??
+      (article
+        ? `《中华人民共和国刑法》${article}\n${(text ?? "").trim()}`
+        : (text ?? "").trim());
     try {
       await navigator.clipboard.writeText(payload);
       setCopied(true);
@@ -43,7 +51,7 @@ export default function CopyStatuteButton({
       type="button"
       onClick={handleCopy}
       className="glass-pill inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs text-ink-2 transition-colors hover:text-ink"
-      aria-label="复制刑法条文"
+      aria-label={ariaLabel}
     >
       {copied ? (
         <>
@@ -51,7 +59,7 @@ export default function CopyStatuteButton({
           <span>已复制</span>
         </>
       ) : (
-        <span>复制法条</span>
+        <span>{label}</span>
       )}
     </button>
   );

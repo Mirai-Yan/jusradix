@@ -530,6 +530,7 @@ export const CrimeSupplementSchema = z.object({
   legalInterest: z.string().optional(),
   elements: z.array(z.string()).optional(),
   issues: z.array(z.string()).optional(),
+  related: z.array(z.object({ crime: z.string(), note: z.string() })).optional(),
 });
 export type CrimeSupplement = z.infer<typeof CrimeSupplementSchema>;
 

@@ -52,6 +52,12 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
 
   const levelRank = { applied: 0, intermediate: 1, foundation: 2 } as const;
   const questions = [...(ix.questionsOfConcept.get(id) ?? [])];
+  const questionIdSet = new Set(questions.map((q) => q.id));
+  const linkedCrimes = ix.db.crimes.filter(
+    (cr) =>
+      cr.issues.some((qid) => questionIdSet.has(qid)) ||
+      cr.disputes.some((d) => d.questionId && questionIdSet.has(d.questionId)),
+  );
   const mainQ = [...questions].sort((a, b) => levelRank[a.level] - levelRank[b.level])[0];
   const theories = ix.db.theories.filter((t) => questions.some((q) => q.id === t.question));
   const dialogues = ix.db.dialogues.filter((d) => d.concept === id);
@@ -162,6 +168,26 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
                       用透镜看它在各问题上的推演 →
                     </Link>
                   </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {linkedCrimes.length > 0 && (
+            <section>
+              <SectionTitle sub={`本专题争议问题直接适用的 ${linkedCrimes.length} 个分则罪名`}>
+                关联分则罪名
+              </SectionTitle>
+              <div className="flex flex-wrap gap-2">
+                {linkedCrimes.map((cr) => (
+                  <Link
+                    key={cr.id}
+                    href={`/crime/${cr.id}/`}
+                    className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 text-xs text-ink transition-colors hover:border-ink/40"
+                  >
+                    {cr.article && <span className="font-mono text-[11px] text-ink-3">{cr.article}</span>}
+                    <span className="font-serif text-[13px]">{cr.name}</span>
+                  </Link>
                 ))}
               </div>
             </section>

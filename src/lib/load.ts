@@ -110,6 +110,15 @@ export function parseContentFiles(
       if (item.issues && item.issues.length > 0) {
         target.issues = [...new Set([...target.issues, ...item.issues])];
       }
+      if (item.related && item.related.length > 0) {
+        const seenRel = new Set(target.related.map((r) => r.crime));
+        for (const rel of item.related) {
+          if (rel.crime !== target.id && !seenRel.has(rel.crime)) {
+            target.related.push(rel);
+            seenRel.add(rel.crime);
+          }
+        }
+      }
       if (item.interpretations.length > 0) {
         const seen = new Set(target.interpretations.map((x) => `${x.title}|${x.docNo ?? ""}`));
         for (const doc of item.interpretations) {
