@@ -206,7 +206,7 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
                     )}
                   </span>
                   {e.concepts.map((c) => (
-                    <Link key={c} href={`/concept/${c}/?tab=origin`} className="chip hover:bg-surface-2">
+                    <Link key={c} href={`/concept/${c}/?tab=trace`} className="chip hover:bg-surface-2">
                       {ix.concept.get(c)?.name}
                     </Link>
                   ))}

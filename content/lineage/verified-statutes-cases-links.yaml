@@ -1,0 +1,80 @@
+# 比较法主要成文法典与最高法院判例官方原文链接补录（均经官方域名 HTTP 200 与页面标题双重核验）
+workSupplements:
+  # 英国官方成文法（legislation.gov.uk）与英国最高法院（supremecourt.uk）
+  - work: w-caa-1981
+    url: https://www.legislation.gov.uk/ukpga/1981/47
+    urlLabel: UK Legislation
+  - work: w-uk-theft-act-1968
+    url: https://www.legislation.gov.uk/ukpga/1968/60
+    urlLabel: UK Legislation
+  - work: w-uk-bribery-2010
+    url: https://www.legislation.gov.uk/ukpga/2010/23
+    urlLabel: UK Legislation
+  - work: w-uk-cmcha-2007
+    url: https://www.legislation.gov.uk/ukpga/2007/19
+    urlLabel: UK Legislation
+  - work: w-uk-cja-2003
+    url: https://www.legislation.gov.uk/ukpga/2003/44
+    urlLabel: UK Legislation
+  - work: w-uk-cja-1967
+    url: https://www.legislation.gov.uk/ukpga/1967/80
+    urlLabel: UK Legislation
+  - work: w-uk-cjia-2008
+    url: https://www.legislation.gov.uk/ukpga/2008/4/contents
+    urlLabel: UK Legislation
+  - work: w-uk-aaa-1861
+    url: https://www.legislation.gov.uk/ukpga/Vict/24-25/94
+    urlLabel: UK Legislation
+  - work: w-jogee-2016
+    url: https://www.supremecourt.uk/cases/uksc-2015-0015
+    urlLabel: UK Supreme Court
+
+  # 德国联邦司法部官方成文法库（gesetze-im-internet.de）
+  - work: w-stgb-1975
+    url: https://www.gesetze-im-internet.de/stgb/
+    urlLabel: Gesetze im Internet
+  - work: w-de-gg-1949
+    url: https://www.gesetze-im-internet.de/gg/art_103.html
+    urlLabel: Gesetze im Internet
+  - work: w-de-owig-1968
+    url: https://www.gesetze-im-internet.de/owig_1968/__30.html
+    urlLabel: Gesetze im Internet
+
+  # 美国宪法与联邦最高法院判例（Cornell LII）
+  - work: w-us-constitution-1787
+    url: https://www.law.cornell.edu/constitution/articlei
+    urlLabel: Cornell LII
+  - work: w-balint-1922
+    url: https://www.law.cornell.edu/supremecourt/text/258/250
+    urlLabel: Cornell LII
+  - work: w-connally-1926
+    url: https://www.law.cornell.edu/supremecourt/text/269/385
+    urlLabel: Cornell LII
+  - work: w-pinkerton-1946
+    url: https://www.law.cornell.edu/supremecourt/text/328/640
+    urlLabel: Cornell LII
+  - work: w-morissette-1952
+    url: https://www.law.cornell.edu/supremecourt/text/342/246
+    urlLabel: Cornell LII
+  - work: w-lambert-1957
+    url: https://www.law.cornell.edu/supremecourt/text/355/225
+    urlLabel: Cornell LII
+
+  # 日本政府官方 e-Gov 法令检索
+  - work: w-jp-code-1907
+    url: https://laws.e-gov.go.jp/law/140AC0000000045
+    urlLabel: 日本 e-Gov 法令検索
+  - work: w-jp-constitution-1946
+    url: https://laws.e-gov.go.jp/law/321CONSTITUTION
+    urlLabel: 日本 e-Gov 法令検索
+
+  # 台湾地区法务部全国法规资料库
+  - work: w-tw-1935
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001
+    urlLabel: 全国法规资料库
+  - work: w-tw-2005-code
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001
+    urlLabel: 全国法规资料库
+  - work: w-tw-2005-art26
+    url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001
+    urlLabel: 全国法规资料库

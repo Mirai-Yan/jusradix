@@ -100,7 +100,7 @@ export default function ReviewPage() {
           break;
         case "dialogues":
           label = it.title;
-          href = `/concept/${it.concept}/?tab=dialogue`;
+          href = `/concept/${it.concept}/?tab=debate`;
           break;
         case "relations":
           label = `${ix.concept.get(it.from)?.name} —${RELATION_LABEL[it.type as keyof typeof RELATION_LABEL]}→ ${ix.concept.get(it.to)?.name}`;

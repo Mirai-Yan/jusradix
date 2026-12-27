@@ -494,7 +494,7 @@ export function wikiTarget(ix: Index, kind: string, id: string): { href: string;
     }
     case "dialogue": {
       const d = ix.dialogue.get(id);
-      return d ? { href: `/concept/${d.concept}/?tab=dialogue#${id}`, label: d.title } : null;
+      return d ? { href: `/concept/${d.concept}/?tab=debate#${id}`, label: d.title } : null;
     }
     case "spectrum": {
       const s = ix.spectrum.get(id);

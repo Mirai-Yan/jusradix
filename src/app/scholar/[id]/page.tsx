@@ -239,7 +239,7 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
           <ul className="space-y-3 text-sm">
             {turns.map(({ d, t }) => (
               <li key={`${d.id}-${t.id}`} className="card p-3">
-                <Link href={`/concept/${d.concept}/?tab=dialogue`} className="text-ink-3 hover:underline">{d.title}</Link>
+                <Link href={`/concept/${d.concept}/?tab=debate`} className="text-ink-3 hover:underline">{d.title}</Link>
                 <p className="prose-cn mt-1">{t.claim}</p>
                 {t.work && <p className="mt-0.5 text-xs text-ink-3">{workCitation(ix, t.work)}</p>}
               </li>

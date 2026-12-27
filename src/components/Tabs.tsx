@@ -20,7 +20,16 @@ export default function Tabs({
   const panels = Children.toArray(children);
 
   useEffect(() => {
-    const t = new URLSearchParams(window.location.search).get("tab");
+    const raw = new URLSearchParams(window.location.search).get("tab");
+    const alias: Record<string, string> = {
+      origin: "trace",
+      prereq: "trace",
+      relations: "trace",
+      dialogue: "debate",
+      spectrum: "debate",
+      genealogy: "debate",
+    };
+    const t = raw ? (alias[raw] ?? raw) : null;
     if (t && tabs.some((x) => x.id === t)) setActive(t);
   }, [tabs]);
 

@@ -38,8 +38,35 @@ export function PwaRegister() {
     const onMessage = (e: MessageEvent) => {
       if (e.data && e.data.type === "SW_UPDATED") setUpdateReady(true);
     };
+    const safeReloadOnce = (key: string) => {
+      try {
+        const last = Number(sessionStorage.getItem(key) || "0");
+        if (Date.now() - last < 15000) return;
+        sessionStorage.setItem(key, String(Date.now()));
+      } catch {
+        /* ignore */
+      }
+      window.location.reload();
+    };
+    const onChunkError = (e: Event) => {
+      const errEvt = e as ErrorEvent;
+      const msg = String(errEvt?.message || "");
+      const target = e.target as HTMLScriptElement | null;
+      const src = target && target.tagName === "SCRIPT" ? target.src : "";
+      if (msg.includes("ChunkLoadError") || msg.includes("Loading chunk") || src.includes("/_next/static/chunks/")) {
+        safeReloadOnce("fm-chunk-reloaded-at");
+      }
+    };
+    const onUnhandled = (e: PromiseRejectionEvent) => {
+      const msg = String((e.reason as { name?: string; message?: string } | null)?.name || "") + String((e.reason as { message?: string } | null)?.message || e.reason || "");
+      if (msg.includes("ChunkLoadError") || msg.includes("Loading chunk")) {
+        safeReloadOnce("fm-chunk-reloaded-at");
+      }
+    };
     navigator.serviceWorker.addEventListener("controllerchange", onControllerChange);
     navigator.serviceWorker.addEventListener("message", onMessage);
+    window.addEventListener("error", onChunkError, true);
+    window.addEventListener("unhandledrejection", onUnhandled);
 
     if (window.isSecureContext) {
       navigator.serviceWorker
@@ -50,6 +77,8 @@ export function PwaRegister() {
     return () => {
       navigator.serviceWorker.removeEventListener("controllerchange", onControllerChange);
       navigator.serviceWorker.removeEventListener("message", onMessage);
+      window.removeEventListener("error", onChunkError, true);
+      window.removeEventListener("unhandledrejection", onUnhandled);
     };
   }, []);
 

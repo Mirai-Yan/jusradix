@@ -294,7 +294,14 @@ export function validateDb(db: Db): Finding[] {
       ...db.positions.flatMap((p) => [...p.derivation, p.note]),
       ...db.bookViews.flatMap((b) => [b.summary, ...b.reasons]),
       ...db.concepts.map((c) => c.summary),
-      ...db.crimes.flatMap((c) => [c.legalInterest, ...c.elements]),
+      ...db.crimes.flatMap((c) => [
+        c.legalInterest,
+        ...c.elements,
+        c.practiceStance,
+        ...c.interpretations.flatMap((d) => d.keyPoints),
+        ...c.disputes.flatMap((d) => [d.title, d.practice, ...d.views.map((v) => v.stance)]),
+        ...c.related.map((r) => r.note),
+      ]),
     ];
     for (const t of texts) for (const id of termsIn(t, m)) used.add(id);
     for (const t of db.terms) if (!used.has(t.id)) warn(`terms:${t.id}`, "全库正文中没有出现这个词条");

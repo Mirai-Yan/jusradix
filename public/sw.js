@@ -6,7 +6,7 @@
  * - /api/、登录与后台：一律走网络、不缓存。
  * 改动这个文件时把 VERSION 加一，旧缓存会在新版本激活时清掉。
  */
-const VERSION = "v37";
+const VERSION = "v38";
 const PAGES = `fm-pages-${VERSION}`;
 const STATIC = `fm-static-${VERSION}`;
 const ASSETS = `fm-assets-${VERSION}`;
@@ -55,13 +55,13 @@ function cacheable(res) {
   return res && res.ok && res.type === "basic" && !res.redirected;
 }
 
-/** 页面导航：联网优先（超时回退缓存），保证每次发版后刷新即可看到最新版本 */
+/** 页面导航：联网优先（绕过浏览器旧盘缓存，超时回退 SW 缓存），保证每次发版后立即看到最新版本 */
 async function networkFirstPage(request) {
   const cache = await caches.open(PAGES);
   const ctrl = new AbortController();
-  const timer = setTimeout(() => ctrl.abort(), 3000);
+  const timer = setTimeout(() => ctrl.abort(), 5000);
   try {
-    const res = await fetch(request, { cache: "no-cache", signal: ctrl.signal });
+    const res = await fetch(request, { cache: "no-store", signal: ctrl.signal });
     clearTimeout(timer);
     if (cacheable(res)) {
       await cache.put(request, res.clone());

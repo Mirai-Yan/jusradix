@@ -1,6 +1,7 @@
 /**
  * 法脉 刑法学 · Cloudflare Workers 边缘入口
- * - 全站 789 个静态页面、/_next/static/*、/bundle.json、/search-index.json 直出 Cloudflare 全球边缘节点；
+ * - 全站静态页面、/_next/static/*、/bundle.json、/search-index.json 直出 Cloudflare 全球边缘节点；
+ * - HTML 页面返回 max-age=0, must-revalidate，避免发版后旧 HTML 引用过期 JS 分片导致 ChunkLoadError；
  * - 拦截 Next.js App Router 的 RSC 导航请求（RSC: 1）并返回预构建的 /__rsc/*.rsc，保持客户端秒切体验；
  * - 将 /api/* 动态 AI 接口透明反代至后端源站（默认 https://jusradix.netlify.app），无需重复配置密钥。
  */
@@ -65,8 +66,15 @@ const worker = {
       }
     }
 
-    // 3. 静态页面与资源由 Cloudflare 全球边缘直出
+    // 3. 静态页面与资源由 Cloudflare 全球边缘直出；HTML 一律强制重新验证，杜绝发版后旧分片 404
     const assetRes = await env.ASSETS.fetch(request);
+    const contentType = assetRes.headers.get("Content-Type") || "";
+    if (contentType.includes("text/html")) {
+      return withSecurityHeaders(assetRes, {
+        "Cache-Control": "public, max-age=0, must-revalidate",
+        Vary: "RSC, Next-Router-State-Tree, Next-Router-Prefetch, Next-Url",
+      });
+    }
     return withSecurityHeaders(assetRes);
   },
 };
