@@ -1,0 +1,254 @@
+# 专题概念关系补录（消除全部 35 个孤立专题节点，使 95/95 专题在繁星图与局部关系图中贯通）
+relations:
+  # ==================== 总则与参与论、制裁论 ====================
+  - from: justification-principle
+    to: wrongfulness-essence
+    type: derived_from
+    description: 违法阻却的一般原理（法益衡量说 vs 社会相当性说）直接源于结果无价值论与行为无价值论的不法本质之争。
+
+  - from: justification-principle
+    to: self-defense
+    type: part_of
+    description: 正当防卫兼具个人保全与法确证双重原理，是对一般法益衡量原则的典型突破。
+
+  - from: successive-complicity
+    to: complicity-basis
+    type: derived_from
+    description: 中途加入的后行为人是否对先行行为的结果负责，取决于因果共犯论对物理与心理因果性的要求。
+
+  - from: successive-complicity
+    to: perpetration
+    type: part_of
+    description: 承继的共同正犯与承继的帮助犯在实行行为部分共同与归责范围上存在明显分歧。
+
+  - from: complicity-status
+    to: perpetration
+    type: derived_from
+    description: 无身份者与有身份者共同实施真正身份犯或不真正身份犯时，正犯与共犯的定性取决于违法身份与责任身份的区分。
+
+  - from: complicity-status
+    to: bribery-rechtsgut
+    type: symmetric
+    description: 国家工作人员与非国家工作人员勾结受贿或贪污时，共犯与身份规则直接决定主罪名与量刑档次。
+
+  - from: one-sided-complicity
+    to: complicity-basis
+    type: derived_from
+    description: 片面帮助犯之所以广受承认，是因为因果共犯论仅要求帮助行为与正犯法益侵害之间存在单向因果贡献。
+
+  - from: one-sided-complicity
+    to: perpetration
+    type: opposes
+    description: 共同正犯通常以双向意思联络为前提，片面共同正犯因此受到犯罪共同说与功能性行为支配论的强烈质疑。
+
+  - from: limitation
+    to: punishment-justification
+    type: derived_from
+    description: 追诉时效的正当性建立在需罚性随时间流逝而衰减的一般预防与特别预防考量之上。
+
+  - from: limitation
+    to: temporal-spatial-scope
+    type: symmetric
+    description: 追诉时效与刑法溯及力同属刑罚权时间界限，均检验法条修改能否不利溯及旧案。
+
+  # ==================== 分则：财产犯罪群 ====================
+  - from: theft-completion
+    to: theft-act
+    type: part_of
+    description: 盗窃既遂标准（控制说、失控说与失控加控制说）建立在对盗窃实行行为转移占有过程的刻画之上。
+
+  - from: theft-completion
+    to: possession
+    type: derived_from
+    description: 判断行为人是否已经取得控制、被害人是否已经失去支配，本质上是对刑法上占有变动时点的界定。
+
+  - from: possession
+    to: property-rechtsgut
+    type: derived_from
+    description: 刑法上占有的规范化与缓和化趋势，取决于盗窃罪保护法益究竟采本权说还是占有说。
+
+  - from: possession
+    to: embezzlement-object
+    type: symmetric
+    description: 财物尚处于他人占有时成立盗窃罪，脱离占有沦为遗忘物或由行为人代为保管时则转入侵占罪。
+
+  - from: appropriation-intent
+    to: subjective-unrecht
+    type: is_a
+    description: 非法占有目的是财产犯罪中典型的超过内心倾向（主观的违法要素），划清盗窃罪与不可罚使用盗窃、故意毁坏财物罪的界限。
+
+  - from: appropriation-intent
+    to: property-rechtsgut
+    type: derived_from
+    description: 利用意思与排除意思的内容设定，反映财产犯罪究竟保护所有权的利用权能还是单纯占有状态。
+
+  - from: illegal-cause-delivery
+    to: property-rechtsgut
+    type: derived_from
+    description: 不法原因给付物能否成为侵占罪或诈骗罪对象，直接检验民法无效给付关系与刑法违法性相对论的关系。
+
+  - from: illegal-cause-delivery
+    to: wrongfulness-essence
+    type: derived_from
+    description: 民法不保护不法原因给付返还请求权，刑法是否仍应处罚侵占或骗取该财物的行为，是违法一元论与相对论的经典试金案例。
+
+  - from: property-loss
+    to: property-rechtsgut
+    type: derived_from
+    description: 诈骗罪要求整体财产减损还是个别财产丧失，直接左右相当对价欺骗交易（如夸大宣传）是否构成诈骗罪。
+
+  - from: property-loss
+    to: fraud-disposal
+    type: part_of
+    description: 受骗人处分行为与最终财产损失之间必须具备直接关联，二者共同构成诈骗罪的核心客观结构。
+
+  - from: robbery-extended
+    to: robbery-stages
+    type: part_of
+    description: 事后转化抢劫与入户抢劫等法定加重情节，均与普通抢劫罪的着手、既遂及未遂形态判断紧密交织。
+
+  - from: robbery-extended
+    to: theft-act
+    type: derived_from
+    description: 事后抢劫以先行实施盗窃、诈骗、抢夺为前提，前提行为是否要求达到数额较大是实务核心分歧。
+
+  - from: rights-exercise
+    to: extortion-robbery-boundary
+    type: derived_from
+    description: 债权人以胁迫或举报方式索要到期合法债务时，权利行使抗辩决定其是正当维权、敲诈勒索还是强迫交易。
+
+  - from: rights-exercise
+    to: property-loss
+    type: symmetric
+    description: 若采整体财产说，实现到期合法债权通常未造成债务人整体财产减损，从而排除财产犯罪的成立。
+
+  - from: occupational-embezzlement
+    to: possession
+    type: derived_from
+    description: 区分民营企业员工构成职务侵占罪还是盗窃罪的关键，在于行为人是否基于职务便利在事实上或规范上占有单位财物。
+
+  - from: occupational-embezzlement
+    to: complicity-status
+    type: symmetric
+    description: 公司非国家工作人员与国家工作人员勾结侵吞单位财物时，决定成立职务侵占罪还是贪污罪共犯。
+
+  - from: theft-act
+    to: property-rechtsgut
+    type: derived_from
+    description: 盗窃行为究竟要求秘密窃取还是包含公开平和取财，直接划清盗窃罪与抢夺罪的构成要件分界。
+
+  - from: embezzlement-object
+    to: possession
+    type: derived_from
+    description: 遗忘物与遗失物、银行错转款项的定性之争，核心在于原占有人是否已丧失占有以及拾得人、收款人是否形成合法占有。
+
+  # ==================== 分则：人身、公共安全、经济、社会秩序与职务犯罪 ====================
+  - from: suicide-participation
+    to: victim-consent-risk
+    type: derived_from
+    description: 教唆、帮助他人自杀是否可罚，核心在于被害人生命处分自我决定权与共犯从属性原理的边界。
+
+  - from: suicide-participation
+    to: complicity-basis
+    type: part_of
+    description: 若自杀本身不具有构成要件该当性或违法性，依限制从属性说，单纯教唆帮助自杀难以直接以故意杀人罪共犯论处。
+
+  - from: hit-and-run
+    to: omission
+    type: derived_from
+    description: 交通肇事后逃逸致被害人未获救助而死亡，是先行行为产生救助保证人义务与不真正不作为犯归责的典型场景。
+
+  - from: hit-and-run
+    to: aggravated-result
+    type: is_a
+    description: 交通肇事「因逃逸致人死亡」属于结果加重犯，要求逃逸不作为与死亡结果之间存在直接因果关系。
+
+  - from: drunk-driving
+    to: endangerment-offenses
+    type: is_a
+    description: 醉酒型危险驾驶罪是典型的抽象危险犯，集中检验无实质危险时能否通过反证出罪。
+
+  - from: arson
+    to: endangerment-offenses
+    type: is_a
+    description: 放火罪既遂标准（独立燃烧说）与焚烧自己财物是否危及公共安全，是具体危险犯教义学的经典标杆。
+
+  - from: kidnapping
+    to: unlawful-detention
+    type: symmetric
+    description: 绑架罪与非法拘禁罪均以实力剥夺他人人身自由为基础，区分在于是否出于勒索财物或满足其他不法要求之目的。
+
+  - from: unlawful-detention
+    to: aggravated-result
+    type: part_of
+    description: 非法拘禁期间被害人跳楼自杀或逃跑摔伤的，需用因果关系与结果加重犯规则检验是否由拘禁人承担致死责任。
+
+  - from: abandonment
+    to: omission
+    type: is_a
+    description: 遗弃罪是真正不作为犯；当遗弃行为直接制造紧迫生命危险时，与不作为故意杀人罪形成区分。
+
+  - from: residential-trespass
+    to: victim-consent-risk
+    type: derived_from
+    description: 欺骗进入住宅是否构成非法侵入住宅罪，取决于法益关系错误说如何评价基于受骗作出的同意效力。
+
+  - from: marital-rape
+    to: justification-principle
+    type: derived_from
+    description: 婚内强奸的成立范围检验婚姻关系能否阻却强奸罪构成要件该当性或违法性。
+
+  - from: forcible-indecency
+    to: subjective-unrecht
+    type: part_of
+    description: 强制猥亵、侮辱罪是否要求主观上的性刺激或性满足倾向，是主观的违法要素理论在性犯罪中的具体检验。
+
+  - from: false-accusation
+    to: intent
+    type: derived_from
+    description: 诬告陷害罪是否容许未必故意（间接故意）以及夸大事实型举报的边界，直接受故意认识与意志要素理论支配。
+
+  - from: provocation-offense
+    to: legality
+    type: derived_from
+    description: 寻衅滋事罪因构成要件高度开放而被称为口袋罪，其「流氓动机」限定与网络言论边界集中考验明确性原则。
+
+  - from: perjury
+    to: wrongfulness-essence
+    type: derived_from
+    description: 伪证罪中「虚假」采客观真实说还是主观记忆说，体现不法判断的客观主义与主观主义分歧。
+
+  - from: self-harboring
+    to: expectability
+    type: derived_from
+    description: 犯罪人自己隐匿毁灭证据或教唆他人包庇自己为何通常不另罚，核心根据在于防御本能导致的缺乏期待可能性。
+
+  - from: drug-sale
+    to: commencement
+    type: part_of
+    description: 为贩卖而购入毒品属于贩卖毒品罪既遂还是未遂，以及代购毒品的出罪边界，检验毒品犯罪着手与既遂标准。
+
+  - from: money-laundering
+    to: concurrence-sentencing
+    type: derived_from
+    description: 刑法修正案（十一）将「自洗钱」入罪后，打破了传统不可罚的事后行为边界，重塑上游犯罪与洗钱罪的竞合规则。
+
+  - from: false-vat-invoice
+    to: endangerment-offenses
+    type: derived_from
+    description: 无骗税目的「对开」「环开」虚开增值税专用发票是否出罪，核心在于将其定性为行为犯还是目的犯、具体危险犯。
+
+  - from: bribery-rechtsgut
+    to: rechtsgut
+    type: is_a
+    description: 受贿罪保护法益之争（职务行为不可收买性说 vs 公正性说 vs 信赖保护说）直接决定斡旋受贿、事后受贿与期权受贿的入罪边界。
+
+  - from: bribery-benefit
+    to: bribery-rechtsgut
+    type: derived_from
+    description: 「为他人谋取利益」究属客观要件还是主观要素、感情投资与事后受贿如何评价，完全由受贿罪保护法益立场推导而来。
+
+  - from: misappropriation
+    to: appropriation-intent
+    type: opposes
+    description: 挪用公款罪以「暂时使用、意图归还」区别于贪污罪的「永久非法占有目的」，并围绕挪而未用与公款公用划定实行行为边界。

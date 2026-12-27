@@ -1,0 +1,467 @@
+# 分则罪名「此罪与彼罪」与「关联先决问题」增量补录（第二批：第三章破坏社会主义市场经济秩序罪剩余 71 罪 → 108/108 全覆盖）
+crimeSupplements:
+  # 第一节 生产、销售伪劣商品罪
+  - crime: crime-058
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-057
+        note: "生产、销售、提供假药罪属抽象危险犯（行为犯），无需致人伤害后果；本罪属结果犯，要求「对人体健康造成严重危害」。"
+      - crime: crime-056
+        note: "生产、销售劣药未造成严重危害但销售金额达到五万元以上的，依法以生产、销售伪劣产品罪定罪处罚。"
+
+  - crime: crime-059
+    issues: [q-concrete-danger-test, q-precautionary-criminalization]
+    related:
+      - crime: crime-057
+        note: "《刑法修正案（十一）》增设妨害药品管理罪，将未经批准进口境外合法上市药品等原「拟制假药」情形分离出来，要求「足以严重危害人体健康」的具体危险；真实假药仍适用第141条假药罪。"
+
+  - crime: crime-062
+    issues: [q-concrete-danger-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-056
+        note: "本罪要求达到「足以严重危害人体健康」的具体危险；未达该危险程度但销售金额满五万元的，依第149条按生产、销售伪劣产品罪论处。"
+
+  - crime: crime-063
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-056
+        note: "本罪特指电器、压力容器、易燃易爆产品等特定危及人身财产安全的产品且要求造成严重后果；未造成严重后果但销售金额满五万元的，按生产、销售伪劣产品罪处罚。"
+
+  - crime: crime-064
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-056
+        note: "生产、销售假农药、假兽药、假化肥、假种子使生产遭受较大损失的构成本罪；同时构成生产、销售伪劣产品罪的，依第149条择一重罪处罚。"
+
+  - crime: crime-065
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-056
+        note: "本罪以「造成严重后果」为成立要件；尚未造成严重后果但销售金额达到五万元以上的，以生产、销售伪劣产品罪追究。"
+
+  # 第二节 走私罪
+  - crime: crime-066
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-032
+        note: "逃避海关监管将武器、弹药运进或运出国（边）境的构成本罪；在境内非法制造、买卖、运输枪支弹药的构成第125条之罪。"
+      - crime: crime-075
+        note: "走私武器、弹药罪侵犯国家安全与违禁品管制，不以偷逃税额为要件；走私普通货物、物品罪以偷逃应缴税额较大为入罪门槛。"
+
+  - crime: crime-067
+    issues: [q-commencement, q-mistake-standard]
+    related:
+      - crime: crime-066
+        note: "同属第151条第1款重罪走私，按走私对象是核材料还是武器、弹药区分；行为人误将核材料当作普通金属走私的，在抽象事实认识错误范围内处理。"
+
+  - crime: crime-068
+    issues: [q-statutory-vs-ideal-concurrence, q-commencement]
+    related:
+      - crime: crime-092
+        note: "跨境逃避海关监管运输、携带、邮寄假币进出境的构成走私假币罪；在境内购买、出售、运输假币的构成第171条之罪。"
+      - crime: crime-091
+        note: "伪造货币后又自行走私出境的，应区分吸收与数罪并罚界限。"
+
+  - crime: crime-069
+    issues: [q-literal-boundary, q-commencement]
+    related:
+      - crime: crime-305
+        note: "在境内以牟利为目的倒卖国家禁止经营文物的构成倒卖文物罪；逃避海关监管将国家禁止出口的文物走私出境的构成本罪。"
+      - crime: crime-070
+        note: "二者均见于第151条第2款，限于「出境」方向（将国家禁止出口的文物或黄金白银等贵重金属走私出境）。"
+
+  - crime: crime-070
+    issues: [q-literal-boundary, q-commencement]
+    related:
+      - crime: crime-069
+        note: "本罪走私方向限定于国家禁止出口的黄金、白银和其他贵重金属走私出境；走私贵重金属入境偷逃关税的，按走私普通货物、物品罪论处。"
+
+  - crime: crime-071
+    issues: [q-mistake-of-law, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-327
+        note: "逃避海关监管跨境走私珍贵动物及其制品的构成本罪；在境内非法猎捕、杀害、收购、运输、出售的构成危害珍贵、濒危野生动物罪。"
+
+  - crime: crime-072
+    issues: [q-literal-boundary, q-mistake-of-law]
+    related:
+      - crime: crime-075
+        note: "走私国家禁止进出口的珍稀植物、疫区冻品等违禁货物物品构成本罪；走私非禁止进出口、仅需缴纳税款的普通货物物品构成第153条之罪。"
+
+  - crime: crime-073
+    issues: [q-su-exists, q-commencement]
+    related:
+      - crime: crime-355
+        note: "走私淫秽物品罪要求以「牟利或者传播为目的」逃避海关监管进出境；在境内制作、复制、贩卖、传播淫秽物品牟利的构成第363条之罪。"
+
+  - crime: crime-074
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-325
+        note: "逃避海关监管将境外固体废物、液态废物、气态废物运输进境的构成走私废物罪；未经批准擅自进口但未采取绕关、伪报等走私手段的，结合第339条第2款界分。"
+
+  # 第三节 妨害对公司、企业的管理秩序罪
+  - crime: crime-077
+    issues: [q-corp-possible, q-literal-boundary]
+    related:
+      - crime: crime-076
+        note: "虚报注册资本罪针对设立登记前欺骗登记机关虚报资本；本罪针对公司成立时未实际出资或成立后抽逃出资，且两罪现均仅适用于依法实行注册资本实缴登记制的公司。"
+
+  - crime: crime-078
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-079
+        note: "欺诈发行证券罪发生在股票、债券、存托凭证的首次公开发行或再融资发行文件中隐瞒重要事实或编造重大虚假内容；违规披露、不披露重要信息罪发生在上市后的持续信息披露阶段。"
+      - crime: crime-121
+        note: "若无真实经营意愿、纯以非法占有为目的借发行证券骗取巨额募集资金的，应考量集资诈骗罪。"
+
+  - crime: crime-081
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-080
+        note: "妨害清算罪发生在公司企业清算期间隐匿财产、虚构债务或未清偿前分配财产；本罪不限于清算期间，专门惩罚隐匿或故意销毁依法应当保存的会计凭证、账簿与财务报告。"
+
+  - crime: crime-082
+    issues: [q-corp-possible, q-fraud-whole-property]
+    related:
+      - crime: crime-080
+        note: "虚假破产罪通过隐匿财产、承担虚构债务等方式实施虚假破产程序严重损害债权人利益；妨害清算罪发生在公司解散后的清算程序而非破产程序。"
+
+  - crime: crime-085
+    issues: [q-bribery-rechtsgut, q-corp-possible]
+    related:
+      - crime: crime-084
+        note: "二者均见于第164条；向境内公司、企业非国家工作人员行贿的构成第1款对非国家工作人员行贿罪，为谋取不正当商业利益向外国公职人员或国际公共组织官员行贿的构成第2款本罪。"
+
+  - crime: crime-087
+    issues: [q-status-complicity, q-corporate-vs-employee-boundary]
+    related:
+      - crime: crime-086
+        note: "非法经营同类营业罪是利用职务便利自营或为他人经营与所任职公司同类营业；为亲友非法牟利罪是通过高价采购、低价出售或采购不合格商品向亲友经营单位输送利益。"
+      - crime: crime-377
+        note: "《刑法修正案（十二）》将本罪与第165条、第169条扩展涵盖民营企业人员；若国有企业工作人员直接虚拟交易将公款占为己有而非真实交易让利的，构成贪污罪。"
+
+  - crime: crime-088
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-393
+        note: "本罪主体为国有公司、企业、事业单位直接负责的主管人员；国家机关工作人员在签订、履行合同中失职被骗的构成第406条渎职罪。"
+
+  - crime: crime-089
+    issues: [q-status-complicity, q-corporate-vs-employee-boundary]
+    related:
+      - crime: crime-377
+        note: "徇私舞弊低价折股、出售公司资产罪是违规低价处置资产致使公司利益遭受重大损失，行为人未直接侵吞；若内外勾结将低价差额占为己有的，成立贪污罪或职务侵占罪。"
+
+  - crime: crime-090
+    issues: [q-status-complicity, q-corporate-vs-employee-boundary]
+    related:
+      - crime: crime-214
+        note: "上市公司董监高或实控人违背忠实义务，通过无偿提供资金、违规担保、非公允关联交易损害上市公司利益的构成本罪；直接非法占有公司财物的构成职务侵占罪。"
+
+  # 第四节 破坏金融管理秩序罪
+  - crime: crime-092
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-091
+        note: "伪造货币并出售或运输伪造货币的，依第171条第3款以伪造货币罪从重处罚，不数罪并罚；未参与伪造而单纯出售、购买、运输假币的构成本罪。"
+      - crime: crime-094
+        note: "购买假币后又使用的，依司法解释以购买假币罪从重处罚；无法查明假币来源而仅持有或使用的，构成持有、使用假币罪。"
+
+  - crime: crime-093
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-092
+        note: "银行或其他金融机构工作人员购买假币或利用职务便利以假币换取货币的适用本罪，法定刑较一般主体购买假币罪更重。"
+
+  - crime: crime-094
+    issues: [q-fraud-disposal-awareness, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-092
+        note: "出售、购买、运输假币罪处于假币流转上游，本罪作为兜底处罚无法查清来源的静态持有或以假币冒充真币使用行为。"
+      - crime: crime-212
+        note: "使用假币购物或兑现同时欺骗了相对人，属于法条竞合，优先适用特别法条使用假币罪而非普通诈骗罪。"
+
+  - crime: crime-095
+    issues: [q-literal-boundary, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-091
+        note: "在真币基础上通过剪贴、挖补、揭层、涂改改变面额或数量且保留原真币主要特征的构成变造货币罪；完全仿制或对真币彻底重印丧失原真币特征的构成伪造货币罪。"
+
+  - crime: crime-096
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-100
+        note: "未经批准擅自设立商业银行、证券交易所、期货交易所、保险公司等金融机构的构成本罪；未设立金融机构名义而向社会不特定公众变相吸储的构成非法吸收公众存款罪。"
+
+  - crime: crime-097
+    issues: [q-statutory-vs-ideal-concurrence, q-corp-possible]
+    related:
+      - crime: crime-224
+        note: "本罪是伪造、变造、买卖国家机关证件罪在金融机构经营许可证及批准文件领域的特别法条。"
+
+  - crime: crime-101
+    issues: [q-statutory-vs-ideal-concurrence, q-commencement]
+    related:
+      - crime: crime-123
+        note: "仅实施伪造、变造汇票、本票、支票、信用证、信用卡等金融票证行为的构成本罪；伪造后又亲自用于实施票据诈骗或信用卡诈骗的，属牵连犯择一重罪或依法定竞合规则处理。"
+
+  - crime: crime-102
+    issues: [q-abstract-danger-rebuttal, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-126
+        note: "明知是伪造的信用卡而持有、运输，或非法持有他人信用卡数量较大的构成本罪；进一步冒用或使用伪造信用卡骗取财物的构成信用卡诈骗罪。"
+      - crime: crime-103
+        note: "第177条之一第1款针对实体卡片管理秩序，第2款针对窃取、收买、非法提供他人信用卡信息资料。"
+
+  - crime: crime-103
+    issues: [q-data-rechtsgut-nature, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-197
+        note: "窃取、收买、非法提供他人信用卡信息资料（足以伪造或交易）的，优先适用本罪特别规定，不按一般侵犯公民个人信息罪处理。"
+
+  - crime: crime-104
+    issues: [q-statutory-vs-ideal-concurrence, q-commencement]
+    related:
+      - crime: crime-105
+        note: "同属第178条，按伪造、变造的对象是国库券等国家发行有价证券还是股票、公司企业债券区分。"
+      - crime: crime-127
+        note: "伪造国家有价证券后进而用于诈骗财物的，与有价证券诈骗罪构成牵连关系。"
+
+  - crime: crime-105
+    issues: [q-statutory-vs-ideal-concurrence, q-corp-possible]
+    related:
+      - crime: crime-104
+        note: "伪造、变造股票或公司、企业债券的适用第178条第2款本罪，区别于第1款国家有价证券。"
+
+  - crime: crime-106
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-100
+        note: "未经国家有关主管部门批准擅自公开发行股票或者公司、企业债券且数额巨大的构成本罪；以其他名义向社会公众非法集资的构成非法吸收公众存款罪。"
+
+  - crime: crime-108
+    issues: [q-status-complicity, q-literal-boundary]
+    related:
+      - crime: crime-107
+        note: "内幕交易罪针对证券、期货交易「内幕信息」；本罪（俗称「老鼠仓」）主体为金融机构从业人员，利用内幕信息以外的其他未公开信息（如基金建仓指令）违规交易或明示暗示他人交易。"
+
+  - crime: crime-109
+    issues: [q-causation-test, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-110
+        note: "本罪主体为一般主体，重在编造并传播影响证券期货交易的虚假信息扰乱市场；第181条第2款诱骗投资者买卖证券、期货合约罪主体限于证券期货交易所或中介机构从业人员。"
+      - crime: crime-111
+        note: "单纯编造传播虚假信息扰乱市场的构成本罪；若同时配合建仓反向交易牟利操纵价格的，可构成操纵证券、期货市场罪（抢帽子交易）。"
+
+  - crime: crime-110
+    issues: [q-status-complicity, q-fraud-disposal-awareness]
+    related:
+      - crime: crime-109
+        note: "主体限于交易所、证券公司、期货经纪公司及行业协会从业人员，故意提供虚假信息或伪造交易记录诱骗投资者交易造成严重后果。"
+
+  - crime: crime-112
+    issues: [q-corp-possible, q-status-complicity]
+    related:
+      - crime: crime-113
+        note: "同属第185条之一；商业银行、证券交易所、期货公司、基金信托等受托机构违背受托义务擅自运用客户资金的构成本罪（第1款），社保基金、住房公积金或保险公司等违规运用公众管理资金的构成违法运用资金罪（第2款）。"
+
+  - crime: crime-113
+    issues: [q-corp-possible, q-status-complicity]
+    related:
+      - crime: crime-112
+        note: "本罪（第185条之一第2款）针对社会保障基金管理机构、住房公积金管理机构及保险公司、保险资产管理公司违反规定运用资金。"
+
+  - crime: crime-115
+    issues: [q-status-complicity, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-114
+        note: "违法发放贷款罪针对合规账内资金的违规放贷；本罪针对银行等金融机构工作人员吸收客户资金故意不入账，用于非法拆借或发放贷款。"
+      - crime: crime-377
+        note: "若金融机构工作人员吸收客户资金不入账并非用于拆借放贷，而是直接据为己有的，应依身份构成贪污罪或职务侵占罪。"
+
+  - crime: crime-116
+    issues: [q-status-complicity, q-corp-possible]
+    related:
+      - crime: crime-117
+        note: "本罪针对银行等金融机构工作人员违反规定为他人出具信用证、保函、票据、存单、资信证明（故意犯罪）；第189条对违法票据承兑、付款、保证罪涵盖过失或疏于审查致使承兑付款造成重大损失。"
+
+  - crime: crime-117
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-116
+        note: "本罪发生在票据承兑、付款、保证环节，金融机构工作人员对违反票据法规定的票据予以承兑、付款或保证造成重大损失（主观上可包含过失）。"
+
+  - crime: crime-118
+    issues: [q-corp-possible, q-literal-boundary]
+    related:
+      - crime: crime-119
+        note: "逃汇罪主体限于公司、企业或其他单位，核心是将本应调回的境内外汇或境内自有外汇擅自存放、转移境外；骗购外汇罪主体不限于单位，核心是使用伪造变造凭证合同向外汇指定银行骗购外汇。"
+
+  - crime: crime-119
+    issues: [q-corp-possible, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-118
+        note: "1998年全国人大常委会单行刑法增设骗购外汇罪，与逃汇罪以是否使用欺骗手段向银行购买外汇为界分。"
+      - crime: crime-156
+        note: "倒买倒卖外汇或变相买卖外汇扰乱金融市场秩序的，按非法经营罪定罪处罚；使用伪造单证向银行骗购外汇的构成本罪。"
+
+  # 第五节 金融诈骗罪
+  - crime: crime-124
+    issues: [q-appropriation-intent-required, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-123
+        note: "二者同见于第194条；使用伪造变造汇票、本票、支票行骗的构成票据诈骗罪（第1款），使用伪造变造委托收款凭证、汇款凭证、银行存单等其他银行结算凭证行骗的构成金融凭证诈骗罪（第2款）。"
+
+  - crime: crime-125
+    issues: [q-appropriation-intent-required, q-fraud-disposal-awareness]
+    related:
+      - crime: crime-123
+        note: "票据诈骗罪针对汇票、本票、支票；信用证诈骗罪专门针对国际及国内贸易中的信用证及其附随单据。"
+      - crime: crime-099
+        note: "不以非法占有为目的、仅为融资周转欺骗银行开立信用证造成重大损失的，构成骗取票据承兑、金融票证罪（第175条之一），而非信用证诈骗罪。"
+
+  - crime: crime-127
+    issues: [q-appropriation-intent-required, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-104
+        note: "使用伪造、变造的国库券或者国家发行的其他有价证券进行诈骗活动的构成本罪；若同时伪造该有价证券的，应辨析牵连犯从一重处断。"
+
+  # 第六节 危害税收征管罪
+  - crime: crime-131
+    issues: [q-omission-equivalence, q-amount-element-or-opc]
+    related:
+      - crime: crime-129
+        note: "逃税罪通过欺骗、隐瞒手段进行虚假纳税申报或不申报；逃避追缴欠税罪的前提是已经欠缴应纳税款，行为人采取转移或隐匿财产手段致使税务机关无法追缴。"
+
+  - crime: crime-134
+    issues: [q-false-vat-no-tax-loss, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-133
+        note: "虚开增值税专用发票或者可用于骗取出口退税、抵扣税款的其他发票构成第205条重罪；虚开普通发票（不能抵扣税款）且情节严重的构成第205条之一虚开发票罪。"
+
+  - crime: crime-135
+    issues: [q-abstract-danger-rebuttal, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-136
+        note: "本罪对象是「伪造的」增值税专用发票；第207条非法出售增值税专用发票罪的对象是「真」增值税专用发票。"
+
+  - crime: crime-136
+    issues: [q-statutory-vs-ideal-concurrence, q-false-vat-no-tax-loss]
+    related:
+      - crime: crime-133
+        note: "出售空白真增值税专用发票的构成非法出售增值税专用发票罪；按对方要求填开虚假金额、税额后收取开票费出售的，构成虚开增值税专用发票罪。"
+
+  - crime: crime-137
+    issues: [q-statutory-vs-ideal-concurrence, q-false-vat-no-tax-loss]
+    related:
+      - crime: crime-133
+        note: "非法购买增值税专用发票或购买伪造的增值税专用发票后又虚开或者出售的，依照刑法第208条第2款分别以虚开增值税专用发票罪、出售伪造的增值税专用发票罪、非法出售增值税专用发票罪论处。"
+
+  - crime: crime-138
+    issues: [q-abstract-danger-rebuttal, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-135
+        note: "伪造增值税专用发票构成第206条；伪造、擅自制造或出售可用于骗取出口退税、抵扣税款的「其他」发票（如海关代征增值税专用缴款书等）构成第209条第1款本罪。"
+
+  - crime: crime-139
+    issues: [q-abstract-danger-rebuttal, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-138
+        note: "本罪（第209条第2款）对象是不能用于骗取出口退税、抵扣税款的普通发票；与第1款抵扣类发票在法定刑上梯度分明。"
+
+  - crime: crime-140
+    issues: [q-statutory-vs-ideal-concurrence, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-136
+        note: "第207条非法出售的对象是真增值税专用发票；本罪（第209条第3款）非法出售的对象是真抵扣税款、出口退税类其他发票。"
+
+  - crime: crime-141
+    issues: [q-statutory-vs-ideal-concurrence, q-abstract-danger-rebuttal]
+    related:
+      - crime: crime-134
+        note: "非法出售空白真普通发票构成第209条第4款本罪；填写虚假交易内容对外开具普通发票的构成第205条之一虚开发票罪。"
+
+  - crime: crime-142
+    issues: [q-abstract-danger-rebuttal, q-precautionary-criminalization]
+    related:
+      - crime: crime-139
+        note: "本罪属于持有型兜底罪名，惩罚明知是伪造的发票而静态持有、数量较大的行为；查明有出售或使用虚开行为的，按相应重罪处理。"
+
+  # 第七节 侵犯知识产权罪
+  - crime: crime-144
+    issues: [q-statutory-vs-ideal-concurrence, q-amount-element-or-opc]
+    related:
+      - crime: crime-143
+        note: "自行假冒注册商标并销售该假冒商品的，仅定假冒注册商标罪（销售行为被吸收）；明知是他人假冒注册商标的商品而予以销售的，构成销售假冒注册商标的商品罪。"
+
+  - crime: crime-145
+    issues: [q-commencement, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-143
+        note: "伪造、擅自制造或销售他人注册商标标识（未贴附于商品销售）的构成本罪；将标识贴附于同一种商品上假冒销售的构成假冒注册商标罪。"
+
+  - crime: crime-146
+    issues: [q-literal-boundary, q-amount-element-or-opc]
+    related:
+      - crime: crime-143
+        note: "单纯未经许可实施他人专利技术属于民事侵权而非本罪；只有在产品或包装上标注他人专利号等「假冒他人专利」行为情节严重时才构成本罪。"
+
+  - crime: crime-148
+    issues: [q-statutory-vs-ideal-concurrence, q-amount-element-or-opc]
+    related:
+      - crime: crime-147
+        note: "以营利为目的自行复制发行他人作品的构成侵犯著作权罪；未参与复制发行，仅明知是侵权复制品而销售、违法所得数额巨大或者有其他严重情节的构成本罪。"
+
+  - crime: crime-150
+    issues: [q-statutory-vs-ideal-concurrence, q-data-rechtsgut-nature]
+    related:
+      - crime: crime-149
+        note: "《刑法修正案（十一）》增设本罪；侵犯商业秘密罪（第219条）系结果犯（要求情节严重/损失门槛），而为境外机构、组织、人员窃取、刺探、收买、非法提供商业秘密的（第219条之一）属行为犯，无需以重大损失为前提。"
+      - crime: crime-011
+        note: "对象为商业秘密的构成第219条之一；对象为国家秘密或情报的构成第111条危害国家安全犯罪。"
+
+  # 第八节 扰乱市场秩序罪
+  - crime: crime-155
+    issues: [q-fraud-whole-property, q-statutory-vs-ideal-concurrence]
+    related:
+      - crime: crime-121
+        note: "传销活动以拉人头计酬、三层以上结构为核心，参与者往往明知返利机制并试图发展下线获利；若纯属虚构投资项目以非法占有为目的诈骗公众资金的，构成集资诈骗罪或诈骗罪。"
+      - crime: crime-156
+        note: "《刑法修正案（七）》将组织、领导传销活动行为从非法经营罪中独立出来单设第224条之一，且仅追究组织者、领导者刑事责任。"
+
+  - crime: crime-158
+    issues: [q-statutory-vs-ideal-concurrence, q-amount-element-or-opc]
+    related:
+      - crime: crime-159
+        note: "同属第227条；伪造或倒卖伪造的车票、船票、邮票或其他有价票证构成第1款本罪，高价倒卖「真」车票、船票情节严重的构成第2款倒卖车票、船票罪。"
+
+  - crime: crime-159
+    issues: [q-amount-element-or-opc, q-literal-boundary]
+    related:
+      - crime: crime-158
+        note: "倒卖真车票、船票情节严重的构成本罪；倒卖伪造票证的构成第227条第1款之罪。"
+
+  - crime: crime-160
+    issues: [q-statutory-vs-ideal-concurrence, q-corp-possible]
+    related:
+      - crime: crime-330
+        note: "本罪以牟利为目的非法转让、倒卖土地使用权（流转环节）；非法占用耕地、林地等农用地改变用途造成大量毁坏的构成第342条非法占用农用地罪。"
+
+  - crime: crime-161
+    issues: [q-status-complicity, q-comp-basis]
+    related:
+      - crime: crime-162
+        note: "二者同规定于第229条，主体均为承担资产评估、验资、会计、审计、法律服务、保荐、安全评价等职责的中介组织人员；故意提供虚假证明文件构成本罪，严重不负责任过失出具重大失实证明文件构成第229条第3款之罪。"
+
+  - crime: crime-162
+    issues: [q-neg-structure, q-status-complicity]
+    related:
+      - crime: crime-161
+        note: "提供虚假证明文件罪系故意犯罪；出具证明文件重大失实罪系过失犯罪，以「造成严重后果」为成立要件。"
+
+  - crime: crime-163
+    issues: [q-omission-equivalence, q-corp-possible]
+    related:
+      - crime: crime-413
+        note: "进出口经营者违反商检法规定逃避法定商品检验的构成逃避商检罪；商检机构工作人员徇私舞弊或失职的构成第412条商检渎职犯罪。"
