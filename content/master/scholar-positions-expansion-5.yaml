@@ -1,0 +1,315 @@
+# 大师个人独创立场与细微立场补录（第五批：+52 条，累计达 218 条，实现全站 122 / 122 学者 100% 覆盖）
+# 补齐其余全部 52 位刑法学与法哲学名家的核心教义学立场，使每位学者主页与「大师精细立场」题库皆具完整立场坐标
+
+scholarPositions:
+  - scholar: feuerbach
+    question: q-punish-basis
+    answer: general-prevention
+    deviatesFrom: classical-school
+    note: 费尔巴哈创立心理强制说，主张刑法典应当在犯罪发生前以明确的法定刑威吓抑制市民的犯罪冲动，借一般预防实现法秩序防卫，不同于康德与黑格尔纯粹面向过去的绝对报应论。
+
+  - scholar: hegel
+    question: q-punish-basis
+    answer: retribution
+    deviatesFrom: modern-school
+    note: 黑格尔在《法哲学原理》中提出「犯罪是对法的否定，刑罚是对否定的否定」，将刑罚理解为恢复法之必然性与尊重犯罪人理性人格的绝对报应，反对把人当成威吓他人的工具。
+
+  - scholar: jhering
+    question: q-objective-wrong
+    answer: objective
+    deviatesFrom: norm-violation
+    note: 耶林 1867 年在《罗马私法中的责任要素》中率先严格区分「客观的不法」与「主观的责任」，论证即便行为人缺乏主观过错，其客观违背法秩序的状态仍具违法性，由此奠定客观违法论基础。
+
+  - scholar: merkel-adolf
+    question: q-objective-wrong
+    answer: subjective
+    deviatesFrom: result-disvalue
+    note: 阿道夫·默克尔坚持命令说与主观违法论，认为法规范本质上是向具有理解与遵从能力的理性人发出的行为命令，因此不存在脱离责任能力与主观可归责性的纯粹客观违法。
+
+  - scholar: mayer-me
+    question: q-tatbestand-function
+    answer: unrecht-type
+    deviatesFrom: formal-interpretation
+    note: 迈耶在 1915 年《德国刑法总论》中以「烟与火」作喻，提出构成要件该当性是违法性的认识根据，打破贝林价值中立的构成要件观并推动新古典犯罪论体系成型。
+
+  - scholar: hegler
+    question: q-su-exists
+    answer: limited
+    deviatesFrom: dual-act-disvalue
+    note: 黑格勒于 1915 年系统发现目的犯、倾向犯与表现犯中的主观不法要素，打破古典体系「客观归不法、主观归责任」的绝对界限，但仍将其限定在特定例外犯罪类型之内。
+
+  - scholar: engisch
+    question: q-neg-structure
+    answer: new
+    deviatesFrom: psychological-culp
+    note: 恩吉施在 1930 年《故意与过失研究》中首次提炼「外在注意义务」概念，主张过失不法的核心在于行为在客观上违背了社会交往所需的注意义务，而非单纯的主观心理疏忽。
+
+  - scholar: henkel
+    question: q-expectability-system-place
+    answer: policy-safety-valve
+    deviatesFrom: normative-culp
+    note: 亨克尔认为期待可能性并非能够事先精准列举的封闭实体要件，而是司法者在极端困难情境中借一般规范评价加以调适的调节性原则，以避免僵化适用法条造成实质不公。
+
+  - scholar: gallas
+    question: q-unrecht-core
+    answer: dual
+    deviatesFrom: result-disvalue
+    note: 加拉斯立足战后二元的人的不法论，主张刑法不法不能仅归结为法益侵害结果，还必须包含行为人反规范的行为无价值，同时拒绝滑向完全忽视结果的一元主观主义。
+
+  - scholar: hirsch
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: strict-culpability
+    deviatesFrom: dual-act-disvalue
+    note: 希尔施终身捍卫韦尔策尔目的行为论与严格责任说，主张容许构成要件错误仍属于违法性认识错误范畴，不可回避时阻却责任、可回避时减轻责任，而非在构成要件阶层直接排除故意。
+
+  - scholar: jescheck
+    question: q-action-concept
+    answer: social
+    deviatesFrom: dual-act-disvalue
+    note: 耶塞克在《德国刑法教科书》中采取社会行为论，以「具有社会重要意义的人类举止」作为统一上位概念，既能涵盖故意作为，也能无障碍说明过失行为与不作为。
+
+  - scholar: luederssen
+    question: q-comp-variant
+    answer: pure
+    deviatesFrom: dual-act-disvalue
+    note: 吕德森在 1967 年《论共犯的处罚根据》中系统确立纯粹惹起说，认为教唆犯与帮助犯的可罚不法源于其自身独立侵害法益的行为，不应简单从属于正犯的不法评价。
+
+  - scholar: ono-seiichiro
+    question: q-tatbestand-function
+    answer: unrecht-schuld-type
+    deviatesFrom: formal-interpretation
+    note: 小野清一郎发展构成要件理论，主张构成要件不仅是违法类型，而且同时包含故意、过失等有责类型，并强调国民道义秩序对违法实质判断的约束作用。
+
+  - scholar: fukuda
+    question: q-action-concept
+    answer: final
+    deviatesFrom: result-disvalue
+    note: 福田平师从韦尔策尔后在日本系统推广目的行为论，认为刑法上的行为本质上是人类基于目的预见而操纵因果进程的活动，故故意应当直接定位为主观构成要件要素。
+
+  - scholar: okoshi
+    question: q-comp-variant
+    answer: mixed
+    deviatesFrom: dual-act-disvalue
+    note: 大越义久在《共犯的处罚根据》中系统论证混合惹起说，主张共犯的违法性既要求自身行为对法益侵害具有独立因果贡献，又必须以正犯实施符合构成要件的违法行为为前提。
+
+  - scholar: kant
+    question: q-desert-limit
+    answer: ground
+    deviatesFrom: deterrence
+    note: 康德在《道德形而上学》中以海岛居民解散比喻阐明绝对报应论：刑罚的正当根据只能是犯罪人业已实施的罪行本身，决不能把理性人仅仅当作威吓他人或实现社会效用的工具。
+
+  - scholar: buri
+    question: q-causation-test
+    answer: conditio
+    deviatesFrom: dual-act-disvalue
+    note: 冯·布里确立因果关系条件说（等价说），认为一切「无前者即无后者」的条件在因果贡献上完全等价，不存在客观上区分原因与条件的标准，并由此推导出主观共犯论。
+
+  - scholar: kries
+    question: q-adequacy-basis
+    answer: subjective
+    deviatesFrom: result-disvalue
+    note: 冯·克里斯 1888 年将概率论引入法学创立相当因果关系说，主张以行为人行为时已认识及一般能够认识的事实为基础，检验该行为在经验法则上是否显著提高了结果发生的客观可能性。
+
+  - scholar: larenz
+    question: q-causation-test
+    answer: imputation
+    deviatesFrom: monist-act-disvalue
+    note: 拉伦茨 1927 年在《黑格尔的归责理论与客观归责概念》中首次提出「客观归责」概念，主张唯有处于人类理性目的支配可能性范围内的事件，才可作为行为人的作品归责于其名下。
+
+  - scholar: honig
+    question: q-causation-test
+    answer: imputation
+    deviatesFrom: monist-act-disvalue
+    note: 霍尼希于 1930 年将客观归责理论正式引入刑法教义学，提出结果必须处于行为人「客观目的可支配性」之内，以此剔除纯属偶然的因果流程，奠定现代客观归责理论雏形。
+
+  - scholar: birkmeyer
+    question: q-school
+    answer: act
+    deviatesFrom: special-prevention
+    note: 比克迈尔在十九世纪末德国学派之争中代表后期古典学派坚决捍卫行为刑法，认为刑罚只能针对具体犯罪行为的罪责程度科处，反对李斯特以行为人危险性替代行为本身作为科刑基准。
+
+  - scholar: berner
+    question: q-defense-basis
+    answer: rechtsbewaehrung
+    deviatesFrom: result-disvalue
+    note: 贝尔纳以名言「法无须向不法让步」高度凝练正当防卫的法确证原理：防卫人面对不法侵害是在维护整个法秩序的效力，因此原则上不负向侵害人退避的义务。
+
+  - scholar: radbruch
+    question: q-legality-basis
+    answer: both
+    deviatesFrom: formal-interpretation
+    note: 拉德布鲁赫兼具罪刑法定安定性与实质正义关怀，晚年提出著名的拉德布鲁赫公式：通常情形下实定法的法安定性优先，但当制定法背离正义达到不可容忍的程度时，极端的恶法不具备法的效力。
+
+  - scholar: miyamoto
+    question: q-objective-wrong
+    answer: subjective
+    deviatesFrom: result-disvalue
+    note: 宫本英脩主张以规范命令为本位的主观违法论，同时一贯坚持刑法谦抑主义，认为刑罚只能作为补充手段在确有必要时谨慎介入市民生活。
+
+  - scholar: saeki-chihiro
+    question: q-expectability
+    answer: yes
+    deviatesFrom: psychological-culp
+    note: 佐伯千仞在日本系统阐发期待可能性理论，主张在法律未明文规定的极端处境下，只要客观上不能期待一般人实施适法行为，即可作为超法规责任阻却事由免除行为人的刑事责任。
+
+  - scholar: bentham
+    question: q-punish-basis
+    answer: general-prevention
+    deviatesFrom: classical-school
+    note: 边沁在《道德与立法原理导论》中指出，一切刑罚本身皆为痛苦与恶，唯有当所施加的刑罚能够借威慑预防更大的未来犯罪恶害、增进社会整体功利时，刑罚方具备正当性。
+
+  - scholar: honore
+    question: q-intervening-act
+    answer: free-act
+    deviatesFrom: adequate-causation
+    note: 奥诺尔与哈特在《法律中的因果关系》中立足常识因果分析指出，当第三人或被害人实施自由、故意且知情的介入行为时，通常应阻断先前行为人对最终结果的因果归责。
+
+  - scholar: von-hirsch
+    question: q-desert-limit
+    answer: ground
+    deviatesFrom: special-prevention
+    note: 冯·赫希倡导「相称报应（just deserts）」量刑理论，主张刑罚严厉程度必须与行为客观危害及主观可责性严格成比例，坚决反对以矫治或威慑为由对轻罪科处不定期重刑。
+
+  - scholar: martinson
+    question: q-punish-basis
+    answer: retribution
+    deviatesFrom: modern-school
+    note: 马丁森 1974 年系统评估二百余项监狱矫正研究项目后指出，强制改造措施并未展现出稳定降低再犯率的普遍效果，由此动摇了单纯依赖特别预防与不定期刑的矫正乐观主义。
+
+  - scholar: jc-smith
+    question: q-cl-impossible
+    answer: punish
+    deviatesFrom: cl-objectivism
+    note: J. C. 史密斯长期捍卫英国《1981 年刑事未遂法》及 R v Shivpuri 判例确立的主观主义未遂立场，主张只要行为人基于其认识到的事实意图实施犯罪，即便客观上属于事实不能犯仍应成立未遂。
+
+  - scholar: gardner
+    question: q-cl-justification-nature
+    answer: reasons
+    deviatesFrom: cl-objectivism
+    note: 加德纳在《正当化与理由》中提出，正当化抗辩并非仅仅要求行为在客观结果上合算（deeds），而是要求行为人受正当理由引导而行动，由此在实践理性层面严密界分正当化与免责。
+
+  - scholar: holmes
+    question: q-cl-recklessness
+    answer: objective
+    deviatesFrom: cl-subjectivism
+    note: 霍姆斯在《普通法》中论证普通法刑事责任标准具有外在化与客观化趋向：刑法无法完全查知个体私密心态，而应以外在标准衡量理性普通人在同等情境下能否预见风险。
+
+  - scholar: wechsler
+    question: q-insanity-test
+    answer: mpc
+    deviatesFrom: cl-objectivism
+    note: 韦克斯勒作为美国《模范刑法典》首席起草人，主张以兼顾认知缺陷与意志控制缺陷的「实质能力标准」替代过分狭隘的麦诺顿规则，并建立四层级法定罪过体系以提升罪刑明确性。
+
+  - scholar: ferzan
+    question: q-cl-result-relevance
+    answer: irrelevant
+    deviatesFrom: cl-objectivism
+    note: 费尔赞与亚历山大合著《犯罪与可责性》，主张刑事可责性完全取决于行为人有意识地释放不容许风险的主观抉择，危害结果是否凑巧发生属于道德运气，原则上不应左右惩罚轻重。
+
+  - scholar: stratenwerth
+    question: q-unrecht-core
+    answer: dual
+    deviatesFrom: result-disvalue
+    note: 施特拉腾韦特在承继韦尔策尔学脉的同时摒弃僵化存在论前提，转向规范导向的二元不法观，既要求考量行为规范违反与法益侵害结果，又对抽象危险犯和风险刑法扩张保持高度警惕。
+
+  - scholar: maurach
+    question: q-culp-essence
+    answer: normative
+    deviatesFrom: special-prevention
+    note: 毛拉赫在责任论内部细分「行为答责性」与狭义「责任」，先以一般人的规范遵守能力审查避险过当等典型免责事由，再就行为人个别可谴责性作规范评判，深化了规范责任论的层次。
+
+  - scholar: naito
+    question: q-norm-type
+    answer: evaluation
+    deviatesFrom: dual-act-disvalue
+    note: 内藤谦在违法本质上坚定站在结果无价值论立场，认为刑法规范首先表现为对客观法益侵害状态的评价规范，唯有在确认客观法益受侵害或威胁后，才能进一步展开责任层面的非难。
+
+  - scholar: sone
+    question: q-unrecht-core
+    answer: result
+    deviatesFrom: norm-violation
+    note: 曾根威彦坚持彻底的一元结果无价值论，主张法益侵害或具体危险是违法性的唯一实质根据，反对借行为无价值或伦理规范维护之名提前处罚尚未造成客观法益危险的行为。
+
+  - scholar: nakayama
+    question: q-task
+    answer: rechtsgut
+    deviatesFrom: monist-act-disvalue
+    note: 中山研一延续京都学派自由主义与结果无价值传统，主张刑法的正当任务严格限于保护具体、可验证的法益，反对以维系道德伦理或行政管理便利为由扩张处罚边界。
+
+  - scholar: zhao-bingzhi
+    question: q-system-structure
+    answer: four-elements
+    deviatesFrom: dual-act-disvalue
+    note: 赵秉志主张结合中国刑法立法体例与司法实务习惯坚持并完善四要件犯罪构成体系，认为通过内部教义学精细化改良即可吸收三阶层合理要素，无须全盘推倒本土既有体系。
+
+  - scholar: han-zhongmo
+    question: q-system-structure
+    answer: tripartite
+    deviatesFrom: result-disvalue
+    note: 韩忠谟在《刑法原理》中系统整理并确立大陆法系构成要件该当性、违法性与有责性三阶层审查逻辑，推动台湾地区刑法学从传统注疏转向体系化阶层教义学。
+
+  - scholar: blackstone
+    question: q-legality-basis
+    answer: liberal
+    deviatesFrom: substantive-interpretation
+    note: 布莱克斯通在《英国法释义》第四卷中以自由保障为核心阐发罪刑法定与严格证明精神，提出著名的「宁纵十恶、不枉一无辜」比率，成为英美刑法限制国家刑罚权的经典准则。
+
+  - scholar: stephen
+    question: q-harm
+    answer: moralism
+    deviatesFrom: rechtsgut-protection
+    note: 斯蒂芬在《自由、平等、博爱》中批评密尔的纯粹伤害原则过于单薄，认为刑法除了防范有形危害外，还正当承担着以法律形式表达社会对严重恶行之道德谴责与维系公共伦理的功能。
+
+  - scholar: ma-kechang
+    question: q-system-structure
+    answer: four-elements
+    deviatesFrom: dual-act-disvalue
+    note: 马克昌主编《犯罪通论》奠定中国传统四要件犯罪构成教学体系，同时在《比较刑法原理》中系统译介德日三阶层理论，主张在立足本土四要件框架的前提下汲取阶层论的精细辨析方法。
+
+  - scholar: chu-huaizhi
+    question: q-precautionary-criminalization
+    answer: strict-rechtsgut-limit
+    deviatesFrom: norm-violation
+    note: 储槐植首倡「刑事一体化」与「严而不厉」的刑法结构观，同时强调刑法在社会治理中的最后手段性，反对单纯通过加重法定刑或盲目增设口袋罪来替代前端行政与社会治理。
+
+  - scholar: cai-dunming
+    question: q-intent-essence
+    answer: volition
+    deviatesFrom: result-disvalue
+    note: 蔡墩铭在台湾地区系统阐发犯罪故意论，坚持故意由认识要素与意欲要素共同构成，区分未必故意与有认识过失的核心标尺在于行为人对危害结果的发生是否持容任心态。
+
+  - scholar: chen-ziping
+    question: q-commencement
+    answer: material-act
+    deviatesFrom: result-disvalue
+    note: 陈子平结合日本二元行为无价值与台湾实务，主张以实行行为本身是否开始显现侵害法益的现实紧迫危险作为着手标准，兼顾法益保护与罪刑法定明确性，防止着手认定过分提前。
+
+  - scholar: xue-zhiren
+    question: q-desert-limit
+    answer: upper-limit
+    deviatesFrom: retributivism
+    note: 薛智仁从宪法比例原则重构量刑教义学，主张罪责应严格构成刑罚的上限天花板，一般预防与特别预防目的均不得突破罪责相当框架而对行为人施加过度制裁。
+
+  - scholar: saeki-hitoshi
+    question: q-deceptive-consent
+    answer: rechtsgut-error
+    deviatesFrom: cl-subjectivism
+    note: 佐伯仁志在欺骗同意问题上系统发展法益关系错误说，认为唯有欺骗使被害人对所处分法益的种类、范围或本质利益陷入认识错误时同意方告无效，单纯外围动机受骗原则上不阻却同意效力。
+
+  - scholar: hashizume
+    question: q-defense-proportionality
+    answer: necessity-plus
+    deviatesFrom: result-disvalue
+    note: 桥爪隆围绕正当防卫急迫性与相当性提出精细审查框架：防卫所保全法益虽无须绝对大于所损法益，但防卫手段必须在制止侵害的必要范围内具有客观相当性，并须细致排除自招侵害情形下的急迫性。
+
+  - scholar: takahashi-norio
+    question: q-unrecht-core
+    answer: dual
+    deviatesFrom: result-disvalue
+    note: 高桥则夫从规范沟通理论重构二元行为无价值论，主张犯罪不仅是法益受损的物理事实，更是对维系市民共处之行为规范的沟通性否定，因而在未遂与共犯不法上强调行为与结果的双重评价。
+
+  - scholar: otani-minoru
+    question: q-action-concept
+    answer: social
+    deviatesFrom: result-disvalue
+    note: 大谷实代表战后日本规范的二元行为无价值通说，以社会行为论与社会相当性为轴心，主张构成要件与违法性判断应结合法益侵害结果与行为是否逸脱社会生活容许的相当范围一并衡量。

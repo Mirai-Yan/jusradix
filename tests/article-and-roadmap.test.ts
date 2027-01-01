@@ -61,9 +61,12 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues; all 61 flagship core crimes have >=3 structured elements
     expect(db.crimes.length).toBe(448);
     expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(45);
+    const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
+    expect(coreCrimes.length).toBeGreaterThanOrEqual(61);
+    expect(coreCrimes.every((c) => c.elements.length >= 3)).toBe(true);
     expect(
       db.crimes.every(
         (c) =>
@@ -118,16 +121,21 @@ describe("knowledge-base completeness invariants", () => {
       }
     }
 
-    // 122/122 scholars have deep bios (>=95 chars), verified links, and representative works; >=123 works have verified URLs & >=165 master scholarPositions & >=310 terms
+    // 122/122 scholars have deep bios (>=95 chars), verified links, representative works, and >=1 master scholarPosition; >=123 works have verified URLs & >=218 scholarPositions & >=310 terms
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
+    const scholarsWithSp = new Set(db.scholarPositions.map((sp) => sp.scholar));
     expect(
       db.scholars.every(
-        (s) => (s.bio?.length ?? 0) >= 95 && (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id),
+        (s) =>
+          (s.bio?.length ?? 0) >= 95 &&
+          (s.links?.length ?? 0) > 0 &&
+          scholarsWithWorks.has(s.id) &&
+          scholarsWithSp.has(s.id),
       ),
     ).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
     expect(db.positions.length).toBeGreaterThanOrEqual(640);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(165);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(218);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(310);
