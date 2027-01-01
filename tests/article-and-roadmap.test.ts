@@ -118,9 +118,13 @@ describe("knowledge-base completeness invariants", () => {
       }
     }
 
-    // 122/122 scholars have verified links and representative works; >=123 works have verified URLs & >=100 master scholarPositions & >=310 terms
+    // 122/122 scholars have deep bios (>=95 chars), verified links, and representative works; >=123 works have verified URLs & >=165 master scholarPositions & >=310 terms
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
-    expect(db.scholars.every((s) => (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id))).toBe(true);
+    expect(
+      db.scholars.every(
+        (s) => (s.bio?.length ?? 0) >= 95 && (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id),
+      ),
+    ).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
     expect(db.positions.length).toBeGreaterThanOrEqual(640);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(165);

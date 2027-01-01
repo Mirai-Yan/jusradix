@@ -3,9 +3,11 @@
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
+import type { GlobalSearchEntry } from "@/app/search-index.json/route";
 import type { Bundle } from "@/lib/bundle";
 import { aiPost } from "@/lib/ai/client";
 import type { AskResult } from "@/lib/ai/schemas";
+import { scoreSearchMatch } from "@/lib/pinyin-lite";
 import { MATCH_THRESHOLD, makeSearcher } from "@/lib/search";
 import { LibraryAskSlot } from "./LibraryAsk";
 import QuestionWorkbench from "./QuestionWorkbench";
@@ -15,22 +17,24 @@ import { IconAlert, IconSparkle } from "./icons";
 
 const STARTER_GROUPS = [
   {
-    label: "犯罪论基础",
-    items: ["行为无价值和结果无价值", "因果关系中的介入因素", "法人能否犯罪"],
+    label: "犯罪论与阶层",
+    items: ["行为无价值和结果无价值", "因果关系中的介入因素", "被害人承诺重伤红线"],
   },
   {
-    label: "正当化与错误",
+    label: "防卫、避险与错误",
     items: ["偶然防卫怎么处理", "防卫过当", "打击错误"],
   },
   {
     label: "未遂与共犯",
-    items: ["向空床开枪是未遂还是不能犯", "中止的自动性", "陷害教唆"],
+    items: ["向空床开枪是未遂还是不能犯", "承继的共同正犯", "共犯的脱离"],
   },
   {
-    label: "分则与比较法",
-    items: ["污染环境罪的因果关系", "盗窃与诈骗如何区分", "Shivpuri"],
+    label: "分则与前沿实务",
+    items: ["盗窃与诈骗如何区分", "帮信罪", "自洗钱"],
   },
 ];
+
+let cachedAskSearchIndex: GlobalSearchEntry[] | null = null;
 
 
 export default function AskClient({ bundle }: { bundle?: Bundle }) {
@@ -44,39 +48,75 @@ function AskClientInner({ bundle }: { bundle: Bundle }) {
   const q = params.get("q") ?? "";
   const picked = params.get("id");
   const [draft, setDraft] = useState(q);
+  const [globalIdx, setGlobalIdx] = useState<GlobalSearchEntry[]>(cachedAskSearchIndex ?? []);
   useEffect(() => setDraft(q), [q]);
+
+  // 有检索词时按需加载轻量全站检索索引（448 罪、27 经典案、22 光谱），与 ⌘K 共享同一份静态 JSON
+  useEffect(() => {
+    if (!q.trim() || cachedAskSearchIndex) return;
+    fetch("/search-index.json")
+      .then((r) => (r.ok ? r.json() : []))
+      .then((data: GlobalSearchEntry[]) => {
+        cachedAskSearchIndex = data;
+        setGlobalIdx(data);
+      })
+      .catch(() => {});
+  }, [q]);
 
   const search = useMemo(() => makeSearcher(bundle.questions, bundle.concepts), [bundle]);
   const hits = useMemo(() => (q ? search(q) : []), [q, search]);
   const matched = hits.length > 0 && hits[0].score <= MATCH_THRESHOLD;
   const selected = picked ?? (matched ? hits[0].question.id : null);
 
-  // 同步检索匹配的专题与学者，避免用户搜人名/专题名时落空
+  // 同步检索匹配的罪名、经典案、专题、学者、术语（覆盖首页追问框直搜条文号、罪名或经典案名）
   const directLinks = useMemo(() => {
     const s = q.trim().toLowerCase();
     if (!s) return [];
-    const out: { kind: "专题" | "学者" | "术语"; label: string; sub?: string; href: string }[] = [];
+    const out: { kind: "罪名" | "案例" | "专题" | "学者" | "术语"; label: string; sub?: string; href: string }[] = [];
+    const seenHref = new Set<string>();
+    const push = (item: (typeof out)[number]) => {
+      if (seenHref.has(item.href)) return;
+      seenHref.add(item.href);
+      out.push(item);
+    };
+
+    if (globalIdx.length > 0) {
+      const scored: { e: GlobalSearchEntry; sc: number }[] = [];
+      for (const e of globalIdx) {
+        if (e.k === "问题" || e.k === "著作") continue;
+        const sc = scoreSearchMatch(e, s);
+        if (sc > 0) scored.push({ e, sc });
+      }
+      scored.sort((a, b) => b.sc - a.sc);
+      for (const { e } of scored.slice(0, 10)) {
+        if (e.k === "罪名" || e.k === "案例" || e.k === "专题" || e.k === "学者" || e.k === "术语") {
+          push({ kind: e.k, label: e.t, sub: e.m, href: e.h });
+        }
+      }
+      if (out.length > 0) return out;
+    }
+
     for (const c of bundle.concepts) {
       const hay = `${c.name} ${c.original.de ?? ""} ${c.original.ja ?? ""} ${c.original.en ?? ""}`.toLowerCase();
       if (hay.includes(s)) {
-        out.push({ kind: "专题", label: c.name, href: `/concept/${c.id}/` });
+        push({ kind: "专题", label: c.name, href: `/concept/${c.id}/` });
       }
       if (out.length >= 4) break;
     }
     for (const sc of bundle.scholars) {
       if (sc.name.toLowerCase().includes(s) || sc.id.toLowerCase().includes(s)) {
-        out.push({ kind: "学者", label: sc.name, href: `/scholar/${sc.id}/` });
+        push({ kind: "学者", label: sc.name, href: `/scholar/${sc.id}/` });
       }
       if (out.length >= 7) break;
     }
     for (const tm of bundle.terms) {
       if (tm.term.toLowerCase().includes(s) && tm.concept) {
-        out.push({ kind: "术语", label: tm.term, sub: tm.short, href: `/concept/${tm.concept}/` });
+        push({ kind: "术语", label: tm.term, sub: tm.short, href: `/concept/${tm.concept}/` });
       }
       if (out.length >= 9) break;
     }
     return out;
-  }, [q, bundle]);
+  }, [q, bundle, globalIdx]);
 
   const go = (query: string, id?: string) => {
     const sp = new URLSearchParams();
@@ -151,25 +191,36 @@ function AskClientInner({ bundle }: { bundle: Bundle }) {
       )}
 
       {q && directLinks.length > 0 && (
-        <div className="flex flex-wrap items-center gap-2 text-xs">
-          <span className="text-ink-3">直达条目</span>
-          {directLinks.map((d) => (
-            <Link
-              key={`${d.kind}-${d.href}-${d.label}`}
-              href={d.href}
-              className="glass-pill inline-flex items-center gap-1.5 rounded-full px-3 py-1 text-ink-2 hover:text-ink"
-            >
-              <span className="text-[10px] text-ink-3">{d.kind}</span>
-              <span className="font-serif text-ink">{d.label}</span>
-              <span aria-hidden className="opacity-60">↗</span>
-            </Link>
-          ))}
+        <div className="glass-card rounded-2xl p-4">
+          <div className="mb-2.5 flex items-center gap-2 text-xs text-ink-3">
+            <span>直达站内条目</span>
+            <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+            <span>罪名、经典案、专题与学者</span>
+          </div>
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            {directLinks.map((d) => (
+              <Link
+                key={`${d.kind}-${d.href}-${d.label}`}
+                href={d.href}
+                className="glass-pill inline-flex items-center rounded-full px-3 py-1.5 text-ink-2 hover:text-ink"
+              >
+                <span className="text-[10px] text-ink-3">{d.kind}</span>
+                <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-serif text-ink">{d.label}</span>
+                <span aria-hidden className="ml-1.5 opacity-60">↗</span>
+              </Link>
+            ))}
+          </div>
         </div>
       )}
 
       {q && !matched && (
         <div className="card p-4">
-          <p className="font-medium">这个问题还没有收录。</p>
+          <p className="font-medium">
+            {directLinks.length > 0
+              ? "已为你找到上方直达条目；如需针对这句话起草独立先决问题树，也可交给 AI 拆解。"
+              : "这个问题还没有收录。"}
+          </p>
           <p className="mt-1 text-sm text-ink-3">
             可以交给 AI：它会先在库中寻找相关的问题，再为这个问题起草一棵标着「AI 推测」的先决问题树，审核后可以存入库中。
           </p>

@@ -111,6 +111,43 @@ function ConceptQuickCheckInner({
     }
   };
 
+  // 键盘快捷键：答题前 1-4 选选项；答后 1-4 标记 FSRS 掌握度并进入下一题
+  useEffect(() => {
+    if (!round || idx >= round.length) return;
+    const cur = round[idx];
+    const onKey = (e: KeyboardEvent) => {
+      const tag = (e.target as HTMLElement | null)?.tagName;
+      if (tag === "INPUT" || tag === "TEXTAREA" || tag === "SELECT") return;
+      if (e.metaKey || e.ctrlKey || e.altKey) return;
+      const num = Number(e.key);
+      if (num >= 1 && num <= 4) {
+        if (chosen === null) {
+          const opt = cur.options[num - 1];
+          if (opt) {
+            e.preventDefault();
+            setChosen(opt.id);
+            setResults((r) => [...r, opt.id === cur.correct]);
+          }
+        } else {
+          const r = RATINGS[num - 1];
+          if (r) {
+            e.preventDefault();
+            const nextStore: SrsStore = {
+              ...srs,
+              [cur.id]: scheduleSrsCard(srs[cur.id], cur.id, r.rating, Date.now(), cur.area),
+            };
+            setSrs(nextStore);
+            writeSrsStore(nextStore);
+            setIdx((n) => n + 1);
+            setChosen(null);
+          }
+        }
+      }
+    };
+    window.addEventListener("keydown", onKey);
+    return () => window.removeEventListener("keydown", onKey);
+  }, [round, idx, chosen, srs]);
+
   if (pool.length === 0) {
     return (
       <div className="glass-card rounded-2xl p-6 text-sm text-ink-2">
