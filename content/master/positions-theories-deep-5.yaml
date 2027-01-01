@@ -1,0 +1,588 @@
+# 总分论高频问题多步推演立场深化补录（第五批：+65 条，全库推演立场达 755 条）
+# 全面补强 65 道核心总分论争议问题的第三/第四学派推演链，丰富 /lens/ 透镜与 /practice/ 题库推演深度
+
+positions:
+  - theory: norm-violation
+    question: q-paternalism-offense-limit
+    answer: hard-paternalism-allowed
+    derivation:
+      - 刑法不仅消极防范物理意义上的他人伤害，也肩负维护共同体基本伦理规范与公共秩序稳定的任务。
+      - 对严重冲击公序良俗或重大自我毁灭行为（如自愿重伤、硬毒品滥用），国家在必要限度内介入具有规范正当性。
+    scholars: [stephen, jakobs]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-putative-defense-negligence-check
+    answer: objective-situated-person
+    derivation:
+      - 假想防卫因欠缺实际正在进行的不法侵害而不阻却客观违法，但其阻却故意后应否成立过失犯罪须严格检验注意义务。
+      - 应当立足防卫人当时所处突发恐慌情境，以理性一般人在同等惊惶条件下能否识破误判作为过失基准，避免事后诸葛亮苛责。
+    scholars: [zhang-mingkai, hirano]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-sealed-container-possession
+    answer: split-box-and-contents
+    derivation:
+      - 刑法上的占有是社会一般观念下的事实支配，而非民法抽象所有权。
+      - 委托人特意给皮箱加锁贴封并带走钥匙，清晰表明其保留了对箱内财物的排他支配，故受托人撬锁取走内容物构成打破他人占有的盗窃罪。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-deceptive-suicide-indirect
+    answer: broad-deception-homicide
+    derivation:
+      - 生命法益具有最高规范位阶，凡行为人蓄意利用虚假信息操控被害人陷入绝望并诱使其自杀，即已在规范意义上支配了死亡结果。
+      - 不宜以「仅属动机错误」轻易放纵恶意设局诱骗他人轻生的行为。
+    scholars: [zhou-guangquan]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-aiding-cybercrime-knowledge
+    answer: objective-abnormal-plus-knowledge
+    derivation:
+      - 帮信罪高发背景下，必须防止仅凭「低价卖卡」或普通技术对接便机械推定概括明知。
+      - 唯有结合异常高额报酬、频繁更换加密通讯、被提示风险后继续提供等客观异常情形综合印证概括明知，方能兼顾打击电诈与罪责底线。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-causal-deviation-test
+    answer: objective-imputation
+    derivation:
+      - 因果流程偏离是否阻却故意既遂，不能停留在模糊的「一般生活经验」感觉，而须追问现实发生的致死路径是否仍属于实行行为创设的典型法益侵害危险之现实化。
+      - 若介入异常独立风险导致死亡，则阻断故意既遂归责而改论未遂。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-putative-just-complicity
+    answer: indirect-perpetration-only
+    derivation:
+      - 按严格限制责任说（或二阶层体系），误以为存在正当防卫前提的假想防卫人欠缺故意不法，不存在可供共犯从属的故意违法正犯。
+      - 因此明知真相却故意递刀利用假想防卫人杀人的幕后人，应直接作为利用无故意工具的间接正犯追责。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-putative-just-double-error
+    answer: fact-error-first
+    derivation:
+      - 当行为人既误认存在不法侵害又在反击限度上发生误判时，若一概归入禁止错误将导致严苛重罚。
+      - 应分步先剥离其对假想侵害事实的认识错误，再结合防卫过当或恐惧惊慌免责机制精确衡量预防必要性与罪责程度。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-expectability-standard
+    answer: average-person
+    derivation:
+      - 若完全采行为人本人标准，凡已犯罪者均可声称当时自己做不到适法行为，将掏空刑法规范约束力；纯国家标准又过于抽象冰冷。
+      - 以置身行为人具体处境下的通常理性人能否期待其选择适法行为作为标尺，方能兼顾规范安定与人道宽宥。
+    scholars: [saeki-chihiro, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-expectability-domestic
+    answer: flexible-equity
+    derivation:
+      - 面对长期家暴反杀或亲属绝境藏匿等极端人伦困境，除审视正当防卫要件外，应对期待可能性作为实质出罪与大幅减轻责任的调节机制保持开放。
+      - 防止机械套用僵硬条文造成严重背离国民法感情的酷刑。
+    scholars: [zhang-mingkai, saeki-chihiro]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-defense-against-excused
+    answer: restricted-social-ethics
+    derivation:
+      - 处于免责紧急避险或精神障碍中的侵害人所实施的行为在客观上仍违反法秩序，故被害人原则上保有正当防卫权。
+      - 但因侵害人主观无责、法确证需求大幅减弱，防卫人负有先退避、求助或优先采取防御性克制手段的社会伦理义务。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-neutral-aiding-subjective-tier
+    answer: include-if-specific-risk
+    derivation:
+      - 中立职业帮助不能全盘以主观未必故意一概入罪，也不能彻底放纵明知高风险犯罪仍大肆供货牟利的行为。
+      - 唯有在客观上行为人的商品或服务显著升高了特定犯罪的法益侵害紧迫危险且主观具有明确认知时，方可成立帮助犯。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-neutral-aiding-platform
+    answer: duty-to-verify-notice
+    derivation:
+      - 互联网平台面向海量用户提供通用接入与存储服务，刑法第 286 条之一已明文确立「经监管部门责令采取改正措施而拒不改正」的行政前置红线。
+      - 除平台主动参与黑产运营外，原则上应恪守通知—整改前置机制以保护技术中立。
+    scholars: [chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-complicity-withdrawal-stage
+    answer: uniform-causal-cut
+    derivation:
+      - 共犯脱离与既遂归责的本质纽带是因果力，而非共犯人内部角色头衔或主观悔意深浅。
+      - 无论着手前还是着手后，只要退出者确实消除了自身先前物理与心理贡献对后续既遂结果的因果促进力，即切断既遂归责。
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-complicity-attempt-benefit
+    answer: distinguish-causal-link
+    derivation:
+      - 若共犯人在着手后成功切断了自身贡献与后续既遂结果的因果联系，且主行为整体未达既遂，脱离者得依法成立犯罪中止。
+      - 反之若其余共犯仍借其提供的凶器或情报完成既遂，未切断因果力的退出者只能作为既遂共犯在量刑上酌情从宽。
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-org-domination
+    answer: affirm-tatherrschaft
+    derivation:
+      - 在高度层级化、成员可随时替换的犯罪或极权组织中，幕后发令者依托组织机器的自动运转机制掌控了犯罪实现，即便一线执行者本人也负刑事责任。
+      - 承认「正犯后的正犯」能避免将指挥核心不当降格为从属性教唆犯。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-indirect-vs-instigation-error
+    answer: mistake-as-instigation
+    derivation:
+      - 行为人意图利用不知情工具实施犯罪，客观上被利用者却早已洞悉真相并故意实施犯罪时，利用者的故意支配意思在规范上已涵摄教唆不法。
+      - 在重合限度内认定成立教唆既遂，最符合因果共犯论的实质评价逻辑。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-instigation-less-or-more
+    answer: overlap-principle
+    derivation:
+      - 在教唆轻罪（如伤害）而正犯实施重罪（如杀人），或教唆重罪而正犯仅实施轻罪的场合，教唆犯只能在与正犯实际不法重合的构成要件范围内承担责任。
+      - 既严守责任主义不让教唆者为超出其故意的过限重罪买单，也不放纵其已惹起的重合部分不法。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-co-punished-acts
+    answer: double-evaluation-ban
+    derivation:
+      - 不可罚的事前行为（如为杀人准备毒药）与事后行为（如盗窃后藏匿赃物）之所以不再单独定罪，是因为前罪或主罪的法定刑已充分评价了该法益侵害状态。
+      - 若再另行定罪并罚，将违背禁止重复评价原则。
+    scholars: [zhou-guangquan, roxin]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-double-evaluation-prohibition
+    answer: degree-excess-allowed
+    derivation:
+      - 禁止重复评价禁止把构成要件本身（例如故意杀人罪中的「剥夺生命」）再次作为从重情节，但绝不禁止对同一要素超出基准线的程度梯度作精细量刑评价。
+      - 例如在盗窃罪中，明显超过「数额巨大」起点的更高数额仍可在法定刑幅内体现为更重的宣告刑。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-machine-can-be-deceived
+    answer: cannot-be-deceived-theft
+    derivation:
+      - 诈骗罪的构造要求自然人陷入认识错误并基于错误作出财产处分，ATM 机、自动售货机或支付服务器仅机械执行代码指令，不可能产生「受骗心理」。
+      - 故利用系统漏洞或非法获取指令秘密转移财产的，在欠缺专门电脑诈骗罪条款的中国刑法下应归入盗窃罪。
+    scholars: [zhang-mingkai, bai-langtao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-mobile-pay-secret-transfer
+    answer: theft-account-property
+    derivation:
+      - 窃取手机后通过微信或支付宝绑定的银行卡快捷支付秘密转走资金，全程均无自然人受骗处分财产，侵害的亦是被害人对银行存款的占有支配。
+      - 统一认定盗窃罪可避免「转零钱定盗窃、转绑卡定信用卡诈骗」的人为割裂与量刑失衡。
+    scholars: [zhang-mingkai, bai-langtao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-extortion-vs-fraud-overlap
+    answer: ideal-concurrence-overlap
+    derivation:
+      - 敲诈勒索罪与诈骗罪并非水火不容的对立排斥关系，当行为人同时编造虚假灾祸并伴随恶害相通告（例如假冒警察谎称对方涉案并威胁立刻抓捕）时，被害人既受骗又陷入恐惧。
+      - 肯定两罪存在交叉重合空间并按想象竞合择一重罪处罚，能避免陷入无谓的主导原因百分比争论。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-rights-exercise-extortion
+    answer: excess-unlawful-purpose
+    derivation:
+      - 财产犯罪以侵害他人整体财产法益为底线，债权人依合法到期债权请求给付并不造成债务人不应有的财产净减损。
+      - 唯有借权利行使之名明显超额漫天要价时，就超额部分肯定非法占有目的成立敲诈勒索罪；手段违法的另行评价人身或秩序犯罪。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-virtual-property-theft
+    answer: theft-property-interest
+    derivation:
+      - 具有明确市场交易价值、可排他控制与流转的游戏装备、数字藏品及合法虚拟资产，在实质经济功能上已属于公民重要财产权益。
+      - 将盗取虚拟财产完全归入法定刑偏轻的计算机数据犯罪会导致保护失衡，应在盗窃罪财产性利益视野下承认其财物属性。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-crawler-authorization-limit
+    answer: tech-barrier-breach
+    derivation:
+      - 刑法第 285 条第 2 款以「违反国家规定，侵入计算机信息系统或者采用其他技术手段获取数据」为文义界线。
+      - 遵循 robots 协议抓取公开网页数据不构成侵入，但强行暴力破解验证码、伪造身份令牌或绕过访问控制防火墙突破技术保护措施的，已落入非法获取计算机信息系统数据罪的规范射程。
+    scholars: [chen-xingliang]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-impossible
+    answer: distinguish
+    derivation:
+      - 严格报应与罪刑法定要求区分「法律不能」（所欲实施行为本就不为刑法禁止，绝不可罚）与「事实不能」（意图实施法定犯罪但因客观偶然落空）。
+      - 如此方能既避免惩罚纯粹思想犯，又不放纵向空床开枪等高度可责的未遂行为。
+    scholars: [ashworth, dressler]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-comp-basis
+    answer: causation
+    derivation:
+      - 共犯之所以受罚，并非因为其把正犯拖入罪责深渊（责任共犯论），也不是独立制造了与正犯无关的违法，而是通过教唆或帮助在因果上促成了正犯对法益的侵害。
+      - 因果共犯论与犯罪支配论完美衔接：正犯以支配方式实现法益侵害，共犯以因果促进方式参与该法益侵害。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-comp-variant
+    answer: mixed
+    derivation:
+      - 混合惹起说主张共犯不法包含双重要素：一方面须从属于正犯实施的符合构成要件的违法主行为，另一方面共犯自身行为也必须违背保护该法益的规范并具因果贡献。
+      - 该立场能同时妥善解释限制从属性与共犯独立违法界限。
+    scholars: [okoshi, zhang-mingkai]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-comp-provocateur
+    answer: not-liable
+    derivation:
+      - 陷害教唆人（如卧底诱捕者）自始意图在正犯既遂前即予抓获阻止法益侵害结果发生，根本缺乏惹起法益侵害既遂的故意。
+      - 既然共犯处罚根据在于惹起法益侵害结果，无既遂惹起意图的未遂教唆原则上不成立可罚教唆犯。
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: cl-objectivism
+    question: q-harm
+    answer: harm-offense
+    derivation:
+      - 范伯格在密尔纯粹伤害原则基础上适度补充了「严重冒犯原则」（规制公众无法合理回避的严重公然冒犯行为）与软家长主义（保护缺乏充分自主判断能力的弱者）。
+      - 既坚决拒绝以刑法强制推行纯粹私德（法律道德主义），又避免纯粹物理伤害标准过窄。
+    scholars: [feinberg, ashworth]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-legality-basis
+    answer: both
+    derivation:
+      - 罪刑法定原则同时立基于民主主义（唯有国民代表机关制定的法律方能动用刑罚剥夺自由）与自由主义（确保国民行为前能清晰预测法益保护边界）。
+      - 二者缺一不可：缺民主则立法失正当性，缺明确预测则公民动辄得咎。
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-analogy
+    answer: allow-favorable
+    derivation:
+      - 禁止类推的宪法根基是限制国家刑罚权、保障公民自由，因此所禁止的严格限于「不利于被告人的类推」（创设新罪或加重刑罚）。
+      - 在紧急避险、期待可能性、退赔免责等有利于被告人的出罪与减轻事由上，允许合理类推以实现实质正义。
+    scholars: [chen-xingliang, roxin]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-interp-goal
+    answer: objective
+    derivation:
+      - 法律一经公布便脱离立法者当时的具体心理想象而作为客观规范服务于当代社会生活，解释刑法应探求条文在当下法秩序与法益保护目的下所能承载的客观含义。
+      - 唯客观解释必须始终受制于法条文义可能范围，不得越界造法。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-free-will
+    answer: soft
+    derivation:
+      - 现代刑法既无法在自然科学上证明绝对脱离因果律的形而上意志自由，也绝不能滑向彻底否定个人答责性的机械决定论。
+      - 采相对意志自由（软决定论 / 规范可答责性假设），承认理性成年人在常态下具备响应规范呼吁的能力，由此夯实责任主义基础。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-negative-elements
+    answer: no
+    derivation:
+      - 消极构成要件要素理论将构成要件与违法阻却事由合并为单一「总不法构成要件」，容易模糊「根本不具法益侵害类型（如打死蚊子）」与「符合杀人类型但有正当防卫（如合法击毙歹徒）」的重大规范差异。
+      - 维持三阶层独立区分更能清晰释放行为规范的呼吁功能。
+    scholars: [roxin, welzel]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-unity
+    answer: moderate
+    derivation:
+      - 法秩序在整体上追求价值协调（民法、行政法明确允许的合法行为不得在刑法中被评价为违法），但刑法因最后手段性与保护法益的严苛门槛，具有自身更高的「可罚违法性」独立判断标准。
+      - 故缓和的违法一元论最能兼顾法秩序统一与刑法谦抑。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-excessive-defense
+    answer: ex-ante
+    derivation:
+      - 审视防卫是否明显超过必要限度，绝不能站在事后安全冷静的法庭视角按伤口数量或器械对等作机械事后比对。
+      - 必须还原到防卫人遭袭瞬间的紧张处境作事前一般人判断，只要当时确属制止正在进行暴力侵害的必需手段，即应肯定正当防卫。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-voluntariness
+    answer: frank
+    derivation:
+      - 弗兰克公式以「能达目的而不欲为中止，欲达目的而不能为未遂」高度凝练自动性核心，既简洁明了又防止法官滑入过度道德化的「必须出于真诚忏悔」审查。
+      - 哪怕行为人出于害怕坐牢或嫌脏而主动放弃继续加害，只要客观上原本完全可以继续完成犯罪，仍应奖励其自动停止法益侵害。
+    scholars: [zhang-mingkai, hirano]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-perpetrator-criterion
+    answer: tatherrschaft
+    derivation:
+      - 形式客观说无法说明幕后操控无知工具的间接正犯与共谋而不亲自动手的集团首要分子；纯主观说则酿成澡盆案将亲手溺婴者判为帮助犯的荒谬。
+      - 犯罪支配说统一涵盖行动支配、意思支配与功能支配，成为当代大陆法系正犯论通说。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-theft-rechtsgut
+    answer: intermediate
+    derivation:
+      - 纯粹本权说放任私力强行偷回他人合法占有之物，破坏财产流转安宁；纯粹占有说又可能把小偷对赃物的违法占有过度保护到对抗真正所有人的地步。
+      - 中间说（平稳占有说 / 合理依据占有说）区分对抗第三人与对抗本权人，既保护和平占有秩序又不轻易惩罚正当权利人平和取回自有财物。
+    scholars: [zhang-mingkai, nishida]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-self-help-recovery
+    answer: not-theft
+    derivation:
+      - 当物主平和取回被小偷刚窃走不久或借用人无权拒还的自有财物时，物主对财物享有正当所有权与返还请求权，欠缺盗窃罪所要求的非法占有他人财物实质不法。
+      - 原则上应排除盗窃罪，仅在动用严重暴力威胁或擅闯住宅时另行评价相应人身或秩序犯罪。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-fraud-property
+    answer: juristic-economic
+    derivation:
+      - 纯法律财产说难以覆盖尚未办证但具真实市场价值的经济利益，纯经济财产说又容易迫使刑法去保护走私品、毒资等明显违背整体法秩序的非法交易。
+      - 法律—经济的财产说以经济价值为基础、以法秩序底线为过滤，成为德日与中国刑法主流立场。
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-corp-model
+    answer: organizational
+    derivation:
+      - 现代大型跨国企业与平台公司决策高度分散，既不能机械照搬雇主替代责任，也难以局限于单一高管的同一视原则。
+      - 组织责任模式直接审查企业是否在内部治理架构、风险预警与合规防火墙上存在系统性管理缺陷，以此作为独立归责法人的核心依据。
+    scholars: [zhou-guangquan, roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-successive-time
+    answer: until-completion
+    derivation:
+      - 犯罪既遂意味着构成要件所预定的法益侵害结果已经完全实现，此后加入者不可能再对业已发生的既遂结果提供因果贡献。
+      - 因此承继共犯的成立时间原则上应严守至犯罪既遂为止，既遂后协助转移销赃的应单独评价窝藏、掩隐或洗钱等事后罪名。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-successive-nature
+    answer: partial
+    derivation:
+      - 彻底贯彻因果共犯论与个人罪责原则，后行为人绝对不能对参与之前前行为人已经独立完成的暴力伤害或既遂结果承担溯及连带责任。
+      - 后行者仅就自己中途加入后因果促进的那部分法益侵害负刑事责任（否定承继说 / 部分归责说）。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-status-complicity
+    answer: per-participant
+    derivation:
+      - 在有身份者与无身份者共同犯罪时，应严格区分构成身份（决定罪名成立）与加减身份（仅影响量刑），以正犯的客观违法行为为中心确定共同犯罪性质，再依各参与者自身身份与罪责分别定罪量刑。
+      - 避免机械用「谁是主犯」一刀切扭曲无身份者与有身份者的法条界分。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-mixed-status-embezzlement
+    answer: concurrence
+    derivation:
+      - 当国家工作人员与非国家工作人员各自利用自身职务便利共同侵吞混合所有制公司财物时，一行为同时符合贪污罪与职务侵占罪的共同正犯构造。
+      - 依想象竞合择一重罪处罚（或就各人职务便利作用精细分判），比僵硬的「主犯决定说」更具教义学说服力。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-crime-number-standard
+    answer: tatbestand
+    derivation:
+      - 判断一罪与数罪应当以刑法分则条文预先类型化的「犯罪构成（构成要件）」为基准，符合一个构成要件即为一罪、符合数个构成要件即为数罪。
+      - 兼顾罪刑法定明确性与司法裁判可操作性。
+    scholars: [zhou-guangquan, gao-mingxuan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-crossing-statutes
+    answer: ideal
+    derivation:
+      - 在两个罪名构成要件呈逻辑交叉（如招摇撞骗罪与诈骗罪、销售伪劣产品罪与诈骗罪）而非完全包容关系时，两者并非严格特别法与普通法关系。
+      - 将之作为想象竞合从一重罪处罚，既充分评价所有受侵害法益，又防止适用轻的交叉罪名造成重罪轻判。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-limitation-extension
+    answer: lenient
+    derivation:
+      - 追诉时效直接关系国家能否动用刑罚权追诉公民，其本质不仅关涉诉讼程序，更实质划定了公民免受无限期刑事追诉的实体安全边界。
+      - 因此延长追诉时效的新法不得溯及适用于已过旧法时效乃至修法前已实施的犯罪，必须严守从旧兼从轻原则。
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-theft-completion
+    answer: control
+    derivation:
+      - 盗窃罪的保护法益是他人对财物的占有支配，核心在于打破原占有并建立行为人自己的新占有（控制说）。
+      - 仅使被害人失控而行为人尚未建立事实支配（如从高楼扔下赃物摔碎或被他人顺手捡走）的，尚未达到盗窃既遂。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-dead-possession
+    answer: deny
+    derivation:
+      - 刑法上的占有以活着的自然人的事实支配意思与支配力为前提，被害人一旦死亡即丧失占有主体资格，不存在法律拟制的「死者占有」。
+      - 因此杀害他人后临时起意取走尸体随身财物的，对财物部分应认定侵占脱离占有物（侵占罪）而非盗窃罪，但杀人与取财具一体关联时视抢劫罪审查。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-appropriation-intent-required
+    answer: required
+    derivation:
+      - 非法占有目的是区分盗窃罪（永久剥夺并利用财物）与故意毁坏财物罪（单纯破坏效用）及不可罚使用盗窃（擅自暂用后归还）的核心主观超过要素。
+      - 欠缺非法占有目的的临时擅用他人车辆、手机后完好归还的，原则上应出罪。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-illegal-cause-embezzlement
+    answer: two-way
+    derivation:
+      - 民法否定不法原因给付（如委托行贿款、赌资）的返还请求权，并不等于刑法鼓励受托人肆意黑吃黑吞没财物。
+      - 区分「骗取不法原因给付」（成立诈骗罪）与「受托保管不法原因给付后据为己有」（视是否已终局丧失返还权审慎区分侵占与出罪）最能兼顾法秩序统一与财产秩序维护。
+    scholars: [zhang-mingkai, nishida]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-fraud-whole-property
+    answer: individual
+    derivation:
+      - 诈骗罪保护的是被害人对具体个别财产的自主处分权与经济交换目的实现，而非仅在资产负债表总净值减少时方才入罪。
+      - 即便行为人交付了市价相当的替代品，只要因欺骗导致被害人无法实现交易预设的实质经济用途（如高价买到假冒名牌或根本无需之物），仍存在刑法意义上的财产损失。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-suicide-participation
+    answer: no-crime
+    derivation:
+      - 中国现行刑法并未效仿德日设置独立的「教唆、帮助自杀罪」或「受嘱托杀人罪」，依据罪刑法定原则，单纯教唆、帮助心智健全成年人自主自杀的行为不具备故意杀人罪实行行为性。
+      - 唯有通过欺骗、胁迫或利用未成年人/精神病人支配其死亡的，方成立故意杀人罪间接正犯。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-aiding-cybercrime-nature
+    answer: principalization
+    derivation:
+      - 刑法第 287 条之二将明知他人利用信息网络实施犯罪而提供技术支持、支付结算等帮助行为独立设置为法定刑三年以下的分则新罪，属于典型的帮助行为正犯化。
+      - 其独立价值在于摆脱传统共犯从属性对查明上游特定正犯及精准共谋的证明瓶颈，但仍须严守实质明知与情节严重底线。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-bribery-benefit
+    answer: promise
+    derivation:
+      - 受贿罪保护的核心法益是职务行为的不可收买性，国家工作人员收受贿赂并作出「明示或默示的办事许诺」（新客观要件说），就已经将公权力置于财物交易的对价关系之中。
+      - 无须等到其事后真正违法办成请托事项，即已充分侵害职务廉洁性与不可收买性法益。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-post-theft-robbery-precondition
+    answer: act-suffices
+    derivation:
+      - 刑法第 269 条转化型抢劫之所以配置与普通抢劫罪同等重刑，是因为行为人在盗窃诈骗抢夺现场当场使用暴力胁迫，其人身危险性与压制反抗程度已完全等同于抢劫。
+      - 故只要先行实施了盗窃、诈骗、抢夺行为（不要求所窃财物必须先达到数额较大），当场施暴抗拒抓捕且非情节显著轻微的，即可转化构成抢劫罪。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-atm-misuse
+    answer: theft
+    derivation:
+      - 拾得他人信用卡并在 ATM 机上取现时，面对的是自动验证密码的机器终端而非有认知能力的银行柜员，不存在自然人受骗处分财产的过程。
+      - 虽司法解释基于条文拟制将其归入信用卡诈骗罪，但从教义学纯粹原理观之，实质更契合违背持卡人意志秘密转移资金占有的盗窃罪。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-theft-secrecy
+    answer: open
+    derivation:
+      - 盗窃罪与抢夺罪的实质区别不在于被害人是否当场看见，而在于行为是否违背占有者意志平和转移占有、还是对物施加足以危及人身的紧迫暴力。
+      - 故在被害人眼皮底下平和拿走未加反抗的财物（公开盗窃）同样构成盗窃罪，克服了「非秘密即抢夺」导致的法条空隙。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-self-laundering
+    answer: cumulative
+    derivation:
+      - 刑法修正案（十一）删除第 191 条「明知」与「协助」等他洗限定词，正式将上游犯罪人亲自掩饰隐瞒七类重罪违法所得的自洗钱行为入罪。
+      - 自洗钱不仅是对赃款的简单处分，更实质侵害了独立的国家金融管理秩序与反洗钱监管防线，不再属于不可罚的事后行为，应与上游犯罪实行数罪并罚。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-marital-rape
+    answer: principle-limit
+    derivation:
+      - 婚姻关系赋予夫妻同居义务，但绝不赋予丈夫以暴力胁迫强行剥夺妻子性自主决定权的特权，妇女的性自主权不因一纸婚约而消灭。
+      - 原则上应肯定婚内强奸可构成强奸罪，同时结合婚姻存续状态、暴力程度与证据标准合理限定动用刑罚的范围。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-bribery-rechtsgut
+    answer: unbuyability
+    derivation:
+      - 将受贿罪保护法益界定为「职务行为的不可收买性」（而非空泛的职务廉洁性），能够清晰解释为何即便国家工作人员收钱后办的是「合法合规之事」甚至事后未办成仍构成受贿罪。
+      - 只要财物与职务行为之间形成不正当对价交易关系，公权力的不可收买底线即告失守。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true

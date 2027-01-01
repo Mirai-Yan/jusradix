@@ -134,7 +134,7 @@ describe("knowledge-base completeness invariants", () => {
       ),
     ).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
-    expect(db.positions.length).toBeGreaterThanOrEqual(690);
+    expect(db.positions.length).toBeGreaterThanOrEqual(755);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(218);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
