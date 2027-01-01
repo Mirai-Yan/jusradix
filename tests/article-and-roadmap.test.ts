@@ -61,11 +61,11 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; all 61 flagship core crimes have >=2 deep disputes
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=100 flagship crimes have >=2 deep disputes
     expect(db.crimes.length).toBe(448);
-    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(61);
+    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(100);
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
-    expect(coreCrimes.length).toBeGreaterThanOrEqual(61);
+    expect(coreCrimes.length).toBeGreaterThanOrEqual(100);
     expect(coreCrimes.every((c) => c.disputes.length >= 2)).toBe(true);
     expect(
       db.crimes.every(
