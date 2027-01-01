@@ -63,6 +63,8 @@ crimeSupplements:
           近年两高实务逐步吸收人身危险性实质考量：对商场趁柜员低头公然拿走未紧握柜台商品等平和公然取财，越来越多裁判改定盗窃罪；对直接从被害人手中、颈部、肩部发力猛夺且具致伤风险的，仍稳定认定为抢夺罪。
 
   - crime: crime-208
+    issues:
+      - q-sealed-container-possession
     disputes:
       - title: 明知他人错汇巨额资金至自己银行账户仍取走挥霍拒不退还的定性
         questionId: q-mistaken-bank-transfer
@@ -241,3 +243,23 @@ crimeSupplements:
             stance: 曾有观点主张刑法修正案（九）专门增设虚假诉讼罪后应一律按虚假诉讼罪处理，但刑法第 307 条之一第 3 款已明文规定「有第一款行为，非法占有他人财产或者逃避合法债务，又构成其他犯罪的，依照处罚较重的规定定罪从重处罚」，彻底否定了轻罪排斥重罪的可能。
         practice: >-
           依据两高《关于办理虚假诉讼刑事案件适用法律若干问题的解释》（法释〔2018〕17 号），对伪造借条、虚构债权提起民事诉讼意图非法占有他人大额财物的，构成虚假诉讼罪与诈骗罪（或职务侵占罪、贪污罪）的想象竞合，实务统一依照处罚较重的诈骗罪等定罪并依法从重处罚。
+
+  # ==================== 旗舰罪名经典案例先决关联补全 ====================
+  - crime: crime-207
+    issues:
+      - q-sealed-container-possession
+
+  - crime: crime-164
+    issues:
+      - q-perpetrator-criterion
+      - q-weber-dolus-generalis
+      - q-life-vs-life
+
+  - crime: crime-165
+    issues:
+      - q-expectability-standard
+
+  - crime: crime-209
+    issues:
+      - q-complicity-withdrawal-standard
+      - q-successive-liability
