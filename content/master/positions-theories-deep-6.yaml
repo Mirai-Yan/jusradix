@@ -1,0 +1,408 @@
+# 总分论全库多步推演立场收官补录（第六批：+45 条，累计达 800 条，实现 243 / 243 问题 100% 具备 >=3 条学派推演）
+# 补齐剩余全部 42 道核心问题的第三学派多步推演链，并补充 3 条高关注度总分论推演
+
+positions:
+  - theory: classical-school
+    question: q-unrecht-core
+    answer: result
+    derivation:
+      - 贝林与李斯特确立的古典犯罪论体系严格奉行「客观归不法、主观归责任」，将构成要件与违法性限定于外界可见的法益侵害因果事实。
+      - 因此客观结果无价值成为古典客观主义不法论的天然支柱，故意与过失则整体留归责任阶层评价。
+    scholars: [beling, liszt]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-cl-basis
+    answer: objectivism
+    derivation:
+      - 在英美主观主义与客观主义之争中，并合主义倾向采纳审慎的客观主义立场：行为人的主观恶意固然奠定可责性基础，但客观危害结果的发生与否直接改变社会法益实害与报应比例。
+      - 因此既遂与未遂在刑罚上保持适度梯度更符合相称报应与一般公众法感情。
+    scholars: [ashworth, dressler]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-ad-intent-content
+    answer: cognition
+    derivation:
+      - 要求防卫人必须具有纯粹利他或「专门为了防卫」的高尚目的过于严苛，现实中被害人反击歹徒往往同时夹杂愤怒与报复情绪。
+      - 只要行为人客观上处于防卫状态且主观上「认识到」自己正在面临不法侵害，其反击行为便已具备正当化意思，符合行为规范的指引方向。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-ad-treatment
+    answer: attempt
+    derivation:
+      - 偶然防卫中行为人主观上毫无防卫认识、怀揣杀人或伤害故意开枪，完整实施了违背禁止规范的行为无价值；唯因客观上恰好阻止了对方正在进行的致命侵害，欠缺最终结果无价值。
+      - 这种「有行为无价值而缺结果无价值」的结构与不能犯未遂完全同构，故按未遂犯论处最为精准。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-justification-nature
+    answer: reasons
+    derivation:
+      - 报应主义关注行为人基于何种理由作出道德选择：不知情而凑巧制止恶行的行为人（unknowingly justified actor）在行为时并非受正当理由引导，而是出于恶念行凶。
+      - 因此理由说（reasons theory）更契合道义可责性评价，否定其享有完整正当化抗辩。
+    scholars: [gardner, moore]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-ujs-treatment
+    answer: attempt
+    derivation:
+      - 尽管行为人客观上凑巧消除了一项不法侵害（未造成净结果恶害），但其主观上出于犯罪故意实施危险行为，具备完整的未遂可责性。
+      - 依未遂论处既避免按既遂重罚忽视客观救人事实，也避免完全宣告无罪放纵恶意行凶者。
+    scholars: [ashworth, gardner]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-formal-material
+    answer: material
+    derivation:
+      - 刑法条文并非脱离现实法益的封闭文字游戏，必须在条文可能文义上限内以「是否实质侵害保护法益」作为解释指针。
+      - 实质解释论既能及时将表面符合字面却毫无危害的行为出罪，也能准确涵摄符合立法法益保护目的的新型侵害形态。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-cl-voluntary-act
+    answer: no-liability
+    derivation:
+      - 规范责任论以行为人具备受意识支配的行为控制能力为刑事归责最低前提；梦游、癫痫抽搐或受外力绝对强制下的身体反射动作根本不属于「自愿行为（voluntary act）」。
+      - 欠缺意思支配的举动既无不法亦无非难可能，原则上应直接排除刑事责任（仅在事前明知发病风险仍违规驾驶时追问先前过错）。
+    scholars: [hart, ashworth]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-intention
+    answer: virtual-certainty
+    derivation:
+      - 行为人明知自己的炸弹或纵火行动在客观上几乎必然（virtual certainty）导致无辜者死亡，即便其终极目的仅为骗取保险金，其漠视生命的道义恶性已与直接追求死亡并无实质差别。
+      - 故英美法 Woollin 规则将「几乎确定的间接意图（oblique intention）」纳入意图范畴，契合报应罪责相当原则。
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-recklessness
+    answer: subjective
+    derivation:
+      - 轻率（recklessness）属于重罪核心主观罪过，必须以行为人本人在行为时实际「意识到存在不合理风险」却依然甘冒风险为前提（R v G [2003] 推翻 Caldwell 客观轻率）。
+      - 将从未察觉风险的粗心者按客观标准拟制为轻率，会混淆疏忽过失与主观漠视的道义可责性边界。
+    scholars: [ashworth, dressler]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-belief
+    answer: reasonable
+    derivation:
+      - 面对无辜第三人的生命安全，不能仅凭被告人毫无事实根据的臆想便彻底免除其动用致命武力的责任。
+      - 要求防卫误判须具「合理根据（reasonable belief）」才能全面正当化（美国通说），无合理根据的诚实误判则降格为不完全防卫（过失/非预谋杀人），最能平衡生命保护与罪责比例。
+    scholars: [dressler, fletcher]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-reliance-on-advice
+    answer: not-excused
+    derivation:
+      - 若允许企业或个人仅凭聘请私人律师出具宽松法律意见书便轻易阻却禁止错误责任，将诱发市场寻找「迎合式法律意见」规避监管的道德风险。
+      - 为维护刑法规范的一般预防与刚性效力，原则上仅对信赖有权官方机关正式书面答复的情形审慎宽宥，私人律师意见错判原则上须自担风险。
+    scholars: [ashworth, chen-xingliang]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-insanity-test
+    answer: mpc
+    derivation:
+      - 规范责任论要求全面考察行为人是否具备「辨认规范的能力」与「按规范控制自身行为的能力」两项支柱。
+      - 麦诺顿规则仅看认知而无视严重精神病导致的意志彻底失控过于片面；美国模范刑法典（MPC §4.01）确立的实质能力标准兼顾辨认能力与控制能力，与大陆法系混合标准高度契合。
+    scholars: [wechsler, dressler]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-statutory-mens-rea
+    answer: presume
+    derivation:
+      - 无罪责即无刑罚是现代刑事正义基石，即便制定法条文表面未写明「明知」「故意」等字眼，法院也应作出「推定要求主观犯意（presumption of mens rea）」的宪法性合宪解释（Sweet v Parsley）。
+      - 唯有国会以极其明确无误的文字意图设立轻微行政监管严格责任时，方得例外推翻该推定。
+    scholars: [ashworth, hart]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-attempt-actus
+    answer: more-than-preparatory
+    derivation:
+      - 危险接近说过于严苛容易放纵已在最后关头行动的罪犯，纯实质步骤说又可能过早把尚可回头的日常准备动作拉入未遂圈。
+      - 英国《1981 年刑事未遂法》确立的「超出单纯预备（more than merely preparatory）」标准既要求行为已迈入实行领域，又保留陪审团结合具体案情的常识判断空间。
+    scholars: [ashworth, jc-smith]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-cl-abandonment
+    answer: recognized
+    derivation:
+      - 承认真正出于自愿的放弃犯罪（renunciation / abandonment，如 MPC §5.01(4)）作为未遂抗辩，既能为迷途知返者搭设撤回法益侵害的「黄金桥」，也表明其再犯危险性与特别预防必要性显著下降。
+      - 与传统普通法「一经着手绝不免责」相比，兼具功利预防与规范奖励双重优势。
+    scholars: [wechsler, dressler]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-joint-enterprise
+    answer: intention
+    derivation:
+      - 英国最高法院在 R v Jogee (2016) 毅然纠偏长达三十年的寄生从犯错案规则：仅因外围同伙「预见到」主犯可能拔刀杀人，绝不等于其「意图」协助或鼓励杀人。
+      - 严格回归意图协助标准（intention to assist or encourage），彻底消除让外围放风者替极端过限杀人主犯背负终身监禁谋杀罪的罪责失衡。
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-implicated-relation
+    answer: typified
+    derivation:
+      - 泛化承认一切「手段与目的」皆按牵连犯从一重罪处罚，极易变相架空数罪并罚导致重罪轻判。
+      - 唯有法律条文明文规定或社会经验上高度类型化、通常必然伴随的牵连组合（如伪造公文进而诈骗）方得审慎讨论牵连从一重，其余独立侵害不同法益的均应数罪并罚。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-appropriation-intent-content
+    answer: both
+    derivation:
+      - 财产犯罪的非法占有目的由「排除权利人占有意思」与「遵从财物经济用途加以利用处分意思」共同构成。
+      - 缺少排除意思则沦为不可罚的临时使用盗窃，缺少利用意思则应归入故意毁坏财物罪，二者缺一不可。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-hit-and-run-death
+    answer: failure-to-rescue
+    derivation:
+      - 刑法第 133 条「因逃逸致人死亡」配置七年以上重刑，其核心法益侵害根源在于肇事者先行制造生命危难后违背救助义务一逃了之，致使本可抢救生还的伤者因失救身亡。
+      - 唯有从不作为救助义务违反与客观归责因果链加以限定，才能与普通肇事后逃逸区分开来。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-home-robbery-purpose
+    answer: crime-purpose
+    derivation:
+      - 刑法第 263 条对「入户抢劫」配置十年以上重刑，是因为他人家庭住宅承载着高度封闭的居住安宁与人身安全法益。
+      - 凡非法闯入他人住宅意图实施盗窃、诈骗等违法犯罪并在户内当场转化为暴力抢劫的，已对住宅安宁造成同等侵害；唯有经合法允许平和做客后临时起意抢劫的，才排除「入户抢劫」。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-kidnapping-act
+    answer: single
+    derivation:
+      - 绑架罪侵害的核心紧迫法益是被绑架人的人身自由与生命安全，一旦行为人使用暴力胁迫将人质置于实力控制之下，人质生命与自由已陷入高度危险状态。
+      - 故采单一行为说以实力控制人质作为既遂标准，并通过第 239 条「情节较轻」档次实现主动放人案件的量刑均衡。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-misappropriation-unused
+    answer: not-misappropriation
+    derivation:
+      - 挪用公款罪的核心在于使公款脱离单位安全控制并暴露于个人使用、营利或非法活动的流失风险之中。
+      - 若行为人虽违规将公款转出但原封未动、既未投入营利或非法活动亦未实际消耗使用，尚未造成公款使用权与安全法益的实质侵害，不宜轻易以既遂重处。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-false-accusation-knowledge
+    answer: certain
+    derivation:
+      - 刑法第 243 条第 3 款明文豁免「错告或者检举失实」，意在保障公民依法行使监督检举权。
+      - 因此诬告陷害罪原则上应以行为人「明知所举报的核心犯罪事实系虚假捏造」（确定的认识或高度确信虚假）为要件，避免将道听途说引发的失实举报错判入罪。
+    scholars: [qu-xinjiu, chen-xingliang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-occupational-embezzlement-acts
+    answer: broad
+    derivation:
+      - 职务侵占罪与贪污罪具有对称的保护法益结构（仅主体与财物所有制属性有别），客观上均利用职务便利将本单位财物非法占为己有。
+      - 故「侵占」在广义上同样涵盖利用职务便利实施的窃取、骗取与侵吞三种手段，而非局限于将已合法持有之物据为己有的狭义侵占。
+    scholars: [zhang-mingkai, liu-mingxiang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-hooliganism-motive
+    answer: supplementary
+    derivation:
+      - 寻衅滋事罪源自传统流氓罪分解，若彻底抛弃「无事生非、逞强耍横、寻求精神刺激」的主观倾向要素，极易将因真实民事纠纷、合法维权引发的过激冲突统统装入口袋罪。
+      - 以客观破坏公共秩序程度为主、同时把是否具备无理取闹的流氓动机作为实质出罪过滤参考，最能守住谦抑底线。
+    scholars: [lao-dongyan, chen-xingliang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-kidnapping-rechtsgut
+    answer: liberty-safety
+    derivation:
+      - 将绑架罪保护法益界定为被害人「本来生活状态下的行动自由与身体安全」（兼及第三人不受挟持的财产或意思决定自由），能清晰解释为何绑架婴儿虽婴儿无移动意识却仍构成绑架罪。
+      - 同时以此区别于非法拘禁罪（仅剥夺一般行动自由而无勒索等挟持危险）。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-abandonment-rechtsgut
+    answer: life-body
+    derivation:
+      - 遗弃罪之所以归入第四章侵犯公民人身权利罪而非单纯家事道德规范，是因为其保护的核心实质法益是被扶养人的生命与身体健康安全。
+      - 若行为人遗弃尚有独立生活来源的成年亲属且绝无危及生命健康危险，仅属民事扶养义务违背而不成立遗弃罪。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-consented-injury
+    answer: serious
+    derivation:
+      - 被害人享有身体健康自主决定权，对于轻伤及以下程度的自愿承诺（如格斗竞技、医疗美容、纹身穿孔），原则上应尊重成年人自主决定阻却违法。
+      - 唯有承诺造成重大肢体残疾、丧失重要器官功能或危及生命的「重大伤害」时，才基于生命健康核心底线限制同意效力。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-robbery-completion
+    answer: aggravated
+    derivation:
+      - 普通抢劫罪以强取财物为直接目标，原则上应以行为人实际取得控制财物作为基本犯既遂标准；若暴力压制但未劫得财物且未致重伤死亡的，成立抢劫未遂。
+      - 但当抢劫行为业已造成被害人重伤、死亡等严重法定加重结果时，加重法益侵害已完全实现，即便未拿到财物亦成立抢劫致人重伤、死亡既遂。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-laundering-rechtsgut
+    answer: order-and-justice
+    derivation:
+      - 洗钱罪不仅掩饰隐瞒犯罪所得的来源和性质、直接阻碍司法机关追踪查封没收上游犯罪黑钱（司法秩序），而且通过银行、跨境贸易、虚拟资产等金融渠道漂白黑资严重扭曲金融监管透明度（金融管理秩序）。
+      - 承认金融管理秩序与司法机关正常活动双重法益，最符合反洗钱国际公约与中国刑法第 191 条立法本旨。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-perjury-falsity
+    answer: objective
+    derivation:
+      - 伪证罪保护的核心法益是国家刑事司法审判查明客观案件事实的准确性，而非惩罚证人内心违背良心的说谎动机。
+      - 唯有证人陈述在客观上确实与案件真实情况不符、足以误导裁判时，方制造了妨害司法的实质危险（若证人意图作伪证却阴差阳错说出了客观真相，仅属不能犯而非既遂）。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-self-instigation
+    answer: deny
+    derivation:
+      - 刑法因缺乏期待可能性而不处罚本犯自行隐匿逃跑或毁灭本人罪证；当本犯请求亲友或他人窝藏自己时，只要未采取暴力胁迫或贿买等额外严重手段，仍属人性自保之延伸，原则上不另构成窝藏包庇罪的教唆犯。
+      - 但对受托实际实施窝藏、作伪证的第三人，因其自身完全具备适法期待可能性，仍依法独立定罪处罚。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-trespass-rechtsgut
+    answer: new-right
+    derivation:
+      - 现代宪法保障住宅不受侵犯的核心在于居住者对私密空间「决定是否允许他人进入」的自主支配权（新住宅权说），而非旧时代封建家长的绝对家长权。
+      - 当夫妻或同住成年人意见分歧时，进入者须尊重在场实际居住成员的明确拒绝意思。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-detention-liberty
+    answer: actual
+    derivation:
+      - 保护行动自由的关键在于被害人现实打算离开或移动时是否受到非法阻断（现实自由说），从而合理排除对熟睡中浑然不知房门短暂被锁、醒前已解锁之情形过度动用刑罚。
+      - 同时对婴儿、重症昏迷患者被非法转移软禁的，借助监护人保护与客观身体安全法益妥善评价。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-indecency-tendency
+    answer: not-required
+    derivation:
+      - 强制猥亵罪保护的是被害人的性自主决定权与性羞耻心，而非惩治行为人内心的色情欲望本身。
+      - 只要行为人出于报复、羞辱或发泄怒气等任何动机，客观上公然实施扒衣、触摸隐私部位等严重侵害被害人性尊严的强制行为，即便毫无满足性欲意图，仍毫无疑问成立强制猥亵罪。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-arson-completion
+    answer: independent
+    derivation:
+      - 放火罪既遂的核心在于火势已脱离行为人手中点火媒介、能够在目的物（建筑物、林木、财物）上独立持续燃烧，从而开启足以危害公共安全的自主失控风险（独立燃烧说）。
+      - 仅点着打火机或引火柴尚未引燃目的物即被扑灭的，尚停留在放火未遂阶段。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-drug-sale-buy
+    answer: transfer
+    derivation:
+      - 贩卖毒品罪保护的是公众健康与防止毒品向社会流转扩散，为贩卖而购进毒品尚未对外售出仅完成了货源筹备，尚未启动向不特定下家流转的实行侵害。
+      - 但实务司法解释出于严厉禁毒政策多将「为贩卖而买入毒品」直接认定既遂，学界则持续主张以实际交付转移为既遂、买入未售出按未遂处理以实现罪责均衡。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-false-vat-invoice
+    answer: purpose
+    derivation:
+      - 刑法第 205 条虚开增值税专用发票罪最高可判无期徒刑，其保护法益是国家增值税款安全而非单纯发票纸面管理秩序。
+      - 因此必须采实质目的犯或实质危险犯限缩：对不以骗抵国家税款为目的、也未造成国家税款损失的「如实代开」「环开对开刷业绩」等行为，坚决排除第 205 条重罪适用（2024 年两高税收司法解释已明确采纳）。
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-post-acceptance
+    answer: agreed-only
+    derivation:
+      - 受贿罪的本质是权钱交易对价关系：若公职人员在职依法办事时与请托人毫无事前约定，事后纯因对方主动表示感谢而收受财物，缺乏权钱交换对价关联，原则上属严重违纪而非受贿。
+      - 唯有事前存在明示或默示谋利收钱约定、事后兑现酬劳的，才实质侵害职务不可收买性，成立受贿罪。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-fraud-disposal-awareness
+    answer: differentiated
+    derivation:
+      - 处分意识是区分诈骗罪（被害人基于受骗自主移转占有）与盗窃罪（违背被害人意志打破占有）的枢纽，但不应走向极端绝对化。
+      - 采区分说（缓和的处分意识必要说）：只需受骗人意识到自己正在转移某类财物占有即可（如被掉包签收包裹），无需其对藏匿在夹层中每一件物品的精确数额与规格均有清晰认知；若连移转财物本身都毫不知情（如趁试衣掉包），则成立盗窃罪。
+    scholars: [zhang-mingkai, nishida]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-triangle-fraud
+    answer: camp
+    derivation:
+      - 三角诈骗中受骗人与最终受损的财产所有权人分离，成立诈骗罪的关键在于受骗人是否具有处分被害人财产的地位或权限。
+      - 阵营说（紧密地位说）主张唯有受骗人立于被害人阵营一方（如亲属、保姆、雇员或诉讼中握有裁判处分权的法官）并具事实上可处分地位时，方构成三角诈骗；纯粹路人甲被骗帮小偷搬走邻居包裹的，仅构成盗窃罪间接正犯。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-cl-legal-vs-factual-impossibility
+    answer: legality-distinction
+    derivation:
+      - 二元行为无价值与罪刑法定同样严守「事实不能」与「法律不能（幻觉犯）」的界线：误以为合法行为构成犯罪纯属行为人主观幻想，欠缺规范禁止客体，绝不可罚。
+      - 而在事实不能中，唯有行为在行为时一般人看来具备侵害法益的现实危险（印象理论 / 具体危险说）时，方成立可罚未遂。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-personal-exemptions
+    answer: individual-policy-only
+    derivation:
+      - 个人刑罚阻却或解除事由（如亲属间免罚、中止犯免罚、特别自首免罚）属于不法与有责之后的第四层「可罚性条件」。
+      - 其设立源于立法者对特定主体欠缺预防必要性或鼓励瓦解犯罪的政策考量，绝不否定行为本身的不法，故严格仅及于具备该条件的本人。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-ai-tool-or-agent
+    answer: platform-duty-framework
+    derivation:
+      - 算法本身虽不能承担刑事罪责，但大模型与高危自动化系统的研发运营平台掌控了核心风险源，不能仅借「纯中立工具论」一概免责。
+      - 应当在规范论与安全护栏义务框架下，区分直接恶意使用者（正犯）与明知重大违法风险拒不采取安全拦截措施的平台运营者（不作为或监管失职边界）。
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true

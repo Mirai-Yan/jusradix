@@ -237,7 +237,7 @@ export function allQuizItems(ix: Index): QuizItem[] {
     }
   }
 
-  /* ---- 6. 大师精细立场（覆盖全站 95 专题 166 条代表学者个人观点） ---- */
+  /* ---- 6. 大师精细立场（覆盖全站 122 学者 & 95 专题 218 条代表学者个人观点） ---- */
   for (const sp of ix.db.scholarPositions) {
     const s = ix.scholar.get(sp.scholar);
     const q = ix.question.get(sp.question);
@@ -270,7 +270,7 @@ export function allQuizItems(ix: Index): QuizItem[] {
     });
   }
 
-  /* ---- 7. 分则核心高频罪名保护法益（覆盖 61 个核心罪名，跨章干扰确保唯一正确答案） ---- */
+  /* ---- 7. 分则核心高频罪名保护法益（覆盖 101 个核心罪名，跨章干扰确保唯一正确答案） ---- */
   const CHAPTER_TO_AREA: Record<string, Area> = {
     危害公共安全罪: "sp-public",
     破坏社会主义市场经济秩序罪: "sp-economy",
