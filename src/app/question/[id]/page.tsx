@@ -126,14 +126,14 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
         )}
         {deviations.length > 0 && (
           <div className="mt-5">
-            <h3 className="mb-2 text-sm font-semibold">偏离阵营的学者</h3>
+            <h3 className="mb-2 text-sm font-semibold">代表学者个人立场</h3>
             <ul className="space-y-2 text-sm">
               {deviations.map((d) => (
                 <li key={d.scholar} className="card p-3">
                   <Link href={`/scholar/${d.scholar}/`} className="font-medium hover:underline">
                     {ix.scholar.get(d.scholar)?.name}
                   </Link>
-                  （通常归入{ix.theory.get(d.deviatesFrom)?.name}）主张「{answerLabel(ix, q.id, d.answer)}」{" "}
+                  （不同于{ix.theory.get(d.deviatesFrom)?.name}）主张「{answerLabel(ix, q.id, d.answer)}」{" "}
                   <StatusBadge item={d} compact />
                   {d.note && <p className="mt-1 text-ink-2">{d.note}</p>}
                 </li>

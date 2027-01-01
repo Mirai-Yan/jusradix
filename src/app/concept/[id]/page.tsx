@@ -6,6 +6,7 @@ import ConceptGraph from "@/components/ConceptGraph";
 import ConceptProgressBar from "@/components/ConceptProgressBar";
 import ConceptQuickCheck from "@/components/ConceptQuickCheck";
 import CopyStatuteButton from "@/components/CopyStatuteButton";
+import PrintButton from "@/components/PrintButton";
 import DialogueThread from "@/components/DialogueThread";
 import EvolutionLanes from "@/components/EvolutionLanes";
 import Genealogy from "@/components/Genealogy";
@@ -138,6 +139,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
             label="复制笔记"
             ariaLabel={`复制${c.name} Obsidian 笔记`}
           />
+          <PrintButton ariaLabel={`打印或导出${c.name}专题讲义为 PDF`} />
           <ReportLink target={`concepts:${c.id}`} />
         </div>
         <RichText text={c.summary} ix={ix} terms={termScope()} className="prose-cn mt-3 max-w-3xl text-ink-2" />

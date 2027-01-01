@@ -223,7 +223,7 @@ function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
           <Stat label="有立场的问题" value={rows.length} />
           <Stat label="无统一立场" value={noStance} />
           <Stat label="阵营内另说" value={alts} />
-          <Stat label="偏离阵营的学者" value={devs.length} />
+          <Stat label="持异见的代表学者" value={devs.length} />
         </div>
       </div>
 
@@ -270,7 +270,7 @@ function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
                     <Link href={`/scholar/${d.scholar}/`} className="link">
                       {ix.scholar.get(d.scholar)?.name}
                     </Link>
-                    偏离阵营，主张「{answerLabel(ix, r.question.id, d.answer)}」
+                    不同于该说，主张「{answerLabel(ix, r.question.id, d.answer)}」
                     {d.note && <span className="text-ink-3">：{d.note}</span>}
                   </p>
                 ))}
@@ -405,7 +405,7 @@ function Matrix({ ix }: { ix: Index }) {
         </label>
         <span className="text-sm text-ink-3">{questions.length} 个问题</span>
       </div>
-      <p className="text-sm text-ink-3">点任一格查看推演链。＊ 表示阵营内另有有力说，⚑ 表示有学者偏离阵营。</p>
+      <p className="text-sm text-ink-3">点任一格查看推演链。＊ 表示阵营内另有有力说，⚑ 表示有代表学者持不同见解。</p>
       <div className="overflow-x-auto rounded-lg border border-border bg-surface">
         <table className="w-full min-w-[720px] border-collapse text-left text-sm">
           <thead>

@@ -72,7 +72,7 @@ export default function AboutPage() {
           ))}
         </div>
         <p className="mt-3 text-sm text-ink-3">
-          覆盖中国大陆、德国、日本、台湾地区、英格兰与威尔士、美国六个法域；现行刑法分则 448 个罪名均已录齐法条原文、争议焦点、各家学说、现行实务立场、此罪彼罪与先决关联，全部 {db.concepts.length} 个专题均已接入罗克辛目的理性阶层知识树与 {db.dialogues.length} 场经典学者对话。
+          覆盖中国大陆、德国、日本、台湾地区、英格兰与威尔士、美国六个法域；现行刑法分则 448 个罪名均已录齐法条原文、保护法益、构成要件、争议焦点、各家学说、现行实务立场、此罪彼罪与先决关联，全部 {db.concepts.length} 个专题均已接入罗克辛目的理性阶层知识树与 {db.dialogues.length} 场经典学者对话，累计收录 {db.scholarPositions.length} 条代表学者精细立场与 {db.terms.length} 条随文弹显的法学术语。
         </p>
       </section>
 

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import CopyStatuteButton from "@/components/CopyStatuteButton";
+import PrintButton from "@/components/PrintButton";
 import ReportLink from "@/components/ReportLink";
 import { InlineRich, termScope } from "@/components/RichText";
 import TocLayout from "@/components/TocLayout";
@@ -104,6 +105,7 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
             label="复制罪名精要"
             ariaLabel={`复制${c.name} Markdown 笔记`}
           />
+          <PrintButton ariaLabel={`打印或导出${c.name}学习卡片为 PDF`} />
           <ReportLink target={`crimes:${c.id}`} />
         </div>
         {c.editorNote && <p className="mt-2 text-sm text-ink-3">编者注：{c.editorNote}</p>}

@@ -157,7 +157,7 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
                 <li key={d.question}>
                   <span aria-hidden>⚑ </span>在
                   <Link href={`/question/${d.question}/`} className="link">{ix.question.get(d.question)?.text}</Link>
-                  上偏离{ix.theory.get(d.deviatesFrom)?.name}，主张「{answerLabel(ix, d.question, d.answer)}」
+                  上不同于{ix.theory.get(d.deviatesFrom)?.name}，主张「{answerLabel(ix, d.question, d.answer)}」
                   {d.note && <p className="mt-0.5 text-ink-3">{d.note}</p>}
                 </li>
               ))}

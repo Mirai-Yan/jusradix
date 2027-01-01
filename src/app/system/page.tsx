@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import CopyStatuteButton from "@/components/CopyStatuteButton";
+import PrintButton from "@/components/PrintButton";
 import CrimeSystemTreeClient, {
   type SystemConceptMeta,
   type SystemScholarMeta,
@@ -83,6 +84,7 @@ export default function CrimeSystemPage() {
             label="复制阶层树笔记"
             ariaLabel="复制罗克辛阶层体系 95 专题 Obsidian 知识树"
           />
+          <PrintButton ariaLabel="打印或导出罗克辛阶层体系知识树为 PDF" />
           <div
             className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1"
             role="navigation"
