@@ -1,0 +1,373 @@
+# 15 场总论核心教义学经典对话补录（补齐行为论、过失、避险、责任、禁止错误、原因自由行为、着手、中止、共犯身份、竞合论等核心空白）
+dialogues:
+  - id: dlg-action-theory-debate
+    title: 行为论百年论战：因果行为、目的行为、社会行为还是人格行为？
+    concept: action-theory
+    jurisdictions: [de]
+    summary: 作为犯罪论体系的入场门槛，刑法上的「行为」如何既排除反射动作与梦游，又能统一涵摄故意作为、过失与不作为？
+    turns:
+      - id: t1
+        scholar: liszt
+        work: w-liszt-1881
+        year: 1881
+        claim: 行为是受人类意志支配的身体动静，它在外部世界引起因果变化。行为概念只需做纯自然主义的事实描述，至于意志的具体内容（故意还是过失），应全部留待责任阶层评价。
+      - id: t2
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 因果行为论把活生生的人类行为抽干为盲目的物理因果流程。人的行为本质上是「有目的的活动」——行为人预先设定目标并操纵因果进程，因此故意正是行为的脊梁，而非事后贴上的责任标签。
+        respondsTo: t1
+      - id: t3
+        scholar: jescheck
+        work: w-jescheck-1969
+        year: 1969
+        claim: 目的行为论无法圆满解释无认识过失与纯粹不作为。社会行为论指出，刑法上的行为是「具有社会重要意义的人类举止」，无论作为还是不作为，只要在社会关系中受意志控制并具有规范意义，即属行为。
+        respondsTo: t2
+      - id: t4
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 社会行为论过于空泛，不如确立「人格行为论」：一切可归属于人的精神—心理中枢的「人格表现」皆为行为。反射动作、睡眠梦游与绝对强制不是人格表现，而故意、过失与不作为均能自然纳入。
+        respondsTo: t3
+
+  - id: dlg-subjective-unrecht-debate
+    title: 发现主观的违法要素：不法还是纯客观的吗？
+    concept: subjective-unrecht
+    jurisdictions: [de]
+    summary: 盗窃罪的「非法占有目的」与强制猥亵的倾向，究竟属于第一阶层不法还是第三阶层责任？这一发现直接撬动了古典体系。
+    turns:
+      - id: t1
+        scholar: beling
+        work: w-beling-1906
+        year: 1906
+        claim: 构成要件必须是纯客观、价值中立的外部行为轮廓，凡属内心主观心理状态的一切要素，一律只能归入第三阶层的责任审查，否则不法与责任的界限将彻底瓦解。
+      - id: t2
+        scholar: mezger
+        work: w-mezger-1924
+        year: 1924
+        claim: 现实法条否定了纯客观不法的教条：同样是拿走他人财物，具备非法占有目的是盗窃，仅打算用完归还则不构成盗窃；同样是医生体检与猥亵触碰，区别往往取决于行为人的主观倾向。这些「主观的违法要素」直接决定行为是否不法。
+        respondsTo: t1
+      - id: t3
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 新古典派既承认非法占有目的与倾向是主观违法要素，却仍把故意死守在责任层，自相矛盾。既然未遂犯连危害结果都未发生，决定行为是否违法的核心本来就是行为人的故意本身！
+        respondsTo: t2
+
+  - id: dlg-negligence-structure-debate
+    title: 过失犯的不法核心：预见可能性、客观注意义务还是客观归责？
+    concept: negligence-structure
+    jurisdictions: [de, jp]
+    summary: 过失犯经历了从旧过失论（责任核心）到新过失论（行为规范违反）再到客观归责论的三次范式跃迁。
+    turns:
+      - id: t1
+        scholar: mezger
+        work: w-mezger-1931
+        year: 1931
+        claim: 过失犯的不法与故意犯并无本质区别，都在于客观上惹起了法益侵害结果；过失的核心在于第三阶层的责任——行为人本能预见结果却因疏忽大意而未预见。
+      - id: t2
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 现代交通与医疗活动处处伴随风险，若只要造成死伤就认定违法，社会生活将寸步难行。过失犯在构成要件层面就必须以「违反社会生活必要的客观注意义务」划定不法，恪守交通规则且适用信赖原则者根本不构成不法。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: roxin-1970-imputation
+        year: 1970
+        claim: 「违反注意义务」仍不够精确，应当用客观归责三步法彻底重塑过失不法：只有当行为人制造了不被允许的风险、且该风险正好在符合构成要件保护目的的结果中现实化时，才成立过失构成要件该当性；个人能力欠缺留待第三阶层答责性审查。
+        respondsTo: t2
+
+  - id: dlg-justification-principle-debate
+    title: 正当化的一般原理：一元法益衡量，还是多元冲突解决？
+    concept: justification-principle
+    jurisdictions: [de]
+    summary: 正当防卫、紧急避险、被害人承诺与推定的承诺背后，能否提炼出一条统一的违法阻却最高公式？
+    turns:
+      - id: t1
+        scholar: mezger
+        work: w-mezger-1931
+        year: 1931
+        claim: 一切实质违法阻却事由归根结底都可归结为两条法益原则：一是「优越利益原则」（如紧急避险保全更大法益），二是「利益欠缺原则」（如被害人自愿放弃可处分法益的承诺）。
+      - id: t2
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 纯粹的法益衡量解释不了正当防卫——防卫人甚至可以牺牲不法侵害人的重伤或生命来保全较小法益，这源于「正不必向不正让步」的法确证与社会相当性原理，绝非冷冰冰的利益加减。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 违法性阶层的刑事政策功能是「社会冲突解决」，不同正当化事由对应多元独立原则：正当防卫结合个人保全与法确证，紧急避险结合利益衡量与社会连带义务，被害人承诺则立足个人自治。强行压缩成单一公式只会遮蔽规范细节。
+        respondsTo: t2
+
+  - id: dlg-necessity-nature-debate
+    title: 紧急避险的二分与统一：避险究竟阻却违法还是阻却责任？
+    concept: necessity
+    jurisdictions: [de]
+    summary: 面对为保全同等价值法益（特别是生命对生命）而损害无辜第三人的极端困境，紧急避险为何必须区分正当化与免责两个阶层？
+    turns:
+      - id: t1
+        scholar: liszt
+        work: w-liszt-1882
+        year: 1882
+        claim: 早期立法往往把紧急避险整体视为违法阻却或免责事由，但如果不区分保全法益是否明显大于牺牲法益，就无法回答无辜第三人面对避险人损害时究竟有无正当防卫权。
+      - id: t2
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 二元区分论彻底解决了这一悖论：当保全法益本质上优越于牺牲法益时，构成第二阶层的正当化紧急避险，第三人负有容忍义务；而当法益价值同等（如以命换命）时，行为仍属违法，仅在第三阶层因期待可能性骤降而免责。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 德国刑法典第 34 条（正当化避险）与第 35 条（免责避险）的立法二分堪称现代阶层体系典范：不仅清晰划定第三人的防卫权与共犯可罚性，更在免责避险中揭示了「虽有罪责却无预防必要性」的答责性真谛。
+        respondsTo: t2
+
+  - id: dlg-culpability-essence-debate
+    title: 责任的本质演进：心理事实、规范非难、答责性还是规范功能？
+    concept: culpability-essence
+    jurisdictions: [de]
+    summary: 跨越百年的四代德国刑法大师接力重塑第三阶层，使责任论从自然心理事实演进为连接自由意志与预防政策的精密枢纽。
+    turns:
+      - id: t1
+        scholar: liszt
+        work: w-liszt-1882
+        year: 1882
+        claim: 责任是行为人主观心理与客观结果之间的心理关系，其表现形式就是故意与过失；查明了行为人的故意或过失，就查明了他的主观责任。
+      - id: t2
+        scholar: frank
+        work: w-frank-1907
+        year: 1907
+        claim: 心理责任论无法解释为何在危急绝境中故意求生者不负刑责！责任的本质不是心理事实，而是「可非难性」——唯有在正常附随情状下能够期待行为人遵守法规范，才能对其作出规范谴责。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 规范责任论仍未说明为何有时虽有轻微非难可能却不予科刑。应当把第三阶层重命名为「答责性」：狭义罪责（规范可交谈性）划定刑罚的绝对上限，而预防必要性则在罪责上限内决定是否真正需要动用刑罚。
+        respondsTo: t2
+      - id: t4
+        scholar: jakobs
+        work: w-jakobs-1976
+        year: 1976
+        claim: 既然无法在经验上证明自由意志，就不应把罪责建立在假设的可非难性之上。责任完全是功能性的：凡是社会需要通过归责惩罚以稳定规范信赖（积极一般预防）的场合，即存在功能意义上的罪责。
+        respondsTo: t3
+
+  - id: dlg-mistake-of-law-debate
+    title: 违法性认识之争：不知法者究竟欠缺故意，还是欠缺责任？
+    concept: mistake-of-law
+    jurisdictions: [de]
+    summary: 行为人清楚自己在做什么，却真心以为法律允许——这究竟阻却故意（故意说），还是仅在不可避免时阻却罪责（责任说）？
+    turns:
+      - id: t1
+        scholar: mezger
+        work: w-mezger-1931
+        year: 1931
+        claim: 故意不只是对自然事实的认识，更包含对行为违法的认识。如果行为人真诚地认为自己的行为合法，就缺乏故意犯罪应有的「明知故犯」主观恶性，依法不应成立故意犯罪。
+      - id: t2
+        scholar: welzel
+        work: w-welzel-1939
+        year: 1939
+        claim: 故意说会酿成不可收拾的刑事政策漏洞：那些法盲、狂热分子或对法律漠不关心者，反而因为「毫无违法意识」而处处免于故意犯处罚！违法性认识必须与构成要件故意剥离，归入第三阶层责任——只要行为人经合理查证本可避免该错误，仍应成立故意犯并仅予酌情减刑。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 1952 年德国联邦最高法院大刑事庭（BGHSt 2, 194）与 1975 年刑法典第 17 条最终确立了责任说通说；不过在行政犯激增的现代社会，司法机关必须认真审查「不可避免性」与信赖官方意见的抗辩，避免把责任说异化为变相的「不知法不免责」。
+        respondsTo: t2
+
+  - id: dlg-alic-model-debate
+    title: 醉酒壮胆行凶：原因自由行为如何不破坏「同时存在原则」？
+    concept: alic
+    jurisdictions: [de, jp, cn]
+    summary: 行为人故意灌醉自己至无责任能力后杀人，如何在坚守「行为与责任同时存在原则」的前提下追究其刑事责任？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 构成要件模式试图把「端起酒杯喝酒」本身直接说成「故意杀人的实行着手」，明显违背罪刑法定的日常语义与未遂着手规则；在醉酒等真正丧失责任能力的场合，与其曲解实行行为，不如坦承构成要件模式存在界限并严审立法依据。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 只要将原因设定行为界定为「利用自己后续无责任能力状态作为工具实施结果惹起」的因果支配起点，就能在构成要件模式框架内同时说明客观危险制造与行为时责任能力并存，无需破坏同时存在原则而诉诸于法无据的「例外模式」。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法第 18 条第 4 款明文规定「醉酒的人犯罪，应当负刑事责任」，但在解释论上仍须遵循责任主义：既要区分故意自陷醉酒与病理性醉酒，也要在原因行为与结果行为之间确认具有现实危险与故意过失的贯通，防止走向客观归罪。
+        respondsTo: t2
+
+  - id: dlg-insanity-test-debate
+    title: 精神障碍与刑事责任能力：认识辨认标准，还是增加控制能力标准？
+    concept: insanity
+    jurisdictions: [uk-ew, us, de]
+    summary: 英美百年 M'Naghten 规则只问「是否知道行为性质与对错」，而德日与美国模范刑法典均强调「控制能力」同样不可或缺。
+    turns:
+      - id: t1
+        scholar: hart
+        work: w-hart-1963
+        year: 1963
+        claim: 传统 M'Naghten 规则过度聚焦认知维度，忽略了严重精神疾病可能彻底摧毁一个人的自我控制能力——即便他在抽象意义上知道某行为不对，若病理冲动使他完全丧失按认识行动的公平机会，强行谴责便违背责任原则。
+      - id: t2
+        scholar: dressler
+        work: dressler-ucl
+        year: 1987
+        claim: 美国模范刑法典（MPC § 4.01）曾吸纳「控制能力（volitional prong）」标准，但 1981 年辛克利刺杀里根总统案的无罪判决引发强烈反弹，促使 1984 年联邦《精神失常抗辩改革法》重回纯粹认知标准——司法界始终担忧陪审团难以区分「无法抗拒的冲动」与「没有去抗拒的冲动」。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 德国刑法第 20 条采取「生物学原因（四大类障碍）+ 心理学后果（辨认能力或控制能力丧失）」的混合两步法，在严格医学鉴定与规范司法裁量之间保持平衡，既维护责任主义底线，也避免泛化免责。
+        respondsTo: t2
+
+  - id: dlg-strict-liability-debate
+    title: 严格责任与责任主义：公共福利犯罪能否完全抛弃罪过要求？
+    concept: strict-liability
+    jurisdictions: [uk-ew, us]
+    summary: 在食品安全、环境保护等监管犯罪中，为了提升执法效率而不要求证明故意或过失，是否触碰了刑法正当性的底线？
+    turns:
+      - id: t1
+        scholar: hart
+        work: w-hart-1959
+        year: 1959
+        claim: 严格责任最大的问题在于它剥夺了公民规划自己守法生活的公平机会：如果一个人已尽一切合理注意却仍因无法预见的意外被贴上犯罪人标签，刑罚就从规范谴责退化成了纯粹的社会征税工具。
+      - id: t2
+        scholar: ashworth
+        work: w-ashworth-1993
+        year: 1993
+        claim: 英国上议院在 Sweet v Parsley 与 B v DPP 中确立了「推定需要罪过（mens rea）」的宪制解释原则；即便在监管型制定法犯罪中，也绝不应轻易采绝对严格责任，至多允许举证责任倒置的「已尽合理注意抗辩（due diligence defence）」。
+        respondsTo: t1
+      - id: t3
+        scholar: simester
+        work: simester-sullivan
+        year: 2000
+        claim: 必须严格区分带有强烈道德污名与监禁风险的「真正犯罪」与仅处小额行政罚款的监管违章：前者绝不允许严格责任，而后者即便基于高危行业风险分配引入严格归责，也应明确将其定性为非刑罚化行政秩序罚，而非借刑法之名行严格归责之实。
+        respondsTo: t2
+
+  - id: dlg-commencement-debate
+    title: 实行的着手基准：形式行为开始、结果紧迫危险还是个别客观计划？
+    concept: commencement
+    jurisdictions: [de, jp]
+    summary: 投毒邮寄、架设定时炸弹或在门口持刀守候——预备与未遂的界线究竟划在形式动作，还是法益紧迫危险？
+    turns:
+      - id: t1
+        scholar: beling
+        work: w-beling-1906
+        year: 1906
+        claim: 为捍卫罪刑法定明确性，实行的着手必须严格限定于行为人开始实施分则条文所描述的「构成要件实行行为」本身，一切外围预备动作均不得提前纳入未遂。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-1982
+        year: 1982
+        claim: 形式客观说在间接正犯、离隔犯与氯仿昏迷案（先行使被害人昏迷再连人带车推入海）中完全失灵。着手应立足实质结果无价值：当行为已经制造出向构成要件结果自动演进的「现实、紧迫的法益侵害危险」时，即已着手实行。
+        respondsTo: t1
+      - id: t3
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 德国刑法第 22 条采「个别客观说」（结合行为人犯罪计划判断其是否直接跨入构成要件实现阶段）：需综合考量行为与构成要件之间是否还存在实质中间步骤，以及行为客体是否已处于直接受威胁的时空邻近状态。
+        respondsTo: t2
+
+  - id: dlg-withdrawal-basis-debate
+    title: 中止犯为何免罚：黄金桥、违法责任减少还是预防必要性消失？
+    concept: withdrawal
+    jurisdictions: [de, cn]
+    summary: 同样是未遂，为何自动放弃或有效防止结果发生的中止犯能够依法大幅减免处罚？不同根据论直接决定「自动性」的认定松紧。
+    turns:
+      - id: t1
+        scholar: liszt
+        work: w-liszt-1882
+        year: 1882
+        claim: 中止犯减免处罚的根据是刑事政策考量——法秩序应当为正在撤退的犯罪人架起一座「黄金桥」，以减免刑罚的激励诱导其在最后关头悬崖勒马，从而实际挽救被害人法益。
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 「黄金桥」假定犯罪人在作案瞬间会冷静盘算刑法条文，与现实心理脱节。真正根据在于「刑罚目的说」：既然行为人凭自主决定放弃犯罪并回归法秩序，其人身危险性与动摇法信赖的程度均已大幅消解，无论是特别预防还是积极一般预防均不再需要科处未遂刑罚。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 违法与责任减少说叠加刑事政策说更能完整解释我国刑法第 24 条「没有造成损害的，应当免除处罚」：中止自动性应采弗兰克公式（能达目的而不欲），但不必苛求行为人出于高尚道德悔悟，只要不是因客观障碍或重大不利被迫停手即可成立中止。
+        respondsTo: t2
+
+  - id: dlg-impossible-attempt-cl-debate
+    title: 英美不能未遂百年反转：从 Haughton v Smith 到 R v Shivpuri
+    concept: impossible-attempt-cl
+    jurisdictions: [uk-ew]
+    summary: 行为人把无害植物粉末当作海洛因走私入境——英国上议院为何在短短一年内推翻自己的 Anderton v Ryan 判决，彻底确立处罚事实不能未遂？
+    turns:
+      - id: t1
+        scholar: glanville-williams
+        work: w-williams-1953
+        year: 1953
+        claim: 从主观主义与预防立场看，把无害粉末当作海洛因走私的人与真正走私海洛因者在主观恶性与社会危险性上毫无二致；如果因为客观偶然错拿假货就宣告无罪，无异于凭运气放纵危险犯罪人。
+      - id: t2
+        scholar: duff
+        work: w-duff-1996
+        year: 1996
+        claim: 1981 年《刑事未遂法》和 Shivpuri 案虽然正确处罚了「事实不能未遂」，但绝不能走向纯粹主观主义惩罚「思想犯」：只有当行为人的实际行动已构成对他人的真实攻击（而非迷信巫术或纯粹虚构法律禁止的「法律不能」），才具备正当的规范谴责基础。
+        respondsTo: t1
+      - id: t3
+        scholar: ashworth
+        work: w-ashworth-1993
+        year: 1993
+        claim: Shivpuri 案终结了普通法在「客观上不可能构成犯罪」上的概念缠斗，清晰划出分界：误认事实导致不能（事实不能）原则上成立未遂，而误以为合法行为是犯罪（纯粹法律不能 / 幻觉犯）因违背罪刑法定一律无罪。
+        respondsTo: t2
+
+  - id: dlg-complicity-status-debate
+    title: 无身份者与有身份者共同犯罪：义务犯规则还是违法身份 / 责任身份二分？
+    concept: complicity-status
+    jurisdictions: [de, jp, cn]
+    summary: 官员家属与国家工作人员共同收受贿赂，或者非国家工作人员与国有公司高管内外勾结侵吞公款，应如何确定正犯、共犯与主罪名？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1963
+        year: 1963
+        claim: 职务犯罪属于典型的「义务犯」：唯有负有特定公职制度义务的人才能成立正犯，外部无身份者无论在事实上起多大主导作用，因不负该特别义务，充其量只能成立教唆犯或帮助犯。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 解决共犯与身份问题的钥匙在于区分「违法身份（连带作用）」与「责任身份（个别作用）」：定罪身份直接塑造构成要件不法，故无身份者加功时可成立该身份犯的共犯；而仅影响个人可非难性的加减身份则仅对有身份者个别生效。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 在我国刑法语境下，混合主体共同贪污或职务侵占时，与其机械照搬「主犯决定论」导致身份犯被非身份犯降格，不如先肯定各参与人在各自触犯的重合构成要件范围内成立共同犯罪，再按「部分犯罪共同说」与想象竞合分别精确定罪量刑。
+        respondsTo: t2
+
+  - id: dlg-concurrence-sentencing-debate
+    title: 法条竞合与想象竞合的暗战：重法优于轻法究竟何时可以适用？
+    concept: concurrence-sentencing
+    jurisdictions: [de, cn]
+    summary: 当特别法条的法定刑反常地轻于普通法条（如部分经济诈骗、伪劣商品罪与诈骗罪交叉）时，究竟应死守「特别法优于普通法」，还是允许「重法优于轻法」？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 法条竞合中的特别关系意味着立法者已针对特定情形作出了封锁性的专属评价（封锁效力）：若特别法设定了较轻法定刑，正说明立法者有意减轻该类行为处罚，司法者不得为追求重刑而任意绕回普通法条。
+      - id: t2
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 必须严格守住法条竞合与想象竞合的边界：只有在法条存在明确明文规定（如刑法第 149 条第 2 款生产销售伪劣商品罪与一般伪劣产品罪择一重罪）时，才可在法条竞合中适用重法；否则在特别关系下应优先适用特别法以维护罪刑法定与体系安定。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法分则条文之间存在大量非典型交叉重合（并非严格逻辑包含的特别关系），且部分轻罪条文并未意在优待重害行为；只要一行为同时触犯数个交叉法条，即应承认想象竞合，择一重罪处罚以实现罪刑相适应。
+        respondsTo: t2

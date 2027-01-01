@@ -1,0 +1,241 @@
+# 10 场分论与前沿教义学经典对话补录（全站经典学者对话突破 80 场）
+dialogues:
+  - id: dlg-property-rechtsgut-debate
+    title: 盗窃罪保护本权还是事实占有？从窃回自己被盗财物说起
+    concept: property-rechtsgut
+    jurisdictions: [jp, cn]
+    summary: 所有权人趁夜间偷偷取回已被他人借用、质押甚至被窃贼占有的自己财物，究竟构成盗窃罪还是正当自力救济？
+    turns:
+      - id: t1
+        scholar: ono-seiichiro
+        work: w-ono-1953
+        year: 1953
+        claim: 财产犯罪保护的终极法益是民法确立的所有权及其他合法本权，而非非法占有人的事实状态。小偷对赃物毫无合法权源，原所有权人悄悄取回本属自己的物品，根本没有侵害值得刑法保护的财产法益。
+      - id: t2
+        scholar: hirano
+        work: w-hirano-1972
+        year: 1972
+        claim: 在高度复杂的现代市场经济中，如果允许公民绕开司法程序凭私力暗中强取或窃取他人现实占有之物，社会财产秩序将陷入混乱。因此盗窃罪的保护法益首先是「事实上的占有」，只有在法律明确容许的紧急自救限度内才阻却违法。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 折中的平稳占有说与修正本权说更具解释力：盗窃罪既保护所有权等本权，也保护需要通过法定程序恢复应有状态的平稳占有；因此从合法质权人、承租人处秘密窃回己物构成盗窃罪，但当场或合理时限内从窃贼处取回原物则不成立盗窃罪。
+        respondsTo: t2
+
+  - id: dlg-theft-act-secrecy-debate
+    title: 盗窃必须「秘密窃取」吗？公开平和取财的定性大辩论
+    concept: theft-act
+    jurisdictions: [cn]
+    summary: 当着店主的面趁其行动不便径直拿走柜台商品、或当着熟睡/醉酒被害人旁边清醒路人的面拿走钱包，究竟构成盗窃罪还是抢夺罪？
+    turns:
+      - id: t1
+        scholar: liu-mingxiang
+        work: w-liu-mingxiang-2000
+        year: 2001
+        claim: 我国刑法理论与几十年司法实务一贯坚持「秘密窃取」是盗窃罪区别于抢夺罪的核心标志。公然乘人不备夺取财物归抢夺罪，暗中秘密窃取归盗窃罪，符合普通国民的文义预测与罪刑法定原则。
+      - id: t2
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 坚持秘密窃取会制造严重的处罚漏洞！如果行为人当着行动不便老人的面平和地把桌上财物拿走，既无「秘密性」又无抢夺罪要求的「对物暴力（足以致人伤亡的夺取危险）」，难道竟无罪可定吗？盗窃的本质是「违反被害人意志、以平和手段转移占有」，不要求必须秘密。
+        respondsTo: t1
+      - id: t3
+        scholar: bai-langtao
+        work: bai-xingfajiaoyixue
+        year: 2019
+        claim: 公开盗窃说确实填补了抢夺罪对物暴力化之后留下的处罚空隙，但在适用时仍须区分「秘密性」是针对占有人还是第三人，并严防将具有突发抢夺人身危险的行为混同于普通平和盗窃。
+        respondsTo: t2
+
+  - id: dlg-consented-injury-debate
+    title: 同意的伤害：自我决定权与善良风俗的红线在哪里？
+    concept: consented-injury
+    jurisdictions: [de, uk-ew, cn]
+    summary: 在搏击竞赛、医美整形、自愿人体器官捐献或危险性游戏中，被害人的真实同意究竟能否排除故意伤害罪的成立？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 身体健康属于个人可支配法益，在轻伤及合理医疗体育风险范围内，被害人的有效承诺原则上排除刑法干预；但德国刑法第 228 条划定了「违背善良风俗」的红线——如果伤害行为伴随具体生命危险或严重不可逆残害，即便被害人同意亦不能正当化。
+      - id: t2
+        scholar: duff
+        work: w-duff-1996
+        year: 1996
+        claim: 英国上议院在 R v Brown 案中以公共利益与道德底线否定了重度虐恋伤害的同意抗辩，但现代自由主义刑法必须警惕把多数人的道德厌恶直接包装成「善良风俗」来限制成年人私密领域的自主权，限制同意有效性的真正理由应限定于防止严重永久性损害与剥削。
+        respondsTo: t1
+      - id: t3
+        scholar: che-hao
+        work: che-beihairentongyi
+        year: 2017
+        claim: 我国司法实务对轻伤原则上肯定被害人承诺有效（阻却故意伤害罪），对重伤及生命承诺则持严格否定立场；但在判断承诺是否真实有效时，必须重点审查承诺人是否具备充分认知能力以及是否存在欺骗或隐性胁迫。
+        respondsTo: t2
+
+  - id: dlg-hit-and-run-death-debate
+    title: 交通肇事「因逃逸致人死亡」：加重过失不作为，还是间接故意杀人？
+    concept: hit-and-run
+    jurisdictions: [cn]
+    summary: 司机深夜撞伤行人后为逃避追究直接驾车逃离，被害人因未能及时获救失血死亡——这属于第 133 条结果加重犯，还是不作为故意杀人罪？
+    turns:
+      - id: t1
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 刑法第 133 条「因逃逸致人死亡」是针对交通肇事后单纯逃逸、对死亡结果仅持过失心态（或未能预见被害人会因无他人救助而死）设立的结果加重犯；如果肇事者将伤者拖入偏僻草丛隐藏或带离现场遗弃，已转变为积极制造致命风险的不作为/作为故意杀人罪。
+      - id: t2
+        scholar: zhou-guangquan
+        work: w-zhou-2012
+        year: 2012
+        claim: 应高度重视最高法院 2000 年《交通肇事解释》的实务界分：在车流稀少的深夜荒野撞倒重伤被害人后放任其死亡而逃逸，虽然主观上往往存在未必故意，但立法者设立七年以上有期徒刑的加重档正是为了吸收一般逃逸不救助致死案型，只有出现「带离隐藏」等额外支配行为时才应转定故意杀人罪。
+        respondsTo: t1
+      - id: t3
+        scholar: li-hong
+        work: w-li-hong-2012
+        year: 2012
+        claim: 区分两者的关键在于先行行为之后的排他性危险支配：单纯在公共道路上逃逸时，路人与其他车辆仍有救助可能，未形成对死亡结果的排他支配，宜按交通肇事因逃逸致人死亡论处；唯有实施移置隐匿切断一切外部救助渠道时，方成立故意杀人罪。
+        respondsTo: t2
+
+  - id: dlg-corporate-liability-debate
+    title: 法人能否成为犯罪主体？从传统否定说到组织体责任论
+    concept: corporate-liability
+    jurisdictions: [de, uk-ew, cn]
+    summary: 面对跨国公司污染环境、系统性财务造假与商业贿赂，传统「法人无自由意志与行为能力」的命题如何被现代组织体责任论突破？
+    turns:
+      - id: t1
+        scholar: jakobs
+        work: w-jakobs-1983
+        year: 1983
+        claim: 传统德国刑法固守「社团不能犯罪（societas delinquere non potest）」，仅通过《违反秩序法》第 30 条科处高额行政秩序罚款，避免把专为自然人伦理非难设计的「罪责」硬套在法人身上。
+      - id: t2
+        scholar: ashworth
+        work: w-ashworth-1993
+        year: 1993
+        claim: 英国早期 Tesco v Nattrass 案的「同一视原则」要求证明董事会高管个人有罪过，结果大公司层层授权反而比小作坊更容易脱罪。2007 年《企业过失杀人法》与 2010 年《反贿赂法》第 7 条转向「高级管理层组织失职 / 未能防止贿赂」，正是对组织体独立归责的重大制度突破。
+        respondsTo: t1
+      - id: t3
+        scholar: li-hong
+        work: w-li-hong-2012
+        year: 2012
+        claim: 我国刑法第 30 条明文确立单位犯罪，但实务长期停留在「自然人集体决定归属单位」的代位思路；引入组织体责任论后，单位是否构成犯罪取决于其自身组织制度、决策机制与监督文化是否存在独立缺陷，而非简单把员工个人越轨行为机械捆绑给企业。
+        respondsTo: t2
+
+  - id: dlg-corporate-compliance-debate
+    title: 企业刑事合规的教义学定位：出罪实体要件，还是程序宽宥机制？
+    concept: corporate-compliance
+    jurisdictions: [de, cn]
+    summary: 企业在案发前已建立完善的合规反舞弊制度、或案发后完成合规整改验收，在犯罪论阶层与刑事诉讼中分别产生何种效力？
+    turns:
+      - id: t1
+        scholar: schuenemann
+        work: schuenemann-1971
+        year: 1971
+        claim: 从企业组织结构与监督者保证人地位来看，有效运行的事前合规体系证明企业已履行合理的组织预防与监督义务——当个别员工公然绕过严密防线实施犯罪时，应当在实体法上直接否定企业的组织过错，而非仅仅事后酌情轻判。
+      - id: t2
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 必须严格区分「事前合规」与「事后合规」：事前有效合规可以在单位犯罪构成要件与责任层发挥区分单位行为与员工个人行为的实体出罪功能；而案发后的事后合规整改，本质上是认罪认罚与特别预防必要性降低的体现，应在程序不起诉与量刑从宽层面运作。
+        respondsTo: t1
+      - id: t3
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 为防止合规沦为大企业花钱买平安的「纸面合规」，我国涉案企业合规改革必须在立法与教义学上确立实质验收标准：事前合规侧重检验制度真实运行度以切割企业刑责，事后合规侧重消除再犯土壤并兼顾罪刑法定与平等适用。
+        respondsTo: t2
+
+  - id: dlg-aggravated-result-debate
+    title: 结果加重犯的归责红线：为何仅有因果关系还远远不够？
+    concept: aggravated-result
+    jurisdictions: [de, jp, cn]
+    summary: 轻推被害人一下致其受惊吓逃跑途中遭遇车祸身亡，能否成立故意伤害致死？结果加重犯如何严防滑向结果责任？
+    turns:
+      - id: t1
+        scholar: hirsch
+        work: w-hirsch-1960
+        year: 1960
+        claim: 结果加重犯之所以科处远高于「基本犯 + 过失致死并罚」的严酷法定刑，唯一正当理由在于基本构成要件行为本身就内蕴着导致该加重结果的「典型、直接危险」（直接性关联），且行为人对加重结果至少具备过失。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 过去日本早期判例曾对结果加重犯不要求过失，这明显违背现代责任主义。如今学界通说一致要求「基本行为制造的典型危险在加重结果中直接现实化 + 对加重结果至少存在过失（预见可能性）」，否则绝不能归入结果加重犯。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 在我国刑法解释中，诸如非法拘禁致人死亡、抢劫致人死亡与强奸致人死亡，均须严格审查加重结果是否直接源于基本暴力胁迫行为所蕴含的致死危险，并要求行为人对加重结果具备过失（部分条款如抢劫致死涵摄故意），避免把偶然介入因素强加于基本犯。
+        respondsTo: t2
+
+  - id: dlg-complicity-withdrawal-debate
+    title: 共犯的脱离：中途抽身需要切断因果关系到什么程度？
+    concept: complicity-withdrawal
+    jurisdictions: [de, jp, tw]
+    summary: 教唆者或共谋者在同伙动手前突然反悔退出，但同伙仍一意孤行完成既遂——退出者何时可仅就脱离前的状态负责？
+    turns:
+      - id: t1
+        scholar: nishida
+        work: w-nishida-2006
+        year: 2006
+        claim: 共犯脱离的本质是「因果关系的切断」：如果退出者在实行着手前明确表明退出，并消除自己此前在物理上（如收回凶器）与心理上（如打消对方犯意支撑）施加的影响，即使其余人另行决意继续犯罪，退出者也不对后续既遂结果负责。
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 一旦已经进入实行着手阶段，单纯口头宣布「我不干了」就溜走远远不够——因为你此前参与创造的现实危险仍在持续运转。着手后脱离要求退出者积极中和自己已投入的物理与心理贡献，否则仅凭事后空手而归不能摆脱既遂共犯责任。
+        respondsTo: t1
+      - id: t3
+        scholar: chen-ziping
+        work: chen-ziping-zonglun
+        year: 2008
+        claim: 区分「着手前脱离」与「着手后脱离」是实务最清晰的操作标尺：着手前只要实质消除原共谋的心理约束与物理筹备即可脱离；着手后则须结合因果共犯论，确认残余共犯人的既遂不再依托退出者所贡献的实质力量，方可阻断既遂归责。
+        respondsTo: t2
+
+  - id: dlg-self-harboring-debate
+    title: 犯罪人自己销毁罪证或教唆他人包庇自己，为何通常不另构成新罪？
+    concept: self-harboring
+    jurisdictions: [de, jp, cn]
+    summary: 犯罪后隐匿凶器、撒谎翻供甚至恳求亲友窝藏自己——期待可能性理论如何在本犯妨害司法问题上划定可罚边界？
+    turns:
+      - id: t1
+        scholar: frank
+        work: w-frank-1907
+        year: 1907
+        claim: 人皆有趋利避害的防御本能，法律不能强迫犯罪人自我控告或束手就擒。本犯自己销毁自己犯罪的证据或在庭审中为自己辩解隐瞒，属于典型的缺乏期待可能性，因此刑法不将其独立定罪。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 问题在于本犯「教唆他人」为自己作伪证或窝藏包庇自己时，是否仍可援引防御本能免责？日本通说与判例认为，本犯自己藏匿尚属不可罚，但主动把原本无辜的第三人拉入犯罪泥潭、制造新的妨害司法法益侵害，已超出容许范围，原则上成立妨害司法罪的教唆犯。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法与司法实务总体上对本犯自己毁灭自己罪证、在被追诉中单纯隐瞒辩解不另定罪；但如果本犯指使、贿买他人作伪证或者毁灭、伪造证据（触犯第 307 条妨害作证罪），因严重侵犯司法公正且具有充分期待可能性，依法应当数罪并罚。
+        respondsTo: t2
+
+  - id: dlg-data-cybercrime-debate
+    title: 数据犯罪与虚拟财产的法益定位：公共秩序、数据控制权还是财物？
+    concept: data-cybercrime-rechtsgut
+    jurisdictions: [cn]
+    summary: 盗窃游戏装备、虚拟货币或用爬虫绕过技术限制抓取公开数据时，刑法究竟在保护计算机系统安全、个人数据权还是财产法益？
+    turns:
+      - id: t1
+        scholar: lao-dongyan
+        work: lao-gongnengzhuyi
+        year: 2020
+        claim: 网络时代不能把所有涉数据行为一律塞进模糊的「计算机信息系统安全秩序」口袋中，而应当以功能主义视角细分数据法益：涉及明确交易价值与排他控制的虚拟财产，完全可以评价为刑法上的财物（或财产性利益）；而普通公开网页爬虫则须结合技术措施目的与实质法益侵害限缩入罪。
+      - id: t2
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 我国司法实务对虚拟货币与游戏装备多倾向优先适用非法获取计算机信息系统数据罪，主要是担忧直接按盗窃罪处理会在价值评估与央行监管政策上产生冲突；但随着数字资产形态成熟，仍须通过规范的「授权边界」厘清技术中立抓取与非法入侵的界限。
+        respondsTo: t1
+      - id: t3
+        scholar: che-hao
+        work: che-ziwodaze
+        year: 2015
+        claim: 判断爬虫绕过 robots 协议或反爬验证是否构成非法获取数据罪，不能仅看网站单方声明的意愿，而应区分「公开展示数据」与「非公开权限隔离数据」：对于网站面向公众开放浏览的数据，单纯自动化加速采集原则上属于民事反不正当竞争纠纷，唯有实质突破访问权限防线窃取受限数据或拖垮系统运行时，才动用刑法。
+        respondsTo: t2
