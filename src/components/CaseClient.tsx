@@ -42,9 +42,33 @@ export default function CaseClient({ bundle, demos, sample }: { bundle?: Bundle;
   return <BundleGate initial={bundle}>{(b) => <CaseClientInner bundle={b} demos={demos} sample={sample} />}</BundleGate>;
 }
 
+type CasePresetCat = "all" | "general" | "stages" | "special";
+
+const CASE_CAT_LABELS: { id: CasePresetCat; label: string }[] = [
+  { id: "all", label: "全部经典案" },
+  { id: "general", label: "归责与防卫避险" },
+  { id: "stages", label: "未遂与共犯" },
+  { id: "special", label: "财产与前沿实务" },
+];
+
+function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
+  if (
+    ["berlin-wall-shooters", "rose-rosahl-instigation", "chloroform-commencement", "empty-bed", "neutral-platform-aiding"].includes(id)
+  ) {
+    return "stages";
+  }
+  if (
+    ["qr-code-swap", "false-vat-no-loss", "drug-self-endangerment", "aiding-cybercrime"].some((k) => id.includes(k))
+  ) {
+    return "special";
+  }
+  return "general";
+}
+
 function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Demo[]; sample?: Demo }) {
   const ix = useBundleIndex(bundle);
   const [stage, setStage] = useState<Stage>("input");
+  const [presetCat, setPresetCat] = useState<CasePresetCat>("all");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -182,40 +206,65 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
 
       {stage === "input" && (
         <div className="space-y-4">
-          <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
-            <span className="mr-1">示例</span>
-            {sample && (
-              <button
-                type="button"
-                className="glass-pill rounded-full px-3 py-1 font-medium text-accent-ink"
-                onClick={() => setText(sample.text)}
-                title="填入输入框后再整理案情"
-              >
-                {sample.title}
-              </button>
-            )}
-            {demos.map((d) => (
-              <button
-                key={d.id}
-                type="button"
-                className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
-                onClick={() => {
-                  setText(d.text);
-                  setBrief(null);
-                  setTurns([]);
-                  if (d.result) {
-                    setConfirmed(null);
-                    setError(null);
-                    setOut({ source: "demo", result: d.result });
-                    go("result");
-                  } else {
-                    analyze({ text: d.text });
-                  }
-                }}
-              >
-                {d.title}
-              </button>
-            ))}
+          <div className="space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="glass-pill inline-flex flex-wrap items-center gap-0.5 rounded-full p-0.5" role="tablist" aria-label="经典研习案分类">
+                {CASE_CAT_LABELS.map((cat) => {
+                  const count = cat.id === "all" ? demos.length : demos.filter((d) => classifyDemoId(d.id) === cat.id).length;
+                  const active = presetCat === cat.id;
+                  return (
+                    <button
+                      key={cat.id}
+                      type="button"
+                      role="tab"
+                      aria-selected={active}
+                      onClick={() => setPresetCat(cat.id)}
+                      className={`rounded-full px-2.5 py-1 transition-colors ${active ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+                    >
+                      {cat.label}
+                      <span className="ml-1 font-mono text-[10px] opacity-70">{count}</span>
+                    </button>
+                  );
+                })}
+              </div>
+              {sample && (
+                <button
+                  type="button"
+                  className="glass-pill rounded-full px-3 py-1 font-medium text-accent-ink"
+                  onClick={() => setText(sample.text)}
+                  title="填入输入框后再整理案情"
+                >
+                  练手草稿：{sample.title.replace(/^口语化案情：/, "")}
+                </button>
+              )}
+            </div>
+
+            <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-3">
+              {demos
+                .filter((d) => presetCat === "all" || classifyDemoId(d.id) === presetCat)
+                .map((d) => (
+                  <button
+                    key={d.id}
+                    type="button"
+                    className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
+                    onClick={() => {
+                      setText(d.text);
+                      setBrief(null);
+                      setTurns([]);
+                      if (d.result) {
+                        setConfirmed(null);
+                        setError(null);
+                        setOut({ source: "demo", result: d.result });
+                        go("result");
+                      } else {
+                        analyze({ text: d.text });
+                      }
+                    }}
+                  >
+                    {d.title}
+                  </button>
+                ))}
+            </div>
           </div>
 
           <div className="glass-search overflow-hidden rounded-2xl">

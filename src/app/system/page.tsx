@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import CopyStatuteButton from "@/components/CopyStatuteButton";
 import CrimeSystemTreeClient, {
   type SystemConceptMeta,
   type SystemScholarMeta,
@@ -37,6 +38,33 @@ export default function CrimeSystemPage() {
     };
   }
 
+  const mdLines: string[] = [
+    "---",
+    "title: 犯罪论阶层体系与罗克辛目的理性知识树",
+    "tags:",
+    "  - 刑法学",
+    "  - 犯罪论体系",
+    "  - 罗克辛",
+    "---",
+    "",
+    "# 罗克辛目的理性犯罪论体系 · 95 专题知识树",
+    "",
+  ];
+  for (const tier of ROXIN_TREE) {
+    mdLines.push(`## ${tier.numeral} ${tier.title}${tier.original ? ` (${tier.original})` : ""}`);
+    mdLines.push(`> ${tier.question}`, "");
+    for (const branch of tier.branches) {
+      mdLines.push(`### ${branch.code} ${branch.title}`);
+      for (const item of branch.items) {
+        const meta = concepts[item.conceptId];
+        if (!meta) continue;
+        mdLines.push(`- **[[${meta.name}]]**（${meta.questionCount} 问）：${item.placementNote}${item.disputeNote ? `〔他派定位：${item.disputeNote}〕` : ""}`);
+      }
+      mdLines.push("");
+    }
+  }
+  const treeMarkdown = mdLines.join("\n");
+
   return (
     <div className="pt-2">
       <ExploreSubNav />
@@ -49,20 +77,27 @@ export default function CrimeSystemPage() {
             先厘清百年犯罪论阶层的流变，再在当前通说（罗克辛目的理性体系）的树状图谱中定位任意刑法理论与专题——学到被害人承诺、假想防卫或期待可能性时，一眼看清它在整个体系中的准确坐落。
           </p>
         </div>
-        <div
-          className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1 text-xs"
-          role="navigation"
-          aria-label="总论视图切换"
-        >
-          <Link href="/explore/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
-            列表
-          </Link>
-          <Link href="/system/" aria-current="page" className="pill-active rounded-full px-3 py-1">
-            阶层树
-          </Link>
-          <Link href="/graph/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
-            关系图
-          </Link>
+        <div className="flex flex-wrap items-center gap-2.5 text-xs">
+          <CopyStatuteButton
+            payload={treeMarkdown}
+            label="复制阶层树笔记"
+            ariaLabel="复制罗克辛阶层体系 95 专题 Obsidian 知识树"
+          />
+          <div
+            className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1"
+            role="navigation"
+            aria-label="总论视图切换"
+          >
+            <Link href="/explore/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
+              列表
+            </Link>
+            <Link href="/system/" aria-current="page" className="pill-active rounded-full px-3 py-1">
+              阶层树
+            </Link>
+            <Link href="/graph/" className="rounded-full px-3 py-1 text-ink-2 hover:text-ink">
+              关系图
+            </Link>
+          </div>
         </div>
       </header>
 

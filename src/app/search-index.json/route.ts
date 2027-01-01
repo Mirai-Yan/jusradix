@@ -43,6 +43,17 @@ export function GET() {
       p: p || undefined,
     });
   }
+  for (const sp of db.spectra) {
+    const axisLabels = sp.axes.map((a) => `${a.label} ${a.left} ${a.right}`).join(" ");
+    items.push({
+      k: "专题",
+      t: sp.title,
+      m: "二维学术光谱",
+      h: `/spectrum/${sp.id}/`,
+      a: `学术光谱 光谱 ${axisLabels}`,
+      p: pinyinInitials(sp.title, 16) || undefined,
+    });
+  }
   for (const c of db.concepts) {
     items.push({
       k: "专题",
