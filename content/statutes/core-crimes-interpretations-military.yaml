@@ -1,0 +1,320 @@
+# 第十章军人违反职责罪现行立案标准补录（共 29 罪，全部对照最高检、原总政治部《军人违反职责罪案件立案标准的规定》政检〔2013〕1号，使全典配套规范文件达 428 / 448 罪）
+crimeSupplements:
+  - crime: crime-420
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确战时公然抗拒或故意不执行作战命令，造成部队失利、延误战机、人员伤亡或武器装备重大损失等「对作战造成危害」的具体立案情形。
+
+  - crime: crime-421
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化故意隐瞒、谎报敌情我情战情以及拒传、假传作战命令导致指挥失误或延误战机等立案标准。
+
+  - crime: crime-422
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确在战场上贪生怕死自动放下武器投降敌人即应立案追究，并区分为敌效劳等加重情节。
+
+  - crime: crime-423
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 界定战时临阵畏战逃离阵地、战斗岗位或在行军参战途中脱逃的立案标准，与平时逃离部队罪严格区分。
+
+  - crime: crime-424
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化军事指挥人员违抗命令、临阵畏缩、作战消极致使战机贻误、部队遭受重大损失等「造成严重后果」的立案情形。
+
+  - crime: crime-425
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确指挥人员明知友邻部队处境危急请求救援、有能力救援而不救援致使友邻部队遭受重大损失的立案界限。
+
+  - crime: crime-426
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确战时编造散布虚假信息动摇军心、引起部队恐慌或影响作战行动的立案标准。
+
+  - crime: crime-427
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 界定战时以逃避军事义务为目的故意伤害自己身体（包括自我致伤或请托他人致伤）丧失或降低战斗力的立案情形。
+
+  - crime: crime-428
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化指挥人员与值班、值勤人员擅离职守或玩忽职守致使发生人员伤亡、装备损毁、重大军事失误等严重后果的追诉标准。
+
+  - crime: crime-429
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确现役军人以暴力、威胁方法阻碍指挥人员或值班、值勤人员执行职务导致致伤、持械或造成严重影响的立案情形。
+
+  - crime: crime-430
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确上级军人滥用职权指使部属实施违反职责活动并造成人员伤亡、重大财产损失或严重军事危害后果的立案标准。
+
+  - crime: crime-431
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确现役军人在履行公务期间擅离岗位叛逃境外或在境外叛逃危害国家军事利益的立案标准及战时从重情节。
+
+  - crime: crime-432
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化平时逃离部队超过规定天数或多次逃离经教育不改、以及执行重要任务期间逃离等「情节严重」的立案标准。
+
+  - crime: crime-433
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确未经批准擅自释放俘虏或故意制造条件放任俘虏脱逃的立案标准，并区分私放重要俘虏或多人等加重情形。
+
+  - crime: crime-434
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 依据所窃取、刺探、收买军事秘密的绝密、机密、秘密密级及项数，细化非法获取军事秘密罪立案追诉门槛。
+
+  - crime: crime-435
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确明知是境外机构、组织、人员而为其窃取、刺探、收买、非法提供军事秘密即应依法立案追诉。
+
+  - crime: crime-436
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 分别按绝密、机密、秘密级军事秘密项数与危害后果，明确故意泄露与过失泄露军事秘密「情节严重」的立案界限。
+
+  - crime: crime-437
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化违反武器装备使用规定发生责任事故致人重伤、死亡或造成直接经济损失与战斗力损害的追诉标准。
+
+  - crime: crime-438
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确擅自改变武器装备编配用途致使影响战备执勤、造成武器装备损毁或重大事故的「造成严重后果」立案情形。
+
+  - crime: crime-439
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化现役军人盗窃、抢夺枪支弹药爆炸物及一般军用物资的数量与价值立案标准。
+
+  - crime: crime-440
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确非法出卖、转让部队武器装备的立案追诉情形，及出卖转让大量或重要武器装备的加重档界限。
+
+  - crime: crime-441
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确违背职责故意抛弃枪支弹药等武器装备的立案标准，与过失遗失武器装备严格区分。
+
+  - crime: crime-442
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确过失遗失武器装备且「不及时报告」或造成武器落入不法分子之手等「其他严重情节」的立案标准。
+
+  - crime: crime-443
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 细化违反规定擅自出卖、转让军队土地使用权或军产房屋面积、价值等「情节严重」的追诉门槛。
+
+  - crime: crime-444
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 界定滥用职权经常性打骂体罚、侮辱折磨部属情节恶劣致人重伤、自杀或其他严重后果的立案情形。
+
+  - crime: crime-445
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确在战场上具备转移条件而故意遗弃伤病军人、情节恶劣的直接责任人员追诉标准。
+
+  - crime: crime-446
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确战时在救护治疗条件下负有救治职责的医务等人员拒不救治危重伤病军人的立案追诉情形。
+
+  - crime: crime-447
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确战时在军事行动地区杀害、伤害无辜居民或暴力掠夺居民财物的立案追诉标准及严重情节界定。
+
+  - crime: crime-448
+    interpretations:
+      - title: 军人违反职责罪案件立案标准的规定
+        docNo: 政检〔2013〕1号
+        authority: 最高人民检察院、中国人民解放军总政治部
+        year: 2013
+        effectiveDate: "2013-03-28"
+        kind: departmental
+        keyPoints:
+          - 明确在战时或羁押俘虏期间对俘虏实施打骂、冻饿、羞辱等虐待行为情节恶劣的立案标准。

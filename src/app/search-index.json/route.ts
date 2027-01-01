@@ -19,7 +19,16 @@ export type GlobalSearchEntry = {
 export function GET() {
   const ix = getIndex();
   const { db } = ix;
-  const items: GlobalSearchEntry[] = [];
+  const items: GlobalSearchEntry[] = [
+    {
+      k: "专题",
+      t: "犯罪论阶层体系与知识树（罗克辛目的理性体系）",
+      m: "古典 · 新古典 · 目的行为论 · 罗克辛 · 雅科布斯 · 四要件流变与全站 95 专题阶层定位",
+      h: "/system/",
+      a: "阶层论 阶层流变 知识树 三阶层 二阶层 四要件 罗克辛 贝林 韦尔策尔 雅科布斯 Roxin Tatbestand Rechtswidrigkeit Verantwortlichkeit",
+      p: "fzljctxyzss lkxmdlxtx",
+    },
+  ];
 
   for (const q of db.questions) {
     const c = ix.concept.get(q.concept);

@@ -294,6 +294,9 @@ export function validateDb(db: Db): Finding[] {
       ...db.positions.flatMap((p) => [...p.derivation, p.note]),
       ...db.bookViews.flatMap((b) => [b.summary, ...b.reasons]),
       ...db.concepts.map((c) => c.summary),
+      ...db.dialogues.flatMap((d) => [d.title, d.summary, ...d.turns.map((t) => t.claim)]),
+      ...db.events.flatMap((e) => [e.title, e.description]),
+      ...db.spectra.flatMap((s) => [s.title, s.description, ...s.placements.map((p) => p.rationale)]),
       ...db.crimes.flatMap((c) => [
         c.legalInterest,
         ...c.elements,
