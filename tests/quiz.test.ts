@@ -8,11 +8,11 @@ const ix = buildIndex(loadContent(path.resolve(__dirname, "../content")).db);
 const items = allQuizItems(ix);
 
 describe("练习题生成", () => {
-  it("八种题型都能出题（含罗克辛阶层定位 95 专题、218 条大师立场、100+ 罪法益与 360 条核心术语）", () => {
+  it("八种题型都能出题（含罗克辛阶层定位 95 专题、266 条大师立场、100+ 罪法益与 360 条核心术语）", () => {
     for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory", "system-tier", "scholar-stance", "crime-interest", "term-def"] as const)
       expect(items.filter((i) => i.kind === k).length).toBeGreaterThan(5);
     expect(items.filter((i) => i.kind === "system-tier").length).toBe(ix.db.concepts.length);
-    expect(items.filter((i) => i.kind === "scholar-stance").length).toBeGreaterThanOrEqual(218);
+    expect(items.filter((i) => i.kind === "scholar-stance").length).toBeGreaterThanOrEqual(266);
     expect(items.filter((i) => i.kind === "crime-interest").length).toBeGreaterThanOrEqual(100);
     expect(items.filter((i) => i.kind === "term-def").length).toBeGreaterThanOrEqual(355);
   });
