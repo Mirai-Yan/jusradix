@@ -468,7 +468,7 @@ export const ROXIN_TREE: TreeTier[] = [
       {
         id: "b-2-2-justifications",
         code: "2.2",
-        title: "具体正当化事由（正当防卫 · 紧急避险 · 被害人承诺）",
+        title: "具体正当化事由（正当防卫、紧急避险、被害人承诺）",
         original: "Notwehr, Notstand & Einwilligung",
         summary: "实务中最核心的一组出罪工具：防卫权、避险权、被害人承诺与正当权利行使都在本层阻却违法。",
         crossTierTip: "被害人承诺精准定位：传统二元论将「破坏意思自由罪（如侵入住宅、盗窃）」的同意作为「合意」归第一阶层，将「伤害身体、毁坏财物」的同意作为「被害人承诺」归本层（第二阶层）；罗克辛本人则主张二者统一在第一阶层排除构成要件。",
@@ -505,7 +505,7 @@ export const ROXIN_TREE: TreeTier[] = [
       {
         id: "b-2-3-just-boundary",
         code: "2.3",
-        title: "主观正当化要素与容许边界错误（偶然防卫 · 假想防卫）",
+        title: "主观正当化要素与容许边界错误（偶然防卫、假想防卫）",
         original: "Subjektive Rechtfertigungselemente & Erlaubnistatbestandsirrtum",
         summary: "当客观防卫情状与主观防卫认识错位时——「有客观情状无主观认识（偶然防卫）」与「无客观情状误以为有（假想防卫）」——集中考验二、三阶层的接口。",
         crossTierTip: "跨阶层接口：偶然防卫检验第二阶层是否需要防卫意思；假想防卫（容许构成要件错误）虽起于第二阶层前提事实误认，但通说（法律效果限制罪责说）是在第三阶层排除「故意罪责」而不排除不法。",
@@ -590,7 +590,7 @@ export const ROXIN_TREE: TreeTier[] = [
       {
         id: "b-3-3-excuse-prevention",
         code: "3.3",
-        title: "免责事由与预防必要性排除（期待可能性 · 免责避险）",
+        title: "免责事由与预防必要性排除（期待可能性、免责避险）",
         original: "Entschuldigungsgründe & Zumutbarkeit",
         summary: "罗克辛「答责性」最见功力之处：行为人虽仍有一定违法性认识与选择空间，但在极端压力下缺乏惩罚的预防必要性，依法免除答责。",
         items: [
@@ -820,7 +820,7 @@ export const ROXIN_TREE: TreeTier[] = [
       {
         id: "b-6-2-special-property",
         code: "6.2",
-        title: "分则财产犯罪教义学群（法益 · 占有 · 处分）",
+        title: "分则财产犯罪教义学群（法益、占有、处分）",
         original: "Vermögensdelikte",
         summary: "财产犯罪是总论法益论与构成要件解释最密集的试验田，围绕「本权 vs 占有」「转移占有 vs 交付处分」「个别财产 vs 整体财产」层层展开。",
         items: [

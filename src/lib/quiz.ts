@@ -6,7 +6,13 @@ import { ROXIN_TREE } from "./crime-system-tree";
 import { ancestors, answerLabel, descendants, plainWiki, theoryAnswer, type Index } from "./graph";
 import { PREREQ_KIND_LABEL, type Area, type Theory } from "./schema";
 
-export type QuizKind = "theory-conclusion" | "conclusion-theory" | "prereq" | "scholar-theory" | "system-tier";
+export type QuizKind =
+  | "theory-conclusion"
+  | "conclusion-theory"
+  | "prereq"
+  | "scholar-theory"
+  | "system-tier"
+  | "scholar-stance";
 
 export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "theory-conclusion": "学说 → 结论",
@@ -14,6 +20,7 @@ export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   prereq: "先决问题",
   "scholar-theory": "学者 → 学说",
   "system-tier": "阶层定位",
+  "scholar-stance": "大师精细立场",
 };
 
 export type QuizOption = { id: string; label: string };
@@ -210,7 +217,7 @@ export function allQuizItems(ix: Index): QuizItem[] {
           id: `stier:${c.id}`,
           kind: "system-tier",
           prompt: `在当代通说（罗克辛目的理性犯罪论体系）中，「${c.name}」通常位于哪一阶层？`,
-          context: `专题定位测验 · 共 7 大阶层模块`,
+          context: "罗克辛目的理性体系七大阶层定位",
           options: [{ id: tier.id, label: `${tier.numeral} ${tier.title}` }, ...distractors],
           correct: tier.id,
           explain,
@@ -224,6 +231,39 @@ export function allQuizItems(ix: Index): QuizItem[] {
         });
       }
     }
+  }
+
+  /* ---- 6. 大师精细立场（覆盖全站 95 专题 166 条代表学者个人观点） ---- */
+  for (const sp of ix.db.scholarPositions) {
+    const s = ix.scholar.get(sp.scholar);
+    const q = ix.question.get(sp.question);
+    const dev = ix.theory.get(sp.deviatesFrom);
+    if (!s || !q || !dev) continue;
+    const correct = q.answers.find((a) => a.id === sp.answer);
+    if (!correct) continue;
+    const devAnsId = theoryAnswer(ix, dev.id, q.id)?.answer;
+    const others = q.answers.filter((a) => a.id !== correct.id);
+    if (others.length === 0) continue;
+    // 优先把对照学说的结论放入干扰项，精准检验对细微差别的把握
+    others.sort((a, b) => (a.id === devAnsId ? -1 : b.id === devAnsId ? 1 : 0));
+    const options = [correct, ...others.slice(0, MAX_OPTIONS - 1)].map((a) => ({ id: a.id, label: a.label }));
+    items.push({
+      id: `sp:${sp.scholar}:${sp.question}`,
+      kind: "scholar-stance",
+      prompt: `在「${q.text}」上，代表学者${s.name}（不同于${dev.name}）主张哪一立场？`,
+      context: `大师精细立场辨析（对照：${dev.name}）`,
+      options,
+      correct: correct.id,
+      explain: sp.note ? [sp.note] : [`${s.name}在此问题上不同于${dev.name}，主张「${correct.label}」。`],
+      links: [
+        { href: `/question/${q.id}/`, label: "这个问题的完整页面" },
+        { href: `/scholar/${s.id}/`, label: `${s.name}的学者主页` },
+      ],
+      area: areaOf(ix, q.id),
+      foundation: dev.question,
+      questions: [q.id],
+      verified: sp.status === "verified",
+    });
   }
 
   return items;
