@@ -460,8 +460,10 @@ function Matrix({ ix }: { ix: Index }) {
       </div>
       {detail && det && (
         <div className="card p-4" aria-live="polite">
-          <div className="text-sm text-ink-3">
-            {ix.theory.get(detail.t)?.name} · {ix.question.get(detail.q)?.text}
+          <div className="flex flex-wrap items-center gap-2 text-sm text-ink-3">
+            <span>{ix.theory.get(detail.t)?.name}</span>
+            <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+            <span>{ix.question.get(detail.q)?.text}</span>
           </div>
           <div className="mt-1 font-medium text-accent-ink">{answerLabel(ix, detail.q, det.answer)}</div>
           {det.position && <Derivation ix={ix} steps={det.position.derivation} />}

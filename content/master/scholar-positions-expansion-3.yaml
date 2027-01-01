@@ -1,0 +1,272 @@
+# 大师个人独创立场与细微立场补录（第三批：+40 条，累计达 140 条）
+# 覆盖此前尚未录入大师个人立场的 36+ 个核心专题（过失构造、正当防卫、禁止错误、原因自由行为、期待可能性、单位与合规、自动驾驶、数据犯罪、共犯脱离与承继共犯、罪数竞合、财产与职务犯罪等）
+
+scholarPositions:
+  # ==================== 过失、正当防卫与违法阻却（6条） ====================
+  - scholar: fujiki
+    question: q-neg-structure
+    answer: uneasiness
+    deviatesFrom: result-disvalue
+    note: 藤木英雄面对公害与药害频发，提出「新新过失论（危惧感说）」，主张即使行为人对具体因果流程欠缺明确预见，只要具备模糊不安的危惧感而未采取调查回避措施即可肯定过失责任。
+
+  - scholar: welzel
+    question: q-just-principle
+    answer: social-adequacy
+    deviatesFrom: result-disvalue
+    note: 韦尔策尔以社会相当性统合违法性边界，认为完全处于历史形成的共同体社会伦理秩序范围内的行为自始不具实质违法性，而不限于单纯机械的法益数量衡量。
+
+  - scholar: roxin
+    question: q-defense-basis
+    answer: dual-basis
+    deviatesFrom: result-disvalue
+    note: 罗克辛将正当防卫奠基于「个人自我保全」与「法确证」双重原理，既说明为何原则上无需退避，也借法确证原理的弱化解释对无责任能力者、轻微侵害与挑拨防卫的伦理限制。
+
+  - scholar: hirano
+    question: q-defense-basis
+    answer: interest
+    deviatesFrom: dual-act-disvalue
+    note: 平野龙一立足结果无价值论，主张正当防卫的正当化根据在于不法侵害者引发冲突使其法益要保护性下降，从而形成优越利益衡量，拒绝泛化抽象的「法确证」观念。
+
+  - scholar: zhou-guangquan
+    question: q-consented-injury-boundary
+    answer: strict-no-serious-injury
+    deviatesFrom: result-disvalue
+    note: 周光权立足二元行为无价值论，强调被害人承诺阻却伤害违法的边界须受社会伦理与重大法益处分禁令约束，原则上不得以承诺正当化致人重伤或危及生命的行为。
+
+  - scholar: che-hao
+    question: q-consented-injury-boundary
+    answer: serious-injury-social-purpose
+    deviatesFrom: dual-act-disvalue
+    note: 车浩主张超越笼统的「轻伤有效、重伤无效」机械二分，应结合风险自主认知程度与具体社会目的（如合法搏击、医疗整容、器官捐献）实质审查被害人自我决定的效力边界。
+
+  # ==================== 责任、禁止错误、原因自由行为与期待可能性（8条） ====================
+  - scholar: welzel
+    question: q-mistake-of-law
+    answer: culpability
+    deviatesFrom: psychological-culp
+    note: 韦尔策尔借目的行为论将故意安置在构成要件阶层，把违法性认识可能性抽离为独立的责任要素（责任说），并直接推动德国联邦最高法院大刑事庭 BGHSt 2, 194 确立责任说通说。
+
+  - scholar: hirano
+    question: q-mistake-of-law
+    answer: limited-intent
+    deviatesFrom: dual-act-disvalue
+    note: 平野龙一与日本结果无价值学派代表多采限制故意说（或严格区分规范与事实），认为违法性认识可能性与故意具有紧密心理关联，以此缓和极端责任说对不懂法者动辄科处故意重刑的严苛倾向。
+
+  - scholar: roxin
+    question: q-alic-model
+    answer: tatbestand
+    deviatesFrom: functional-culp
+    note: 罗克辛严厉批判「例外模式」背离责任与行为同时存在原则及罪刑法定，主张严格限定于构成要件模式（在原因阶段即开启实现构成要件之危险）并在无法涵摄时转由德国刑法第 323a 条完全醉态罪兜底。
+
+  - scholar: hruschka
+    question: q-alic-model
+    answer: exception
+    deviatesFrom: normative-culp
+    note: 赫鲁施卡从规范归责的二阶结构出发为「例外模式」辩护，认为自招无责任能力者丧失了援引免责抗辩的资格（普通归责中的不真正例外），不应牵强地将喝酒行为拟制为杀人或伤害的实行着手。
+
+  - scholar: freudenthal
+    question: q-expectability-standard
+    answer: actor-personal
+    deviatesFrom: normative-culp
+    note: 弗洛伊登塔尔在 1922 年《作为犯罪要素的责任与非难》中首倡以「行为人本人」的具体处境与心理承受能力作为期待可能性的核心基准，反对以冰冷的抽象平均人标准苛责陷入绝境的个体。
+
+  - scholar: jakobs
+    question: q-expectability-standard
+    answer: normative-state
+    deviatesFrom: normative-culp
+    note: 雅科布斯立足功能责任论，主张期待可能性并非对行为人心理脆弱性的经验同情，而是法规范依据一般预防需求决定是否将冲突风险转嫁或宽宥的规范分配标准。
+
+  - scholar: goldschmidt
+    question: q-insanity-method
+    answer: mixed
+    deviatesFrom: psychological-culp
+    note: 戈尔德施密特在规范责任论框架下肯定混合判断方法：既须查明精神障碍等生物学基础，更须进一步检验该障碍是否实质削弱行为人依义务规范决定意志的辨认与控制能力。
+
+  - scholar: roxin
+    question: q-obj-punishment-cond-legitimacy
+    answer: policy-filter-compatible
+    deviatesFrom: normative-culp
+    note: 罗克辛将客观处罚条件纳入不法与罪责之外的「需罚性（刑事政策筛选）」范畴，主张只要客观条件仅用于限缩处罚范围而非加重不法，即与责任主义原则兼容。
+
+  # ==================== 刑法效力、量刑、企业合规与前沿科技（8条） ====================
+  - scholar: chen-xingliang
+    question: q-retroactivity-judicial-interp
+    answer: forbid-retroactive
+    deviatesFrom: substantive-interpretation
+    note: 陈兴良从形式罪刑法定与国民预测可能性出发，强调不利于被告人的新司法解释在实质效果上等同于重法扩张，应严格禁止溯及适用于解释公布前的既有行为。
+
+  - scholar: liang-genlin
+    question: q-voluntary-surrender-essence
+    answer: combined-policy
+    deviatesFrom: retributivism
+    note: 梁根林主张自首大幅从宽并非因为既成不法减少，而是综合体现了特殊预防必要性下降、及时修复秩序以及节约侦查司法资源的刑事政策考量。
+
+  - scholar: schuenemann
+    question: q-corp-possible
+    answer: yes
+    deviatesFrom: normative-culp
+    note: 许迺曼立足组织体归责理论与法益保护需求，突破传统「社团不能犯罪」教条，主张针对企业内部结构性失范与集体决策风险，应建立独立的法人制裁与组织责任机制。
+
+  - scholar: li-hong
+    question: q-compliance-dogmatic-place
+    answer: exclude-org-fault
+    deviatesFrom: objective-imputation
+    note: 黎宏立足单位自身组织体责任论，主张企业事前建立并有效运行刑事合规计划，可证明企业不存在组织管理过错，从而在实体法层面直接阻却单位刑事责任成立。
+
+  - scholar: zhou-guangquan
+    question: q-compliance-dogmatic-place
+    answer: exclude-imputation
+    deviatesFrom: functional-culp
+    note: 周光权主张在实体教义学上将有效合规纳入客观归责与允许的风险框架：企业若已建立符合行业标准的防控制度，个别员工突破合规防线实施的犯罪行为原则上不得归责于单位。
+
+  - scholar: hilgendorf
+    question: q-autonomous-driving-fault
+    answer: layered-role-trust
+    deviatesFrom: dual-act-disvalue
+    note: 希尔根多夫长期深耕德国自动驾驶与数字刑法，主张按自动化等级分层配置人机注意义务，在合法获批的运行设计域内肯定驾驶人对系统的信赖原则，同时借允许风险避免窒息技术创新。
+
+  - scholar: lao-dongyan
+    question: q-data-rechtsgut-nature
+    answer: dual-layered-interest
+    deviatesFrom: norm-violation
+    note: 劳东燕主张数据犯罪不能滑向空洞的「纯秩序法益」扩张，而应构建载体安全与所承载的个人隐私、商业秘密及财产利益相协调的双层法益框架，借此限缩无害公开抓取的入罪范围。
+
+  - scholar: liu-mingxiang
+    question: q-aiding-cybercrime-knowledge
+    answer: strict-specific-knowledge
+    deviatesFrom: objective-imputation
+    note: 刘明祥警惕帮信罪「明知」推定过度扩张导致普通中立技术与日常租借行为泛刑事化，主张须严格查明行为人对他人利用网络实施犯罪具有确切认知，而非仅凭事后结果反推。
+
+  # ==================== 未遂、共犯脱离、承继共犯与罪数（8条） ====================
+  - scholar: dressler
+    question: q-cl-legal-vs-factual-impossibility
+    answer: legality-distinction
+    deviatesFrom: cl-subjectivism
+    note: 德雷斯勒清晰指出，虽然 MPC 废除了令人困惑的事实不能与混合不能抗辩，但「纯法律不能（行为人误以为合法行为构成犯罪）」始终是罪刑法定原则的绝对红线，绝不可因主观恶性而入罪。
+
+  - scholar: otsuka
+    question: q-complicity-withdrawal-standard
+    answer: consent-of-others
+    deviatesFrom: causal-complicity
+    note: 大塚仁在共同正犯着手前脱离问题上强调，脱离者不仅需单方放弃，还须向其他共犯人明确表明脱离意思并获得对方了承，以此彻底消除先前的共同意思联络，不同于纯因果共犯论的客观切断标准。
+
+  - scholar: otsuka
+    question: q-negligent-co-perpetration
+    answer: affirm-only-joint-care
+    deviatesFrom: formal-objective
+    note: 大塚仁顺应日本判例与共同注意义务论，在多人负有共同注意义务并共同违反（如共同抬物疏忽或医疗团队协作失误）而无法查明具体原因力时，例外承认过失共同正犯。
+
+  - scholar: li-hong
+    question: q-robbery-vs-extortion-threshold
+    answer: suppress-resistance
+    deviatesFrom: formal-interpretation
+    note: 黎宏主张区分抢劫罪与敲诈勒索罪的实质标准在于暴力、胁迫强度在客观上是否达到足以压制一般被害人反抗的程度，而不应机械拘泥于「当场实施暴力、当场取得财物」的两个当场形式。
+
+  - scholar: zhang-mingkai
+    question: q-post-theft-robbery-precondition
+    answer: crime-incl-attempt
+    deviatesFrom: formal-interpretation
+    note: 张明楷主张刑法第 269 条「犯盗窃、诈骗、抢夺罪」的前提行为须达到足以评价为犯罪（含未遂，如以数额较大财物为目标而未遂）的违法程度，既不要求必须既遂得财，也不宜把小偷小摸一律拔高为事后抢劫。
+
+  - scholar: zhou-guangquan
+    question: q-kidnapping-act
+    answer: single
+    deviatesFrom: substantive-interpretation
+    note: 周光权与当代通说采单一行为说，认为绑架罪的实行行为是以暴力、胁迫等手段实力控制被害人人身自由，勒索财物或提出不法要求系主观目的要素，实力控制形成即告既遂。
+
+  - scholar: lin-yuxiong
+    question: q-machine-can-be-deceived
+    answer: special-computer-fraud
+    deviatesFrom: formal-interpretation
+    note: 林钰雄依德台刑法体系明确指出，机器欠缺意思形成与处分意识，不可能成为普通诈骗罪中的「被骗人」，故立法须另设不正方法操控电脑设备取得财产罪（台湾刑法第 339 条之三）专条填补漏洞。
+
+  - scholar: fu-liqing
+    question: q-hit-and-run-unaware-victim
+    answer: require-awareness-of-accident
+    deviatesFrom: norm-violation
+    note: 付立庆从责任主义出发指出，交通肇事后逃逸属于法定刑大幅升格的加重构成要件，必须证明行为人主观上明知已发生致人伤亡事故且意图逃避法律追究，不能仅以客观未停车核查推定逃逸故意。
+
+  - scholar: nishida
+    question: q-successive-time
+    answer: until-completion
+    deviatesFrom: tatherrschaft
+    note: 西田典之坚持因果共犯论底线，认为构成要件既遂后法益侵害已经完成，后行者不可能对既遂结果再发挥因果作用，因而拒绝把承继共犯扩张到既遂之后所谓「实质终了」阶段。
+
+  - scholar: zhang-mingkai
+    question: q-status-complicity
+    answer: per-participant
+    deviatesFrom: formal-objective
+    note: 张明楷反对司法解释一刀切的「主犯决定说」，主张回归共犯从属性与法益侵害原理，以具体利用职务便利实行犯罪的正犯为中心逐人认定各参与人罪名，并在交叉竞合时按想象竞合从一重处断。
+
+  - scholar: zhang-mingkai
+    question: q-one-sided-coprincipal
+    answer: allow-coprincipal-causal
+    deviatesFrom: formal-objective
+    note: 张明楷从结果无价值与因果共犯论出发，不仅肯定片面帮助犯，在暗中配合正犯分担部分实行行为且对结果具有直接物理因果力时，亦承认成立片面共同正犯。
+
+  - scholar: chen-xingliang
+    question: q-statutory-vs-ideal-concurrence
+    answer: logical-inclusion-plus-clarity
+    deviatesFrom: formal-interpretation
+    note: 陈兴良主张在法条逻辑包含关系之外结合法益同一性精确界分法条竞合与想象竞合，防止滥用「重法优于轻法」破坏立法者预设的特别法优先格局。
+
+  - scholar: yamaguchi
+    question: q-crime-number-standard
+    answer: rechtsgut
+    deviatesFrom: formal-interpretation
+    note: 山口厚立足结果无价值论，以受侵害法益的个数作为区分一罪与数罪的根本实体基准，并在专属人身法益（生命、身体、自由）上坚持按被害人数计算数罪。
+
+  - scholar: lin-shantian
+    question: q-limitation-basis
+    answer: combined
+    deviatesFrom: deterrence
+    note: 林山田综合评价追诉时效正当化根据，认为其兼顾岁月流逝带来的证据湮灭、社会规范震荡缓和以及国家长期怠于追诉所生的刑罚权自我克制，而非单一预防或证据理由。
+
+  # ==================== 分则高频财产、人身与职务犯罪（8条） ====================
+  - scholar: zhang-mingkai
+    question: q-theft-store-supermarket-exit
+    answer: size-dependent-control
+    deviatesFrom: formal-interpretation
+    note: 张明楷主张依据财物体积与场所控制密度类型化认定既遂：在开放式大型超市将便于藏匿的小件贵重商品揣入贴身衣兜时，即可认定行为人已建立稳固占有而达既遂，无需一律待通过收银台防盗门。
+
+  - scholar: maeda
+    question: q-appropriation-intent-required
+    answer: required
+    deviatesFrom: formal-interpretation
+    note: 前田雅英与日本通说坚持盗窃罪须具备「非法领得意思（排除意思与利用意思）」，以此清晰划开不可罚的使用盗窃、单纯毁弃财物罪与盗窃罪之间的处罚边界。
+
+  - scholar: zhang-mingkai
+    question: q-illegal-cause-delegated-bribe
+    answer: distinguish-fraud-vs-embezzlement
+    deviatesFrom: title-theory
+    note: 张明楷主张严格区分「终局不法给付」与「不法原因委托」：请托人交付行贿款供中间人转交尚未终局移转所有权，中间人事前诱骗构成诈骗罪，事后私吞亦侵害委托返还利益而成立侵占罪。
+
+  - scholar: liu-mingxiang
+    question: q-fraud-illegal-property
+    answer: affirm-fraud-economic
+    deviatesFrom: title-theory
+    note: 刘明祥反对纯法律财产说放纵「黑吃黑」，主张在诈骗罪等财产犯罪中，只要财物在事实上归被害人稳定占有并具有经济价值，即使来源不法（如赌资、行贿款），施诈骗取仍应论处诈骗罪。
+
+  - scholar: jakobs
+    question: q-deceptive-suicide-indirect
+    answer: strict-autonomy-limit
+    deviatesFrom: objective-imputation
+    note: 雅科布斯基于社会角色与被害人自我答责的规范边界，主张具备完全辨认能力的成年人自行结束生命原则上归属其自我管辖领域，除欺骗直接剥夺对死亡事实本身认知外，对单纯情感或动机欺骗应严格限缩杀人间接正犯。
+
+  - scholar: bai-langtao
+    question: q-card-fraud-bound-wechat-alipay
+    answer: theft-mobile-payment
+    deviatesFrom: formal-interpretation
+    note: 柏浪涛等学者主张，窃取他人手机后通过微信、支付宝快捷支付转走绑卡资金的实质是打破他人对账户资金的占有转移给自己，机器无法被骗，应统一归入盗窃罪而非强行扩张信用卡诈骗罪中的「冒用」。
+
+  - scholar: zhang-mingkai
+    question: q-bribery-benefit
+    answer: promise
+    deviatesFrom: formal-interpretation
+    note: 张明楷主张将受贿罪中的「为他人谋取利益」实质化为许诺即可满足的新客观要件（甚至在感情投资达到权钱交易对价默契时即具可罚性），以免将受贿不当限缩为结果犯。
+
+  - scholar: chen-xingliang
+    question: q-false-vat-no-tax-loss
+    answer: not-guilty-of-205
+    deviatesFrom: norm-violation
+    note: 陈兴良结合 2024 年两高涉税司法解释明确主张，刑法第 205 条保护的核心法益是国家增值税税款安全；企业仅为虚增业绩融资「对开」「环开」而无骗抵税款目的、未致税款损失的，不构成虚开增值税专用发票罪。

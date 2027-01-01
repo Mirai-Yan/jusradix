@@ -639,14 +639,14 @@ export default function CrimeSystemTreeClient({
                                     )}
 
                                     {showQs && meta.questions.length > 0 && (
-                                      <ul className="mt-2.5 space-y-1 border-t border-border/70 pt-2 text-xs">
+                                      <ul className="mt-2.5 space-y-1.5 border-t border-border/70 pt-2.5 text-xs">
                                         {meta.questions.map((q) => (
-                                          <li key={q.id} className="leading-snug">
+                                          <li key={q.id} className="border-l border-border-2 pl-2 leading-snug">
                                             <Link
                                               href={`/question/${q.id}/`}
                                               className="text-ink-2 hover:text-ink hover:underline"
                                             >
-                                              · {q.text}
+                                              {q.text}
                                             </Link>
                                           </li>
                                         ))}

@@ -381,10 +381,20 @@ function WalkPanel({
               return (
                 <li key={c.theory.id} className="flex flex-wrap items-center gap-x-2">
                   <span className="font-medium">{c.theory.name}</span>
-                  <span className="text-xs text-ink-3">
-                    一致 {c.matched.length}
-                    {c.conflicts.length > 0 && ` · 冲突 ${c.conflicts.length}`}
-                    {c.unknown.length > 0 && ` · 未收录 ${c.unknown.length}`}
+                  <span className="inline-flex items-center gap-1.5 text-xs text-ink-3">
+                    <span>一致 {c.matched.length}</span>
+                    {c.conflicts.length > 0 && (
+                      <>
+                        <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                        <span>冲突 {c.conflicts.length}</span>
+                      </>
+                    )}
+                    {c.unknown.length > 0 && (
+                      <>
+                        <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                        <span>未收录 {c.unknown.length}</span>
+                      </>
+                    )}
                   </span>
                   {ta?.answer && (
                     <span className="text-ink-2">

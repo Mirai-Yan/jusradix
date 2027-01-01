@@ -85,7 +85,7 @@ export default function EvolutionLanes({
   );
   const origin = events.find((e) => conceptId && e.originOf === conceptId);
 
-  // 没有指定起点时，从「能一路走回奇点的最新事件」开始；有些较新的事件（如立法）所在的链条并不通向奇点
+  // 没有指定起点时，从「能一路走回起点的最新事件」开始；有些较新的事件（如立法）所在的链条并不通向起点
   const latestReaching = useMemo(() => {
     const sorted = [...events].filter((e) => !e.context).sort((a, b) => b.year - a.year);
     for (const e of sorted) {
@@ -283,9 +283,13 @@ export default function EvolutionLanes({
 
         {hov && hover && (
           <div className="viz-tooltip" style={{ left: Math.min(hover.x + 12, width - 330), top: hover.y + 12 }}>
-            <div className="font-semibold">
-              {hov.year}
-              {hov.circa ? "（约）" : ""} · {EVENT_TYPE_LABEL[hov.type]}
+            <div className="flex items-center gap-2 font-semibold">
+              <span>
+                {hov.year}
+                {hov.circa ? "（约）" : ""}
+              </span>
+              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+              <span>{EVENT_TYPE_LABEL[hov.type]}</span>
             </div>
             <div>{hov.title}</div>
           </div>

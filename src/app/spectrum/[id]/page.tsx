@@ -25,8 +25,10 @@ export default async function SpectrumPage({ params }: { params: Promise<{ id: s
     <>
       <PageHeader
         eyebrow={
-          <Link href={`/concept/${s.concept}/`} className="hover:underline">
-            学术光谱 · {ix.concept.get(s.concept)?.name}
+          <Link href={`/concept/${s.concept}/`} className="inline-flex items-center gap-2 hover:underline">
+            <span>学术光谱</span>
+            <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+            <span>{ix.concept.get(s.concept)?.name}</span>
           </Link>
         }
         title={s.title}

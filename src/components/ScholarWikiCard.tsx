@@ -76,11 +76,11 @@ export default function ScholarWikiCard({ w }: { w: ScholarWiki }) {
         </dl>
         <div className="mt-3 flex flex-wrap items-center gap-x-3 gap-y-1 text-xs text-ink-3">
           {links.length > 0 && (
-            <span>
-              维基百科：
+            <span className="inline-flex flex-wrap items-center gap-2">
+              <span>维基百科</span>
               {links.map(([k, v], i) => (
-                <span key={k}>
-                  {i > 0 && " · "}
+                <span key={k} className="inline-flex items-center gap-2">
+                  {i > 0 && <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />}
                   <a href={v} className="link" target="_blank" rel="noreferrer">
                     {WIKI_NAME[k] ?? k}
                   </a>
