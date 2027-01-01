@@ -1,0 +1,226 @@
+# 刑法分则第一章（危害国家安全罪）与第七章（危害国防利益罪）配套法律补齐（20 罪，达成 448 / 448 罪 100% 规范依据覆盖）
+# 全部法律名称、主席令文号与施行日期均经全国人大官方公布文本核验
+
+crimeSupplements:
+  # ==================== 第一章 危害国家安全罪（8 罪） ====================
+  - crime: crime-001
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 确立维护国家主权、统一和领土完整的总体国家安全法律框架，构成刑法第一章危害国家安全罪的前置实体法依据。
+          - 第七十七条明确公民和组织维护国家安全、防范危害国家主权与领土完整行为的法定义务。
+
+  - crime: crime-004
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 明确国家防范、制止和依法惩治任何叛国、分裂国家、煽动叛乱、颠覆或者煽动颠覆人民民主专政政权的行为。
+
+  - crime: crime-005
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 第十五条确立维护人民民主专政的社会主义制度与国家政权安全的根本任务，为区分颠覆国家政权罪与一般治安违法提供宪法与前置法参照。
+
+  - crime: crime-006
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 明确依法惩治煽动颠覆人民民主专政政权行为的法律边界，实务认定须严格区分刑法规制的煽动颠覆言论与公民正常批评建议。
+
+  - crime: crime-007
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 规定对境内外机构、组织和个人资助境内组织或个人实施危害国家安全活动的依法查处机制，与刑法第107条构成衔接。
+
+  - crime: crime-008
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 强调国家机关工作人员及武装力量人员维护国家安全、忠于国家政权的特别法定义务，为认定投敌叛变罪提供前置法支撑。
+
+  - crime: crime-009
+    interpretations:
+      - title: 中华人民共和国国家安全法
+        docNo: 主席令第29号
+        authority: 全国人民代表大会常务委员会
+        year: 2015
+        effectiveDate: "2015-07-01"
+        kind: related-statute
+        keyPoints:
+          - 规范掌握国家秘密的国家工作人员出入境及履职保密义务，是认定叛逃罪「在履行公务期间擅离岗位叛逃境外」及「危害国家安全」的前置规范。
+
+  - crime: crime-012
+    interpretations:
+      - title: 中华人民共和国国防法（2020年修订）
+        docNo: 主席令第67号
+        authority: 全国人民代表大会常务委员会
+        year: 2020
+        effectiveDate: "2021-01-01"
+        kind: related-statute
+        keyPoints:
+          - 规定战时国防体制、武装力量保障与禁止任何组织或个人在战时资助敌方的法定义务，衔接刑法第112条战时资敌罪。
+
+  # ==================== 第七章 危害国防利益罪（12 罪） ====================
+  - crime: crime-360
+    interpretations:
+      - title: 中华人民共和国国防法（2020年修订）
+        docNo: 主席令第67号
+        authority: 全国人民代表大会常务委员会
+        year: 2020
+        effectiveDate: "2021-01-01"
+        kind: related-statute
+        keyPoints:
+          - 明确现役军人依法执行军事职务受法律保护，任何组织和个人不得以暴力、威胁方法阻碍军人依法履职。
+
+  - crime: crime-361
+    interpretations:
+      - title: 中华人民共和国国防法（2020年修订）
+        docNo: 主席令第67号
+        authority: 全国人民代表大会常务委员会
+        year: 2020
+        effectiveDate: "2021-01-01"
+        kind: related-statute
+        keyPoints:
+          - 规范武装力量军事演习、战备拉动与军事行动保障义务，为认定「故意阻碍武装部队军事行动并造成严重后果」提供前置依据。
+
+  - crime: crime-364
+    interpretations:
+      - title: 中华人民共和国军事设施保护法（2021年修订）
+        docNo: 主席令第87号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-08-01"
+        kind: related-statute
+        keyPoints:
+          - 明确划定军事禁区与军事管理区的保护范围、警示标志及进入审批制度，是认定刑法第371条聚众冲击军事禁区、扰乱军事管理区秩序罪的直接前置法。
+
+  - crime: crime-366
+    interpretations:
+      - title: 中华人民共和国兵役法（2021年修订）
+        docNo: 主席令第95号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-10-01"
+        kind: related-statute
+        keyPoints:
+          - 规定现役军人服役义务与禁止煽动逃离部队、禁止明知系逃离部队军人而予以雇用的法律责任，衔接刑法第373条。
+
+  - crime: crime-367
+    interpretations:
+      - title: 中华人民共和国兵役法（2021年修订）
+        docNo: 主席令第95号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-10-01"
+        kind: related-statute
+        keyPoints:
+          - 明确征兵体检、政治考核与交接验收标准，为认定征兵工作人员在征兵工作中徇私舞弊接送不合格兵员「情节严重」提供前置规范。
+
+  - crime: crime-370
+    interpretations:
+      - title: 中华人民共和国兵役法（2021年修订）
+        docNo: 主席令第95号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-10-01"
+        kind: related-statute
+        keyPoints:
+          - 明确战时预备役人员接受征召、参加军事训练的强制义务，衔接刑法第376条第1款战时拒绝、逃避征召、军事训练罪。
+
+  - crime: crime-371
+    interpretations:
+      - title: 中华人民共和国兵役法（2021年修订）
+        docNo: 主席令第95号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-10-01"
+        kind: related-statute
+        keyPoints:
+          - 规定公民在国家发布战时动员令后依法服兵役的强制义务，为认定刑法第376条第2款战时拒绝、逃避服役罪「情节严重」提供法定前提。
+
+  - crime: crime-372
+    interpretations:
+      - title: 中华人民共和国国防法（2020年修订）
+        docNo: 主席令第67号
+        authority: 全国人民代表大会常务委员会
+        year: 2020
+        effectiveDate: "2021-01-01"
+        kind: related-statute
+        keyPoints:
+          - 明确战时公民与组织协助军事机关报送真实敌情信息的国防义务，衔接刑法第377条战时故意提供虚假敌情罪。
+
+  - crime: crime-373
+    interpretations:
+      - title: 中华人民共和国国防法（2020年修订）
+        docNo: 主席令第67号
+        authority: 全国人民代表大会常务委员会
+        year: 2020
+        effectiveDate: "2021-01-01"
+        kind: related-statute
+        keyPoints:
+          - 确立战时维护军心士气与国防社会秩序的法律要求，为认定刑法第378条战时造谣惑众、动摇军心罪提供前置依据。
+
+  - crime: crime-374
+    interpretations:
+      - title: 中华人民共和国兵役法（2021年修订）
+        docNo: 主席令第95号
+        authority: 全国人民代表大会常务委员会
+        year: 2021
+        effectiveDate: "2021-10-01"
+        kind: related-statute
+        keyPoints:
+          - 规定战时严格兵员管控与禁止窝藏逃离部队军人的法律禁令，衔接刑法第379条战时窝藏逃离部队军人罪。
+
+  - crime: crime-375
+    interpretations:
+      - title: 中华人民共和国国防动员法（2026年修订）
+        docNo: 主席令第83号
+        authority: 全国人民代表大会常务委员会
+        year: 2026
+        effectiveDate: "2026-10-01"
+        kind: related-statute
+        keyPoints:
+          - 规范战时军品科研生产、军工订货任务下达与优先履约义务（原2010年主席令第25号，2026年修订施行），衔接刑法第380条战时拒绝、故意延误军事订货罪。
+
+  - crime: crime-376
+    interpretations:
+      - title: 中华人民共和国国防动员法（2026年修订）
+        docNo: 主席令第83号
+        authority: 全国人民代表大会常务委员会
+        year: 2026
+        effectiveDate: "2026-10-01"
+        kind: related-statute
+        keyPoints:
+          - 明确国家战时依法实施民用资源征收、征用的程序与公民组织配合义务，是认定刑法第381条战时拒绝军事征收、征用罪的前置法依据。

@@ -454,6 +454,7 @@ export const BookViewSchema = z.object({
 export type BookView = z.infer<typeof BookViewSchema>;
 
 export const NormativeDocKindSchema = z.enum([
+  "related-statute",
   "legislative-interp",
   "judicial-interp",
   "departmental",
@@ -688,6 +689,7 @@ export const EVENT_TYPE_LABEL: Record<EventType, string> = {
 };
 
 export const NORMATIVE_DOC_KIND_LABEL: Record<NormativeDocKind, string> = {
+  "related-statute": "配套法律",
   "legislative-interp": "立法解释",
   "judicial-interp": "司法解释",
   departmental: "部门规定与规范性文件",

@@ -27,7 +27,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [activeChapter, setActiveChapter] = useState<string>("all");
 
   const isCore = (r: CrimeRow) => (r.disputeCount ?? 0) >= 2 || (r.issueCount ?? 0) >= 3;
-  const interpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) > 0).length, [rows]);
+  const multiInterpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) >= 2).length, [rows]);
   const coreTotal = useMemo(() => rows.filter(isCore).length, [rows]);
 
   // 全部章节顺序及在当前搜索/筛选模式下的命中数
@@ -40,7 +40,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
         order.push(r.chapter);
         counts.set(r.chapter, 0);
       }
-      if (mode === "interp" && !((r.interpCount ?? 0) > 0)) continue;
+      if (mode === "interp" && !((r.interpCount ?? 0) >= 2)) continue;
       if (mode === "core" && !isCore(r)) continue;
       if (s && !r.name.includes(s) && !r.article?.includes(s)) continue;
       counts.set(r.chapter, (counts.get(r.chapter) ?? 0) + 1);
@@ -52,7 +52,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
     const s = normalizeArticleQuery(q);
     return rows.filter((r) => {
       if (activeChapter !== "all" && r.chapter !== activeChapter) return false;
-      if (mode === "interp" && !((r.interpCount ?? 0) > 0)) return false;
+      if (mode === "interp" && !((r.interpCount ?? 0) >= 2)) return false;
       if (mode === "core" && !isCore(r)) return false;
       if (!s) return true;
       return r.name.includes(s) || r.article?.includes(s);
@@ -105,13 +105,13 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
           >
             全部 {rows.length} 罪
           </button>
-          {interpTotal > 0 && (
+          {multiInterpTotal > 0 && (
             <button
               type="button"
               onClick={() => setMode("interp")}
               className={`rounded-full px-3 py-1 transition-colors ${mode === "interp" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
             >
-              含司法解释 ({interpTotal})
+              多件司法解释 ({multiInterpTotal})
             </button>
           )}
           {coreTotal > 0 && (
@@ -149,7 +149,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
               type="button"
               disabled={empty && !active}
               onClick={() => setActiveChapter(active ? "all" : ch.name)}
-              className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
+              className={`inline-flex shrink-0 items-center rounded-full px-3 py-1 transition-colors ${
                 active
                   ? "bg-accent font-medium text-[var(--primary-ink)]"
                   : empty
@@ -157,8 +157,9 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
                     : "glass-pill text-ink-2 hover:text-ink"
               }`}
             >
-              {ch.name.replace(/罪$/, "")}
-              <span className="ml-1 font-mono text-[10px] opacity-70">{ch.count}</span>
+              <span>{ch.name.replace(/罪$/, "")}</span>
+              <span aria-hidden className={`mx-1.5 inline-block h-2.5 w-px ${active ? "bg-current opacity-35" : "bg-border-2"}`} />
+              <span className="font-mono text-[10px] opacity-75">{ch.count}</span>
             </button>
           );
         })}

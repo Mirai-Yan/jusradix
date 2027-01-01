@@ -114,8 +114,9 @@ export default function ScholarDirectory({
               }`}
             >
               <JurDot id={j.id} size={7} />
-              {j.name}
-              <span className="font-mono text-[10px] opacity-70">{cnt}</span>
+              <span>{j.name}</span>
+              <span aria-hidden className={`mx-0.5 inline-block h-2.5 w-px ${active ? "bg-current opacity-35" : "bg-border-2"}`} />
+              <span className="font-mono text-[10px] opacity-75">{cnt}</span>
             </button>
           );
         })}

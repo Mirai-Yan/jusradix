@@ -59,7 +59,7 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, disputes, practice stance, related crimes & linked issues
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues
     expect(db.crimes.length).toBe(448);
     expect(
       db.crimes.every(
@@ -67,6 +67,7 @@ describe("knowledge-base completeness invariants", () => {
           Boolean(c.statuteText) &&
           Boolean(c.legalInterest) &&
           c.elements.length > 0 &&
+          c.interpretations.length > 0 &&
           Boolean(c.practiceStance) &&
           c.disputes.length > 0 &&
           c.related.length > 0 &&

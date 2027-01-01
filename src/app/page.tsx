@@ -137,13 +137,17 @@ export default function Home() {
             <h2 className="section-title">按卷翻阅</h2>
             <p className="mt-1 text-xs text-ink-3">点左侧分卷，每次只看一章</p>
           </div>
-          <div className="flex flex-wrap items-center gap-4 font-mono text-xs tabular-nums text-ink-3">
+          <div className="flex flex-wrap items-center gap-y-1 font-mono text-xs tabular-nums text-ink-3">
             <span>{db.concepts.length} 专题</span>
+            <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border-2" />
             <span>{db.questions.length} 问题</span>
+            <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border-2" />
             <span>{db.crimes.length} 罪名</span>
+            <span aria-hidden className="mx-3 inline-block h-3 w-px bg-border" />
             <Link href="/system/" className="font-sans text-ink-2 hover:text-ink hover:underline">
               阶层知识树 →
             </Link>
+            <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border-2" />
             <Link href="/explore/" className="font-sans text-ink-2 hover:text-ink hover:underline">
               更多视图 →
             </Link>

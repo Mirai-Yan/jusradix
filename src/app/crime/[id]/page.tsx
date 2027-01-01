@@ -112,19 +112,19 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
       </PageHeader>
 
       <div className="grid gap-8 md:grid-cols-3 lg:grid-cols-1 xl:grid-cols-3">
-        <div className="space-y-9 md:col-span-2 lg:col-span-1 xl:col-span-2">
+        <div className="space-y-10 md:col-span-2 lg:col-span-1 xl:col-span-2">
           {/* 1. 现行刑法条文 */}
           {c.statuteText && (
             <section id="statute">
               <SectionTitle sub={c.statuteNote ?? "现行《中华人民共和国刑法》条文原文"}>现行刑法条文</SectionTitle>
-              <blockquote className="rounded-xl border border-border bg-surface-2/70 px-5 py-4">
-                <div className="mb-2 flex items-center justify-between gap-2">
+              <blockquote className="rounded-xl border border-border bg-surface-2/70 px-5 py-4.5">
+                <div className="mb-2.5 flex items-center justify-between gap-2">
                   <div className="font-mono text-xs font-medium text-ink-3">
                     中华人民共和国刑法 {c.article ?? ""}
                   </div>
                   <CopyStatuteButton article={c.article} text={c.statuteText} />
                 </div>
-                <div className="whitespace-pre-line font-serif text-[15px] leading-relaxed text-ink">
+                <div className="whitespace-pre-line font-serif text-[15px] leading-[1.9] text-ink">
                   {c.statuteText.trim()}
                 </div>
               </blockquote>
@@ -167,20 +167,32 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
               </SectionTitle>
               <div className="space-y-3">
                 {c.interpretations.map((doc, idx) => (
-                  <article key={`${doc.title}-${idx}`} className="card p-4">
-                    <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
-                      <span className="chip">{NORMATIVE_DOC_KIND_LABEL[doc.kind]}</span>
+                  <article key={`${doc.title}-${idx}`} className="card p-4.5">
+                    <div className="flex flex-wrap items-center gap-y-1 text-xs text-ink-3">
+                      <span className="font-medium text-ink-2">{NORMATIVE_DOC_KIND_LABEL[doc.kind]}</span>
+                      <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
                       <span>{doc.authority}</span>
-                      {doc.docNo && <span className="font-mono text-ink-2">{doc.docNo}</span>}
+                      {doc.docNo && (
+                        <>
+                          <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                          <span className="font-mono text-ink-2">{doc.docNo}</span>
+                        </>
+                      )}
                       {doc.effectiveDate ? (
-                        <span className="font-mono">{doc.effectiveDate} 施行</span>
+                        <>
+                          <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                          <span className="font-mono">{doc.effectiveDate} 施行</span>
+                        </>
                       ) : doc.year ? (
-                        <span className="font-mono">{doc.year} 年</span>
+                        <>
+                          <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                          <span className="font-mono">{doc.year} 年</span>
+                        </>
                       ) : null}
                     </div>
-                    <h3 className="mt-2 font-serif text-base font-medium text-ink">{doc.title}</h3>
+                    <h3 className="mt-2 font-serif text-base font-medium leading-snug text-ink">{doc.title}</h3>
                     {doc.keyPoints.length > 0 && (
-                      <ul className="mt-2.5 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-ink-2">
+                      <ul className="mt-3 list-disc space-y-2 pl-5 text-sm leading-[1.85] text-ink-2">
                         {doc.keyPoints.map((pt, k) => (
                           <li key={k}>
                             <InlineRich text={pt} ix={ix} terms={terms} />
