@@ -1,0 +1,318 @@
+# 高频刑法总论与分则核心术语扩充（第五批：40 条，累计达 400 条里程碑）
+# 全部词条均经全站核心语料核验存在真实引用，无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-subjective-malignancy
+    term: 主观恶性
+    short: 行为人实施犯罪时表现出的反规范心理态度与恶意程度
+    definition: 反映行为人对法益侵害的认知与意欲强烈程度，包括直接故意与间接故意的区别、预谋与临时起意的差异等，是责任非难与量刑轻重的重要主观评估维度。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-personal-dangerousness
+    term: 人身危险性
+    original: { de: "Gefährlichkeit des Täters", ja: "行為者危険性" }
+    short: 行为人未来再次实施犯罪行为的现实可能性与再犯倾向
+    definition: 现代学派（新派）与特殊预防理论的核心概念，通过前科、累犯、习癖与社会回归条件评估再犯风险；在罪责刑法中受责任刑上限约束，不得借人身危险性突破罪刑均衡。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-personality-jurisdiction
+    term: 属人管辖
+    original: { de: "Personalitätsprinzip", en: "nationality principle" }
+    short: 一国刑法以行为人或被害人国籍为连结点主张域外刑事管辖
+    definition: 分为积极属人管辖（本国公民在境外犯罪适用本国刑法，如中国刑法第 7 条）与消极属人管辖（外国人在境外侵害本国公民利益，通常归入保护管辖范畴）。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-third-party-intervention
+    term: 第三人介入
+    original: { de: "Dazwischentreten eines Dritten" }
+    short: 先行行为后第三人自主介入导致法益侵害结果的归责问题
+    definition: 检验在行为人制造初始风险后，若医生、救助者或恶意第三人随后介入引发结果，先前行为人是否仍须承担既遂归责；核心区分从属介入与独立异常介入。
+    concept: causation
+    needsSource: true
+
+  - id: term-abnormal-intervention
+    term: 异常介入
+    short: 超出一般社会生活经验预测范围、足以中断归责的后续因素
+    definition: 如轻伤被害人在送医途中遭遇医院突发火灾或救护车被醉驾车撞毁身亡，此类介入因素脱离先前伤害行为的固有危险射程，阻断死亡结果的客观归责。
+    concept: causation
+    needsSource: true
+
+  - id: term-antecedent-conduct
+    term: 先前行为
+    original: { de: "Ingerenz", ja: "先行行為" }
+    short: 行为人先前的举动创设法益紧迫危险而产生防止结果的作为义务
+    definition: 不真正不作为犯保证人义务的核心来源之一。主流学说要求先行行为须违反义务或制造法不容许风险（如过失撞人后负救助义务），对合法正当防卫是否产生救助义务存在争议。
+    concept: omission
+    needsSource: true
+
+  - id: term-commission-equivalence
+    term: 作为等价性
+    original: { de: "Entsprechungsklausel", ja: "作為との同価値性" }
+    short: 不真正不作为犯在构成要件不法结构上须与作为犯具有等价性
+    definition: 德国刑法第 13 条第 1 款明文要求除具备保证人地位外，不作为还须「与以作为实现法定构成要件相对应」，尤其适用于诈骗罪、放火罪等限定特定行为方式的行为定型犯。
+    concept: omission
+    needsSource: true
+
+  - id: term-advertent-negligence
+    term: 有认识过失
+    original: { de: "bewusste Fahrlässigkeit", ja: "認識ある過失" }
+    short: 预见到结果可能发生，但轻信能够避免而不希望其发生
+    definition: 又称过于自信的过失（中国刑法第 15 条）。其与间接故意（未必故意）的界分是刑法主观归责最核心难题，争议聚焦于容认说、盖然性说与认真对待说。
+    concept: intent
+    needsSource: true
+
+  - id: term-inadvertent-negligence
+    term: 无认识过失
+    original: { de: "unbewusste Fahrlässigkeit", ja: "認識なき過失" }
+    short: 应当预见危害结果，因疏忽大意而全然未能预见
+    definition: 又称疏忽大意的过失。因行为人欠缺任何心理层面上的危险认知，心理责任论难以解释其可谴责性，从而直接催生了以规范期待为核心的规范责任论与新过失论。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-permission-mistake
+    term: 容许错误
+    original: { de: "Erlaubnisirrtum" }
+    short: 行为人误认为法律承认某正当化事由或误扩其法定界限
+    definition: 属于直接涉及规范评价的禁止错误（违法性认识错误）类型，例如误以为债权人有权私自拘禁欠债人讨债；通说依禁止错误规则处理，仅在不可避免时阻却责任。
+    concept: putative-justification-system
+    needsSource: true
+
+  - id: term-lawful-act
+    term: 法令行为
+    original: { ja: "法令行為" }
+    short: 依宪法、法律或行政法规明文授权或命令实施的正当化行为
+    definition: 违法阻却事由的重要法定类型，例如司法警察依法拘捕嫌疑人、法警执行死刑、消防员破拆火场毗邻建筑等。只要严格在法定职权与程序界限内实施，即阻却违法性。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-lawful-condition-formula
+    term: 合法则条件
+    original: { de: "Formel von der gesetzmäßigen Bedingung" }
+    short: 恩吉施提出、普珀深化的以自然经验法则检验因果关系的公式
+    definition: 克服传统「若无则不」条件公式在择一因果与假定因果困境中的经典替代方案：检验结果是否在时间先后上与行为紧密相连，且该连结符合经科学验证的经验因果法则。
+    concept: causation
+    needsSource: true
+
+  - id: term-genuine-omission-crime
+    term: 真正不作为犯
+    original: { de: "echtes Unterlassungsdelikt", ja: "真正不作為犯" }
+    short: 刑法分则条文明文以不履行特定法定义务为构成要件的犯罪
+    definition: 如中国刑法中的遗弃罪、拒不执行判决裁定罪、不报谎报安全事故罪及德国刑法第 323c 条见危不救罪。因法律明文规定不作为方式，不存在违反罪刑法定或寻找等价保证人地位的难题。
+    concept: omission
+    needsSource: true
+
+  - id: term-objective-danger-theory
+    term: 客观危险说
+    original: { ja: "客観的危険説" }
+    short: 以行为时全部客观事实依科学因果法则检验未遂危险的学说
+    definition: 结果无价值论在不能犯问题上的代表学说（山口厚、张明楷等）。主张站在事后科学视角查明有无产生法益侵害的客观现实可能性，以严格划定未遂与不可罚不能犯的界线。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-concrete-danger-theory
+    term: 具体危险说
+    original: { ja: "具体的危険説" }
+    short: 以行为时一般人认识与行为人特别认识为基准判断未遂危险
+    definition: 日本刑法传统通说与行为无价值折中立场（团藤重光、西田典之等）。若一般人置身行为当时觉得存在高度危险（如不知情向空床开枪），即成立未遂；明显违背科学常理者始为不能犯。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-impression-theory
+    term: 印象说
+    original: { de: "Eindruckstheorie" }
+    short: 以行为人敌对法意志给社会留下的动摇法和平印象解释未遂
+    definition: 德国刑法关于未遂处罚根据与不能犯的主流通说（耶塞克、罗克辛等）。结合主观未遂论与一般预防需求：事实不能原则成立未遂，但因重大无知致公众未感法秩序受威胁者得减免处罚。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-perpetrator-behind-perpetrator
+    term: 正犯后的正犯
+    original: { de: "Täter hinter dem Täter" }
+    short: 直接实行者本身具完整刑事责任时，幕后操纵者仍成立间接正犯
+    definition: 罗克辛 1963 年在《正犯与犯罪支配》中突破「全面答责原则」提出的著名概念，典型适用于利用科层暴力机器的「组织支配」与德国猫王案式的「制造严重禁止错误支配」。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-causal-complicity-doctrine
+    term: 因果共犯论
+    original: { de: "Verursachungstheorie", ja: "因果的共犯論" }
+    short: 共犯受罚在于通过正犯行为因果地引起或促进法益侵害结果
+    definition: 当代德日中刑法通说（又称惹起说），反对将共犯归结为「使正犯堕落」（责任共犯论），进而衍生出修正惹起说与纯粹惹起说，主导片面共犯、共犯脱离与身份犯的解释方向。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-domination-theory-term
+    term: 支配理论
+    original: { de: "Tatherrschaftslehre" }
+    short: 以是否实质掌控犯罪流程区分正犯与共犯的德日主流学说
+    definition: 经韦尔策尔奠基、罗克辛系统发展为行为支配、意志支配与功能支配三大类型，既能区分直接正犯、间接正犯与共同正犯，又能有效克服形式客观说无法解释幕后黑手的缺陷。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-restricted-aggravation-rule
+    term: 限制加重
+    original: { de: "Asperationsprinzip" }
+    short: 数罪并罚时在总和刑期以下、数刑最高刑以上酌情决定执行刑
+    definition: 中国刑法第 69 条对有期徒刑、拘役、管制数罪并罚的核心原则，同时设定绝对封顶上限（有期徒刑总和不满 35 年最高不超 20 年，满 35 年最高不超 25 年）。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-point-theory-sentencing
+    term: 点的理论
+    original: { de: "Punktstrafetheorie" }
+    short: 与行为人罪责精确相称的责任刑仅为一个确定的点而非幅度
+    definition: 相对立于德国联邦最高法院「幅的理论」的量刑学说。罗克辛进一步发展出「责任上限说」：罪责划定不可突破的绝对刑罚顶点，特殊与一般预防考量只允许在顶点之下向下宽宥。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-sealed-package-possession
+    term: 封缄包装物
+    original: { ja: "封緘された包装物" }
+    short: 上锁箱包、密封快递等外壳与内容物占有归属分离的特殊财物
+    definition: 东亚财产犯罪经典教义议题：受托保管或承运封缄物者非法拆封取走内容物构成盗窃还是侵占？日本及中国多数学说采区分说，认定包装物整体归受托人占有、内部财物仍归委托人占有。
+    concept: possession
+    needsSource: true
+
+  - id: term-unity-of-wrongfulness
+    term: 违法一元论
+    original: { de: "Einheit der Rechtsordnung", ja: "違法一元論" }
+    short: 认为整个法秩序的违法性判断应当统一，民法合法则刑法必不违法
+    definition: 分为严格违法一元论与缓和违法一元论。缓和违法一元论承认各部门法目的不同、刑法须具备可罚的违法性（质的差异与量的门槛），但坚持民法或行政法明文容许的行为绝不得在刑法上定罪。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-large-amount-threshold
+    term: 数额较大
+    short: 我国刑法分则财产与经济犯罪中划定罪与非罪的定量门槛
+    definition: 体现中国刑法「定性＋定量」立法特色的核心定量要素。教义学长期争论其属于须具概括认识的构成要件要素、客观超过要素，还是无需主观认识的客观处罚条件。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-serious-circumstances-threshold
+    term: 情节严重
+    short: 刑法分则中综合衡量行为危害程度以决定入罪或升格的概括要素
+    definition: 广泛见于我国刑法各章罪名（如侵犯公民个人信息罪、拒不履行信息网络安全管理义务罪），通常由两高司法解释通过数量、违法所得、后果等客观指标予以明确化，以契合罪刑法定明确性要求。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-eggshell-skull-rule
+    term: 蛋壳脑袋
+    original: { en: "eggshell skull rule", de: "Konstitutionsanomalie des Opfers" }
+    short: 被害人存在隐匿特异体质或生理脆弱时，加害人仍须对重结果担责
+    definition: 普通法著名规则「照单全收你的被害人」（take your victim as you find him），如英国 R v Blaue 案更延展至宗教拒血；大陆法系则在客观归责与过失预见可能性框架下区分故意与过失审慎限缩。
+    concept: causation
+    needsSource: true
+
+  - id: term-automatism-defense
+    term: 自动症
+    original: { en: "automatism" }
+    short: 英美法中因无意识状态丧失身体控制而否定自愿行为的抗辩
+    definition: 包括外部致因引发的非精神病自动症（如蜂群袭击、低血糖注射胰岛素或脑震荡昏迷，可彻底无罪）与内部精神疾患引发的精神病自动症（通常导向精神失常特别裁决与医疗监护）。
+    concept: action-theory
+    needsSource: true
+
+  - id: term-consensual-other-endangerment
+    term: 合意他险
+    original: { de: "einverständliche Fremdgefährdung" }
+    short: 被害人明知高度危险仍同意由他人直接实施危险行为致伤亡
+    definition: 典型如乘客明知司机醉酒仍执意搭车并催促飙车遇难，或同意不采取安全措施进行高危行为。德日中刑法就其是否与「参与自陷风险」同等阻却归责，还是类推被害人承诺规则审查存在深刻分歧。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-self-determination-right
+    term: 自我决定权
+    original: { de: "Selbstbestimmungsrecht" }
+    short: 个人就自身可处分法益自主作出同意、放弃或冒险安排的自由
+    definition: 构成被害人承诺阻却违法及限制家长主义刑事立法的核心宪法与哲学依据，强调国家刑罚权不得借保护之名强行取代成年理性个体对其身体、财产与隐私的自主处分。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-lack-of-interest-doctrine
+    term: 利益阙如
+    original: { de: "Prinzip des mangelnden Interesses", ja: "利益の欠缺" }
+    short: 被害人有效放弃可处分法益后，刑法保护必要性消灭而阻却违法
+    definition: 梅茨格提出、平野龙一与结果无价值论广为采纳的正当化一元原理之一：与「优越利益原则」（用于紧急避险与正当防卫）并列，构成说明被害人承诺阻却违法的经典教义基础。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-two-tier-crime-system
+    term: 二阶层体系
+    short: 将不法与责任分为两层、把正当化事由纳入消极构成要件的体系
+    definition: 以「不法（构成要件该当性＋无违法阻却事由）—责任」为核心构造（张明楷、黄荣坚及消极构成要件要素理论等倡导），优点在于逻辑简洁且能自然将假想防卫作为阻却故意的事实错误处理。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-substantial-step-mpc
+    term: 实质步骤
+    original: { en: "substantial step" }
+    short: 美国模范刑法典用以认定未遂着手、强烈印证犯意的客观举动
+    definition: 美国《模范刑法典》第 5.01 条确立的未遂行为标准，相较传统普通法「危险接近标准」显著提前了介入时点（如踩点、潜伏埋伏或购置专案工具），重在及早阻止危险分子得逞。
+    concept: commencement
+    needsSource: true
+
+  - id: term-dangerous-proximity-test
+    term: 危险接近
+    original: { en: "dangerous proximity test" }
+    short: 霍姆斯大法官确立的以贴近犯罪完成程度界定未遂着手的标准
+    definition: 英美普通法经典客观未遂标准，综合考量距离结果发生的物理时间接近度、危害严重性与行为人完成犯罪的盖然性，在保障个人改变主意自由与防卫社会之间划定较晚的着手门槛。
+    concept: commencement
+    needsSource: true
+
+  - id: term-law-vindication-principle
+    term: 法确证
+    original: { de: "Rechtsbewährungsprinzip" }
+    short: 正当防卫不仅保护个人法益，亦宣示「正不必向不正让步」的法秩序
+    definition: 德国正当防卫二元根据论的核心支柱，用以解释防卫人原则上不负退避义务且无需严格遵守法益对等衡量；唯在侵害人系无责任能力人或轻微挑拨场合，因法确证利益减弱而引入社会伦理限制。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-functionalism-crimlaw
+    term: 功能主义
+    original: { de: "Funktionalismus im Strafrecht" }
+    short: 以刑事政策目的或规范维护功能为导向构建刑法教义学体系的思潮
+    definition: 1970 年代以后德国刑法学的主导方法论转型，主要分为罗克辛以法益保护与刑事政策为轴心的「目的理性功能主义」与雅科布斯以社会系统规范期待为核心的「规范功能主义」两大流派。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-neoclassical-crime-system
+    term: 新古典体系
+    original: { de: "neoklassisches Verbrechenssystem" }
+    short: 引入价值评价、规范构成要件要素与规范责任论的二十世纪初体系
+    definition: 由迈耶、梅茨格、弗兰克等人基于新康德主义哲学发展而成，打破古典体系自然主义与价值中立幻象，发现主观不法要素与超法规违法阻却事由，是连接古典与目的理性体系的关键桥梁。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-classical-crime-system
+    term: 古典体系
+    original: { de: "klassisches Verbrechenssystem" }
+    short: 贝林与李斯特创立的「客观归不法、主观归责任」自然主义三阶层
+    definition: 1906 年贝林提出构成要件论后成型的近代首个完整三阶层犯罪论：构成要件纯属客观记述、违法性为形式客观违背法秩序、责任纯系故意或过失的心理事实，奠定了现代刑法体系分析的基石。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-monist-act-disvalue-term
+    term: 一元行为无价值
+    original: { de: "monistisch-subjektive Unrechtslehre" }
+    short: 认为不法本质完全在于违反行为规范的故意与举动，结果仅属附随条件
+    definition: 由阿尔明·考夫曼与齐林斯基在目的行为论基础上推向极致的立场：将既遂结果降格为客观处罚条件，主张既遂与未遂在不法分量上完全等同（仅在量刑或可罚性上区分）。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-dual-act-disvalue-term
+    term: 二元行为无价值
+    original: { de: "dualistische Unrechtslehre" }
+    short: 主张违法性由「行为无价值」与「结果无价值」双重维度共同构成
+    definition: 当代德国刑法通说及日本井田良、中国周光权等倡导的折中主流立场：既坚持法益侵害结果是违法性的重要维度，也强调行为样态、社会伦理规范违反与主观故意在不法判断中的独立限定作用。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-community-of-danger
+    term: 危险共同体
+    original: { de: "Gefahrengemeinschaft" }
+    short: 数人同陷必死绝境时牺牲其中一人以挽救其余生命的极端避险概念
+    definition: 德国刑法在登山断绳案与被劫持客机案中激烈争论的学理范畴。通说及德国联邦宪法法院（2006）拒绝借「危险共同体」将杀害无辜者正当化，仅允许在罪责阶层适用免责紧急避险。
+    concept: excusing-necessity
+    needsSource: true

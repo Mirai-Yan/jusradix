@@ -61,11 +61,11 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=100 flagship crimes have >=2 deep disputes
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=140 flagship crimes have >=2 deep disputes & >=2 related distinctions
     expect(db.crimes.length).toBe(448);
-    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(100);
+    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(140);
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
-    expect(coreCrimes.length).toBeGreaterThanOrEqual(100);
+    expect(coreCrimes.length).toBeGreaterThanOrEqual(140);
     expect(coreCrimes.every((c) => c.disputes.length >= 2 && c.related.length >= 2)).toBe(true);
     expect(
       db.crimes.every(
@@ -142,7 +142,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(266);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
-    expect(db.terms.length).toBeGreaterThanOrEqual(360);
+    expect(db.terms.length).toBeGreaterThanOrEqual(400);
 
     // All 56 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=26 spectra & 95/95 concepts have dialogues (>=120)
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(56);
