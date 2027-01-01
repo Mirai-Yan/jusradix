@@ -200,9 +200,9 @@ export default function CrimeSystemTreeClient({
           </button>
         </div>
 
-        {/* 时代流变横向切换条 */}
+        {/* 时代流变横向切换条（自动换行避免宽屏右侧截断） */}
         <div
-          className="no-scrollbar flex items-center gap-2 overflow-x-auto pb-1"
+          className="flex flex-wrap items-center gap-2 pb-1"
           role="tablist"
           aria-label="犯罪论体系演进阶段"
         >

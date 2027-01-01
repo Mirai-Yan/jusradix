@@ -1319,3 +1319,75 @@ section[id],
     animation: none;
   }
 }
+
+/* ---------------- 学术打印与 PDF 导出样式 ---------------- */
+@media print {
+  @page {
+    margin: 16mm 14mm;
+  }
+
+  :root,
+  :root[data-theme="ink"],
+  :root[data-theme="pine"] {
+    color-scheme: light !important;
+    --bg: #ffffff !important;
+    --surface: #ffffff !important;
+    --surface-2: #f6f6f6 !important;
+    --surface-3: #eeeeee !important;
+    --border: #d4d4d8 !important;
+    --border-2: #a1a1aa !important;
+    --ink: #111111 !important;
+    --ink-2: #27272a !important;
+    --ink-3: #52525b !important;
+    --accent: #111111 !important;
+    --accent-soft: #f4f4f5 !important;
+    --accent-ink: #111111 !important;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    background-image: none !important;
+    color: #111111 !important;
+    font-size: 11pt !important;
+  }
+
+  header,
+  footer,
+  nav,
+  aside.toc-aside,
+  .toc-bar,
+  .toc-side,
+  [role="dialog"],
+  button:not([aria-expanded]) {
+    display: none !important;
+  }
+
+  .card,
+  .glass-card,
+  .glass-panel,
+  blockquote {
+    background: #ffffff !important;
+    backdrop-filter: none !important;
+    -webkit-backdrop-filter: none !important;
+    box-shadow: none !important;
+    border-color: #d4d4d8 !important;
+    break-inside: avoid;
+  }
+
+  section,
+  article {
+    break-inside: avoid;
+  }
+
+  h1,
+  h2,
+  h3 {
+    break-after: avoid;
+  }
+
+  a {
+    color: inherit !important;
+    text-decoration: none !important;
+  }
+}

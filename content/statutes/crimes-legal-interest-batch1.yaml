@@ -1,0 +1,147 @@
+# 刑法分则罪名保护法益补全（第一批：第一章、第二章及第三章第一至三节，共 70 罪）
+# 依据中国刑法学通说（张明楷《刑法学》、高铭暄/马克昌《刑法学》、周光权《刑法各论》）整理
+
+crimeSupplements:
+  # ==================== 第一章 危害国家安全罪（10罪） ====================
+  - crime: crime-001
+    legalInterest: 国家的主权、领土完整与安全。
+  - crime: crime-002
+    legalInterest: 国家的统一与领土完整。
+  - crime: crime-003
+    legalInterest: 国家的统一与领土完整（通过规制煽动行为提前防范分裂国家的现实危险）。
+  - crime: crime-004
+    legalInterest: 人民民主专政的政权安全与国家政治稳定。
+  - crime: crime-005
+    legalInterest: 人民民主专政的政权与社会主义制度的安全。
+  - crime: crime-006
+    legalInterest: 人民民主专政的政权与社会主义制度的安全（规制以造谣、诽谤等方式煽动颠覆的行为）。
+  - crime: crime-007
+    legalInterest: 国家安全与政权稳定（切断境内外机构、组织或个人对危害国家安全犯罪的资金与物质支持）。
+  - crime: crime-008
+    legalInterest: 国家安全与武装力量、国家机关的政治忠诚。
+  - crime: crime-011
+    legalInterest: 国家秘密与国家情报安全（防止关系国家安全和利益的核心信息外泄境外）。
+  - crime: crime-012
+    legalInterest: 战时国家安全与国防作战利益（禁止向敌人提供武器装备或军用物资以增强敌方战力）。
+
+  # ==================== 第二章 危害公共安全罪（35罪） ====================
+  - crime: crime-014
+    legalInterest: 不特定或者多数人的生命、健康以及重大公私财产安全（防范人为制造水患引发的公共危险）。
+  - crime: crime-015
+    legalInterest: 不特定或者多数人的生命、健康以及重大公私财产安全（防范爆炸引发的大范围公共危险）。
+  - crime: crime-016
+    legalInterest: 不特定或者多数人的生命、健康以及重大公私财产安全（防范毒害性、放射性、传染病病原体等物质扩散）。
+  - crime: crime-018
+    legalInterest: 交通运输安全以及不特定或者多数人的生命、健康和重大公私财产安全。
+  - crime: crime-019
+    legalInterest: 公共交通设施的正常运行安全以及不特定或者多数人的生命、健康与重大财产安全。
+  - crime: crime-020
+    legalInterest: 公共供电安全以及不特定或者多数人的生命、健康与重大公私财产安全。
+  - crime: crime-021
+    legalInterest: 燃气、石油管道等易燃易爆公共设备的运行安全以及不特定或者多数人的生命、健康与重大财产安全。
+  - crime: crime-022
+    legalInterest: 公共安全与社会基本秩序（通过惩罚恐怖组织本身防范大规模暴力恐怖侵害）。
+  - crime: crime-023
+    legalInterest: 公共安全（斩断对恐怖活动组织、人员及实施恐怖活动的资助、培训与招募链条）。
+  - crime: crime-024
+    legalInterest: 公共安全（将恐怖活动预备行为正犯化，在危害结果发生前加以拦截）。
+  - crime: crime-025
+    legalInterest: 公共安全与社会秩序（防止恐怖主义、极端主义思想传播并诱发暴力恐怖犯罪）。
+  - crime: crime-026
+    legalInterest: 公共安全与国家法律的统一有效实施（防范极端主义破坏婚姻、司法、教育、社会管理等制度）。
+  - crime: crime-027
+    legalInterest: 公共安全与公民人格尊严、穿着自由（禁止以暴力、胁迫方式强迫他人宣扬恐怖主义或极端主义标志）。
+  - crime: crime-028
+    legalInterest: 公共安全（防止宣扬恐怖主义、极端主义的图书、音视频等物品流通并引发恐怖犯罪）。
+  - crime: crime-030
+    legalInterest: 公共交通运营安全以及船只、汽车上不特定或者多数乘客的生命、健康与财产安全。
+  - crime: crime-031
+    legalInterest: 民用航空器飞行安全以及机上乘客、机组人员的生命、健康与重大财产安全。
+  - crime: crime-032
+    legalInterest: 公共安全与国家对枪支、弹药、爆炸物的严格管制秩序。
+  - crime: crime-033
+    legalInterest: 公共安全与国家对毒害性、放射性、传染病病原体等危险物质的严格管制秩序。
+  - crime: crime-034
+    legalInterest: 公共安全与国家对枪支生产、销售的定点定量管理制度。
+  - crime: crime-035
+    legalInterest: 公共安全与国家对枪支、弹药、爆炸物、危险物质的专控管理秩序（同时侵害公私财产权，但以公共安全为主要法益）。
+  - crime: crime-038
+    legalInterest: 公共安全与国家对公务用枪、配置枪支的专人专管秩序。
+  - crime: crime-039
+    legalInterest: 公共安全与公务用枪监管秩序（防止枪支失控后被用于严重暴力犯罪而延误追缴）。
+  - crime: crime-040
+    legalInterest: 公共场所和公共交通工具内的公共安全（防范管制物品进入人员密集场所产生现实危险）。
+  - crime: crime-041
+    legalInterest: 民用航空飞行安全以及不特定或者多数人的生命、健康和重大财产安全。
+  - crime: crime-042
+    legalInterest: 铁路运营安全以及不特定或者多数乘客、公众的生命、健康和重大财产安全。
+  - crime: crime-045
+    legalInterest: 公共交通工具的行驶安全与不特定或者多数人的生命、健康安全。
+  - crime: crime-047
+    legalInterest: 生产、作业安全以及从业人员与周边不特定多数人的生命、健康和重大财产安全。
+  - crime: crime-048
+    legalInterest: 生产、作业安全与不特定或者多数人的生命、健康安全（防范具有发生重大伤亡事故现实危险的违规作业）。
+  - crime: crime-049
+    legalInterest: 劳动生产安全与劳动者的生命、健康和重大财产安全。
+  - crime: crime-050
+    legalInterest: 大型群众性活动现场的公共安全与参与群众的生命、健康安全。
+  - crime: crime-051
+    legalInterest: 公共安全以及国家对爆炸性、易燃性、放射性、毒害性、腐蚀性物品的生产、储存、运输、使用安全管理秩序。
+  - crime: crime-052
+    legalInterest: 建筑工程质量安全以及不特定或者多数人的生命、健康和重大财产安全。
+  - crime: crime-053
+    legalInterest: 校舍及教育教学设施安全以及广大师生的生命、健康安全。
+  - crime: crime-054
+    legalInterest: 公共消防安全以及不特定或者多数人的生命、健康和重大财产安全。
+  - crime: crime-055
+    legalInterest: 安全事故应急救援秩序以及受困人员的生命、健康安全（防止瞒报、谎报贻误抢救时机）。
+
+  # ==================== 第三章 破坏社会主义市场经济秩序罪（第一至三节，25罪） ====================
+  - crime: crime-058
+    legalInterest: 公众的生命、健康安全以及国家药品质量管理秩序。
+  - crime: crime-059
+    legalInterest: 公众用药安全、生命健康法益与国家药品审评审批及生产经营管理秩序。
+  - crime: crime-062
+    legalInterest: 公众的生命、健康安全与国家医用器材质量监管秩序。
+  - crime: crime-063
+    legalInterest: 消费者与不特定公众的人身、财产安全以及国家产品质量安全监管秩序。
+  - crime: crime-064
+    legalInterest: 农业生产安全、农民财产权益与农用生产资料市场管理秩序。
+  - crime: crime-065
+    legalInterest: 消费者的身体健康与国家化妆品卫生质量监管秩序。
+  - crime: crime-066
+    legalInterest: 国家对外贸易管制与海关监管秩序，以及公共安全与武器弹药进出口专控秩序。
+  - crime: crime-067
+    legalInterest: 国家海关监管秩序、核安全以及公共安全。
+  - crime: crime-068
+    legalInterest: 国家海关监管秩序与货币管理秩序（维护人民币与外币的公共信用）。
+  - crime: crime-069
+    legalInterest: 国家海关监管秩序与国家对珍贵文物的保护、禁止出境管理制度。
+  - crime: crime-070
+    legalInterest: 国家海关监管秩序与国家对黄金、白银等贵重金属的出口管制秩序。
+  - crime: crime-071
+    legalInterest: 国家海关监管秩序以及珍贵野生动物资源保护与生物多样性安全。
+  - crime: crime-072
+    legalInterest: 国家对外贸易管制秩序、海关监管秩序以及特定禁止进出口物品背后承载的公共卫生、生态或社会管理利益。
+  - crime: crime-073
+    legalInterest: 国家海关监管秩序与社会风尚及未成年人身心健康保护秩序。
+  - crime: crime-074
+    legalInterest: 国家海关监管秩序、生态环境安全与公众健康（防范境外固体废物、液态废物和气态废物非法入境污染环境）。
+  - crime: crime-077
+    legalInterest: 国家对实行实缴登记制公司的资本管理秩序以及公司债权人的合法财产权益。
+  - crime: crime-078
+    legalInterest: 证券发行市场的信息公开真实性、资本市场管理秩序以及广大投资者的财产权益。
+  - crime: crime-081
+    legalInterest: 国家对公司、企业财务会计资料的监管秩序，以及股东、债权人和国家税收等利害关系人的知情权与财产权益。
+  - crime: crime-082
+    legalInterest: 破产清算制度的诚实信用秩序以及债权人的合法财产权益。
+  - crime: crime-085
+    legalInterest: 国际商业交易的公平竞争秩序以及外国公职人员、国际公共组织官员职务行为的廉洁性。
+  - crime: crime-087
+    legalInterest: 国有公司、企业的财产权益以及国有企业工作人员的职务廉洁性与忠实义务。
+  - crime: crime-088
+    legalInterest: 国有公司、企业、事业单位的财产权益以及国有资产经营管理秩序。
+  - crime: crime-089
+    legalInterest: 国有资产所有权以及国有公司、企业改制和资产处置的正常管理秩序。
+  - crime: crime-090
+    legalInterest: 上市公司及其中小股东的财产权益、公司治理忠实义务与证券市场健康运行秩序。

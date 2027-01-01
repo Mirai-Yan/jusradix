@@ -1,0 +1,191 @@
+# 刑法分则罪名保护法益补全（第三批：第六章第一节后半至第九节，共 86 罪）
+# 依据中国刑法学通说（张明楷《刑法学》、高铭暄/马克昌《刑法学》、周光权《刑法各论》）整理
+
+crimeSupplements:
+  # ==================== 第六章 第一节后半（15罪） ====================
+  - crime: crime-252
+    legalInterest: 社会公共秩序与公众安全感（防止虚假恐怖信息引发社会恐慌及公共应急秩序紊乱）。
+  - crime: crime-259
+    legalInterest: 社会公共秩序与公民人身、财产安全（防范境外黑社会组织向境内渗透发展成员）。
+  - crime: crime-260
+    legalInterest: 国家机关工作人员的职务廉洁性与公信力，以及社会治安秩序（禁止国家公职人员充当黑社会性质组织保护伞）。
+  - crime: crime-261
+    legalInterest: 社会治安管理秩序与不特定法益安全（防范犯罪经验与技术扩散诱发他人实施具体犯罪）。
+  - crime: crime-262
+    legalInterest: 社会公共秩序、交通秩序以及国家对集会、游行、示威的依法管理制度。
+  - crime: crime-263
+    legalInterest: 集会、游行、示威现场的公共安全与参与群众的生命、健康安全。
+  - crime: crime-264
+    legalInterest: 公民依法享有的集会、游行、示威自由与社会公共秩序。
+  - crime: crime-265
+    legalInterest: 国家尊严、国家象征的公共权威以及公民的爱国情感与公共秩序。
+  - crime: crime-266
+    legalInterest: 英雄烈士的名誉、荣誉以及社会公共利益与核心价值秩序。
+  - crime: crime-267
+    legalInterest: 国家法律、行政法规的统一有效实施以及社会管理秩序。
+  - crime: crime-268
+    legalInterest: 公民的生命权、身体健康权以及社会管理秩序。
+  - crime: crime-269
+    legalInterest: 社会公共风尚与性道德秩序（限于公然性或严重扰乱公共秩序的聚众淫乱行为，通说强调须以法益侵害实质限缩处罚范围）。
+  - crime: crime-270
+    legalInterest: 未成年人的身心健康发育、性自主发展利益以及社会善良风尚。
+  - crime: crime-271
+    legalInterest: 社会公众对死者的敬畏感情、善良风俗以及死者近亲属的悼念情感与祭祀秩序。
+  - crime: crime-274
+    legalInterest: 社会管理秩序与健康风尚（防范境内组织跨境赌博引发资金外流与衍生犯罪）。
+  - crime: crime-275
+    legalInterest: 公民的通信自由与邮政投递业务正常秩序，以及收发件人的合法权益。
+
+  # ==================== 第六章 第二节 妨害司法罪（9罪） ====================
+  - crime: crime-277
+    legalInterest: 刑事诉讼证据的客观真实性与司法机关查明案件事实的正常诉讼秩序。
+  - crime: crime-281
+    legalInterest: 证人依法作证的人身、财产等合法权益以及司法机关正常收集证言的诉讼秩序。
+  - crime: crime-282
+    legalInterest: 依法不公开审理案件中的国家秘密、商业秘密、个人隐私及未成年人保护利益，以及司法审判秩序。
+  - crime: crime-283
+    legalInterest: 司法审判的公正有序进行以及涉案国家秘密、商业秘密、个人隐私等合法权益。
+  - crime: crime-284
+    legalInterest: 人民法院审判活动的严肃性、正常法庭秩序以及司法人员、诉讼参与人的人身安全。
+  - crime: crime-288
+    legalInterest: 司法机关依法实施财产保全和强制执行的权威与正常执行秩序，以及债权人或国家对涉案财产的合法权益。
+  - crime: crime-289
+    legalInterest: 监狱、看守所等监管场所的正常监管秩序以及监管人员和其他被监管人的人身安全。
+  - crime: crime-291
+    legalInterest: 司法机关押解犯罪嫌疑人、被告人和罪犯的正常司法监管秩序。
+  - crime: crime-292
+    legalInterest: 监狱、看守所等羁押场所的监管秩序与刑罚执行权威。
+  - crime: crime-293
+    legalInterest: 监管场所的监管秩序、刑罚执行权威以及监管人员和周边公众的人身安全。
+
+  # ==================== 第六章 第三节 妨害国（边）境管理罪（7罪） ====================
+  - crime: crime-294
+    legalInterest: 国家对国（边）境出入境的正常管理秩序以及国家主权与边境安全。
+  - crime: crime-295
+    legalInterest: 国家对出境证件的签发管理秩序与国（边）境出入境管制制度。
+  - crime: crime-296
+    legalInterest: 国家出入境证件的公共信用与国（边）境出入境管理秩序。
+  - crime: crime-297
+    legalInterest: 国家对国（边）境的正常出入境管理秩序与边境安全。
+  - crime: crime-298
+    legalInterest: 国家对国（边）境的出入境管理秩序。
+  - crime: crime-299
+    legalInterest: 国家领土边界标识的完整与国家主权、国（边）境管理秩序。
+  - crime: crime-300
+    legalInterest: 国家大地测量控制点等永久性测量标志的完好与国家测绘、国防建设管理秩序。
+
+  # ==================== 第六章 第四节 妨害文物管理罪（9罪） ====================
+  - crime: crime-301
+    legalInterest: 国家文物保护管理秩序以及不可再生珍贵文物、全国及省级重点文物保护单位文物的历史文化价值。
+  - crime: crime-302
+    legalInterest: 国家名胜古迹保护管理秩序以及历史文化遗产的完整性。
+  - crime: crime-303
+    legalInterest: 国家对珍贵文物和重点文物保护单位文物的安全保护秩序。
+  - crime: crime-304
+    legalInterest: 国家对珍贵文物的保护管理秩序以及防止珍贵文化遗产流失境外的制度利益。
+  - crime: crime-305
+    legalInterest: 国家对国家禁止经营文物的专控管理秩序与文物保护制度。
+  - crime: crime-306
+    legalInterest: 国有博物馆、图书馆等单位馆藏文物的国有所有权与国家文物收藏管理秩序。
+  - crime: crime-307
+    legalInterest: 具有历史、艺术、科学价值的古文化遗址、古墓葬及古人类、古脊椎动物化石的完整保存与国家文物科研保护秩序。
+  - crime: crime-308
+    legalInterest: 国有档案的所有权、完整性以及国家档案管理秩序。
+  - crime: crime-309
+    legalInterest: 国家对档案的保密与流转管理秩序以及国有档案的安全完整。
+
+  # ==================== 第六章 第五节 危害公共卫生罪（11罪） ====================
+  - crime: crime-311
+    legalInterest: 公众的生命、健康安全以及国家对传染病菌种、毒种的实验室和运输安全管理秩序。
+  - crime: crime-312
+    legalInterest: 国家国境卫生检疫管理秩序以及国内公众免受检疫传染病传入传出的公共卫生安全。
+  - crime: crime-313
+    legalInterest: 国家采供血管理秩序与卖血人员及用血者的身体健康安全。
+  - crime: crime-314
+    legalInterest: 公民的身体健康权、人身自由以及国家采供血管理秩序。
+  - crime: crime-315
+    legalInterest: 公众的生命、健康安全以及国家对血站采供血和血液制品生产的严格许可管理秩序。
+  - crime: crime-316
+    legalInterest: 用血者的生命、健康安全以及国家采供血与血液制品质量安全管理秩序。
+  - crime: crime-317
+    legalInterest: 国家生物安全、公众健康利益以及我国人类遗传资源的保护与出境监管秩序。
+  - crime: crime-318
+    legalInterest: 就诊人的生命权、身体健康权以及正常医疗执业安全秩序。
+  - crime: crime-320
+    legalInterest: 接受手术人员的身体健康、生命安全以及国家医疗执业准入管理秩序。
+  - crime: crime-321
+    legalInterest: 人类基因安全、生命伦理底线、不特定后代的身体健康以及国家生物医学研究监管秩序。
+  - crime: crime-322
+    legalInterest: 国家进出境动植物防疫、检疫管理秩序以及国内农林牧渔业生产安全与生态安全。
+
+  # ==================== 第六章 第六节 破坏环境资源保护罪（15罪） ====================
+  - crime: crime-324
+    legalInterest: 生态环境安全、公众健康以及国家对境外固体废物的入境与处置监管秩序。
+  - crime: crime-325
+    legalInterest: 生态环境安全以及国家对固体废物进口的严格禁止和行政许可监管秩序。
+  - crime: crime-326
+    legalInterest: 水产资源的永续利用、水域生态平衡以及国家渔业资源保护管理秩序。
+  - crime: crime-327
+    legalInterest: 国家重点保护的珍贵、濒危野生动物资源以及生物多样性与生态平衡。
+  - crime: crime-328
+    legalInterest: 野生动物资源保护与生态平衡以及国家狩猎管理秩序。
+  - crime: crime-329
+    legalInterest: 陆生野生动物资源、生物多样性安全以及防范野生动物疫病传播的公共卫生安全。
+  - crime: crime-330
+    legalInterest: 耕地、林地等农用地资源的可持续利用以及国家土地用途管制制度。
+  - crime: crime-331
+    legalInterest: 国家公园、国家级自然保护区等自然保护地的生态系统完整性和生物多样性安全。
+  - crime: crime-332
+    legalInterest: 国家矿产资源所有权、矿产资源合理开发利用以及矿业行政许可管理秩序。
+  - crime: crime-333
+    legalInterest: 国家矿产资源的科学合理开发利用与矿山生态环境安全。
+  - crime: crime-334
+    legalInterest: 珍贵树木及国家重点保护植物资源与森林生态安全。
+  - crime: crime-335
+    legalInterest: 国家生物安全、本土生态系统平衡以及农林牧渔业生产安全。
+  - crime: crime-336
+    legalInterest: 森林资源与生态环境安全，以及国家、集体或他人对林木的所有权。
+  - crime: crime-337
+    legalInterest: 森林资源的永续保护、生态平衡以及国家林木采伐限额管理制度。
+  - crime: crime-338
+    legalInterest: 国家森林资源保护秩序（从下游销赃环节切断盗伐、滥伐林木的利益链条）。
+
+  # ==================== 第六章 第七节 毒品犯罪（8罪） ====================
+  - crime: crime-341
+    legalInterest: 国家对毒品犯罪的刑事追诉与司法查处秩序，以及国家禁毒管理秩序。
+  - crime: crime-342
+    legalInterest: 国家对易制毒化学品的管制秩序以及公众健康（从前道原料端阻断毒品制造）。
+  - crime: crime-343
+    legalInterest: 国家对罂粟、大麻等毒品原植物的禁种管制秩序以及公众健康。
+  - crime: crime-344
+    legalInterest: 国家对毒品原植物种子、幼苗的管制秩序以及公众健康。
+  - crime: crime-345
+    legalInterest: 他人的身体健康、意思自由以及国家禁毒管理秩序。
+  - crime: crime-346
+    legalInterest: 被害人的身体健康、人身自由与国家禁毒管理秩序。
+  - crime: crime-348
+    legalInterest: 国家对国家规定管制的麻醉药品、精神药品的专控管理秩序以及公众健康。
+  - crime: crime-349
+    legalInterest: 国内外重大体育竞赛的公平竞争秩序、运动员的身体健康以及国家反兴奋剂管理制度。
+
+  # ==================== 第六章 第八至九节 卖淫与淫秽物品犯罪（10罪） ====================
+  - crime: crime-350
+    legalInterest: 社会管理秩序与善良风尚；强迫卖淫罪更直接严重侵犯被害人的人身自由、性自主权与人格尊严。
+  - crime: crime-351
+    legalInterest: 社会治安管理秩序与善良风尚（将组织卖淫的招募、运送等核心帮助行为独立正犯化）。
+  - crime: crime-352
+    legalInterest: 社会治安管理秩序与善良风尚。
+  - crime: crime-353
+    legalInterest: 不满十四周岁幼女的身心健康发育、性不可侵犯的权利以及社会管理秩序。
+  - crime: crime-354
+    legalInterest: 他人的身体健康（免受梅毒、淋病等严重性病传染）以及公共卫生安全与社会管理秩序。
+  - crime: crime-355
+    legalInterest: 国家对文化出版和网络内容的管理秩序、社会善良风尚以及未成年人身心健康。
+  - crime: crime-356
+    legalInterest: 国家出版书号管理制度、社会善良风尚与未成年人身心健康保护秩序。
+  - crime: crime-357
+    legalInterest: 社会善良风尚、公共信息环境秩序以及未成年人免受淫秽内容侵害的利益。
+  - crime: crime-358
+    legalInterest: 社会善良风尚、公共文化娱乐场所管理秩序以及未成年人身心健康。
+  - crime: crime-359
+    legalInterest: 社会善良风尚、公共文化演出管理秩序以及未成年人身心健康。

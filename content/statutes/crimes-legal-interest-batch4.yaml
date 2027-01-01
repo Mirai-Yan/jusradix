@@ -1,0 +1,165 @@
+# 刑法分则罪名保护法益补全（第四批：第七章至第十章，共 77 罪）
+# 依据中国刑法学通说（张明楷《刑法学》、高铭暄/马克昌《刑法学》、周光权《刑法各论》）整理
+
+crimeSupplements:
+  # ==================== 第七章 危害国防利益罪（17罪） ====================
+  - crime: crime-360
+    legalInterest: 武装部队军人依法执行职务的正常军事秩序与国防利益，以及执行职务军人的人身安全。
+  - crime: crime-361
+    legalInterest: 武装部队正常军事调动、演习、战备与作战行动的顺利实施以及国防安全。
+  - crime: crime-362
+    legalInterest: 国家武器装备、军事设施与军事通信的完好运行以及国防战备安全。
+  - crime: crime-363
+    legalInterest: 国家武器装备、军事设施与军事通信的安全完好以及国防战备利益。
+  - crime: crime-364
+    legalInterest: 军事禁区与军事管理区的安全保密及正常军事管理秩序。
+  - crime: crime-365
+    legalInterest: 武装部队的威信与公信力，以及被欺骗公民的人身、财产权益。
+  - crime: crime-366
+    legalInterest: 国家兵役管理制度、武装部队兵员稳定与战斗力。
+  - crime: crime-367
+    legalInterest: 国家征兵工作质量与武装部队兵员素质及战斗力。
+  - crime: crime-368
+    legalInterest: 国家对武装部队制式服装的专控管理秩序与军队威信。
+  - crime: crime-369
+    legalInterest: 武装部队军车号牌、军官证等专用标志的公信力与军队安全管理秩序。
+  - crime: crime-370
+    legalInterest: 国家战时预备役动员制度与国防作战兵员保障利益。
+  - crime: crime-371
+    legalInterest: 国家战时兵役征集制度与武装力量作战兵员保障利益。
+  - crime: crime-372
+    legalInterest: 战时军事指挥决策的情报真实性与国家国防作战利益。
+  - crime: crime-373
+    legalInterest: 战时军心稳定、部队士气以及国家国防作战秩序。
+  - crime: crime-374
+    legalInterest: 战时兵员管控与军事司法追捕秩序以及军队战斗力。
+  - crime: crime-375
+    legalInterest: 战时国防军工生产与军队物资供应保障秩序。
+  - crime: crime-376
+    legalInterest: 国家战时国防动员与军事征收、征用物资保障秩序。
+
+  # ==================== 第八章 贪污贿赂罪（7罪） ====================
+  - crime: crime-379
+    legalInterest: 国有资产及罚没财物的所有权以及国家机关、国有单位的财经纪律与职务廉洁性。
+  - crime: crime-381
+    legalInterest: 国家公职人员财产申报监管制度与职务廉洁性（防止国家工作人员借境外账户隐匿非法所得）。
+  - crime: crime-383
+    legalInterest: 国家机关、国有公司、企业、事业单位、人民团体职务行为的不可收买性与公信力。
+  - crime: crime-386
+    legalInterest: 国家工作人员职务行为的公正性与不可收买性（防范通过近亲属或关系密切人间接腐蚀公权力）。
+  - crime: crime-387
+    legalInterest: 国家机关、国有公司、企业、事业单位、人民团体公务行为的廉洁性与公正性。
+  - crime: crime-388
+    legalInterest: 国家工作人员职务行为的廉洁性与不可收买性以及公平市场竞争秩序。
+  - crime: crime-389
+    legalInterest: 国家工作人员职务行为的廉洁性与不可收买性（规制在行受贿双方间居中牵线促成权钱交易的行为）。
+
+  # ==================== 第九章 渎职罪（24罪） ====================
+  - crime: crime-392
+    legalInterest: 国家秘密的安全与保密制度，以及国家机关正常公务活动的保密公信力。
+  - crime: crime-393
+    legalInterest: 国家机关的正常经济管理活动以及国家财产和公共利益安全。
+  - crime: crime-394
+    legalInterest: 国家土地资源管理制度、国有土地资产价值以及国家机关土地审批职责的廉洁公正。
+  - crime: crime-395
+    legalInterest: 公务员录用与国家招生制度的公平公正以及国家机关招录公信力。
+  - crime: crime-396
+    legalInterest: 国家文物管理部门的保护职责以及国家珍贵文物的安全完整。
+  - crime: crime-399
+    legalInterest: 国家刑事追诉、羁押监管秩序以及司法机关执行刑罚的权威与公信力。
+  - crime: crime-400
+    legalInterest: 司法机关监管在押人员的正常监管秩序与公共安全。
+  - crime: crime-401
+    legalInterest: 刑罚变更执行的合法公正以及司法公信力。
+  - crime: crime-402
+    legalInterest: 仲裁裁决的公正性、仲裁公信力以及当事人的合法财产权益。
+  - crime: crime-404
+    legalInterest: 国家对公司设立登记与证券发行上市的行政审批管理秩序以及投资者的合法权益。
+  - crime: crime-405
+    legalInterest: 国家税收征管制度、税务机关执法公正性以及国家财政税收利益。
+  - crime: crime-406
+    legalInterest: 国家发票发售、税款抵扣与出口退税的税务管理秩序以及国家税收安全。
+  - crime: crime-407
+    legalInterest: 国家出口退税审核与外汇核销监管秩序以及国家财政税收安全。
+  - crime: crime-408
+    legalInterest: 国家林木采伐许可管理制度与森林生态资源安全。
+  - crime: crime-409
+    legalInterest: 国家生态环境保护监管职责、生态环境安全以及公众生命健康与财产安全。
+  - crime: crime-411
+    legalInterest: 国家传染病防治监督管理职责以及公众的生命健康与公共卫生安全。
+  - crime: crime-412
+    legalInterest: 海关执法监管职责、国家对外贸易管制秩序以及国家关税利益。
+  - crime: crime-413
+    legalInterest: 国家进出口商品检验行政监管职责、对外贸易信誉以及公众人身财产安全。
+  - crime: crime-414
+    legalInterest: 国家动植物检疫行政监管职责以及国内农林牧渔业生产安全和生态安全。
+  - crime: crime-415
+    legalInterest: 市场监管等职能部门的行政查处职责、市场秩序以及消费者的生命健康与财产权益。
+  - crime: crime-416
+    legalInterest: 国家边防检查与出入境证件签发管理秩序以及国家边境安全。
+  - crime: crime-417
+    legalInterest: 负有解救职责国家机关工作人员的救助义务以及被拐卖、绑架妇女儿童的人身自由与安全。
+  - crime: crime-418
+    legalInterest: 国家机关依法解救被拐卖、绑架妇女儿童的正常公务活动以及被害人的人身自由与安全。
+  - crime: crime-419
+    legalInterest: 司法机关和查禁职能部门依法查处违法犯罪的正常追诉秩序。
+
+  # ==================== 第十章 军人违反职责罪（29罪） ====================
+  - crime: crime-420
+    legalInterest: 战时军队集中统一指挥秩序与作战行动的顺利实施。
+  - crime: crime-421
+    legalInterest: 战时军事情报与作战命令传递的真实准确以及军队作战利益。
+  - crime: crime-422
+    legalInterest: 军人的忠诚作战义务、战时军事纪律与国家军事安全。
+  - crime: crime-423
+    legalInterest: 战时部队的战斗力、军心士气与作战纪律。
+  - crime: crime-424
+    legalInterest: 战时军队作战指挥权威与战斗任务的有效完成。
+  - crime: crime-425
+    legalInterest: 军队协同作战制度、友邻部队官兵生命安全与整体作战利益。
+  - crime: crime-426
+    legalInterest: 战时军队思想稳定、军心士气与作战秩序。
+  - crime: crime-427
+    legalInterest: 战时军队兵员稳定、军事职责履行秩序与作战战斗力。
+  - crime: crime-428
+    legalInterest: 部队正常战备执勤、值班管理秩序与军事安全。
+  - crime: crime-429
+    legalInterest: 军人依法执行军事职务的正常军队内部秩序以及执勤军人的人身安全。
+  - crime: crime-430
+    legalInterest: 军队上下级依法履职秩序与军事职责的严格遵守。
+  - crime: crime-431
+    legalInterest: 国家军事安全、军人的政治忠诚义务与部队管理秩序。
+  - crime: crime-432
+    legalInterest: 国家兵役法规与部队兵员管理秩序及战斗力。
+  - crime: crime-433
+    legalInterest: 军队对战俘的监管秩序与国家战时军事利益。
+  - crime: crime-434
+    legalInterest: 国家军事秘密的安全与军队保密管理制度。
+  - crime: crime-435
+    legalInterest: 国家军事秘密安全与国防安全（防止军事核心机密外泄境外）。
+  - crime: crime-436
+    legalInterest: 国家军事秘密的安全与军队保密职责的严格履行。
+  - crime: crime-437
+    legalInterest: 武器装备使用安全以及官兵生命健康与军事财产安全。
+  - crime: crime-438
+    legalInterest: 军队武器装备编配管理秩序与部队正常战备训练和作战能力。
+  - crime: crime-439
+    legalInterest: 军队武器装备和军用物资的所有权、安全管制秩序与部队战备保障能力。
+  - crime: crime-440
+    legalInterest: 国家对武器装备的专有控制权、军队物资保障安全与社会公共安全。
+  - crime: crime-441
+    legalInterest: 军队武器装备的安全保有与部队作战保障利益（防止武器装备落入敌手或散失社会）。
+  - crime: crime-442
+    legalInterest: 军队武器装备的安全保管制度与及时追缴机制。
+  - crime: crime-443
+    legalInterest: 军队房地产的国有所有权、军队后勤保障秩序与国防建设利益。
+  - crime: crime-444
+    legalInterest: 部属官兵的身体健康、生命安全、人格尊严以及军队内部团结与管理秩序。
+  - crime: crime-445
+    legalInterest: 伤病军人的生命权、健康权以及军队战时战场救护秩序与士气。
+  - crime: crime-446
+    legalInterest: 战时伤病军人的生命健康与军队战地医疗救护职责。
+  - crime: crime-447
+    legalInterest: 战区无辜居民的生命健康与合法财产安全，以及军队严明战时纪律和国际人道法准则。
+  - crime: crime-448
+    legalInterest: 俘虏的人身安全、人格尊严以及我国军队的战俘政策与国际人道法义务。

@@ -1,0 +1,175 @@
+# 刑法分则罪名保护法益补全（第二批：第三章第四至八节、第四章、第五章及第六章第一节前半，共 80 罪）
+# 依据中国刑法学通说（张明楷《刑法学》、高铭暄/马克昌《刑法学》、周光权《刑法各论》）整理
+
+crimeSupplements:
+  # ==================== 第三章 第四至八节（46罪） ====================
+  - crime: crime-092
+    legalInterest: 国家的货币发行垄断权、货币公共信用以及正常流通秩序。
+  - crime: crime-093
+    legalInterest: 国家的货币公共信用、金融流通安全以及金融工作人员的职务廉洁性。
+  - crime: crime-094
+    legalInterest: 国家的货币公共信用与货币流通秩序（防止伪造货币进入或留存于交易流通过程）。
+  - crime: crime-095
+    legalInterest: 国家的货币公共信用与货币面额真实性（禁止对真币剪裁、挖补、拼凑改变面值）。
+  - crime: crime-096
+    legalInterest: 国家对金融机构设立的行政许可与金融市场准入监管秩序。
+  - crime: crime-097
+    legalInterest: 国家对金融机构经营许可证与批准文件的公信力以及金融准入监管秩序。
+  - crime: crime-101
+    legalInterest: 金融票证的公共信用与国家金融结算管理秩序。
+  - crime: crime-102
+    legalInterest: 国家对信用卡的发行、持有与使用管理秩序，以及金融交易安全。
+  - crime: crime-103
+    legalInterest: 信用卡信息安全、持卡人财产权益以及国家金融信用管理秩序。
+  - crime: crime-104
+    legalInterest: 国家有价证券（国库券等）的公共信用与国家债券发行管理秩序。
+  - crime: crime-105
+    legalInterest: 股票与公司、企业债券的公共信用以及资本市场交易安全。
+  - crime: crime-106
+    legalInterest: 国家对股票、公司债券发行的核准或注册管理制度以及投资者的财产权益。
+  - crime: crime-108
+    legalInterest: 证券、期货市场的公平交易秩序、资管从业人员的信义义务以及广大投资者的合法权益。
+  - crime: crime-109
+    legalInterest: 证券、期货市场的信息真实性与公平交易秩序，以及投资者的财产安全。
+  - crime: crime-110
+    legalInterest: 证券、期货市场的诚实信用秩序、从业人员职业操守以及投资者的财产权益。
+  - crime: crime-112
+    legalInterest: 金融信托与受托财产管理秩序、金融机构的信义义务以及委托人和投资者的财产权益。
+  - crime: crime-113
+    legalInterest: 社会保障基金、住房公积金等公众资金的运营安全与国家金融监管秩序。
+  - crime: crime-115
+    legalInterest: 国家金融信贷与存款账务管理秩序以及存款人、金融机构的资金安全。
+  - crime: crime-116
+    legalInterest: 国家对信用证、保函、票据、存单等金融票证的签发管理秩序与金融交易信用安全。
+  - crime: crime-117
+    legalInterest: 国家票据承兑、付款、保证管理秩序以及金融机构和票据当事人的资金安全。
+  - crime: crime-118
+    legalInterest: 国家外汇管理秩序与国际收支平衡安全。
+  - crime: crime-119
+    legalInterest: 国家外汇管理秩序与外汇储备安全。
+  - crime: crime-124
+    legalInterest: 国家金融凭证管理秩序以及金融机构和被害人的财产权益。
+  - crime: crime-125
+    legalInterest: 信用证结算信用秩序以及银行和国际贸易当事人的财产权益。
+  - crime: crime-127
+    legalInterest: 国家有价证券流通秩序以及被害人的财产权益。
+  - crime: crime-131
+    legalInterest: 国家税收征管秩序与国家对欠缴税款的强制追缴权（国家财政税收利益）。
+  - crime: crime-134
+    legalInterest: 国家普通发票管理秩序与税收征管基础的真实性。
+  - crime: crime-135
+    legalInterest: 国家对增值税专用发票的专控管理秩序与国家增值税税收安全。
+  - crime: crime-136
+    legalInterest: 国家对增值税专用发票的领购、发售专控秩序与国家税收安全。
+  - crime: crime-137
+    legalInterest: 国家对增值税专用发票的流通管理秩序与国家增值税税收安全。
+  - crime: crime-138
+    legalInterest: 国家对出口退税和抵扣税款专用发票的管理秩序与国家税收安全。
+  - crime: crime-139
+    legalInterest: 国家对普通发票的印制与发售管理秩序以及税收征管基础的真实性。
+  - crime: crime-140
+    legalInterest: 国家对出口退税和抵扣税款发票的发售管理秩序与国家税收安全。
+  - crime: crime-141
+    legalInterest: 国家普通发票的领购管理秩序与税收监管秩序。
+  - crime: crime-142
+    legalInterest: 国家发票管理秩序与税收征管安全（防范伪造发票流入交易环节造成税款流失）。
+  - crime: crime-144
+    legalInterest: 商标权人的注册商标专用权、市场公平竞争秩序以及消费者的知情权与财产权益。
+  - crime: crime-145
+    legalInterest: 商标权人的注册商标专用权与国家对注册商标标识的印制、流通管理秩序。
+  - crime: crime-146
+    legalInterest: 专利权人的专利权、市场公平竞争秩序以及国家专利管理制度。
+  - crime: crime-148
+    legalInterest: 著作权人及邻接权人的合法财产权益与国家版权市场管理秩序。
+  - crime: crime-150
+    legalInterest: 权利人的商业秘密财产权益以及国家经济安全与关键技术竞争力。
+  - crime: crime-155
+    legalInterest: 社会主义市场经济秩序、公私财产权益以及社会稳定（防范借“拉人头”计酬模式实施涉众型骗财）。
+  - crime: crime-158
+    legalInterest: 国家对车票、船票、邮票及其他有价票证的发行流通管理秩序与公众购票权益。
+  - crime: crime-159
+    legalInterest: 交通运输票务管理秩序与旅客公平购票权益。
+  - crime: crime-160
+    legalInterest: 国家土地管理制度、土地所有权与土地使用权流转市场秩序。
+  - crime: crime-161
+    legalInterest: 资产评估、验资、会计、审计、法律服务等中介执业的公信力与市场经济诚实信用秩序。
+  - crime: crime-162
+    legalInterest: 市场中介证明文件的客观真实性与社会公信力，以及依赖证明文件交易的利害关系人财产权益。
+  - crime: crime-163
+    legalInterest: 国家进出口商品检验检疫管理秩序与对外贸易信誉及公共安全。
+
+  # ==================== 第四章 侵犯公民人身权利、民主权利罪（13罪） ====================
+  - crime: crime-171
+    legalInterest: 已满十四周岁不满十六周岁未成年女性的性自主权与身心健康发育（规制利用监护、收养、看护、教育、医疗等特殊信赖与支配地位实施性侵）。
+  - crime: crime-173
+    legalInterest: 不满十四周岁儿童的身心健康、人格尊严与性不可侵犯的权利。
+  - crime: crime-177
+    legalInterest: 被拐卖妇女、儿童的人身自由、人格尊严及家庭伦理关系（从需求端切断人口拐卖市场）。
+  - crime: crime-178
+    legalInterest: 被收买妇女、儿童的人身自由与国家机关依法解救被拐卖人员的正常公务活动。
+  - crime: crime-180
+    legalInterest: 公民的人身自由与劳动自主权。
+  - crime: crime-181
+    legalInterest: 不满十六周岁未成年人的身体健康、生命安全与受特殊保护的权益。
+  - crime: crime-189
+    legalInterest: 未成年人、老年人、患病的人、残疾人等被监护、看护人员的身体健康、人格尊严与合法权益。
+  - crime: crime-191
+    legalInterest: 残疾人和不满十四周岁儿童的人身权利、身心健康与人格尊严。
+  - crime: crime-192
+    legalInterest: 未成年人的身心健康发育以及社会治安管理秩序。
+  - crime: crime-196
+    legalInterest: 少数民族公民的人格尊严、民族平等权利与民族团结。
+  - crime: crime-201
+    legalInterest: 公民的通信自由与通信秘密，以及邮政电报业务正常秩序。
+  - crime: crime-203
+    legalInterest: 会计、统计人员依法履行职责的人身权利、民主权利以及国家会计、统计监督秩序。
+  - crime: crime-204
+    legalInterest: 公民依法享有的选举权与被选举权，以及人民代表大会和国家机关选举制度的公正性。
+
+  # ==================== 第五章 侵犯财产罪（1罪） ====================
+  - crime: crime-211
+    legalInterest: 公私财产所有权及占有权，同时危及社会公共秩序。
+
+  # ==================== 第六章 第一节 扰乱公共秩序罪前半（20罪） ====================
+  - crime: crime-222
+    legalInterest: 国家法律、行政法规的统一有效实施与社会公共秩序。
+  - crime: crime-225
+    legalInterest: 国家机关公文、证件、印章的公共信用以及国家机关的正常管理活动。
+  - crime: crime-226
+    legalInterest: 公司、企业、事业单位、人民团体印章的公共信用与社会管理、交易秩序。
+  - crime: crime-227
+    legalInterest: 居民身份证、护照、社会保障卡、驾驶证等法定身份证件的公共信用与国家身份管理秩序。
+  - crime: crime-228
+    legalInterest: 法定身份证件的公共信用、国家对特定身份核验活动的管理秩序以及被盗用人的身份权益。
+  - crime: crime-229
+    legalInterest: 公民依法享有的受教育权、平等就业权和公务员录用等重要身份权益，以及国家招生、录用与安置制度的公平公信力。
+  - crime: crime-230
+    legalInterest: 国家对人民警察制式服装、车辆号牌、警械等警用装备的专控管理秩序与人民警察执法公信力。
+  - crime: crime-232
+    legalInterest: 国家绝密、机密级国家秘密的安全与保密管理秩序。
+  - crime: crime-233
+    legalInterest: 国家安全与社会公共管理秩序（从源头控制专用间谍器材及窃听、窃照专用器材的流通，防止侵犯国家秘密与公民隐私）。
+  - crime: crime-234
+    legalInterest: 公民的个人隐私、商业秘密以及国家对窃听、窃照专用器材的使用管制秩序。
+  - crime: crime-235
+    legalInterest: 法律规定的国家考试的公平竞争秩序与考试公信力。
+  - crime: crime-236
+    legalInterest: 法律规定的国家考试的保密制度、公平竞争秩序与选拔公信力。
+  - crime: crime-237
+    legalInterest: 法律规定的国家考试的诚信与公平选拔秩序。
+  - crime: crime-240
+    legalInterest: 计算机信息系统的运行安全与数据安全（从工具供应端防范非法侵入与控制网络系统的风险）。
+  - crime: crime-245
+    legalInterest: 国家无线电频谱资源和通讯管理秩序，以及广播、民航、铁路等关键通信的正常运转安全。
+  - crime: crime-246
+    legalInterest: 企事业单位正常的工作、生产、营业、教学、科研、医疗秩序以及社会公共秩序。
+  - crime: crime-247
+    legalInterest: 国家机关的正常公务活动秩序与权威。
+  - crime: crime-248
+    legalInterest: 国家机关的正常办公与公务活动秩序。
+  - crime: crime-249
+    legalInterest: 社会公共秩序与国家机关、企事业单位的正常运转秩序。
+  - crime: crime-250
+    legalInterest: 车站、码头、广场等公共场所秩序与公共交通通行秩序。
+  - crime: crime-251
+    legalInterest: 社会公共秩序与公众安全感（防止投放虚假爆炸性、毒害性、放射性、传染病病原体等物质引发社会恐慌和应急资源耗费）。

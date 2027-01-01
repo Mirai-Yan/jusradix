@@ -4,7 +4,8 @@ import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { SYSTEM_EVOLUTION, allTreeConceptIds, findConceptPlacement } from "@/lib/crime-system-tree";
 import { buildIndex, plainWiki } from "@/lib/graph";
 import { loadContent } from "@/lib/load";
-import { buildRoadmapSequence } from "@/lib/roadmap";
+import { ROADMAP_STAGES, buildRoadmapSequence } from "@/lib/roadmap";
+import { validateDb } from "@/lib/validate";
 
 describe("article-num", () => {
   it("converts integers to standard Chinese legal article numerals", () => {
@@ -58,12 +59,14 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, disputes, practice stance, related crimes & linked issues
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, disputes, practice stance, related crimes & linked issues
     expect(db.crimes.length).toBe(448);
     expect(
       db.crimes.every(
         (c) =>
           Boolean(c.statuteText) &&
+          Boolean(c.legalInterest) &&
+          c.elements.length > 0 &&
           Boolean(c.practiceStance) &&
           c.disputes.length > 0 &&
           c.related.length > 0 &&
@@ -95,5 +98,16 @@ describe("knowledge-base completeness invariants", () => {
     expect(treeIds.size).toBe(db.concepts.length);
     expect(db.concepts.every((c) => Boolean(findConceptPlacement(c.id)))).toBe(true);
     expect(SYSTEM_EVOLUTION.every((e) => e.scholars.every((sid) => ix.scholar.has(sid)))).toBe(true);
+
+    // Roadmap stages reference valid spectra & dialogues and cover every dialogue in the DB
+    const dialogueIds = new Set(db.dialogues.map((d) => d.id));
+    const spectrumIds = new Set(db.spectra.map((s) => s.id));
+    const roadmapDialogues = new Set(ROADMAP_STAGES.flatMap((s) => s.dialogues));
+    expect(ROADMAP_STAGES.every((s) => s.spectra.every((id) => spectrumIds.has(id)))).toBe(true);
+    expect(ROADMAP_STAGES.every((s) => s.dialogues.every((id) => dialogueIds.has(id)))).toBe(true);
+    expect(roadmapDialogues.size).toBe(dialogueIds.size);
+
+    // Entire knowledge base passes structural & wiki validation with 0 errors and 0 warnings
+    expect(validateDb(db)).toEqual([]);
   });
 });

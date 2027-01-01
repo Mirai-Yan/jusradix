@@ -58,7 +58,15 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
     return "stages";
   }
   if (
-    ["qr-code-swap", "false-vat-no-loss", "drug-self-endangerment", "aiding-cybercrime"].some((k) => id.includes(k))
+    [
+      "qr-code-swap",
+      "false-vat-no-loss",
+      "atm-glitch-withdrawal",
+      "delegated-bribe-embezzlement",
+      "crawler-data-scraping",
+      "drug-self-endangerment",
+      "aiding-cybercrime",
+    ].some((k) => id.includes(k))
   ) {
     return "special";
   }
