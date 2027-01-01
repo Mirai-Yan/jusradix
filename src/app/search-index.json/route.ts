@@ -1,3 +1,5 @@
+import fs from "node:fs";
+import path from "node:path";
 import { articleSearchAliases } from "@/lib/article-num";
 import { getIndex } from "@/lib/content";
 import { pinyinInitials } from "@/lib/pinyin-lite";
@@ -6,7 +8,7 @@ import { AREA_LABEL } from "@/lib/schema";
 export const dynamic = "force-static";
 
 export type GlobalSearchEntry = {
-  k: "问题" | "专题" | "罪名" | "学者" | "著作" | "术语";
+  k: "问题" | "专题" | "罪名" | "案例" | "学者" | "著作" | "术语";
   t: string;
   m: string;
   h: string;
@@ -23,12 +25,40 @@ export function GET() {
     {
       k: "专题",
       t: "犯罪论阶层体系与知识树（罗克辛目的理性体系）",
-      m: "古典 · 新古典 · 目的行为论 · 罗克辛 · 雅科布斯 · 四要件流变与全站 95 专题阶层定位",
+      m: "古典 / 新古典 / 目的行为论 / 罗克辛 / 雅科布斯 / 四要件流变与全站 95 专题阶层定位",
       h: "/system/",
       a: "阶层论 阶层流变 知识树 三阶层 二阶层 四要件 罗克辛 贝林 韦尔策尔 雅科布斯 Roxin Tatbestand Rechtswidrigkeit Verantwortlichkeit",
       p: "fzljctxyzss lkxmdlxtx",
     },
   ];
+
+  // 内置经典研习案例直达（0ms 秒开结构化剖析）
+  try {
+    const rawCases = JSON.parse(
+      fs.readFileSync(path.join(process.cwd(), "content/_demo/cases.json"), "utf8"),
+    ) as {
+      cases?: {
+        id: string;
+        title: string;
+        sample?: boolean;
+        result?: { summary?: string; issues?: { title: string }[] } | null;
+      }[];
+    };
+    for (const cs of rawCases.cases ?? []) {
+      if (cs.sample || !cs.result) continue;
+      const issueTitles = (cs.result.issues ?? []).map((x) => x.title).join(" ");
+      items.push({
+        k: "案例",
+        t: cs.title,
+        m: (cs.result.summary ?? "经典研习案").slice(0, 60),
+        h: `/case/?demo=${cs.id}`,
+        a: `经典案例 案例分析 ${issueTitles}`,
+        p: pinyinInitials(cs.title, 16) || undefined,
+      });
+    }
+  } catch {
+    /* ignore missing demo file */
+  }
 
   for (const q of db.questions) {
     const c = ix.concept.get(q.concept);

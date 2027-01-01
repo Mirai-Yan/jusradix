@@ -1,8 +1,10 @@
+import fs from "node:fs";
+import path from "node:path";
 import { describe, expect, it } from "vitest";
 import { articleSearchAliases, intToChineseNum, normalizeArticleQuery } from "@/lib/article-num";
 import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { SYSTEM_EVOLUTION, allTreeConceptIds, findConceptPlacement } from "@/lib/crime-system-tree";
-import { buildIndex, plainWiki } from "@/lib/graph";
+import { buildIndex, plainWiki, reachesFoundation } from "@/lib/graph";
 import { loadContent } from "@/lib/load";
 import { ROADMAP_STAGES, buildRoadmapSequence } from "@/lib/roadmap";
 import { validateDb } from "@/lib/validate";
@@ -92,6 +94,21 @@ describe("knowledge-base completeness invariants", () => {
     expect(
       db.questions.every((q) => q.answers.every((a) => Boolean(a.summary && a.summary.trim().length > 0))),
     ).toBe(true);
+    expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
+
+    // Built-in 0ms classic seminar cases (24+ classic cases) all reference valid questionIds
+    const rawCases = JSON.parse(
+      fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
+    ) as { cases: { id: string; sample?: boolean; result?: { issues?: { questionIds?: string[] }[] } | null }[] };
+    const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
+    expect(classicCases.length).toBeGreaterThanOrEqual(24);
+    for (const cs of classicCases) {
+      for (const iss of cs.result?.issues ?? []) {
+        for (const qid of iss.questionIds ?? []) {
+          expect(ix.question.has(qid)).toBe(true);
+        }
+      }
+    }
 
     // 122/122 scholars have verified links and representative works; >=120 works have verified URLs & >=100 master scholarPositions
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));

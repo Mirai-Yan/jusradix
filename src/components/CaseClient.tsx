@@ -53,7 +53,16 @@ const CASE_CAT_LABELS: { id: CasePresetCat; label: string }[] = [
 
 function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
   if (
-    ["berlin-wall-shooters", "rose-rosahl-instigation", "chloroform-commencement", "empty-bed", "neutral-platform-aiding"].includes(id)
+    [
+      "berlin-wall-shooters",
+      "rose-rosahl-instigation",
+      "chloroform-commencement",
+      "empty-bed",
+      "neutral-platform-aiding",
+      "jogee-joint-enterprise",
+      "bath-tub-perpetrator",
+      "successive-robbery-aid",
+    ].includes(id)
   ) {
     return "stages";
   }
@@ -64,6 +73,9 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "atm-glitch-withdrawal",
       "delegated-bribe-embezzlement",
       "crawler-data-scraping",
+      "mistaken-bank-transfer-case",
+      "self-money-laundering-case",
+      "triangle-litigation-fraud",
       "drug-self-endangerment",
       "aiding-cybercrime",
     ].some((k) => id.includes(k))
@@ -227,10 +239,11 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
                       role="tab"
                       aria-selected={active}
                       onClick={() => setPresetCat(cat.id)}
-                      className={`rounded-full px-2.5 py-1 transition-colors ${active ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+                      className={`inline-flex items-center rounded-full px-3 py-1 transition-colors ${active ? "pill-active" : "text-ink-2 hover:text-ink"}`}
                     >
-                      {cat.label}
-                      <span className="ml-1 font-mono text-[10px] opacity-70">{count}</span>
+                      <span>{cat.label}</span>
+                      <span aria-hidden className={`mx-1.5 inline-block h-2.5 w-px ${active ? "bg-current opacity-35" : "bg-border-2"}`} />
+                      <span className="font-mono text-[10px] opacity-75">{count}</span>
                     </button>
                   );
                 })}
