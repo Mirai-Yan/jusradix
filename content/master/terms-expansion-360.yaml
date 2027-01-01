@@ -1,0 +1,345 @@
+# 高频刑法总论与分则核心术语扩充（第四批：44 条，累计达 360 条）
+# 全部词条均经全站语料核验存在真实引用，无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-heavier-crime-selection
+    term: 择一重罪
+    aliases: [从一重罪]
+    short: 一行为触犯数罪名时，不并罚而择法定刑最重者处断
+    definition: 想象竞合犯与部分法条竞合、牵连犯的核心处断原则（又称「从一重处断」）。在比较法定刑轻重时须结合具体案件所对应的量刑档次整体衡量，且重罪宣告刑原则上不得低于轻罪的最低法定刑（封锁效应）。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-special-statute
+    term: 特别法条
+    original: { de: "lex specialis", ja: "特別法" }
+    short: 在一般罪名基础上增设特定主体、手段或对象的专门条款
+    definition: 依「特别法优于普通法」原则，当一行为同时符合普通法条（如诈骗罪）与特别法条（如合同诈骗罪、保险诈骗罪）时，原则上优先适用特别法条；仅在刑法明文规定「依照处罚较重的规定定罪处罚」时例外采重法优先。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-admin-precondition
+    term: 行政前置
+    short: 立法将行政责令改正或处罚设为启动刑事追责的法定前提
+    definition: 典型见于逃税罪第201条第4款、拒不支付劳动报酬罪第276条之一及拒不履行信息网络安全管理义务罪第286条之一。旨在体现刑法最后手段性，给予初犯或平台先行纠错挽损的出罪缓冲空间。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-private-prosecution-crime
+    term: 亲告罪
+    original: { de: "Antragsdelikt", ja: "親告罪" }
+    short: 法律规定「告诉的才处理」，原则上须被害人自诉的轻罪
+    definition: 中国刑法中的纯正亲告罪涵盖侮辱罪、诽谤罪、暴力干涉婚姻自由罪、虐待罪与侵占罪（其中前四罪在严重危害社会秩序和国家利益、致被害人重伤死亡或被害人无力告诉时例外转为公诉）。
+    concept: legality
+    needsSource: true
+
+  - id: term-proportionality-crime-penalty
+    term: 罪刑均衡
+    aliases: [罪责相当]
+    original: { de: "Schuldangemessenheit" }
+    short: 刑罚轻重须与犯罪的客观危害及行为人主观罪责严格相称
+    definition: 现代刑法三大基本原则之一（中国刑法第5条），既要求重罪重判、轻罪轻判，也禁止为追求一般威慑或社会治理便利而突破罪责上限对轻罪科处畸重刑罚。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-single-penalty-unit
+    term: 单罚制
+    short: 单位犯罪时仅处罚直接责任人员，不对单位本身判处罚金
+    definition: 区别于单位犯罪常态的「双罚制」，单罚制常见于私分国有资产罪、工程重大安全事故罪、妨害清算罪、虚假破产罪等特定条款，通常因对单位判处罚金会实质转嫁损害债权人或国有公共利益而设。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-single-act-kidnapping
+    term: 单一行为说
+    short: 主张绑架罪实行行为仅限实力控制人质，勒索属主观目的
+    definition: 当代中国刑法学与实务关于绑架罪构造的通说，与「复合行为说」相对。依单一行为说，行为人一经将人质置于自己实力支配之下即告绑架罪既遂，无须等待实际向第三人提出勒索要求。
+    concept: kidnapping
+    needsSource: true
+
+  - id: term-compound-act-kidnapping
+    term: 复合行为说
+    short: 主张绑架罪由劫持控制人质与提出勒索两重实行行为构成
+    definition: 旨在限缩重罪既遂范围的学理主张：若行为人仅控制人质尚未开口勒索即自动放人，依复合行为说尚处于犯罪中止或未遂阶段，有助于在绑架罪十年起步重刑下实现罪刑均衡。
+    concept: kidnapping
+    needsSource: true
+
+  - id: term-impure-omission
+    term: 不真正不作为犯
+    original: { de: "unechtes Unterlassungsdelikt", ja: "不真正不作為犯" }
+    short: 负有保证人义务者以不作为方式实现通常作为犯构成要件
+    definition: 典型如母亲故意不哺乳饿死婴儿成立不作为故意杀人罪。为防止突破罪刑法定，成立不真正不作为犯必须严格检验「保证人地位（作为义务）」「结果回避可能性」与「与作为的等价性」。
+    concept: omission
+    needsSource: true
+
+  - id: term-possession-offense
+    term: 持有型犯罪
+    original: { de: "Besitzdelikt", en: "possession offense" }
+    short: 将非法持有特定违禁品或危险物品的状态直接定为独立犯罪
+    definition: 典型如非法持有枪支罪、非法持有毒品罪、非法持有假币罪、持有伪造的发票罪。立法主要用以在控方难以查明上游制造、走私、贩卖或下游使用目的时发挥兜底规制功能，须严防架空无罪推定。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-legal-fiction-conversion
+    term: 法律拟制
+    original: { de: "gesetzliche Fiktion" }
+    short: 刑法明文将本不符常规要件的行为拟制按某重罪定罪处罚
+    definition: 与「注意规定」相对：法律拟制创设了新规则（如刑法第269条转化型抢劫、第247条刑讯逼供致伤残死亡以故意伤害/杀人罪论处），仅适用于条文明确列举的情形，严禁类推扩张。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-prep-principalization
+    term: 预备行为正犯化
+    short: 立法将重罪预备阶段的危险筹备直接升格为独立分则罪名
+    definition: 典型见于准备实施恐怖活动罪（第120条之二）与非法利用信息网络罪（第287条之一）。虽有助于提前阻断重大危害，但须严格检验实质法益危险，避免演变为处罚纯思想或日常生活筹备的口袋条款。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-acceptance-theory-dolus
+    term: 容认说
+    original: { de: "Einwilligungstheorie", ja: "認容説" }
+    short: 以行为人意志上是否容任结果发生区分未必故意与过失
+    definition: 德国、日本与中国刑法学区分间接故意（未必故意）与过于自信过失的主流立场：即便行为人感情上不希望结果发生，只要为达成目的而甘冒风险、「即便发生也无所谓」地勉强接受，即成立未必故意。
+    concept: intent
+    needsSource: true
+
+  - id: term-probability-theory-dolus
+    term: 盖然性说
+    original: { de: "Wahrscheinlichkeitstheorie" }
+    short: 主张只要行为人认识到结果发生具有高度盖然性即属故意
+    definition: 认知主义故意论的重要分支，批评容认说容易沦为揣测行为人主观好恶；但通说指出单凭概率阈值可能将某些确信自己能凭借高超技术避免事故的过于自信过失误判为故意。
+    concept: intent
+    needsSource: true
+
+  - id: term-motive-theory-dolus
+    term: 动机说
+    short: 认识到法益侵害危险却未形成阻止行为的反对动机即故意
+    definition: 日本部分结果无价值论学者（如平野龙一、山口厚等在责任故意语境下）探讨的故意边界思路，强调规范期待下的反对动机形成可能性，但学界亦警惕其与有认识过失界线模糊。
+    concept: intent
+    needsSource: true
+
+  - id: term-rechtsbewaehrung
+    term: 法确证原理
+    original: { de: "Rechtsbewährungsprinzip" }
+    short: 正当防卫不仅保全个人法益，也在宣示和维护法秩序效力
+    definition: 源出贝尔纳「法无须向不法让步」命题，与个人保全原理共同构成德国二元正当防卫论支柱。它解释了为何防卫人原则上不负退避义务，同时也借「社会伦理限制」防止对无责者或微罪侵害滥用致命防卫。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-epidemiological-causation
+    term: 疫学因果关系
+    original: { ja: "疫学的因果関係" }
+    short: 在公害与食药群体致病案中借流行病学统计辅助证明因果
+    definition: 兴起于日本水俣病、四日市哮喘等公害诉讼。在刑法适用中须严守排除合理怀疑标准：仅在排除其他主要致病因子、具备剂量—反应关联且与医学机理不矛盾时，方得有限度地辅助认定因果关系。
+    concept: causation
+    needsSource: true
+
+  - id: term-convergent-offense
+    term: 对向犯
+    original: { de: "Begegnungsdelikt", ja: "必要的共犯（対向犯）" }
+    short: 构成要件在结构上必然要求双方相向而行共同完成的犯罪
+    definition: 依立法处罚配置分为三类：双方同罪同罚（如重婚罪、代替考试罪）、双方异罪异罚（如行贿罪与受贿罪）、仅处罚一方（如贩卖淫秽物品牟利罪仅罚卖方不罚个人购买者）。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-psychological-compulsion
+    term: 心理强制说
+    original: { de: "Theorie des psychologischen Zwangs" }
+    short: 费尔巴哈主张借成文刑法预先预告刑罚以威慑抑制犯罪
+    definition: 1801 年费尔巴哈提出该学说，把市民假定为趋利避害的理性人，唯有事先以明确法典宣告重于犯罪快感的刑罚恶害，方能在事前威慑潜在犯罪人，并由此直接推导出罪刑法定三大格言。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-radbruch-formula
+    term: 拉德布鲁赫公式
+    original: { de: "Radbruchsche Formel" }
+    short: 实定法安定性通常优先，但极端违背正义的恶法即非法
+    definition: 1946 年提出，旨在回应纳粹极权时期「恶法亦法」的惨痛教训。在柏林墙射手案中，德国联邦最高法院与宪法法院明确援引该公式，否定东德边境射杀令作为正当化事由的效力。
+    concept: legality
+    needsSource: true
+
+  - id: term-just-deserts
+    term: 相称报应
+    original: { en: "just deserts" }
+    short: 现代英美新报应量刑论，主张刑罚须与已犯罪责严格相称
+    definition: 20 世纪 70 年代由冯·赫希等学者推动，针对不定期矫正刑导致的量刑恣意与种族阶级失衡，主张回归面向过去罪责的相称比例尺，直接促成美国量刑指南改革。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-spielraum-theory
+    term: 幅的理论
+    original: { de: "Spielraumtheorie", ja: "幅の理論" }
+    short: 罪责划定量刑上下幅度，预防目的在幅度内微调最终宣告刑
+    definition: 德国联邦最高法院（BGHSt 7, 28）确立的量刑教义学通说：绝对精确的「唯一罪责点」难以客观测量，故先按罪责确定与罪行相称的刑期区间，再于区间内兼顾一般预防与特别预防裁量宣告刑。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-special-surrender
+    term: 特别自首
+    short: 分则专设宽宥条款，被追诉前主动交代即可减轻或免除处罚
+    definition: 典型见于行贿罪（第390条第3款）、介绍贿赂罪（第392条第2款）与对非国家工作人员行贿罪（第164条第4款）。立法旨在借「囚徒困境」瓦解隐蔽对向贿赂攻守同盟，降低侦查取证成本。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-result-aggravation
+    term: 结果加重
+    original: { de: "Erfolgsqualifikation", ja: "結果的加重犯" }
+    short: 基本犯罪行为引发法定重伤死亡等更重结果而大幅升格法定刑
+    definition: 成立结果加重犯（如故意伤害致死、强奸致死、非法拘禁致死），不仅要求基本行为与加重结果间具备直接固有危险的客观归责关联，而且依责任主义要求行为人对加重结果至少具有过失（预见可能性）。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-substantial-capacity-test
+    term: 实质能力标准
+    original: { en: "Substantial Capacity Test (MPC §4.01)" }
+    short: 美国模范刑法典确立的精神障碍标准，兼顾认知与控制缺陷
+    definition: 韦克斯勒起草的 MPC §4.01 克服了麦诺顿规则只看认知不看控制、且要求「完全丧失」的僵化弊端，只要行为人因精神疾病缺乏辨认行为不法性或依法律要求控制自己行为的「实质能力」，即免除刑事责任。
+    concept: insanity
+    needsSource: true
+
+  - id: term-excuse-defense
+    term: 免责事由
+    original: { de: "Entschuldigungsgrund", en: "excuse" }
+    short: 行为虽仍具客观违法性，但因欠缺期待可能性而免除罪责
+    definition: 与阻却不法的「正当化事由」严格相对：免责事由（如德国刑法第35条免责紧急避险、第33条防卫过当）针对的是不法行为本身不可允许但难以苛责行为人个人的情形，对免责行为原则上仍可讨论防卫与共犯问题。
+    concept: excusing-necessity
+    needsSource: true
+
+  - id: term-exclusive-control-omission
+    term: 排他支配
+    original: { ja: "排他的支配" }
+    short: 行为人事实上独占掌控法益存亡因果进程的保证人义务依据
+    definition: 日本刑法学（西田典之、山口厚等）在实质作为义务论中提出的核心标准：不仅看法律或契约形式，更看行为人是否通过先行行为或自愿接管在事实上排他性地掌控了被害人法益陷入危险的因果链。
+    concept: omission
+    needsSource: true
+
+  - id: term-mistake-of-law-term
+    term: 违法性认识错误
+    original: { de: "Verbotsirrtum", ja: "違法性の錯誤" }
+    short: 行为人明知全部事实却误以为行为合法或不构成犯罪的错误
+    definition: 当代德日台通说采「责任说」：违法性认识并非故意要素，仅影响有责性阶层的非难可能性——错误「不可避免」时阻却责任，错误「可以避免」时成立故意犯但可减轻处罚。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-protected-rechtsgut
+    term: 保护法益
+    original: { de: "geschütztes Rechtsgut", ja: "保護法益" }
+    short: 特定刑法分则条文设立所旨在守卫的具体生活利益或公共安全
+    definition: 刑法分则解释的罗盘与边界：精准识别某一罪名的保护法益（例如抢劫罪保护人身＋财产复合法益、放火罪保护公共安全而非单纯屋主财产权），直接决定该罪既遂标准、被害人承诺效力与罪数竞合归属。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-special-prevention-term
+    term: 特别预防
+    original: { de: "Spezialprävention" }
+    short: 针对已犯罪人通过教育矫治或隔离防止其再次犯罪的刑罚论
+    definition: 近代学派（李斯特《马尔堡纲领》）的核心主张，强调依据偶发犯、可改善常习犯与不可改善常习犯的个体危险性因人施刑，直接推动了缓刑、假释与社区矫正制度发展。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-prior-conspiracy
+    term: 事前通谋
+    short: 事后窝藏包庇或掩隐者在正犯着手前即达成事后接应默契
+    definition: 中国刑法第310条第2款、第349条第3款等明确规定，事后窝藏、包庇或掩隐者若与上游正犯存在事前通谋，因其事前承诺实质强化了正犯的犯罪决意，直接以上游犯罪的共同犯罪（帮助犯）论处。
+    concept: successive-complicity
+    needsSource: true
+
+  - id: term-occupational-negligence
+    term: 业务过失
+    original: { ja: "業務上過失" }
+    short: 从事交通、医疗、安全管理等高危业务者违反专业注意义务
+    definition: 相较普通日常生活过失，业务从业者因反复操持高危事务而具备更高预见能力并负有更严格的操作规程与注意义务，故刑法分则单设交通肇事罪、重大责任事故罪、医疗事故罪等专门罪名。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-pocket-crime
+    term: 口袋罪
+    short: 要件高度概括宽泛、实务中易扩张吸纳各类失范行为的罪名
+    definition: 当代中国刑法学界重点反思的典型对象包括寻衅滋事罪、非法经营罪与以危险方法危害公共安全罪。学理普遍主张通过法益实质限定、同类解释规则与特别罪名优先分流防止口袋罪侵蚀罪刑法定。
+    concept: legality
+    needsSource: true
+
+  - id: term-guilty-plea-leniency
+    term: 认罪认罚
+    short: 被追诉人自愿如实供述并接受指控量刑而依法从宽的制度
+    definition: 2018 年写入《刑事诉讼法》第15条的核心制度，兼顾诉讼效率、被害人退赔挽损与特别预防需求，但学界与实务亦强调必须保障自愿性、辩护律师有效在场及实体事实证据底线。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-mixed-causation-complicity
+    term: 混合惹起说
+    original: { de: "gemischte Verursachungstheorie", ja: "混合惹起説" }
+    short: 主张共犯不法既源自自身因果贡献，又从属于正犯违法行为
+    definition: 当代德日因果共犯论中最具影响力的折中立场，既避免纯粹惹起说彻底切断共犯与正犯连带关系的弊端，也克服修正惹起说难以妥善解释共犯自身独立违背法益保护规范的局限。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-modified-causation-complicity
+    term: 修正惹起说
+    original: { de: "modifizierte Verursachungstheorie", ja: "修正惹起説" }
+    short: 主张共犯无独立违法性，其不法完全连带源自正犯违法行为
+    definition: 强力贯彻限制从属性的因果共犯论分支，认为教唆犯与帮助犯的违法范围严格受制于正犯所实现的构成要件违法边界。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-pure-causation-complicity
+    term: 纯粹惹起说
+    original: { de: "reine Verursachungstheorie", ja: "純粋惹起説" }
+    short: 主张共犯不法独立源于自身惹起法益侵害，可不从属正犯
+    definition: 该学说从彻底的法益侵害因果视角解构共犯从属性，虽在解释身份犯与特殊阻却违法事由时逻辑干脆，但因容易导致教唆合法行为亦被独立追责、冲击罪刑法定而未成通说。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-privilege-self-incrimination
+    term: 不自证己罪
+    original: { en: "privilege against self-incrimination", de: "Nemo-tenetur-Grundsatz" }
+    short: 任何犯罪嫌疑人、被告人均不得被强迫提供不利己的证据
+    definition: 现代刑事法治与规范责任论的根本程序保障（拉丁谚语 nemo tenetur se ipsum accusare），也是各国刑法普遍不处罚刑事被告人作虚假辩解（伪证罪主体排除）及本犯自行毁灭本人罪证的法理基石。
+    concept: perjury
+    needsSource: true
+
+  - id: term-right-to-defense
+    term: 辩护权
+    original: { de: "Verteidigungsrecht" }
+    short: 被追诉人自行或委托律师针对刑事指控进行辩解质证的权利
+    definition: 在实体刑法中，辩护权是划定伪证罪、辩护人妨害作证罪（第306条第2款「不是有意伪造的不属伪造证据」）与正常刑事辩护履职红线的核心规范屏障。
+    concept: perjury
+    needsSource: true
+
+  - id: term-non-punishable-post-act
+    term: 不可罚事后行为
+    original: { de: "mitbestrafte Nachtat", ja: "不可罰的事後行為" }
+    short: 完成前罪后处分或维持同一法益状态而被前罪吸收的后行为
+    definition: 典型如盗窃财物后将赃物藏匿、自行毁损或普通销赃，因未侵害新的独立法益而不再另定掩饰、隐瞒犯罪所得罪；但若事后行为侵害了新的重大法益（如盗窃后以假冒真诈骗第三人，或刑法明文增设的自洗钱罪），则不再属于不可罚事后行为。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-neutral-aid-term
+    term: 中立帮助
+    original: { de: "neutrale Beihilfe" }
+    short: 日常合规商品销售、网络或金融服务客观助力犯罪的归责界线
+    definition: 德国联邦最高法院与罗克辛确立的精细区分：若提供者确知对方专以犯罪为目的（明确犯罪意义关联）则成立帮助犯；若仅具有未必故意且服务本身具备日常社会常规用途，原则上依允许的职业角色出罪。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-causal-course
+    term: 因果流程
+    original: { de: "Kausalverlauf" }
+    short: 实行行为引发构成要件结果所实际经历的客观因果展开路径
+    definition: 在因果流程偏离（如韦伯埋尸案、桥墩撞死案）中，核心检验行为人主观预想的因果路径与现实发生的路径之间是否存在「本质性偏离」，进而决定是否阻却既遂故意归责。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-statutory-penalty
+    term: 法定刑
+    original: { de: "Strafrahmen" }
+    short: 刑法分则条文为特定犯罪预设的刑种及量刑幅度区间
+    definition: 体现立法者对各类犯罪不法与罪责程度的预先分级（如基本档与加重档）。在适用从旧兼从轻原则、竞合择一重罪以及判断是否超过追诉时效时，均须准确对应具体案件所触及的法定刑档次。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-civil-criminal-boundary
+    term: 刑民界分
+    short: 精准划定民事违约纠纷与刑事诈骗、侵占等犯罪的实质门槛
+    definition: 当代中国经济与财产犯罪司法实务最核心的难题之一，核心围绕「非法占有目的」的客观证据审查、法益侵害紧迫性以及民商事救济是否足以填平损失展开，严防以刑事手段不当插手经济纠纷。
+    concept: property-rechtsgut
+    needsSource: true
