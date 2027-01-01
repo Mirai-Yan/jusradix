@@ -1,0 +1,50 @@
+# 刑法学者思想渊源（influencedBy）核验补录（严格限于法学史公认之学术思想承继关系，不虚构任何直接师承）
+scholarSupplements:
+  - scholar: birnbaum
+    influencedBy: [feuerbach]
+  - scholar: liszt
+    influencedBy: [jhering]
+  - scholar: beling
+    influencedBy: [liszt, binding]
+  - scholar: mayer-me
+    influencedBy: [beling, liszt]
+  - scholar: hegler
+    influencedBy: [beling, frank]
+  - scholar: goldschmidt
+    influencedBy: [frank]
+  - scholar: freudenthal
+    influencedBy: [frank]
+  - scholar: honig
+    influencedBy: [larenz]
+  - scholar: roxin
+    influencedBy: [larenz, honig, radbruch]
+  - scholar: buri
+    influencedBy: [berner]
+  - scholar: kries
+    influencedBy: [buri]
+  - scholar: luederssen
+    influencedBy: [roxin, hassemer]
+  - scholar: bentham
+    influencedBy: [blackstone]
+  - scholar: jc-smith
+    influencedBy: [glanville-williams]
+  - scholar: ashworth
+    influencedBy: [glanville-williams, jc-smith, hart]
+  - scholar: duff
+    influencedBy: [hart]
+  - scholar: von-hirsch
+    influencedBy: [hart, kant]
+  - scholar: moore
+    influencedBy: [hart, kant]
+  - scholar: robinson
+    influencedBy: [fletcher, wechsler]
+  - scholar: devlin
+    influencedBy: [stephen]
+  - scholar: alexander
+    influencedBy: [hart, glanville-williams]
+  - scholar: ferzan
+    influencedBy: [alexander]
+  - scholar: holmes
+    influencedBy: [bentham]
+  - scholar: martinson
+    influencedBy: [von-hirsch]

@@ -1,0 +1,203 @@
+# 大师个人独创立场与阵营微调补录（展示各法域代表学者在关键教义学争点上超越阵营通说的精细立场）
+scholarPositions:
+  # ==================== 德国大师 ====================
+  - scholar: roxin
+    question: q-action-concept
+    answer: personal
+    deviatesFrom: dual-act-disvalue
+    note: 不同于韦尔策尔等多数二元行为无价值论者主张的目的行为论，罗克辛另辟蹊径提出「人格行为论」（行为是人格的表现），以统一涵摄作为、不作为与过失。
+
+  - scholar: roxin
+    question: q-withdrawal-basis
+    answer: purpose
+    deviatesFrom: result-disvalue
+    note: 不同于结果无价值论侧重的违法减少说或传统「黄金桥」刑事政策说，罗克辛主张「刑罚目的说」：自动中止使特别预防与一般预防的刑罚必要性消失。
+
+  - scholar: roxin
+    question: q-duty-source
+    answer: functional
+    deviatesFrom: formal-objective
+    note: 罗克辛在保证人地位问题上打破形式法义务说，发展出保护义务与危险源监督义务的实质功能二分，并以「义务犯」规则重塑不作为犯的正犯判定。
+
+  - scholar: roxin
+    question: q-org-domination
+    answer: affirm-tatherrschaft
+    deviatesFrom: causal-complicity
+    note: 面对幕后首脑操控层级化犯罪组织（如柏林墙射杀案），罗克辛突破传统「直接实行人有责即不能成立间接正犯」的教条，创立组织支配间接正犯理论。
+
+  - scholar: jakobs
+    question: q-rechtsgut-critical
+    answer: immanent
+    deviatesFrom: rechtsgut-protection
+    note: 与罗克辛力倡的批判性法益概念不同，雅科布斯彻底转向规范功能主义，认为刑法的任务是维护社会规范效力而非先于法律的实体法益。
+
+  - scholar: jakobs
+    question: q-culp-essence
+    answer: functional
+    deviatesFrom: normative-culp
+    note: 雅科布斯超越弗兰克与韦尔策尔的规范责任论，提出彻底的功能性罪责概念：责任并非形而上学的自由意志非难，而是出于积极一般预防需要向行为人归属冲突的规范构造。
+
+  - scholar: puppe
+    question: q-intent-essence
+    answer: cognition
+    deviatesFrom: dual-act-disvalue
+    note: 普珀在故意本质上反对德国通说的意欲要素，主张彻底的认识说（以「理性人不会认真对待结果不发生」的客观化危险认识界定未必故意）。
+
+  - scholar: puppe
+    question: q-dolus-eventualis
+    answer: probability
+    deviatesFrom: dual-act-disvalue
+    note: 不同于德国通说以「容认/甘冒风险」为核心的容认说，普珀认为未必故意的本质是对构成要件实现高度危险的客观认知，而非捉摸不定的内心情绪。
+
+  - scholar: schuenemann
+    question: q-duty-source
+    answer: exclusive-control
+    deviatesFrom: objective-imputation
+    note: 许乃曼不满足于形式法义务说与一般功能二分，提出以「对结果原因的事实排他支配」统一论证不作为犯与作为犯的等价性。
+
+  - scholar: frisch
+    question: q-causation-test
+    answer: realization
+    deviatesFrom: objective-imputation
+    note: 弗里施虽常与罗克辛并列客观归责代表，但他将「制造不被允许的风险」独立归入「构成要件行为论」，仅把「风险实现」保留为狭义归责问题。
+
+  - scholar: welzel
+    question: q-erlaubnistatbestandsirrtum-theory
+    answer: strict-culpability
+    deviatesFrom: dual-act-disvalue
+    note: 与后来罗克辛、耶赛克等多数温和二元论者采「限制责任说」不同，韦尔策尔坚持彻底的「严格责任说」，将假想防卫一律按禁止错误（仅在不可避免时免责）处理。
+
+  - scholar: armin-kaufmann
+    question: q-ad-treatment
+    answer: completed
+    deviatesFrom: dual-act-disvalue
+    note: 不同于二元行为无价值通说对偶然防卫判处未遂，一元行为无价值论代表阿明·考夫曼主张结果在构成要件中无独立意义，缺乏防卫意思即应彻底否定正当化。
+
+  - scholar: zielinski
+    question: q-unrecht-core
+    answer: monist-act
+    deviatesFrom: dual-act-disvalue
+    note: 齐林斯基彻底推进人的不法论，主张不法的全部内容只在于行为无价值（违反行为规范的终局意图），结果仅属客观处罚条件而非不法要素。
+
+  - scholar: hassemer
+    question: q-precautionary-criminalization
+    answer: strict-rechtsgut-limit
+    deviatesFrom: functional-culp
+    note: 法兰克福学派代表哈塞默尔以「人格法益论」猛烈批判现代风险刑法与前置化抽象危险犯，主张将大量行政管制移出核心刑法，交由「干预法」处理。
+
+  # ==================== 日本大师 ====================
+  - scholar: hirano
+    question: q-theft-rechtsgut
+    answer: possession
+    deviatesFrom: title-theory
+    note: 平野龙一打破日本早期团藤重光、小野清一郎的本权说通说，大力确立保护事实占有的占有说，成为战后日本财产罪教义学转折点。
+
+  - scholar: hirano
+    question: q-ad-treatment
+    answer: acquit
+    deviatesFrom: dual-act-disvalue
+    note: 作为日本战后结果无价值论奠基人，平野龙一主张正当防卫的本质是客观法益冲突的优越解决，偶然防卫已客观保全合法法益，原则上不具违法性。
+
+  - scholar: yamaguchi
+    question: q-causation-test
+    answer: realization
+    deviatesFrom: adequate-causation
+    note: 山口厚反思日本传统相当因果关系说的模糊性，提出「危险的现实化」理论，成为近三十年日本最高裁判所判例与学界最核心的因果归责基准。
+
+  - scholar: yamaguchi
+    question: q-commencement
+    answer: material-result
+    deviatesFrom: formal-objective
+    note: 山口厚从彻底结果无价值论出发，反对仅看形式构成要件行为开始，主张实行着手应以「法益侵害结果发生的现实、紧迫危险」为实质基准。
+
+  - scholar: nishida
+    question: q-ad-treatment
+    answer: acquit
+    deviatesFrom: dual-act-disvalue
+    note: 西田典之坚守结果无价值立场，认为偶然防卫客观上挽救了被侵害人的法益、未造成法益侵害结果，不应以缺乏防卫意思为由强行论处未遂。
+
+  - scholar: maeda
+    question: q-formal-material
+    answer: material
+    deviatesFrom: formal-interpretation
+    note: 前田雅英鲜明倡导「实质的犯罪论」，主张以一般国民的处罚必要性与法益侵害实质判断为主导解释构成要件，与大谷实、大冢仁的形式解释传统形成对照。
+
+  - scholar: otsuka
+    question: q-expectability
+    answer: yes
+    deviatesFrom: dual-act-disvalue
+    note: 大冢仁以「人格责任论」为核心，高度重视具体情境下行为人的主体处境，积极肯定期待可能性可作为超法规的责任阻却事由。
+
+  # ==================== 中国大陆与台湾地区大师 ====================
+  - scholar: zhang-mingkai
+    question: q-system-structure
+    answer: bipartite
+    deviatesFrom: dual-act-disvalue
+    note: 张明楷在推动我国告别平面四要件的同时，主张更精炼的「违法（客观与主观不法）—责任」两阶层体系，将构成要件与违法性合并为统一的不法判断层。
+
+  - scholar: zhang-mingkai
+    question: q-fraud-disposal-awareness
+    answer: not-required
+    deviatesFrom: formal-interpretation
+    note: 不同于德国通说要求受骗者具备处分意识，张明楷主张处分意识不要说，只要受骗者客观上将财物移转于行为人支配即足以成立诈骗罪（与盗窃罪区分处分行为本身）。
+
+  - scholar: zhang-mingkai
+    question: q-ad-treatment
+    answer: acquit
+    deviatesFrom: dual-act-disvalue
+    note: 张明楷坚持结果无价值论立场，认为偶然防卫客观上保护了无辜第三人或自己的优越法益、未制造值得刑罚谴责的法益侵害结果，应宣告无罪。
+
+  - scholar: chen-xingliang
+    question: q-formal-material
+    answer: formal
+    deviatesFrom: substantive-interpretation
+    note: 陈兴良力倡「形式解释论」，强调罪刑法定首先要求严格守住法条字面文义的形式出罪功能，警惕以「实质社会危害性」突破文义入罪。
+
+  - scholar: zhou-guangquan
+    question: q-unrecht-core
+    answer: dual
+    deviatesFrom: result-disvalue
+    note: 面对我国近年结果无价值论的强势潮流，周光权系统建构「二元行为无价值论」，强调规范违反与行为规范引导在未遂、偶然防卫与过失归责中的核心地位。
+
+  - scholar: li-hong
+    question: q-ad-treatment
+    answer: acquit
+    deviatesFrom: dual-act-disvalue
+    note: 黎宏立足于彻底的客观主义结果无价值论，主张偶然防卫客观上不具有法益侵害性，不应仅凭主观恶性科处未遂犯刑罚。
+
+  - scholar: lin-shantian
+    question: q-perpetrator-criterion
+    answer: tatherrschaft
+    deviatesFrom: formal-objective
+    note: 林山田将德国犯罪支配理论系统引入华语刑法教科书，成为台湾地区区分正犯与共犯的主流学理标准。
+
+  # ==================== 英美大师 ====================
+  - scholar: hart
+    question: q-punish-basis
+    answer: union
+    deviatesFrom: retributivism
+    note: 哈特提出著名的「一般正当化目的（功利预防）与分配原则（责任报应限制）」二分框架，调和了英美报应论与功利预防论的长期对立。
+
+  - scholar: ashworth
+    question: q-strict-liability
+    answer: never
+    deviatesFrom: cl-objectivism
+    note: 阿什沃斯基于责任原则与公平警告理念，持续批判英美普通法与制定法中不要求主观罪过的严格责任罪名，主张至少应允许「无过失抗辩」。
+
+  - scholar: duff
+    question: q-punish-basis
+    answer: retribution
+    deviatesFrom: union-theory
+    note: 达夫提出「交往性报应论（Communicative Retributivism）」，认为刑罚的正当性在于政治共同体向犯罪人公开传达规范谴责并唤起悔悟，而非单纯功利威慑。
+
+  - scholar: moore
+    question: q-cl-result-relevance
+    answer: relevant
+    deviatesFrom: cl-subjectivism
+    note: 与英美主流主观主义学者（亚历山大、阿什沃斯）尖锐对立，迈克尔·摩尔从道德实在论与报应主义出发，坚决捍卫「结果确实增加客观应责性」，支持既遂重于未遂。
+
+  - scholar: alexander
+    question: q-cl-result-relevance
+    answer: irrelevant
+    deviatesFrom: cl-objectivism
+    note: 亚历山大与费尔赞主张彻底的「不充分关注」主观主义，认为客观结果的发生纯粹取决于「道德运气」，不应在定罪量刑上使既遂重于未遂。
