@@ -13,7 +13,8 @@ export type QuizKind =
   | "scholar-theory"
   | "system-tier"
   | "scholar-stance"
-  | "crime-interest";
+  | "crime-interest"
+  | "term-def";
 
 export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "theory-conclusion": "学说 → 结论",
@@ -23,6 +24,7 @@ export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "system-tier": "阶层定位",
   "scholar-stance": "大师精细立场",
   "crime-interest": "分则罪名法益",
+  "term-def": "法学术语辨析",
 };
 
 export type QuizOption = { id: string; label: string };
@@ -314,6 +316,49 @@ export function allQuizItems(ix: Index): QuizItem[] {
       area: CHAPTER_TO_AREA[c.chapter] ?? "special",
       questions: c.issues,
       verified: true,
+    });
+  }
+
+  /* ---- 8. 法学术语辨析（覆盖全站 360 条中德日英核验术语，跨专题干扰确保唯一正确答案） ---- */
+  const validTerms = ix.db.terms.filter((t) => Boolean(t.short && t.short.trim().length >= 6));
+  let termSeed = 0;
+  for (const t of validTerms) {
+    const shortText = t.short.trim();
+    const otherTerms = validTerms.filter(
+      (o) =>
+        o.id !== t.id &&
+        o.short.trim() !== shortText &&
+        (!t.concept || o.concept !== t.concept),
+    );
+    if (otherTerms.length < MAX_OPTIONS - 1) continue;
+    const pickedDistractors: QuizOption[] = [];
+    const usedConcepts = new Set<string>(t.concept ? [t.concept] : []);
+    const usedShort = new Set<string>([shortText]);
+    for (let k = 0; k < otherTerms.length && pickedDistractors.length < MAX_OPTIONS - 1; k++) {
+      const cand = otherTerms[(termSeed * 13 + k * 7) % otherTerms.length];
+      const cs = cand.short.trim();
+      if (usedShort.has(cs)) continue;
+      if (cand.concept && usedConcepts.has(cand.concept)) continue;
+      usedShort.add(cs);
+      if (cand.concept) usedConcepts.add(cand.concept);
+      pickedDistractors.push({ id: cand.id, label: cs });
+    }
+    if (pickedDistractors.length < MAX_OPTIONS - 1) continue;
+    termSeed++;
+    const orig = t.original?.de ?? t.original?.en ?? t.original?.ja;
+    const conceptObj = t.concept ? ix.concept.get(t.concept) : undefined;
+    items.push({
+      id: `td:${t.id}`,
+      kind: "term-def",
+      prompt: `在刑法教义学中，「${t.term}」${orig ? `（${orig}）` : ""}准确指代什么？`,
+      context: "中德日英核心法学术语辨析",
+      options: [{ id: t.id, label: shortText }, ...pickedDistractors],
+      correct: t.id,
+      explain: [t.definition || shortText],
+      links: conceptObj ? [{ href: `/concept/${conceptObj.id}/`, label: `${conceptObj.name}专题页` }] : [],
+      area: conceptObj?.area,
+      questions: conceptObj ? (ix.questionsOfConcept.get(conceptObj.id) ?? []).map((q) => q.id) : [],
+      verified: t.status === "verified",
     });
   }
 
