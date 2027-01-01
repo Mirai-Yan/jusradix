@@ -559,7 +559,8 @@ export type Term = z.infer<typeof TermSchema>;
 
 export const QuestionSupplementSchema = z.object({
   question: z.string(),
-  summary: z.string().min(1),
+  summary: z.string().min(1).optional(),
+  answerSummaries: z.record(z.string(), z.string().min(1)).optional(),
 });
 export type QuestionSupplement = z.infer<typeof QuestionSupplementSchema>;
 

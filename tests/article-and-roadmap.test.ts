@@ -81,6 +81,9 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => connectedConcepts.has(c.id))).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
+    expect(
+      db.questions.every((q) => q.answers.every((a) => Boolean(a.summary && a.summary.trim().length > 0))),
+    ).toBe(true);
 
     // 122/122 scholars have verified links and representative works; >=120 works have verified URLs & >=100 master scholarPositions
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));

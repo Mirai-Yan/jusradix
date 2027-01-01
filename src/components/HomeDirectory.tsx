@@ -49,16 +49,24 @@ export default function HomeDirectory({ groups }: { groups: DirectoryGroup[] }) 
 
       <div className="divide-y divide-border" role="tabpanel">
         {current.items.map((c) => (
-          <Link key={c.id} href={`/concept/${c.id}/`} prefetch={false} className="group flex items-baseline py-3.5">
-            <div className="min-w-0">
-              <div className="flex items-center gap-2.5">
-                <span className="font-serif text-[16px] font-semibold group-hover:underline underline-offset-4">{c.name}</span>
-                {c.foundation && <span className="text-xs font-medium text-accent-ink">根据论</span>}
+          <Link key={c.id} href={`/concept/${c.id}/`} prefetch={false} className="group flex items-baseline gap-4 py-4">
+            <div className="min-w-0 flex-1">
+              <div className="flex flex-wrap items-center">
+                <span className="font-serif text-[16px] font-semibold text-ink group-hover:underline underline-offset-4">
+                  {c.name}
+                </span>
+                {c.foundation && (
+                  <>
+                    <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border-2" />
+                    <span className="text-xs font-medium text-accent-ink">根据论</span>
+                  </>
+                )}
               </div>
-              {c.summary && <p className="mt-0.5 line-clamp-1 text-xs text-ink-3">{c.summary}</p>}
+              {c.summary && (
+                <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink-2">{c.summary}</p>
+              )}
             </div>
-            <span aria-hidden className="fm-leader hidden sm:block" />
-            <span className="ml-auto shrink-0 font-mono text-xs tabular-nums text-ink-3 sm:ml-0">{c.questionCount} 题</span>
+            <span className="shrink-0 font-mono text-xs tabular-nums text-ink-3">{c.questionCount} 问</span>
           </Link>
         ))}
       </div>

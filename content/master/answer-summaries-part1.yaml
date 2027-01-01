@@ -1,0 +1,252 @@
+# 刑法核心问题竞合答案通俗释义（第一批：前 43 问，123 项答案）
+# 用简洁清晰的人话阐明各家学说立场的实质内容与裁判后果
+
+questionSupplements:
+  - question: q-attempt-basis
+    answerSummaries:
+      objective: 只有行为客观上制造了侵害法益的现实危险，才值得动用刑罚处罚未遂；无危险的迷信举动或绝对不能犯不罚。
+      subjective: 未遂的可罚性来自行为人表露于外部的敌对法秩序的意思，故原则上只要着手实行即按行为人主观计划处罚。
+      impression: 德国当代通说：以敌对法的意思为起点，但仅当行为足以动摇社会一般人对法秩序有效性的信赖时才具可罚性。
+
+  - question: q-empty-bed
+    answerSummaries:
+      attempt: 站在行为当时一般人的立场看，向卧室隆起被子开枪存在高度致死危险，且动摇公众安全感，应论杀人未遂。
+      impossible: 被害人当晚根本不在现场，射击枕头在客观上毫无致人死亡的现实可能性，属不可罚的不能犯。
+
+  - question: q-intent-position
+    answerSummaries:
+      unrecht: 当代德日通说：故意决定行为的方向与不法性质（如杀人未遂须靠故意识别），应前移至第一阶层构成要件。
+      schuld: 古典体系立场：构成要件仅描述客观外界举动，故意与过失纯粹作为行为人的主观心理关系留在有责性阶层。
+
+  - question: q-neg-standard
+    answerSummaries:
+      objective: 注意义务面向全体国民，须以社会一般理性人（或同行业正常从业者）能够预见和避免的客观水准为准。
+      individual: 强人所难违背责任主义，应以该行为人本人的智识、经验与临场能力判断其能否尽到注意义务。
+      two-step: 现代德国通说：在不法阶层用一般人客观标准划定行为规范，在责任阶层再以行为人个人能力审查能否个别谴责。
+
+  - question: q-cl-impossible
+    answerSummaries:
+      punish: 现代英格兰 1981 年《刑事未遂法》与美国 MPC 立场：只要按行为人自己以为的事实构成犯罪，事实不能照样罚未遂。
+      distinguish: 传统普通法区分：因对象缺失或手段失灵的事实不能可罚，但误把合法行为当犯罪的纯法律不能绝不处罚。
+      not-punish: 严格客观主义立场：客观上根本不可能实现犯罪结果的行为缺乏实质危害性，不应以未遂入罪。
+
+  - question: q-comp-provocateur
+    answerSummaries:
+      liable: 少数说认为教唆者故意挑起他人犯罪意图并引发未遂危险，已足以独立成立教唆犯。
+      not-liable: 当代通说：教唆故意必须指向正犯既遂（法益侵害），仅希望正犯止步于未遂被抓者缺乏既遂故意，不成立教唆犯。
+
+  - question: q-ad-treatment
+    answerSummaries:
+      acquit: 结果无价值论立场：客观上制止了正在进行的不法侵害、挽救了更大法益，欠缺结果无价值，直接阻却违法无罪。
+      attempt: 温和二元行为无价值通说：客观上无结果不法但主观上存在杀人行为不法，结构等同于未遂犯，应论未遂。
+      completed: 一元行为无价值与传统普通法（Dadson 案）立场：防卫意思系正当化前提，缺之则无法阻却违法，直接成立既遂。
+
+  - question: q-consent
+    answerSummaries:
+      no-interest: 既然法益主体自愿放弃保护，法律便不再有强行介入的保护利益，客观结果无价值随之消解。
+      autonomy: 个人自由处分自己法益本身就是自我决定权的正当行使，法律尊重理性成年人的自主选择。
+      social-adequacy: 获得被害人真挚同意的行为符合社会生活常规秩序，未逸脱社会相当性，故不具有实质违法性。
+
+  - question: q-ujs-treatment
+    answerSummaries:
+      acquit: 客观行为说（罗宾逊）立场：行为客观上合乎社会正当化规则、避免了更大损害，不应追究刑事责任。
+      attempt: 折中立场：因客观上未造成净危害，不能按完成犯重罚，但基于主观敌对意图可参照不能未遂处理。
+      full: 传统理由说与 Dadson 判例立场：正当化必须出于正当理由行动，不知情者无法援引抗辩，须按完成犯担责。
+
+  - question: q-legality-basis
+    answerSummaries:
+      both: 现代通说认为自由主义保障个人预测安全，民主主义确保唯有民选立法机关可设刑罚，二者缺一不可。
+
+  - question: q-analogy
+    answerSummaries:
+      forbid-all: 严守文义字面界限，无论对被告人有利抑或不利，一律禁止司法机关借类推创设规则。
+      allow-favorable: 当代法治国通说：禁止类推旨在防止国家恣意入罪重罚，故严禁不利类推，但允许有利于被告人的出罪或减刑类推。
+      allow: 历史旧法（如 1979 年刑法第 79 条）曾容许经核准类推以填补漏洞，现已被现代罪刑法定原则彻底废止。
+
+  - question: q-interp-goal
+    answerSummaries:
+      subjective: 强调探求立法当时立法机关的真实意图与草案原旨，防止法官借解释之名偷换立法权。
+      objective: 法律颁布后即脱离立法者独立存在，应结合当下语言习惯与社会现实探求条文客观规范目的，当代多采客观主导。
+
+  - question: q-free-will
+    answerSummaries:
+      free-will: 人具有自主选择善恶的自由意志，正因为「本来可以不犯罪却选择犯罪」，刑罚谴责才具备道义正当性。
+      determinism: 犯罪受遗传、生理与社会环境因果支配，并非绝对自由选择，故应以防卫社会与矫正改造取代道德谴责。
+      soft: 当代刑法通说：虽承认人受环境影响，但社会生活中正常理性人具备相对选择与自控能力，足以支撑规范非难。
+
+  - question: q-school
+    answerSummaries:
+      act: 古典学派立场：以客观实施的犯罪行为及其法益侵害大小为定罪量刑根基，防范以主观危险性格恣意重罚。
+      actor: 近代学派立场：主张「应受处罚的不是行为而是行为人」，依行为人的反社会危险性分类施以矫正与隔离。
+      mixed: 当代通说立场：定罪与刑罚上限严格立足客观行为，但在量刑与缓刑假释中兼顾行为人悔罪态度与再犯风险。
+
+  - question: q-punish-basis
+    answerSummaries:
+      retribution: 以康德、黑格尔为代表：刑罚的正当性在于对已犯之恶施加等价公正的回报，绝不能把人当作威慑他人的工具。
+      general-prevention: 刑罚旨在面向社会公众发挥威慑或维护规范信赖的作用，防止潜在犯罪人效仿作案。
+      special-prevention: 刑罚旨在针对该名犯罪人本人进行矫正、教育、威慑或隔离，防止其回归社会后再次犯罪。
+      union: 现代各国通说：以罪责报应划定公正上限，同时在上限范围内兼顾一般预防与特别预防的实际需要。
+
+  - question: q-positive-gp
+    answerSummaries:
+      negative: 传统心理强制与功利主义路径：借由公布刑罚与严厉惩处，使社会一般人因恐惧痛苦而不敢以身试法。
+      positive: 罗克辛与雅科布斯等当代路径：通过公正裁断向守法公众证明规范依然有效，巩固普遍的法治信赖与规范认同。
+
+  - question: q-desert-limit
+    answerSummaries:
+      ground: 严格报应论认为只要有罪责就必须施以等量刑罚，即便毫无预防必要也不得随意免罚。
+      upper-limit: 现代限定报应与罗克辛通说：刑罚绝不得超过罪责上限，但在上限之内若无预防必要则可减免（如缓刑、中止）。
+      none: 极端目的刑与防卫社会论主张刑罚期限完全取决于再犯危险消除与否，甚至容许不定期重刑，当代已被摒弃。
+
+  - question: q-sentencing-structure
+    answerSummaries:
+      spielraum: 德国联邦最高法院通说：与罪责相称的刑罚是一个上下限幅度，法官可在幅度内结合预防需要精准落槌。
+      point: 认为特定犯罪的罪责刑理论上对应唯一精确的点，预防考量只能出于宽宥向下调低而绝不可向上突破。
+      integrated: 不机械切割责任刑与预防刑的先后步骤，而是由法官综合全案情节整体裁量最终宣告刑。
+
+  - question: q-system-structure
+    answerSummaries:
+      tripartite: 德日台主流与当代中国学界强力推荐：按构成要件、违法性、有责性三层递进过滤，逻辑严密且出罪层次分明。
+      bipartite: 将积极构成要件与消极正当化事由合为「不法」第一阶层，再审「责任」第二阶层（张明楷、黄荣坚等力倡）。
+      four-elements: 源自苏联并长期主导中国传统实务：从客体、客观、主体、主观四个耦合要件一次性检验，简洁但易混淆违法与责任。
+      offence-defence: 英美普通法实用架构：先由检方证明犯罪行为（actus reus）与犯意（mens rea），再由辩方提出正当化或免责抗辩。
+
+  - question: q-tatbestand-function
+    answerSummaries:
+      neutral: 1906 年贝林古典体系：构成要件只是纯粹客观描述行为外貌的框架，本身不含任何违法或道德否定评价。
+      unrecht-type: 新古典与当代通说：构成要件精选了具有典型法益侵害性的行为，一旦符合即原则上推定违法（违法性存在根据）。
+      unrecht-schuld-type: 少数说主张构成要件同时涵摄典型违法与典型责任要素，但易冲淡不法与有责的清晰界分。
+
+  - question: q-negative-elements
+    answerSummaries:
+      yes: 二阶层立场：正当防卫等阻却事由不存在属于广义构成要件要素，故误认防卫前提（假想防卫）直接阻却故意。
+      no: 三阶层通说：构成要件仅界定抽象禁止规范，违法阻却事由属独立第二阶层容许规范，二者评价层次不同。
+
+  - question: q-action-concept
+    answerSummaries:
+      causal: 古典自然主义定义：只要受主观意思支配并引起外界物理动静即属行为，却难以妥善解释毫无动作的纯正不作为。
+      final: 韦尔策尔目的行为论：行为是人有意识地操控因果流程以实现预定目标的活动，在解释无认识过失时面临压力。
+      social: 耶塞克等社会行为论：将具有社会重要意义的人类举止统一界定为行为，包容力强但标准偏于抽象。
+      personal: 罗克辛人格行为论：行为是可归属于人格精神中心的表现，既轻松排除反射抽搐又能平等涵盖作为、不作为与过失。
+
+  - question: q-cl-voluntary-act
+    answerSummaries:
+      no-liability: 梦游或外力突发昏迷导致的「非精神病性自动症」欠缺自愿行为要件，原则上直接宣告无罪。
+      insanity-route: 英国普通法严格区分内外因：若自动症源于癫痫、脑瘤等内部疾病，按「精神失常」裁决并可适用医疗保安处分。
+      prior-fault: 若行为人明知低血糖不进食或酗酒服药会陷入无意识状态仍放任驾驶，因事前过错不得援引自动症免责。
+
+  - question: q-adequacy-basis
+    answerSummaries:
+      subjective: 仅以行为人当时自己知道或能够知道的事实来判断结果是否寻常，容易过度放纵疏忽大意的行为人。
+      objective: 以行为当时客观存在的一切事实（含事后查明的罕见体质）为基准，易与纯条件说混淆而扩大归责。
+      eclectic: 当代相当因果关系通说：以一般理性人行为时能认识的事实为基础，同时叠加行为人本人特别知晓的特殊事实。
+
+  - question: q-intervening-act
+    answerSummaries:
+      never: 机械条件说认为只要最初行为仍是结果不可或缺的条件，中间无论插进什么异常事件都照样肯定因果关系。
+      abnormal: 相当因果关系标准：介入因素在日常生活经验上极其罕见、难以预见且独立造成结果时，中断因果关系。
+      free-act: 规范归责标准：当具备完全答责能力的第三人或被害人自主、知情地介入接管风险时，排除向先前行为人溯及归责。
+      risk-realization: 危险现实化与客观归责核心：审查最终结果究竟是最初行为内蕴风险的直接延续，还是由介入因素独立制造的新危险所致。
+
+  - question: q-omission-equivalence
+    answerSummaries:
+      no-violation: 只要分则动词（如「杀」「毁坏」）在规范语义上涵摄通过不救助放任结果发生，处罚不作为即未超出可能文义。
+      needs-statute: 德日台通说主张应在刑法总则明文规定不真正不作为犯的保证人地位与等价条款（如 StGB §13），以严守罪刑法定。
+      equivalence: 强调实质法益保护与规范等价性：当不作为人在法益控制力与可非难性上与亲手作为完全等价时，即可同等处罚。
+
+  - question: q-duty-source
+    answerSummaries:
+      formal: 传统形式四来源（法律明文、合同约定、先行行为、诚实信用条理），轮廓清晰但难以准确回应复杂社会关系。
+      functional: 考夫曼与罗克辛实质二分：分为保护特定法益免受外来侵害的「保护保证人」与看管特定危险源的「监督保证人」。
+      exclusive-control: 许迺曼与日本新近学说：不拘泥形式来源，核心看行为人事实上是否排他性地掌控了避免结果发生的因果进程。
+      mixed: 当代实务与折中通说：以法律契约等形式根据提供安定边界，再以实质法益支配与依赖关系检验等价性。
+
+  - question: q-prior-conduct
+    answerSummaries:
+      yes-all: 只要先前行为客观上制造了法益紧迫危险，无论先行行为本身合法抑或违法，均可产生防止结果发生的救助义务。
+      unlawful-only: 德国主流与罗克辛立场：只有「违反义务」制造法不允许风险的先行行为才生保证人义务；正当防卫致伤歹徒不产生故意杀人级别的救助义务。
+      no: 极少数说怀疑先行行为的独立地位，主张应将其全部吸收还原为对危险源的事实支配或既有作为犯的因果延续。
+
+  - question: q-cl-omission
+    answerSummaries:
+      no-general: 英美传统与中国现行刑法立场：尊重个人自由空间，普通路人见危不救属道德谴责范畴，非负特定保证人义务不构罪。
+      general: 德国（StGB §323c）与法国等欧陆立场：基于最低限度社会连带义务设立轻罪「不救助罪」，在无自身重大危险时拒不施救可罚。
+
+  - question: q-intent-essence
+    answerSummaries:
+      cognition: 认为只要行为人清楚认识到行为实现构成要件的高度危险，就已构成故意，不必探求难以查证的内心意愿或情绪。
+      volition: 传统与现行多数立法通说：故意除知晓事实外，还须包含希望或放任结果发生的意志决定，借此与过于自信过失划界。
+
+  - question: q-cl-intention
+    answerSummaries:
+      direct-only: 狭义意图仅指行为人主观上追求或渴望实现的直接目的（direct intention）。
+      virtual-certainty: 英格兰 Woollin 案确立的主流标准：即便行为人不追求该后果，但若明知其「实质上确定发生」，陪审团可认定构成间接意图。
+
+  - question: q-cl-recklessness
+    answerSummaries:
+      subjective: 现行英格兰（R v G）与美国 MPC 主流标准：必须证明行为人当时自己实际意识到了不合理风险仍执意冒险。
+      objective: 已被英国废止的 Caldwell 旧标准：即便行为人因年幼或愚钝压根没意识到危险，只要普通理性人显而易见即算轻率。
+
+  - question: q-aberratio
+    answerSummaries:
+      attempt-plus-negligence: 具体符合说（德日通说）：对瞄准的乙成立杀人未遂，对误中的丙成立过失致死，按想象竞合从一重处断。
+      intentional: 法定符合说（一故意说，日本判例及中国张明楷等）：乙与丙同属法律保护的人命，抽象构成要件完全吻合，直接对丙成立故意杀人既遂。
+      multiple-intent: 法定符合说（数故意说）：认为一个杀人故意既瞄准乙又打死丙，应论对乙未遂与对丙既遂想象竞合，但常被批评变相拆出两个故意。
+
+  - question: q-error-in-persona-instigator
+    answerSummaries:
+      instigation-completed: 德国判例与传统通说：被教唆者本人既遂，教唆者既把辨认目标的任务交由实行人承担，便应对其认错人造成的既遂负教唆既遂责。
+      aberratio-for-instigator: 罗克辛等有力说：实行人好比射偏的子弹，杀错人对教唆者而言纯属因果偏离的打击错误，应论教唆未遂与过失致死竞合。
+
+  - question: q-defense-basis
+    answerSummaries:
+      dual-basis: 德国通说：正当防卫同时保护公民个人法益免受侵害，并捍卫「正不必向不正让步」的法秩序权威。
+      individual: 强调防卫权本质上是国家公力来不及救济时赋予个人的紧急自我保全权，因而倾向更审慎地约束防卫强度。
+      rechtsbewaehrung: 突出捍卫法秩序不受不法挑衅的机能，解释了为何防卫人原则上无须逃跑退让且不要求严格法益对等。
+      interest: 从法益衡量切入：因不法侵害人主动挑起非法攻击，其法益的要保护性大幅下降，防卫所护利益从而居于优越地位。
+
+  - question: q-defense-proportionality
+    answerSummaries:
+      no-balance: 只要属于制止侵害的唯一有效必要手段，原则上不要求防卫损害与侵害利益对等。
+      necessity-plus: 当代德国与多数通说：以必要性为主轴，但遇极其悬殊失衡（如为护一颗苹果枪杀小偷）或面对儿童醉汉时施加社会伦理限制。
+      proportionality: 中国刑法与英美法实务倾向：强调防卫措施须与侵害的紧迫性及可能危害程度保持基本相当，不得明显超过必要限度造成重大损害。
+
+  - question: q-excessive-defense
+    answerSummaries:
+      ex-ante: 现代司法指导意见通说：须置身案发瞬间昏暗混乱、高度紧张的现场，以一般防卫人的事前视角综合评估防卫必要性。
+      ex-post: 传统机械做法易仅凭事后验伤报告对比双方伤亡轻重（「唯结果论」），极易导致正当防卫条款沦为僵尸条款。
+
+  - question: q-cl-belief
+    answerSummaries:
+      honest: 英格兰现行法（Gladstone Williams 案及 2008 年法）：只要被告真诚相信自己正遭攻击，即便该误判不够理性，仍按其所信事实判断是否必要。
+      reasonable: 美国多数州（Goetz 案）与传统普通法：自卫误信必须达到普通理性人也会如此判断的合理标准，否则不构成完全正当化抗辩。
+
+  - question: q-necessity-nature
+    answerSummaries:
+      justification: 传统一元说（含中国刑法第 21 条结构）将紧急避险统一归为阻却违法事由，要求保全法益大于所牺牲法益。
+      excuse: 早期学说曾将一切紧急避险视为危急关头欠缺期待可能性的免责事由，但难以解释为何牺牲小财产保大生命本就合法。
+      differentiated: 德国（StGB §§34–35）与当代大陆法通说：牺牲较小法益保全明显优越法益时「阻却违法」；涉及同等生命或重大人身困境时只能讨论「阻却责任」。
+
+  - question: q-life-vs-life
+    answerSummaries:
+      justified: 极少数功利主义观点主张以少换多可阻却违法，但因将无辜生命工具化而被现代宪法与刑法普遍否决。
+      excused: 德国法（§35）与多数大陆法学说：牺牲无辜生命绝不合法，但当行为人置身极端求生绝境缺乏期待可能性时，可予宽恕免责。
+      liable: 英国普通法经典判例（Dudley and Stephens 案）与美国多数州严守生命神圣红线：紧急避险绝不能成为杀害无辜者的辩护理由。
+
+  - question: q-culp-ground
+    answerSummaries:
+      moral: 古典学派立场：基于行为人具备辨认与控制能力而自主选择违法，依法给予道义与规范上的谴责非难。
+      social: 近代学派立场：立足决定论，将刑事责任理解为社会对具有犯罪危险性格者依法采取防卫与矫正处分的资格。
+      character: 团藤重光等提出：在以当次行为责任为核心的基础上，同时纳入背后经由主体自我形成的人格态度，调和两派张力。
+
+  - question: q-culp-essence
+    answerSummaries:
+      psychological: 早期古典体系将责任直接等同于故意与过失等客观查明的心理联系，但无法解释紧急避险等免责情形。
+      normative: 弗兰克以降的现代通说：责任不是单纯心理事实，而是「行为人本来可以守法却选择违法」的规范可非难性。
+      functional: 罗克辛（答责性＝罪责＋预防必要性）与雅科布斯（服务积极一般预防）立足刑事政策机能重构责任边界。
+
+  - question: q-expectability
+    answerSummaries:
+      yes: 日本通说与中国有力说：即便法典未设专门免责条款，在极端绝境下实在难以苛求常人守法时，可直接以缺乏期待可能性出罪。
+      statutory-only: 德国故意犯通说：为防止法律秩序松动与裁判恣意，仅在免责紧急避险（§35）等法定事由内承认期待可能性免责。
+      no: 极少数严厉实务立场担忧「期待可能性」标准模糊，拒绝将其作为独立于法律明文之外的出罪工具。

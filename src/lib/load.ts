@@ -202,8 +202,24 @@ export function parseContentFiles(
         issues.push({ file, message: `questionSupplements 引用了不存在的问题「${item.question}」` });
         continue;
       }
-      if (!target.summary || !target.summary.trim()) {
+      if (item.summary && (!target.summary || !target.summary.trim())) {
         target.summary = item.summary;
+      }
+      if (item.answerSummaries) {
+        const ansById = new Map(target.answers.map((a) => [a.id, a]));
+        for (const [aid, text] of Object.entries(item.answerSummaries)) {
+          const ans = ansById.get(aid);
+          if (!ans) {
+            issues.push({
+              file,
+              message: `questionSupplements 引用了问题「${item.question}」中不存在的答案「${aid}」`,
+            });
+            continue;
+          }
+          if (!ans.summary || !ans.summary.trim()) {
+            ans.summary = text;
+          }
+        }
       }
     }
   }
