@@ -351,9 +351,14 @@ function StepDerive({ ix, data, s, patch, onNext }: StepProps) {
             <button key={t.id} className="btn !py-1 !text-[13px]" aria-pressed={theory?.id === t.id} onClick={() => patch({ theory: t.id })}>
               {t.name}
               {c && Object.keys(picked).length > 0 && (
-                <span className="text-[11px] text-ink-3">
-                  一致 {c.matched.length}
-                  {c.conflicts.length > 0 && ` · 冲突 ${c.conflicts.length}`}
+                <span className="inline-flex items-center gap-1.5 text-[11px] text-ink-3">
+                  <span>一致 {c.matched.length}</span>
+                  {c.conflicts.length > 0 && (
+                    <>
+                      <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                      <span>冲突 {c.conflicts.length}</span>
+                    </>
+                  )}
                 </span>
               )}
             </button>

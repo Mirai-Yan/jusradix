@@ -125,6 +125,7 @@ export default function AboutPage() {
         <div className="flex flex-wrap gap-2 text-sm">
           {[
             ["/roadmap/", "循序学习"],
+            ["/system/", "阶层知识树"],
             ["/explore/", "总论专题"],
             ["/crimes/", "分则罪名"],
             ["/schools/", "六法域对照"],

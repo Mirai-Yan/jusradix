@@ -285,11 +285,11 @@ export default function NavBar() {
                         i === activeIdx ? "bg-accent-soft" : "hover:bg-accent-soft/70"
                       }`}
                     >
-                      <div className="flex min-w-0 items-center gap-2.5">
+                      <div className="flex min-w-0 flex-1 items-center gap-2.5">
                         <span className="shrink-0 rounded bg-accent-soft px-1.5 py-0.5 text-[11px] text-ink-2">{h.k}</span>
                         <span className="truncate font-serif text-ink">{h.t}</span>
                       </div>
-                      <span className="shrink-0 text-xs text-ink-3">
+                      <span className="max-w-[42%] shrink-0 truncate text-xs text-ink-3">
                         {h.m} <span aria-hidden className="ml-0.5 opacity-60">↗</span>
                       </span>
                     </a>

@@ -1,0 +1,380 @@
+# 高频刑法总论与分则核心术语扩充（第三批：48 条，累计 316 条）
+# 全部词条均经正文语料核验存在多次引用，无别名冲突，依据德日英美及中国现行刑法教义学通说撰写
+
+terms:
+  - id: term-prohibition-of-analogy
+    term: 禁止类推
+    original: { de: "Analogieverbot", ja: "類推解釈の禁止" }
+    short: 禁止将刑法条文适用于超出文义可能射程的相似行为以入罪或加重刑罚
+    definition: 罪刑法定原则的核心衍生要求，区分允许的扩大解释与禁止的类推解释。仅禁止不利于被告人的类推；在阻却违法事由、减轻责任事由等有利于被告人的领域，大陆法系通说允许有限度类推适用。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-clarity-principle
+    term: 明确性原则
+    original: { de: "Bestimmtheitsgrundsatz", en: "void for vagueness" }
+    short: 刑法规范的罪状与法定刑必须具体清晰，使一般国民能够预见行为的法律后果
+    definition: 罪刑法定原则的关键子原则（德国基本法第 103 条第 2 款、美国宪法正当程序条款），防止立法机关以过于笼统模糊的口袋罪条款将入罪标准不当让渡给司法裁量。
+    concept: legality
+    needsSource: true
+
+  - id: term-subsidiarity-modesty
+    term: 刑法谦抑
+    original: { de: "Subsidiaritätsprinzip", ja: "刑法の謙抑性" }
+    short: 刑罚作为社会控制的最后手段，凡民法与行政法足以规制者不应轻易入罪
+    definition: 包含补充性（最后手段性）、不完整性（断片性）与宽容性三层含义。在立法上克制增设新罪，在司法上通过但书与实质解释限缩处罚范围，避免刑法过度介入日常民事与经济生活。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-proportional-punishment
+    term: 罪责刑相适应
+    short: 刑罚的轻重应当与犯罪分子所犯罪行和承担的刑事责任相适应的刑法基本原则
+    definition: 中国刑法第 5 条确立的基本原则，要求既看客观法益侵害的严重程度，也看行为人的主观恶性、责任能力与预防必要性，防止轻罪重判或重罪轻判。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-proviso-art13
+    term: 但书
+    short: 中国刑法第 13 条「情节显著轻微危害不大的，不认为是犯罪」的实质出罪条款
+    definition: 位于犯罪总概念之后的限制性规定，与大陆法系可罚的违法性理论功能相通。司法机关可借此对形式上符合分则条文但实质法益侵害极其微小的案件直接出罪，无需移送起诉或定罪。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-social-harmfulness
+    term: 社会危害性
+    short: 传统中国与苏俄刑法用以概括犯罪实质特征的范畴，现代教义学常将其具体化为法益侵害
+    definition: 在传统四要件理论中被视为犯罪最本质属性；当代刑法教义学指出其外延较宽泛、容易模糊违法与道德的界限，主张以更明确且具批判功能的「法益侵害」概念予以限定和替换。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-punishability-term
+    term: 可罚性
+    original: { de: "Strafbarkeit", ja: "可罰性" }
+    short: 行为在具备构成要件符合性、违法性与有责性之后值得科处刑罚的综合法律评价
+    definition: 除不法与罪责两大核心支柱外，个别罪名还要求具备客观处罚条件或不存在人身刑罚阻却事由（如亲属相盗免刑），方最终肯定可罚性。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-two-tier-system
+    term: 二阶层
+    original: { de: "zweistufiger Deliktsaufbau" }
+    short: 将犯罪成立条件归结为不法（违法构成要件）与责任两层的精简阶层体系
+    definition: 在德国表现为消极构成要件要素理论，将正当防卫等事由作为消极要素纳入整体不法构成要件；在中国由张明楷教授等提倡，主张以「不法—责任」两阶层取代四要件，兼顾阶层逻辑与实务简洁性。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-substantive-interp
+    term: 实质解释
+    original: { de: "teleologische / materielle Auslegung", ja: "実質的解釈" }
+    short: 以法益保护目的与处罚必要性为导向，在文义射程内实质界定构成要件的解释立场
+    definition: 反对仅凭字面形式机械入罪或出罪，主张在严格恪守国民预测可能性与文义边界的前提下，围绕条文保护法益判断行为是否达到值得科处刑罚的实质侵害程度。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-formal-interp
+    term: 形式解释
+    original: { ja: "形式的解釈" }
+    short: 强调严格恪守刑法条文字面文义边界、优先维护罪刑法定形式安定性的解释立场
+    definition: 警惕实质解释借「处罚必要性」之名突破文义导致入罪扩张，主张先按形式文义划定清晰入罪底线，再在出罪方向容许实质考量，以最大限度保障人权自由与裁判可预期性。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-criminal-interpretation
+    term: 刑法解释
+    original: { de: "Strafrechtsauslegung", ja: "刑法解釈" }
+    short: 依据文义、体系、历史与目的方法阐明刑法规范含义并界定个案涵摄范围的活动
+    definition: 刑法解释始终受制于罪刑法定原则的文义可能范围边界：文义解释划定外框，体系解释维系法条协调，目的解释锁定法益核心；不同解释方法发生冲突时，不得以目的解释突破最大文义射程而进行不利类推。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-literal-interpretation
+    term: 文义解释
+    original: { de: "grammatische Auslegung", ja: "文理解釈" }
+    short: 依据日常用语与法律专门术语的字面含义确定刑法条文可能射程的基础解释方法
+    definition: 刑法解释的起点与绝对边界：一切解释结论都必须处于法条用语一般国民所能理解的可能文义范围之内，超出最宽文义射程即构成被禁止的类推适用。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-systematic-interpretation
+    term: 体系解释
+    original: { de: "systematische Auslegung", ja: "体系的解釈" }
+    short: 结合法条在刑法典章节结构中的位置以及与相邻条文的逻辑关系来阐明规范含义
+    definition: 通过比照同类罪名的法定刑配置、总则与分则的呼应关系以及刑法与前置法之间的衔接，避免孤立断章取义而导致罪刑失衡或法秩序内部矛盾。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-restrictive-interpretation
+    term: 限缩解释
+    original: { de: "restriktive Auslegung", ja: "縮小解釈" }
+    short: 依据法益保护目的将法条适用范围限定于比字面日常含义更窄的核心情形
+    definition: 贯彻刑法谦抑性的重要解释工具：对于兜底条款或字面宽泛的构成要件，通过限缩解释剔除不值得动用刑罚处罚的边缘行为，且因有利于被告人而完全符合罪刑法定原则。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-moderate-monism
+    term: 缓和的违法一元论
+    original: { ja: "緩やかな違法一元論" }
+    short: 主张前置法合法行为原则上在刑法中亦合法，但刑事违法还须具备更高的可罚程度
+    definition: 当代大陆法系处理法秩序统一性的主流立场：在出罪端强调合法性统一（民法或行政法允许的行为不得被刑法定罪），在入罪端则坚持刑事违法的独立筛选（普通违约或轻微行政违法不当然入罪）。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-illegality-relativism
+    term: 违法相对论
+    original: { ja: "違法相対論" }
+    short: 主张民法、行政法与刑法各自目的不同，同一行为在不同法域的违法判断可相互独立
+    definition: 强调刑法应依自身法益保护任务独立判断是否违法，不必然受前置法行政许可或民事效力的机械拘束；批评者指出该立场若不加节制，容易造成国民面对法秩序无所适从。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-legal-interest-balancing
+    term: 法益衡量
+    original: { de: "Güterabwägung", ja: "法益衡量" }
+    short: 当两个法益陷入冲突不可两全时，权衡其位阶与受损程度以决定违法性阻却的方法
+    definition: 紧急避险与优越利益原理的核心判准：通常须以保护的法益明显优越于所牺牲的法益为前提，且须综合考量法益种类（生命、身体高于财产）、危险紧迫度及是否侵害人格尊严等规范因素。
+    concept: necessity
+    needsSource: true
+
+  - id: term-proportionality-principle
+    term: 比例原则
+    original: { de: "Verhältnismäßigkeitsprinzip", en: "principle of proportionality" }
+    short: 国家动用刑罚或个人防卫避险均须符合适当性、必要性与狭义均衡性的宪法约束
+    definition: 既约束刑事立法与量刑（不得以严刑规制轻微失范），也用于限缩正当防卫权利滥用与紧急避险限度，防止以极不相称的损害去换取微小利益。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-defense-limit
+    term: 防卫限度
+    short: 正当防卫为制止不法侵害所允许采取的手段强度与造成损害的法定边界
+    definition: 中国刑法第 20 条第 2 款要求防卫不能「明显超过必要限度造成重大损害」。实务判断应立足防卫人当时所处的紧迫情境综合考量力量对比、侵害工具与环境，避免事后苛求防卫人精确对等。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-justification-negation
+    term: 阻却违法
+    original: { de: "Rechtfertigung", ja: "違法性阻却" }
+    short: 行为虽符合构成要件，但因存在正当防卫等合法事由而被法秩序整体评价为合法
+    definition: 违法阻却事由（正当化事由）一旦成立，行为不仅不构成犯罪，而且在法秩序上属于正当行为，被害人负有忍受义务、不得对其反行正当防卫，且共犯亦无从成立（限制从属性）。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-excuse-negation
+    term: 阻却责任
+    original: { de: "Entschuldigung", ja: "責任阻却" }
+    short: 行为仍属不法，但因无责任能力、不可避免禁止错误或无期待可能性而免予个人非难
+    definition: 责任阻却事由仅免除特定行为人的刑罚非难，不改变行为本身的不法性质：相对人仍可对其行使正当防卫，具有责任能力的教唆者或帮助者仍可能依限制从属性成立共犯或间接正犯。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-excuse-grounds
+    term: 责任阻却事由
+    original: { de: "Entschuldigungsgründe", ja: "責任阻却事由" }
+    short: 使已具构成要件符合性与违法性的行为免于承担刑法非难的法定与超法规事由
+    definition: 典型包括无刑事责任能力、不可避免的违法性认识错误、免责紧急避险及防卫过当的惊恐免责（如德国刑法第 33 条）。区分于违法阻却事由，是阶层犯罪论的标志性制度成果。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-risk-elevation
+    term: 风险升高
+    original: { de: "Risikoerhöhungstheorie", ja: "危険増加理論" }
+    short: 即使合义务替代行为也未必绝对避免结果，只要违规显著升高了风险即肯定客观归责
+    definition: 罗克辛在客观归责理论中提出的著名准则（如山羊毛案、超车撞死醉酒骑车人案）。反对者批评其将实害犯悄然转化为危险犯，有违「存疑有利于被告人」原则。
+    concept: causation
+    needsSource: true
+
+  - id: term-regress-prohibition
+    term: 溯及禁止
+    original: { de: "Regressverbot" }
+    short: 当后行第三人自主故意介入引发结果时，切断对先前日常行为人因果归责的理论
+    definition: 最初由弗兰克提出，后经雅科布斯以社会角色与规范管辖加以重塑：卖面包、开出租车等中立日常行为只要未逸脱自身角色义务，即使买主或乘客随后实施犯罪，原则上亦不溯及归责于前行为人。
+    concept: neutral-aiding
+    needsSource: true
+
+  - id: term-victim-self-responsibility
+    term: 被害人自我答责
+    original: { de: "eigenverantwortliche Selbstgefährdung", ja: "被害者の自己答責" }
+    short: 具有完全认知能力的被害人自主决定自陷风险时，应由其自负后果而排除他人客观归责
+    definition: 客观归责理论中的核心出罪规则，涵盖自主参与危险活动（如明知危险仍共乘酒驾车辆、自行注射他人递交的毒品）等情形；关键在于被害人对危险程度具有与行为人同等的认知且支配着最终风险实现。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-conduct-crime
+    term: 行为犯
+    original: { de: "Tätigkeitsdelikt", ja: "挙動犯" }
+    short: 只要完整实施法定实行行为即告既遂、不以发生独立外在侵害结果为要件的犯罪类型
+    definition: 与结果犯相对，如非法侵入住宅罪、伪证罪、脱逃罪等。行为犯虽无需独立结果要件，但仍须达到足以侵害保护法益的实行程度，并非形式上稍有举动即一律既遂。
+    concept: endangerment-offenses
+    needsSource: true
+
+  - id: term-result-crime
+    term: 结果犯
+    original: { de: "Erfolgsdelikt", ja: "結果犯" }
+    short: 不仅需实施实行行为，还必须发生法定危害结果且具备因果归责方告既遂的犯罪类型
+    definition: 如故意杀人罪、故意伤害罪、盗窃罪与诈骗罪等。结果犯是讨论因果关系、客观归责、未遂犯与中止犯教义学构造的主战场。
+    concept: causation
+    needsSource: true
+
+  - id: term-dolus-ante
+    term: 事前故意
+    original: { de: "dolus antecedens", ja: "事前故意" }
+    short: 行为人先怀有犯罪意图，但实际造成结果的举动实施时已不再具备故意的形态
+    definition: 与「结果提前实现」（行为人原拟在后行为致死，却在前行为即致被害人死亡）常交织讨论。因责任主义要求实行行为与故意同时存在，单纯停留在预备构想阶段的事前意图不能直接充当实行故意。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-dolus-subsequens
+    term: 事后故意
+    original: { de: "dolus subsequens", ja: "事後故意" }
+    short: 实施行为当时并无故意，事后得知结果发生方心生喜悦或容认的心理态度
+    definition: 依据「行为与故意同时存在原则」，事后才产生的恶意或幸灾乐祸不能溯及既往地把先前的无罪或过失行为转化为故意犯罪；仅在后续负有救助义务而不作为时，才可能另行评价不作为故意。
+    concept: intent
+    needsSource: true
+
+  - id: term-subjective-wrong-element
+    term: 主观违法要素
+    original: { de: "subjektive Unrechtselemente", ja: "主観的違法要素" }
+    short: 除客观法益侵害外，在违法性或构成要件阶层即发挥定性作用的目的、倾向或故意等要素
+    definition: 由黑格勒与梅茨格系统揭示（如盗窃的非法占有目的、猥亵的性刺激倾向）。目的行为论更将故意整体前移为构成要件的主观违法要素；结果无价值论则力求将其严格限定在极少数法定目的犯范围内。
+    concept: subjective-unrecht
+    needsSource: true
+
+  - id: term-herrschaftsdelikt
+    term: 支配犯
+    original: { de: "Herrschaftsdelikt" }
+    short: 以行为人对构成要件实现流程是否居于核心支配地位来区分正犯与共犯的犯罪类型
+    definition: 罗克辛正犯理论的基本范畴，与义务犯相对应。绝大多数普通刑事犯罪均属支配犯，判断正犯须综合考察直接行动支配、借由幕后控制的意思支配或共同犯罪中不可或缺的功能支配。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-willensherrschaft
+    term: 意思支配
+    original: { de: "Willensherrschaft" }
+    short: 幕后人借由强制、欺骗错误或层级化组织机器操控直接行为人实现犯罪的正犯类型
+    definition: 罗克辛行为支配理论中证成间接正犯的核心根据，涵盖强制支配、错误支配与组织支配三类，借此说明即便幕后人未亲手实行，仍应作为间接正犯承担全部正犯责任。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-expansive-perpetrator
+    term: 扩张的正犯概念
+    original: { de: "extensiver Täterbegriff" }
+    short: 认为凡对构成要件结果提供因果条件者原则上均属正犯，教唆与帮助条文系刑罚缩减事由
+    definition: 与限制的正犯概念相对，理论基础往往与条件等价说和主观共犯论相连（如德国澡盆案中的极端主观理论），现已被德日通说与行为支配论所扬弃。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-one-sided-aiding-act
+    term: 片面帮助
+    original: { de: "einseitige Beihilfe", ja: "片面的幇助" }
+    short: 正犯不知情时，帮助人单方面暗中提供物理或技术便利促成犯罪实现的情形
+    definition: 在因果共犯论框架下，由于帮助行为客观上降低了正犯实行难度、与法益侵害结果间存在物理因果力，德日通说与中国司法实务普遍肯定片面帮助可成立帮助犯。
+    concept: one-sided-complicity
+    needsSource: true
+
+  - id: term-one-sided-instigation
+    term: 片面教唆
+    short: 暗中设计诱使他人萌生犯意而正犯丝毫未察觉受人唆使的情形
+    definition: 相较于片面帮助，片面教唆争议更大：反对者认为教唆以心理沟通引发犯意为本质，缺乏意思联络即不成立教唆；肯定者与间接正犯说则区分是否操控对方意志自由分别处理。
+    concept: one-sided-complicity
+    needsSource: true
+
+  - id: term-dual-punishment
+    term: 双罚制
+    original: { ja: "両罰規定" }
+    short: 单位犯罪时既对单位判处罚金，又对其直接负责的主管人员和其他直接责任人员判处刑罚
+    definition: 中国刑法第 31 条确立的单位犯罪原则性处罚模式（法律另有规定实行单罚制的除外）。既追究法人组织体的经济责任，也防止自然人决策者借企业法人外壳逃避刑事追究。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-corporate-compliance-term
+    term: 企业合规
+    original: { de: "Criminal Compliance", en: "corporate criminal compliance" }
+    short: 企业建立预防、识别与纠正违法犯罪的内部治理机制，作为单位出罪或从宽量刑依据
+    definition: 在现代组织体责任论下，有效且非流于形式的合规计划可证明企业已尽合理监督义务，从而阻却单位刑事归责、促成合规不起诉或大幅减轻罚金刑；但须防范事后敷衍整改的「纸面合规」。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-heavier-punishment-concurrence
+    term: 从一重处断
+    short: 一个行为同时触犯数个罪名形成想象竞合时，择法定刑较重的一罪定罪处罚的原则
+    definition: 避免对同一自然行为重复评价数罪并罚的核心罪数处断规则；在竞合处断时，较轻罪名所对应的法定附加刑或禁业措施，在实务中亦须注意明示评价以防止轻重倒挂。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-life-imprisonment
+    term: 无期徒刑
+    original: { de: "lebenslange Freiheitsstrafe", en: "life imprisonment", ja: "無期懲役" }
+    short: 剥夺犯罪分子终身自由并实行强制劳动改造的严厉自由刑，仅次于死刑
+    definition: 中国刑法中无期徒刑须附加剥夺政治权利终身；实际执行中如确有悔改或立功表现可依法减为有期徒刑，实际执行刑期不能少于十三年（对终身监禁的特别贪污受贿犯则不得减刑、假释）。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-death-penalty
+    term: 死刑
+    original: { de: "Todesstrafe", en: "capital punishment", ja: "死刑" }
+    short: 剥夺犯罪分子生命的极刑，依法仅适用于罪行极其严重的犯罪分子
+    definition: 中国刑法实行「死刑立即执行」与独具特色的「死刑缓期二年执行（死缓）」双轨制度，由最高人民法院统一核准，并对犯罪时不满十八周岁者、审判时怀孕妇女及原则上七十五周岁以上老人排除适用。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-criminal-fine
+    term: 罚金
+    original: { de: "Geldstrafe", en: "criminal fine", ja: "罰金" }
+    short: 人民法院判处犯罪分子或犯罪单位向国家强制缴纳一定数额金钱的财产刑
+    definition: 属于中国刑法附加刑（可单处也可并处），尤其广泛适用于贪利型经济犯罪与单位犯罪；德国与北欧更广泛采用按犯罪人日均净收入折算的「日额罚金制」以实现不同贫富被告人的实质平等。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-commutation-sentence
+    term: 减刑
+    original: { en: "commutation of sentence" }
+    short: 对被判处管制、拘役、有期徒刑或无期徒刑的罪犯在执行期间因悔改或立功而减轻原判刑罚
+    definition: 体现刑罚个别化与特别预防功能的行刑激励制度（中国刑法第 78 条），须严格遵守法定减刑幅度与最低实际执行刑期限制，以防止不当减刑损害裁判权威。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-security-measures
+    term: 保安处分
+    original: { de: "Maßregeln der Besserung und Sicherung", ja: "保安処分" }
+    short: 针对具有人身危险性的行为人所采取的强制医疗、保安监禁或职业禁止等非刑罚预防措施
+    definition: 源于近代学派社会防卫思想，在德国刑法中与刑罚并列构成「双轨制」：刑罚受责任上限约束，保安处分则以预防未来再犯危险为导向，须严格受比例原则控制。
+    concept: criminal-law-schools
+    needsSource: true
+
+  - id: term-sentencing-circumstances
+    term: 量刑情节
+    original: { de: "Strafzumessungstatsachen", ja: "量刑事情" }
+    short: 在定罪之后影响刑罚轻重裁量的法定与酌定事实要素，如自首、立功、累犯与退赃
+    definition: 分为法定情节（法条明文规定应当或可以从重、从轻、减轻、免除处罚）与酌定情节（犯罪动机、手段、被害人过错、赔礼道歉与退赔等）；须恪守「禁止重复评价原则」，不得将已用于定罪的构成要件事实再次作为从重情节。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-leniency-severity-policy
+    term: 宽严相济
+    short: 对严重危害社会犯罪依法从严、对轻微犯罪及悔罪从宽者依法从轻的当代中国基本刑事政策
+    definition: 在教义学与实务中体现为当宽则宽、该严则严、宽严互补：既在严重暴力、涉黑恶与重大腐败案件中保持威慑，也在轻微刑事案件、认罪认罚与真诚退赔案件中贯彻非监禁化与少捕慎诉慎押理念。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-money-laundering-term
+    term: 洗钱
+    original: { de: "Geldwäsche", en: "money laundering", ja: "マネーロンダリング" }
+    short: 通过转移、转换等手段掩饰、隐瞒法定七类上游犯罪所得及其收益的来源与性质
+    definition: 2020 年《刑法修正案（十一）》删去「明知」与「协助」字样后，中国刑法第 191 条正式将「自洗钱」纳入规制，不再作为事后不可罚行为处理，并与第 312 条掩饰、隐瞒犯罪所得罪形成特别法与一般法的法条竞合关系。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-sealed-container
+    term: 封缄物
+    original: { de: "verschlossenes Behältnis", ja: "封緘物" }
+    short: 加锁、密封或捆扎后交付他人保管的箱包、信封等财物，用于检验整体与内容物的占有归属
+    definition: 财产犯罪占有论的经典检验问题：受托人拆封取走箱内财物究竟构成盗窃罪还是侵占罪？日本判例采区别说（整体归受托人占有、内容物仍归委托人占有，故拆封取财为盗窃），而亦有学者主张整体占有说（论侵占）或依封缄紧密程度实质判断。
+    concept: possession
+    needsSource: true
+
+  - id: term-bribery-term
+    term: 受贿
+    original: { de: "Bestechlichkeit", en: "bribery", ja: "収賄" }
+    short: 国家工作人员利用职务便利索取他人财物，或非法收受财物为他人谋取利益的职务犯罪
+    definition: 中国刑法第 385 条的核心贪腐罪名，理论围绕其保护法益是「职务行为不可收买性」还是「职务行为廉洁性」展开争论，进而直接影响感情投资、事后受财与期权受贿的认定边界。
+    concept: bribery-rechtsgut
+    needsSource: true

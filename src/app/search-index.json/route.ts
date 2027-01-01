@@ -46,13 +46,14 @@ export function GET() {
     };
     for (const cs of rawCases.cases ?? []) {
       if (cs.sample || !cs.result) continue;
+      const issueCount = (cs.result.issues ?? []).length;
       const issueTitles = (cs.result.issues ?? []).map((x) => x.title).join(" ");
       items.push({
         k: "案例",
         t: cs.title,
-        m: (cs.result.summary ?? "经典研习案").slice(0, 60),
+        m: issueCount > 0 ? `经典案（${issueCount} 争点）` : "经典研习案",
         h: `/case/?demo=${cs.id}`,
-        a: `经典案例 案例分析 ${issueTitles}`,
+        a: `经典案例 案例分析 ${issueTitles} ${(cs.result.summary ?? "").slice(0, 80)}`,
         p: pinyinInitials(cs.title, 16) || undefined,
       });
     }

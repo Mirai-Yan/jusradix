@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import EvolutionLanes from "@/components/EvolutionLanes";
 import ExploreSubNav from "@/components/ExploreSubNav";
 import Genealogy from "@/components/Genealogy";
+import PrintButton from "@/components/PrintButton";
 import { InlineRich } from "@/components/RichText";
 import SchoolsSubNav from "@/components/SchoolsSubNav";
 import TocLayout from "@/components/TocLayout";
@@ -153,10 +154,14 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
           title={j.name}
         >
           <p className="max-w-3xl text-ink-2">{j.summary}</p>
-          <div className="mt-3 flex flex-wrap items-center gap-4 font-mono text-xs tabular-nums text-ink-3">
+          <div className="mt-3 flex flex-wrap items-center gap-2.5 font-mono text-xs tabular-nums text-ink-3">
             <span>{scholars.length} 位学者</span>
+            <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
             <span>{works.length} 部文献</span>
+            <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
             <span>{own.length} 条演化事件</span>
+            <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+            <PrintButton />
           </div>
         </PageHeader>
 

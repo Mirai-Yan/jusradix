@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import Genealogy from "@/components/Genealogy";
+import PrintButton from "@/components/PrintButton";
 import ReportLink from "@/components/ReportLink";
 import { RichText } from "@/components/RichText";
 import ScholarWikiCard from "@/components/ScholarWikiCard";
@@ -95,6 +96,7 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
           ))}
           <StatusBadge item={s} />
           <ReportLink target={`scholars:${s.id}`} />
+          <PrintButton />
         </div>
         <RichText text={s.bio} ix={ix} className="prose-cn mt-3 max-w-3xl" />
         {s.links.length > 0 && (

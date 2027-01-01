@@ -164,3 +164,10 @@ workSupplements:
   - work: w-rgst-30-25
     url: https://de.wikipedia.org/wiki/Leinenf%C3%A4nger-Fall
     urlLabel: Wikipedia (DE)
+  # 第三批：德国联邦司法部官方刑法典单条原文（均经 HTTP 200 与页面标题核验）
+  - work: w-duchesne-1876
+    url: https://www.gesetze-im-internet.de/stgb/__30.html
+    urlLabel: Gesetze im Internet
+  - work: w-de-1933-vollrausch
+    url: https://www.gesetze-im-internet.de/stgb/__323a.html
+    urlLabel: Gesetze im Internet

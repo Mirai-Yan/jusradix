@@ -96,13 +96,15 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (24+ classic cases) all reference valid questionIds
+    // Built-in 0ms classic seminar cases (24+ classic cases) all reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
-    ) as { cases: { id: string; sample?: boolean; result?: { issues?: { questionIds?: string[] }[] } | null }[] };
+    ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
     expect(classicCases.length).toBeGreaterThanOrEqual(24);
     for (const cs of classicCases) {
+      expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
+      expect(Boolean(cs.result?.summary && cs.result.summary.trim().length > 0)).toBe(true);
       for (const iss of cs.result?.issues ?? []) {
         for (const qid of iss.questionIds ?? []) {
           expect(ix.question.has(qid)).toBe(true);
@@ -110,16 +112,16 @@ describe("knowledge-base completeness invariants", () => {
       }
     }
 
-    // 122/122 scholars have verified links and representative works; >=120 works have verified URLs & >=100 master scholarPositions
+    // 122/122 scholars have verified links and representative works; >=123 works have verified URLs & >=100 master scholarPositions & >=310 terms
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
     expect(db.scholars.every((s) => (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id))).toBe(true);
-    expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(120);
+    expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
     expect(db.positions.length).toBeGreaterThanOrEqual(610);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(100);
-    expect(db.terms.length).toBeGreaterThanOrEqual(250);
+    expect(db.terms.length).toBeGreaterThanOrEqual(310);
 
-    // All 36 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=20 spectra & 95/95 concepts have dialogues (>=100)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(36);
+    // All 40 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=20 spectra & 95/95 concepts have dialogues (>=100)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(40);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(20);
