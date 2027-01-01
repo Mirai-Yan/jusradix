@@ -1,0 +1,271 @@
+# 大师个人独创立场与细微立场补录（第二批：+44 条，累计达 100 条）
+# 严格依据各国刑法经典著作与代表论文整理，呈现六大法域代表学者在核心教义学争点上的精细定位
+
+scholarPositions:
+  # ==================== 德国经典与当代大师（14条） ====================
+  - scholar: liszt
+    question: q-school
+    answer: actor
+    deviatesFrom: classical-school
+    note: 作为近代学派（马堡纲领）旗手，李斯特提出「应受处罚的不是行为而是行为人」，主张以行为人社会危险性分类施以矫正、威慑与隔离，但同时强调刑法是「犯罪人的大宪章」以罪刑法定约束刑事政策。
+
+  - scholar: binding
+    question: q-norm-type
+    answer: determination
+    deviatesFrom: result-disvalue
+    note: 宾丁创立规范论，区分作为行为准则的「规范」与规定刑罚后果的「刑法条文」，认为犯罪违反的是位于刑法之前的命令或禁止规范而非刑法条文本身。
+
+  - scholar: birnbaum
+    question: q-task
+    answer: rechtsgut
+    deviatesFrom: norm-violation
+    note: 比恩鲍姆在 1834 年论文中突破费尔巴哈的「权利侵害说」，首次以「法益（财）」侵害界定犯罪本质，开启近现代法益保护主义传统。
+
+  - scholar: beling
+    question: q-intent-position
+    answer: schuld
+    deviatesFrom: dual-act-disvalue
+    note: 贝林在古典犯罪论体系中把构成要件塑造成纯客观、价值中立的行为轮廓，将故意与过失完整安置在有责性阶层作为责任形式。
+
+  - scholar: mezger
+    question: q-su-exists
+    answer: limited
+    deviatesFrom: dual-act-disvalue
+    note: 梅茨格代表新古典体系，在原则坚持客观违法论的同时，仅在倾向犯、表现犯与目的犯中例外承认「主观的违法要素」，不同于后来二元行为无价值论广泛承认故意等主观不法要素。
+
+  - scholar: frank
+    question: q-culp-ground
+    answer: moral
+    deviatesFrom: modern-school
+    note: 弗兰克在 1907 年《论责任概念的构造》中打破心理责任论，首次将「附随情状正常性」引入责任要素，以规范可非难性回应近代学派的社会责任论。
+
+  - scholar: welzel
+    question: q-intent-position
+    answer: unrecht
+    deviatesFrom: psychological-culp
+    note: 韦尔策尔以目的行为论彻底重构体系，把故意从责任阶层前移至构成要件作为主观不法要素，形成「人的不法论」与新阶层体系。
+
+  - scholar: roxin
+    question: q-positive-gp
+    answer: positive
+    deviatesFrom: deterrence
+    note: 罗克辛在目的理性刑法体系中提出「预防综合论」，将一般预防重心从消极威慑转向维护国民法忠诚与规范信赖的积极一般预防，并以责任原则作为刑罚上限。
+
+  - scholar: jakobs
+    question: q-task
+    answer: ethic
+    deviatesFrom: rechtsgut-protection
+    note: 雅科布斯旗帜鲜明地反对法益保护说，认为刑法的唯一任务是确认并维护规范效力，犯罪本质上是对规范有效性的否定，刑罚则是对规范效力的重申。
+
+  - scholar: jakobs
+    question: q-positive-gp
+    answer: positive
+    deviatesFrom: retributivism
+    note: 雅科布斯以积极一般预防（规范确证）全面重构刑罚论，认为刑罚旨在向社会公众练习规范认同、巩固对法律秩序的信赖，而非报应或单纯威慑。
+
+  - scholar: arthur-kaufmann
+    question: q-literal-boundary
+    answer: typological-similarity
+    deviatesFrom: formal-interpretation
+    note: 阿图尔·考夫曼从法律诠释学与类型思维出发，认为解释与类推之间并无绝对泾渭分明的界线，刑法解释本质上是在「事物本质」与法定类型引导下的规范调适。
+
+  - scholar: kindhaeuser
+    question: q-norm-type
+    answer: both
+    deviatesFrom: result-disvalue
+    note: 金德霍伊泽尔以规范论为基础区分行为规范与制裁规范，强调不法成立既以违反行为规范为前提，也须结合法益保护目的作归责限定。
+
+  - scholar: pawlik
+    question: q-comp-basis
+    answer: unrecht
+    deviatesFrom: causal-complicity
+    note: 帕夫利克从市民连带责任与规范论出发批判纯因果惹起说，认为共犯可罚性在于违背维护他人自由领域的连带义务并参与创设不法状态。
+
+  - scholar: greco
+    question: q-task
+    answer: rechtsgut
+    deviatesFrom: norm-violation
+    note: 作为罗克辛门下新一代代表，路易斯·格雷科坚守批判性法益概念与自由主义刑法边界，系统回应德国近年来对法益理论的宪政主义与规范论挑战。
+
+  # ==================== 日本经典与当代大师（9条） ====================
+  - scholar: makino
+    question: q-school
+    answer: actor
+    deviatesFrom: classical-school
+    note: 牧野英一为日本主观主义（近代学派）领袖，主张教育刑与共犯独立性说，反对将刑法局限于机械形式罪刑法定。
+
+  - scholar: takigawa
+    question: q-school
+    answer: act
+    deviatesFrom: modern-school
+    note: 泷川幸辰力倡古典客观主义与严格罪刑法定，坚决反对以行为人危险性格或国家伦理恣意扩张刑事处罚，奠定战后日本客观主义刑法学根基。
+
+  - scholar: dando
+    question: q-culp-ground
+    answer: character
+    deviatesFrom: psychological-culp
+    note: 团藤重光提出著名的「人格责任论」：在以行为责任为核心的基础上，同时考虑背后经主体自我形成的人格态度，以调和自由意志与决定论张力。
+
+  - scholar: hirano
+    question: q-task
+    answer: rechtsgut
+    deviatesFrom: norm-violation
+    note: 平野龙一在战后日本确立结果无价值论与法益保护主义通说地位，主张刑法应以保护具体法益为唯一边界，排斥泛道德化与规范伦理干预。
+
+  - scholar: hirano
+    question: q-attempt-basis
+    answer: objective
+    deviatesFrom: dual-act-disvalue
+    note: 平野龙一坚定主张客观未遂论，认为未遂可罚性只能来自行为对构成要件结果所制造的现实客观危险，不能仅凭主观犯意论处。
+
+  - scholar: ida
+    question: q-norm-type
+    answer: determination
+    deviatesFrom: result-disvalue
+    note: 井田良作为当代日本行为无价值论旗手，强调刑法作为「行为规范」引导国民行动的机能，主张通过规范违反性划定违法性核心。
+
+  - scholar: yamaguchi
+    question: q-comp-variant
+    answer: modified
+    deviatesFrom: result-disvalue
+    note: 山口厚虽属结果无价值阵营，但不同于不少结果无价值学者在共犯内部倾向混合惹起说，他力主「修正惹起说」，坚持共犯不法须经由正犯实行行为造成法益侵害或危险而成立。
+
+  - scholar: matsumiya
+    question: q-perpetrator-concept
+    answer: differentiated
+    deviatesFrom: modern-school
+    note: 松宫孝明坚持正犯与共犯区分制而非单一正犯体系，警惕日本实务中「共谋共同正犯」无限扩张架空狭义共犯界限。
+
+  - scholar: nishihara
+    question: q-comp-basis
+    answer: causation
+    deviatesFrom: norm-violation
+    note: 西原春夫虽属温和行为无价值阵营，在共犯处罚根据上仍转向因果惹起说，强调共犯对正犯法益侵害结果的实质因果贡献。
+
+  # ==================== 中国大陆与台湾地区大师（12条） ====================
+  - scholar: gao-mingxuan
+    question: q-interp-goal
+    answer: subjective
+    deviatesFrom: substantive-interpretation
+    note: 高铭暄长期主持中国刑法立法与注释学研究，在法律解释上注重立法原意与文义安定性，以保障法典统一实施。
+
+  - scholar: chen-xingliang
+    question: q-literal-boundary
+    answer: possible-meaning
+    deviatesFrom: substantive-interpretation
+    note: 陈兴良力主形式解释论，坚持罪刑法定首先是形式理性防线：凡超出刑法条文可能文义射程者，即使具有实质社会危害性亦绝不允许入罪。
+
+  - scholar: zhang-mingkai
+    question: q-literal-boundary
+    answer: teleological-bound
+    deviatesFrom: formal-interpretation
+    note: 张明楷倡导实质解释论，主张在坚持「可能文义最大边界」与国民预测可能性的前提下，必须以保护法益为指导对构成要件作实质化、目的性解释。
+
+  - scholar: zhang-mingkai
+    question: q-fraud-property
+    answer: juristic-economic
+    deviatesFrom: possession-theory
+    note: 张明楷虽在盗窃罪法益上坚持占有说，但在诈骗罪的财产概念上拒绝纯粹经济财产说，采「法律—经济的财产说」以实质财产损失界定诈骗边界。
+
+  - scholar: zhou-guangquan
+    question: q-ad-intent-required
+    answer: required
+    deviatesFrom: result-disvalue
+    note: 周光权立足二元行为无价值论，主张正当防卫的成立需要防卫认识（主观正当化要素），故对缺乏防卫意思的偶然防卫按未遂犯论处。
+
+  - scholar: li-hong
+    question: q-bribery-rechtsgut
+    answer: fairness
+    deviatesFrom: dual-act-disvalue
+    note: 黎宏批判传统「廉洁性说」过于抽象道德化，主张普通受贿罪的保护法益是职务行为的不可收买性与公正性，以实质限缩礼尚往来与感情投资入罪。
+
+  - scholar: lao-dongyan
+    question: q-functional-interpretation
+    answer: policy-within-dogmatics
+    deviatesFrom: formal-interpretation
+    note: 劳东燕提出「功能主义的刑法解释」，主张将刑事政策目的纳入法教义学体系内部运作，反对僵化形式文义，同时强调以体系一致性防范恣意司法。
+
+  - scholar: che-hao
+    question: q-consent-vs-agreement
+    answer: unitary
+    deviatesFrom: formal-interpretation
+    note: 车浩在被害人教义学研究中反思德国通说对合意与承诺的机械二分，主张立足个人自我决定权与法益处分自由统一审视被害人同意的出罪机能。
+
+  - scholar: feng-jun
+    question: q-culp-essence
+    answer: functional
+    deviatesFrom: normative-culp
+    note: 冯军在引介并发展规范论与雅科布斯理论的基础上，主张以规范责任与积极一般预防视角重塑中国刑法的责任论体系。
+
+  - scholar: huang-rongjian
+    question: q-intent-position
+    answer: unrecht
+    deviatesFrom: psychological-culp
+    note: 黄荣坚以「二阶层犯罪论体系」（不法与罪责）闻名华语刑法学界，将故意与过失纳入不法判断，同时将容许构成要件错误直接视为阻却故意。
+
+  - scholar: lin-yuxiong
+    question: q-perpetrator-concept
+    answer: differentiated
+    deviatesFrom: modern-school
+    note: 林钰雄系统引介德国罗克辛客观归责与犯罪支配理论，在台湾刑法 2005 年修法后以严格区分制与犯罪支配标准重塑正犯共犯解释框架。
+
+  - scholar: hsu-yuhsiu
+    question: q-necessity-nature
+    answer: differentiated
+    deviatesFrom: result-disvalue
+    note: 许玉秀在台湾刑法教义学中深入辨析主客观归责与违法阻却体系，支持紧急避险阻却违法与阻却责任的精细二分，拒绝生命法益的功利折算。
+
+  # ==================== 英美经典与当代大师（9条） ====================
+  - scholar: mill
+    question: q-harm
+    answer: harm-only
+    deviatesFrom: norm-violation
+    note: 密尔在《论自由》中奠定「伤害原则」：文明社会违背个人意志行使权力的唯一正当目的，是防止对他人的伤害。
+
+  - scholar: devlin
+    question: q-harm
+    answer: moralism
+    deviatesFrom: rechtsgut-protection
+    note: 德夫林勋爵在著名的哈特—德夫林论战中提出法律道德主义，认为社会依靠共同道德凝聚，国家有权以刑法维护维系社会存续的核心公共道德。
+
+  - scholar: feinberg
+    question: q-paternalism-offense-limit
+    answer: soft-paternalism-offense
+    deviatesFrom: norm-violation
+    note: 范伯格在四卷本《刑法的道德界限》中精细化发展密尔原则：以「伤害原则」为核心，补充规制难以回避的「严重冒犯原则」，仅承认保护非自主决定的软家长主义而反对硬家长主义。
+
+  - scholar: husak
+    question: q-harm
+    answer: harm-only
+    deviatesFrom: norm-violation
+    note: 胡萨克针对当代英美「过度犯罪化」浪潮提出实质刑法约束理论，主张每一项新罪名都必须通过严格合宪性与实质伤害审查，大幅限缩抽象持有罪与预防性立法。
+
+  - scholar: glanville-williams
+    question: q-cl-basis
+    answer: subjectivism
+    deviatesFrom: cl-objectivism
+    note: 格兰维尔·威廉姆斯是战后英格兰刑法主观主义与法典化运动奠基人，力主刑事责任应以行为人实际认知与意图（subjective mens rea）为基准，坚决反对客观轻率与严格责任。
+
+  - scholar: robinson
+    question: q-cl-basis
+    answer: objectivism
+    deviatesFrom: cl-subjectivism
+    note: 保罗·罗宾逊主张「行为规则与裁判规则二分」及客观正当化理论：只要行为客观上避免了更大社会危害（如偶然防卫），即未违反行为规则而不成立既遂不法。
+
+  - scholar: fletcher
+    question: q-cl-basis
+    answer: objectivism
+    deviatesFrom: cl-subjectivism
+    note: 乔治·弗莱彻沟通德美两大法系，区分「正当化事由（Justification）」与「免责事由（Excuse）」，主张正当化不仅要求客观情状，还要求行为人基于正当理由行动。
+
+  - scholar: kadish
+    question: q-comp-basis
+    answer: causation
+    deviatesFrom: cl-subjectivism
+    note: 卡迪什在英美共犯理论经典研究中指出，既然自由主体的自愿决定隔断了物理因果链条，教唆与帮助的可罚性必须建立在归属共犯衍生责任的规范结构之上。
+
+  - scholar: dressler
+    question: q-life-vs-life
+    answer: excused
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒主张严格区分正当化与宽恕免责：在极端海难或胁迫下牺牲无辜者生命无法在规范上被宣告为「正确行为」，但当常人难以抗拒时应以宽恕（Excuse）免除或减轻非难。

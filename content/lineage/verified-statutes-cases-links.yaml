@@ -78,3 +78,89 @@ workSupplements:
   - work: w-tw-2005-art26
     url: https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=C0000001
     urlLabel: 全国法规资料库
+
+  # 第二批：德国联邦宪法法院 / 联邦最高法院（DFR 伯尔尼大学判例库）、德国联邦议院、美国法典与判例、维基文库与百科
+  - work: w-nyc-railroad-1909
+    url: https://www.law.cornell.edu/supremecourt/text/212/481
+    urlLabel: Cornell LII
+  - work: w-idra-1984
+    url: https://www.law.cornell.edu/uscode/text/18/17
+    urlLabel: Cornell LII
+  - work: w-bverfge-20-323
+    url: https://www.servat.unibe.ch/dfr/bv020323.html
+    urlLabel: DFR (Uni Bern)
+  - work: w-bverfge-115-118
+    url: https://www.servat.unibe.ch/dfr/bv115118.html
+    urlLabel: DFR (Uni Bern)
+  - work: w-bghst-2-194
+    url: https://www.servat.unibe.ch/dfr/bs002194.html
+    urlLabel: DFR (Uni Bern)
+  - work: w-bghst-42-235
+    url: https://www.servat.unibe.ch/dfr/bs042235.html
+    urlLabel: DFR (Uni Bern)
+  - work: w-de-vsg-2020
+    url: https://dserver.bundestag.de/btd/19/235/1923568.pdf
+    urlLabel: Deutscher Bundestag
+  - work: w-stgb-1871
+    url: https://de.wikisource.org/wiki/Strafgesetzbuch_f%C3%BCr_das_Deutsche_Reich_(1871)
+    urlLabel: Wikisource (DE)
+  - work: w-cn-1979
+    url: https://zh.wikisource.org/wiki/%E4%B8%AD%E5%8D%8E%E4%BA%BA%E6%B0%91%E5%85%B1%E5%92%8C%E5%9B%BD%E5%88%91%E6%B3%95_(1979%E5%B9%B4)
+    urlLabel: 维基文库
+  - work: w-dudley-1884
+    url: https://en.wikisource.org/wiki/R_v_Dudley_and_Stephens
+    urlLabel: Wikisource
+  - work: w-mnaghten-1843
+    url: https://en.wikipedia.org/wiki/M%27Naghten_rules
+    urlLabel: Wikipedia
+  - work: w-jaffe-1906
+    url: https://en.wikipedia.org/wiki/People_v._Jaffe
+    urlLabel: Wikipedia
+  - work: w-rizzo-1927
+    url: https://en.wikipedia.org/wiki/People_v._Rizzo
+    urlLabel: Wikipedia
+  - work: w-goetz-1986
+    url: https://en.wikipedia.org/wiki/1984_New_York_City_Subway_shooting
+    urlLabel: Wikipedia
+  - work: w-durham-1954
+    url: https://en.wikipedia.org/wiki/Durham_rule
+    urlLabel: Wikipedia
+  - work: w-woollin-1998
+    url: https://en.wikipedia.org/wiki/R_v_Woollin
+    urlLabel: Wikipedia
+  - work: w-r-v-g-2003
+    url: https://en.wikipedia.org/wiki/R_v_G
+    urlLabel: Wikipedia
+  - work: w-shivpuri-1986
+    url: https://en.wikipedia.org/wiki/R_v_Shivpuri
+    urlLabel: Wikipedia
+  - work: w-anderton-1985
+    url: https://en.wikipedia.org/wiki/Anderton_v_Ryan
+    urlLabel: Wikipedia
+  - work: w-haughton-1975
+    url: https://en.wikipedia.org/wiki/Haughton_v_Smith
+    urlLabel: Wikipedia
+  - work: w-blaue-1975
+    url: https://en.wikipedia.org/wiki/R_v_Blaue
+    urlLabel: Wikipedia
+  - work: w-bland-1993
+    url: https://en.wikipedia.org/wiki/Airedale_NHS_Trust_v_Bland
+    urlLabel: Wikipedia
+  - work: w-re-a-2000
+    url: https://en.wikipedia.org/wiki/Re_A_(conjoined_twins)
+    urlLabel: Wikipedia
+  - work: w-majewski-1976
+    url: https://en.wikipedia.org/wiki/DPP_v_Majewski
+    urlLabel: Wikipedia
+  - work: w-sweet-1969
+    url: https://en.wikipedia.org/wiki/Sweet_v_Parsley
+    urlLabel: Wikipedia
+  - work: w-tesco-1971
+    url: https://en.wikipedia.org/wiki/Tesco_Supermarkets_Ltd_v_Nattrass
+    urlLabel: Wikipedia
+  - work: w-rose-rosahl-1859
+    url: https://de.wikipedia.org/wiki/Rose-Rosahl-Fall
+    urlLabel: Wikipedia (DE)
+  - work: w-rgst-30-25
+    url: https://de.wikipedia.org/wiki/Leinenf%C3%A4nger-Fall
+    urlLabel: Wikipedia (DE)
