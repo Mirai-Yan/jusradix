@@ -72,9 +72,11 @@ export default function GlossaryBrowser({
             role="tab"
             aria-selected={tab === "topics"}
             onClick={() => setTab("topics")}
-            className={`rounded-full px-3.5 py-1.5 transition-colors ${tab === "topics" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
+            className={`inline-flex items-center rounded-full px-3.5 py-1.5 transition-colors ${tab === "topics" ? "pill-active" : "text-ink-2 hover:text-ink"}`}
           >
-            {conceptCount} 专题 · {questionCount} 问
+            <span>{conceptCount} 专题</span>
+            <span aria-hidden className={`mx-2 inline-block h-2.5 w-px ${tab === "topics" ? "bg-current opacity-35" : "bg-border-2"}`} />
+            <span>{questionCount} 问</span>
           </button>
           <button
             type="button"
@@ -160,13 +162,13 @@ export default function GlossaryBrowser({
           ) : (
             <div className="grid gap-3 md:grid-cols-2">
               {filtered.map((t) => {
-                const origs = [
-                  t.original?.de ? `德 ${t.original.de}` : null,
-                  t.original?.ja ? `日 ${t.original.ja}` : null,
-                  t.original?.en ? `英 ${t.original.en}` : null,
-                ].filter(Boolean);
+                const origs: [string, string][] = [
+                  ...(t.original?.de ? ([["德", t.original.de]] as [string, string][]) : []),
+                  ...(t.original?.ja ? ([["日", t.original.ja]] as [string, string][]) : []),
+                  ...(t.original?.en ? ([["英", t.original.en]] as [string, string][]) : []),
+                ];
                 return (
-                  <article key={t.id} className="card p-4">
+                  <article key={t.id} className="card p-4.5">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
                       <h2 className="font-serif text-base font-bold text-ink">{t.term}</h2>
                       {t.conceptId && t.conceptName && (
@@ -176,16 +178,18 @@ export default function GlossaryBrowser({
                       )}
                     </div>
                     {origs.length > 0 && (
-                      <div className="mt-1 flex flex-wrap gap-1.5 font-mono text-[11px] text-ink-3">
-                        {origs.map((o) => (
-                          <span key={o} className="rounded bg-surface-2 px-1.5 py-0.5">
-                            {o}
+                      <div className="mt-1.5 flex flex-wrap gap-1.5 font-mono text-[11px] text-ink-3">
+                        {origs.map(([langLabel, word]) => (
+                          <span key={`${langLabel}-${word}`} className="inline-flex items-center rounded bg-surface-2 px-2 py-0.5">
+                            <span className="font-sans text-ink-3">{langLabel}</span>
+                            <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                            <span className="text-ink-2">{word}</span>
                           </span>
                         ))}
                       </div>
                     )}
-                    <p className="mt-2 text-sm font-medium text-ink">{t.short}</p>
-                    <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{t.definition}</p>
+                    <p className="mt-2.5 text-sm font-medium leading-relaxed text-ink">{t.short}</p>
+                    <p className="mt-1.5 text-sm leading-[1.85] text-ink-2">{t.definition}</p>
                   </article>
                 );
               })}

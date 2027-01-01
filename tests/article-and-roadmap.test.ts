@@ -75,11 +75,18 @@ describe("knowledge-base completeness invariants", () => {
       ),
     ).toBe(true);
 
-    // 95/95 concepts have >=2 questions, a historical/legislative origin event, AND >=1 direct graph relation; 243/243 questions have plain-language guides
+    // 95/95 concepts have >=2 questions, >=2 historical/legislative events (including origin), AND >=1 direct graph relation; 243/243 questions & 698/698 answers have plain-language guides
     const originSet = new Set(db.events.filter((e) => e.originOf).map((e) => e.originOf));
+    const eventCountByConcept = new Map<string, number>();
+    for (const ev of db.events) {
+      const seen = new Set(ev.concepts);
+      if (ev.originOf) seen.add(ev.originOf);
+      for (const cid of seen) eventCountByConcept.set(cid, (eventCountByConcept.get(cid) ?? 0) + 1);
+    }
     const connectedConcepts = new Set(db.relations.flatMap((r) => [r.from, r.to]));
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
+    expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
     expect(db.concepts.every((c) => connectedConcepts.has(c.id))).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(

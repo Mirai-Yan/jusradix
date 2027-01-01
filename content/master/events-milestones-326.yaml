@@ -1,0 +1,313 @@
+# 刑法总分论 31 个单事件专题的历史转折、立法演进与标志判例补录（31 条，累计 326 条事件）
+# 至此全部 95 个专题均具备至少 2 个历史演化节点（起源＋发展/立法/判例转向），均依据真实法治史与公开判例编写
+
+events:
+  - id: ev-dev-objective-punishment-conditions
+    year: 1970
+    jurisdiction: de
+    type: development
+    title: 罗克辛在目的理性体系中将客观处罚条件纳入「答责性」与刑事政策滤网
+    description: 围绕客观处罚条件是否架空责任主义，德国当代教义学严格区分「真正客观处罚条件」（如破产程序启动、互惠外交保障）与实质影响不法的「伪装构成要件要素」，要求后者必须受故意或过失涵摄。
+    concepts: [objective-punishment-conditions, crime-system]
+    scholars: [roxin, jakobs, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-sentencing-dogmatics
+    year: 1998
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院颁布《关于处理自首和立功具体应用法律若干问题的解释》
+    description: 1998 年司法解释系统细化了自动投案、如实供述、余罪自首与一般/重大立功的认定口径，此后又经 2010 年《关于处理自首和立功若干具体问题的意见》进一步严格排斥非法购买线索制造虚假立功。
+    concepts: [sentencing-dogmatics, punishment-justification]
+    scholars: [gao-mingxuan, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-dev-ai-autonomous-liability
+    year: 2024
+    jurisdiction: uk-ew
+    type: legislation
+    title: 英国颁布《2024年自动驾驶车辆法》确立授权实体责任与使用者豁免
+    description: 继德国 2021 年修改《道路交通法》规范 L4 自动驾驶后，英国 2024 年立法里程碑式确立「获授权自动驾驶实体」（ASE）制度，明确车辆处于合法自动驾驶模式时车内负责人免除驾驶刑事责任。
+    concepts: [ai-autonomous-liability, negligence-structure]
+    scholars: [hilgendorf, lao-dongyan, ashworth]
+    needsSource: true
+
+  - id: ev-dev-complicity-withdrawal
+    year: 2009
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁平成 21 年裁定确立着手后共犯脱离须实质切断因果关联
+    description: 在同伙已经着手实施伤害致死案件中，日本最高裁判所明确仅口头劝阻或先行离开现场不足以成立共犯脱离，必须采取足以实质消除自身先前物理与心理因果影响的有效阻止措施。
+    concepts: [complicity-withdrawal, withdrawal]
+    scholars: [yamaguchi, hashizume, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-negligent-complicity-excess
+    year: 1953
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁昭和 28 年判例在共同注意义务违反案件中肯定过失共同正犯
+    description: 针对二人共同经营饮食店明知可能含甲醇仍共同疏忽售出致人死亡案，日本最高裁判所打破「共犯限于故意」的传统德国教条，在共同注意义务违反的前提下肯定过失共同正犯成立。
+    concepts: [negligent-complicity-excess, negligence-structure]
+    scholars: [otsuka, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-data-cybercrime-rechtsgut
+    year: 2021
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Van Buren 案以「闸门标准」限缩联邦计算机欺诈法
+    description: 美国最高法院明确违反网站使用条款或内部政策访问已有权限的数据不构成 CFAA 犯罪，与后续 hiQ 案共同为公开网页爬虫划出自由边界，引发中德美关于数据刑法保护法益的深度比较反思。
+    concepts: [data-cybercrime-rechtsgut, statutory-interpretation]
+    scholars: [lao-dongyan, che-hao, dressler]
+    needsSource: true
+
+  - id: ev-dev-successive-complicity
+    year: 2012
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁平成 24 年判决否定后行者对加入前伤害结果承担承继责任
+    description: 针对前行为人已致被害人重伤后后行者中途参与殴打案，日本最高裁判所采因果共犯论限缩立场：后行者仅在积极利用先行为状态且对后续结果有因果贡献范围内担责，不对加入前既成伤害结果负责。
+    concepts: [successive-complicity, complicity-basis]
+    scholars: [yamaguchi, ida, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-complicity-status
+    year: 2000
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院确立混合主体共同侵占单位财物按主犯犯罪性质定罪口径
+    description: 最高法 2000 年《关于审理贪污、职务侵占案件如何认定共同犯罪几个问题的解释》对国家工作人员与非国家工作人员分别利用职务便利共同侵吞财物采「主犯决定说」，引发学界围绕正犯中心与分别定罪的持久讨论。
+    concepts: [complicity-status, perpetration]
+    scholars: [zhang-mingkai, chen-xingliang, li-hong]
+    needsSource: true
+
+  - id: ev-dev-one-sided-complicity
+    year: 1997
+    jurisdiction: cn
+    type: development
+    title: 中国刑法教义学普遍承认片面帮助犯并对片面共同正犯保持审慎
+    description: 围绕《刑法》第 25 条共同犯罪定义，当代中国刑法学界与实务普遍肯定暗中向正犯提供物理或环境助力的片面帮助犯构成帮助犯，但多数见解基于部分实行全部责任的严厉性拒绝承认片面共同正犯。
+    concepts: [one-sided-complicity, complicity-basis]
+    scholars: [zhang-mingkai, zhou-guangquan, li-hong]
+    needsSource: true
+
+  - id: ev-dev-limitation
+    year: 1997
+    jurisdiction: cn
+    type: legislation
+    title: 1997 年《刑法》第 88 条增设「被害人控告应立案而未立案」不受追诉时效限制
+    description: 1997 年全面修订刑法在保留「逃避侦查或审判」无限期追诉的同时，新增对司法机关消极不立案情形的时效例外，引发学界围绕追诉时效属于实体法抑或程序法以及从旧兼从轻适用边界的争论。
+    concepts: [limitation, temporal-spatial-scope]
+    scholars: [gao-mingxuan, chen-xingliang, xue-zhiren]
+    needsSource: true
+
+  - id: ev-dev-theft-completion
+    year: 2013
+    jurisdiction: cn
+    type: development
+    title: 两高《盗窃罪司法解释》推动学界与实务全面转向「失控加控制说」
+    description: 随着现代大型封闭超市、电子监控与扫码闸机普及，中国刑法实务逐步摒弃早期接触说与单纯失控说，结合财物体积大小、藏匿方式与场所封闭程度综合检验行为人是否已建立相对稳定的新占有。
+    concepts: [theft-completion, possession]
+    scholars: [zhang-mingkai, zhou-guangquan, liu-mingxiang]
+    needsSource: true
+
+  - id: ev-dev-appropriation-intent
+    year: 1951
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁昭和 26 年判例明文确立「不法领得意思」为盗窃罪不成文要件
+    description: 日本最高裁判所在机动车擅自使用案中明确盗窃罪须具备「排除权利人」与「依经济用法利用处分」双重不法领得意思，将单纯一时使用盗窃与单纯毁弃财物清晰排除出盗窃罪范围。
+    concepts: [appropriation-intent, theft-act]
+    scholars: [dando, hirano, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-illegal-cause-delivery
+    year: 2011
+    jurisdiction: uk-ew
+    type: case
+    title: 英格兰上诉法院 R v Smith 案明确窃取或骗取违禁品赃物仍构成财产犯罪
+    description: 法院裁定纵使被害人非法持有毒品或赃物，在刑法上仍属归属他人之财产，行为人黑吃黑夺取或骗取同样成立盗窃或诈骗罪，与德日及中国实务处理黑吃黑与受托行贿款私吞问题形成鲜明对照。
+    concepts: [illegal-cause-delivery, property-rechtsgut]
+    scholars: [ashworth, zhang-mingkai, liu-mingxiang]
+    needsSource: true
+
+  - id: ev-dev-property-loss
+    year: 2001
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁平成 13 年裁定围绕骗领公共福利与等价交易界定诈骗财产损失
+    description: 在给付目的落空或等价交换受骗案件中，德日与中国刑法学围绕「个别财产说」与「整体财产说（含目的落空理论）」展开深入辨析，成为区分民事欺诈与刑事诈骗罪的核心标尺。
+    concepts: [property-loss, fraud-disposal]
+    scholars: [yamaguchi, zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-dev-suicide-participation
+    year: 2015
+    jurisdiction: de
+    type: legislation
+    title: 德国立法增设商业协助自杀罪（§217）并于 2020 年遭联邦宪法法院宣告违宪
+    description: 2020 年德国联邦宪法法院在里程碑判决中基于一般人格权确认成年人自主决定结束生命并寻求自愿协助的自由，宣告 2015 年全面禁止业务性协助自杀的 §217 违宪，深刻重塑比较法自杀参与教义学。
+    concepts: [suicide-participation, victim-consent-risk]
+    scholars: [roxin, greco, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-hit-and-run
+    year: 2000
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院《审理交通肇事刑事案件具体应用法律若干问题的解释》界定逃逸致死
+    description: 2000 年司法解释明确将「因逃逸致人死亡」限定为「为逃避法律追究而逃跑，致使被害人因得不到救助而死亡」，同时引发关于指使逃逸构成共犯（第 5 条第 2 款）是否突破过失犯共同犯罪原理的长期争论。
+    concepts: [hit-and-run, omission]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-dev-kidnapping
+    year: 2015
+    jurisdiction: cn
+    type: legislation
+    title: 《刑法修正案（九）》将绑架杀害被绑架人由绝对死刑调整为无期徒刑或死刑
+    description: 继《刑法修正案（七）》增设「情节较轻」五年至十年档次后，2015 年修法废除绑架致死唯一死刑的僵化配置，使绑架罪法定刑阶梯更趋符合罪责刑相适应原则。
+    concepts: [kidnapping, unlawful-detention]
+    scholars: [gao-mingxuan, zhang-mingkai, liang-genlin]
+    needsSource: true
+
+  - id: ev-dev-rights-exercise
+    year: 1955
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁昭和 30 年判例确立「权利行使手段逾越社会相当性仍成立恐吓罪」
+    description: 针对债权人以暴力威胁索要合法到期债务案，日本最高裁判所确立只要恐吓手段超出社会通念容许范围，即便具有真实合法债权仍构成恐吓罪；中国实务则侧重区分「正当债权数额内」与「借题发挥漫天要价」。
+    concepts: [rights-exercise, extortion-robbery-boundary]
+    scholars: [hirano, zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-dev-misappropriation
+    year: 2002
+    jurisdiction: cn
+    type: legislation
+    title: 全国人大常委会发布《关于刑法第三百八十四条第一款的立法解释》
+    description: 2002 年立法解释明确界定「挪用公款归个人使用」的三种情形（供本人或亲友使用、以个人名义供其他单位使用、个人决定以单位名义供其他单位使用并谋取个人利益），统一了实务长期分歧。
+    concepts: [misappropriation, bribery-rechtsgut]
+    scholars: [gao-mingxuan, chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-false-accusation
+    year: 2015
+    jurisdiction: cn
+    type: development
+    title: 司法实务严格区分「错告、检举失实」与「捏造事实诬告陷害」
+    description: 随着网络实名举报与信访激增，学界与司法机关强调必须严格把握「意图使他人受刑事追究」与「明知事实虚假」的双重要件，防止动辄以诬告陷害罪压制公民正当监督检举权。
+    concepts: [false-accusation, perjury]
+    scholars: [zhang-mingkai, zhou-guangquan, qu-xinjiu]
+    needsSource: true
+
+  - id: ev-dev-occupational-embezzlement
+    year: 2021
+    jurisdiction: cn
+    type: legislation
+    title: 《刑法修正案（十一）》将职务侵占罪最高刑提升至无期徒刑强化民企平等保护
+    description: 2021 年修法把民营企业职务侵占罪法定刑从两档调整为三档（数额特别巨大处十年以上有期徒刑或无期徒刑），显著缩小其与国有单位贪污罪的刑罚落差，也使「职务便利 vs 工作环境便利」界分更具实质意义。
+    concepts: [occupational-embezzlement, property-rechtsgut]
+    scholars: [chen-xingliang, zhou-guangquan, liu-mingxiang]
+    needsSource: true
+
+  - id: ev-dev-provocation-offense
+    year: 2013
+    jurisdiction: cn
+    type: legislation
+    title: 两高颁布《关于办理寻衅滋事刑事案件适用法律若干问题的解释》
+    description: 2013 年司法解释第 1 条明确将「因婚恋、家庭、邻里、债务等纠纷实施殴打、辱骂、恐吓或损毁财物」原则排除出寻衅滋事罪，以「无事生非、借故生非」实质限缩本罪口袋化扩张。
+    concepts: [provocation-offense, legality]
+    scholars: [zhang-mingkai, chen-xingliang, lao-dongyan]
+    needsSource: true
+
+  - id: ev-dev-abandonment
+    year: 2015
+    jurisdiction: cn
+    type: legislation
+    title: 《刑法修正案（九）》增设虐待被监护、看护人罪回应非家庭成员看护遗弃痛点
+    description: 面对保姆、幼儿园教师与养老院护工虐待或遗弃无自救能力人案件，立法增设第 260 条之一，同步推动学界反思遗弃罪保护法益应从狭义家庭扶养义务拓展至生命身体安全。
+    concepts: [abandonment, omission]
+    scholars: [zhang-mingkai, zhou-guangquan, li-hong]
+    needsSource: true
+
+  - id: ev-dev-consented-injury
+    year: 1994
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v Brown 案划定成年人身体伤害同意的公共利益红线
+    description: 上议院以三比二裁定成年人自愿同意超出轻微殴打程度的身体伤害原则上不能阻却犯罪，除非落入医疗手术、正规体育等法定例外类别，成为比较法讨论自我决定权与国家家长主义边界的必引先例。
+    concepts: [consented-injury, harm-principle]
+    scholars: [ashworth, duff, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-embezzlement-object
+    year: 1997
+    jurisdiction: cn
+    type: development
+    title: 1997 年《刑法》增设侵占罪后学界围绕「遗忘物是否涵摄遗失物」持续论战
+    description: 因刑法第 270 条第 2 款仅写「遗忘物、埋藏物」而未写民法上的「遗失物」，形式解释论主张严格区分二者以防类推，实质解释论则主张刑法遗忘物应统一涵盖所有非基于本人意思脱离占有的遗失财物。
+    concepts: [embezzlement-object, statutory-interpretation]
+    scholars: [zhang-mingkai, chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - id: ev-dev-money-laundering
+    year: 2021
+    jurisdiction: cn
+    type: legislation
+    title: 《刑法修正案（十一）》删去「协助」二字确立「自洗钱」独立成罪并罚
+    description: 2021 年修法及 2024 年两高《洗钱罪司法解释》彻底改变长期将上游犯罪人自行清洗赃款视为事后不可罚行为的旧格局，将洗钱罪保护法益重心进一步向国家金融管理与反洗钱安全秩序推进。
+    concepts: [money-laundering, crime-number]
+    scholars: [zhang-mingkai, zhou-guangquan, wang-zuofu]
+    needsSource: true
+
+  - id: ev-dev-residential-trespass
+    year: 1983
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁昭和 58 年判例确立「管理权人意思违反说」主导非法侵入住宅判定
+    description: 在未经管理权人许可进入建筑物张贴传单等案件中，日本最高裁判所明确以「违背居住者或管理权人明示或推定意思的进入」作为「侵入」核心，推动学界深入对比居住安宁说与新住宅权说。
+    concepts: [residential-trespass, victim-consent-risk]
+    scholars: [hirano, yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-forcible-indecency
+    year: 2015
+    jurisdiction: cn
+    type: legislation
+    title: 《刑法修正案（九）》将强制猥亵罪被害对象由「妇女」扩大为「他人」
+    description: 2015 年修法首次将成年男性纳入强制猥亵罪平等保护范围；2023 年两高司法解释进一步明确利用网络隔空胁迫诱骗未成年人拍摄隐私视频亦构成猥亵犯罪，突破传统物理接触限制。
+    concepts: [forcible-indecency, consented-injury]
+    scholars: [zhang-mingkai, lao-dongyan, che-hao]
+    needsSource: true
+
+  - id: ev-dev-arson
+    year: 1950
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁昭和 25 年判例确立放火罪「独立燃烧说」既遂标准
+    description: 针对导火物引燃建筑物木质结构案，日本最高裁判所确立只要目的物离开导火物已能独立持续燃烧即达既遂，成为东亚刑法比较研究中对照「独立燃烧说」「效用丧失说」与「公共危险产生说」的经典坐标。
+    concepts: [arson, endangerment-offenses]
+    scholars: [dando, hirano, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-dev-drug-sale
+    year: 2008
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院《大连会议纪要》与 2015 年《武汉会议纪要》精细规范毒品犯罪界限
+    description: 两份全国法院毒品犯罪审判工作会议纪要系统划定了代购毒品牟利、居间介绍买卖、特情引诱（犯意引诱与数量引诱）以及为卖而买既遂认定的实务裁判规则，构成现行涉毒司法核心准绳。
+    concepts: [drug-sale, complicity-basis]
+    scholars: [zhang-mingkai, chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-dev-false-vat-invoice
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高《关于办理危害税收征管刑事案件适用法律若干问题的解释》确立无骗税目的出罪
+    description: 2024 年 3 月施行的涉税新解释第 10 条第 2 款正式吸收最高法典型案例与学界长期呼吁，明确「为虚增业绩、融资、贷款等不以骗抵税款为目的，没有因抵扣造成税款被骗损失的，不以本罪论处」。
+    concepts: [false-vat-invoice, statutory-interpretation]
+    scholars: [chen-xingliang, zhang-mingkai, zhou-guangquan]
+    needsSource: true

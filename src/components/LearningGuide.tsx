@@ -201,7 +201,7 @@ function StepDispute({ ix, data, s, patch, onNext }: StepProps) {
           <InlineRich text={data.summary} ix={ix} terms={scope} />
         </p>
       )}
-      <p className="mt-2 text-sm text-ink-2">这个问题有 {data.answers.length} 种回答。先凭直觉选一个——不用担心选错，第 {data.rungs.length ? 4 : 3} 步会回头对照。</p>
+      <p className="mt-2.5 text-sm text-ink-2">这个问题有 {data.answers.length} 种回答。先凭直觉选一个，不用担心选错，第 {data.rungs.length ? 4 : 3} 步会回头对照。</p>
       <div className="mt-3 grid gap-2 sm:grid-cols-2" role="group" aria-label="你的直觉">
         {data.answers.map((a, i) => (
           <button key={a.id} className="guide-option" aria-pressed={s.intuition === a.id} onClick={() => patch({ intuition: s.intuition === a.id ? undefined : a.id })}>
@@ -257,7 +257,8 @@ function StepLadder({ ix, data, s, patch, onNext }: StepProps) {
                   ) : (
                     <span>先决问题</span>
                   )}
-                  <span>· 为什么要先问它</span>
+                  <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                  <span>为什么要先问它</span>
                 </div>
                 <p className="mt-0.5 text-sm text-ink-2">
                   <InlineRich text={r.edge.why} ix={ix} terms={scope} />
