@@ -1,0 +1,337 @@
+# 13 场经典学者对话补录（一）：客观处罚条件、量刑教义学、共犯过剩/承继/片面、罪数、追诉时效、非法占有目的、财产损失、受贿谋利、信用卡冒用、权利行使、挪用公款
+dialogues:
+  - id: dlg-opc-legitimacy-debate
+    title: 客观处罚条件与数额要件：不要求主观认识会动摇责任主义吗？
+    concept: objective-punishment-conditions
+    jurisdictions: [de, cn]
+    summary: 德国刑法中不要求故意过失认识的「客观处罚条件」，以及我国刑法分则大量的「数额较大」「情节严重」，究竟应归入构成要件还是客观处罚条件？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 真正的客观处罚条件应当严格限定于「不法与答责之外纯粹基于刑事政策限缩处罚」的门槛，且绝不能用来创设或实质加重不法；若把本属法益侵害核心的严重结果伪装成客观处罚条件，就是对责任主义的公然规避。
+      - id: t2
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法分则中的「数额较大」「情节严重」原则上属于表明法益侵害程度的「构成要件要素」，因此要求行为人对此具备概括的认识可能性；只有在极个别出于政策考量限制起诉的外部条件上，方可谨慎承认客观处罚条件。
+        respondsTo: t1
+      - id: t3
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 区分「定罪数额（构成要件要素）」与「量刑数额」并严格界定「一身专属阻却刑罚事由」（如亲属间免罚、自首从宽不惠及共犯），能有效维持罪责原则与共同犯罪从属性之间的清晰界线。
+        respondsTo: t2
+
+  - id: dlg-sentencing-dogmatics-debate
+    title: 累犯从重是否构成「重复评价」？自首与数罪并罚的量刑根基
+    concept: sentencing-dogmatics
+    jurisdictions: [de, us, cn]
+    summary: 前罪已服刑完毕，后罪再因累犯从重处罚，究竟源于更高的人身再犯危险，还是对规范警告的公然藐视？
+    turns:
+      - id: t1
+        scholar: von-hirsch
+        work: w-von-hirsch-1976
+        year: 1976
+        claim: 从现代报应刑与比例原则看，前罪已经通过刑罚清偿了罪责，重罚累犯极易滑向对同一前罪的二次惩罚；唯一能够辩护累犯适度从重的理由是「初犯折扣论」——初犯因偶发失足获得宽宥，屡犯则逐渐丧失这项宽宥。
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 累犯的责任加重要件在于「规范警告机能的强化」：前罪判刑已向行为人发出最严肃的法律警钟，其无视警钟再次故意犯罪，表明针对后罪本身的答责性与特别预防必要性确有提升，前提是后罪的加重刑幅绝不能突破后罪自身的责任上限。
+        respondsTo: t1
+      - id: t3
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 至于自首与数罪并罚，自首大幅从宽既反映特别预防需要下降（人身危险性减缓），也包含节约司法追诉成本的功利考量；数罪并罚采限制加重原则，则旨在防止简单相加造成违背人道与罪责比例的极端长刑，同时借助合理并罚梯度避免出现「附赠犯罪」心理。
+        respondsTo: t2
+
+  - id: dlg-negligent-complicity-excess-debate
+    title: 二人合抬重木砸死路人：刑法应否承认「过失共同正犯」？
+    concept: negligent-complicity-excess
+    jurisdictions: [de, jp, cn]
+    summary: 当多人共同违反同一注意义务酿成事故、且难以查清具体谁的疏忽直接致命时，究竟应承认过失共同正犯，还是坚持按同时犯分别归责？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1963
+        year: 1963
+        claim: 共同正犯的核心是「功能性行为支配」，这必然以共同的犯罪决意与分工协作为前提；过失犯不存在共同犯罪支配，每名过失者均因各自违反注意义务而独立成立单独过失正犯（同时犯），无需也绝不应创设「过失共同正犯」。
+      - id: t2
+        scholar: otsuka
+        work: w-otsuka-1963
+        year: 1963
+        claim: 现代社会充斥高度协作的危险作业（如共同施工、医疗手术、驾驶配合）。当数人共同负有同一注意义务并共同懈怠导致结果发生时，承认「过失共同正犯」不仅契合「部分实行全部责任」原理，也能妥当解决集体违章中难以切割因果贡献的实务难题。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法第 25 条第 2 款明确规定「二人以上共同过失犯罪，不以共同犯罪论处」，应当尊重这一立法防线，防止借过失共同正犯名义搞集体连坐；至于故意共犯中的实行过限，未参与过限者对超出共同故意范围的暴力结果绝不承担故意责任，仅在具有预见可能性时审查过失责任。
+        respondsTo: t2
+
+  - id: dlg-extortion-robbery-boundary-debate
+    title: 恐吓与欺骗交织时如何定罪？抢劫、敲诈勒索与诈骗的三重边界
+    concept: extortion-robbery-boundary
+    jurisdictions: [jp, cn]
+    summary: 假冒警察威胁「不交罚款就抓你坐牢」，或当场轻度推搡胁迫对方微信转账——暴力胁迫的程度与欺骗恐吓交织应如何精准划界？
+    turns:
+      - id: t1
+        scholar: nishida
+        work: w-nishida-2006
+        year: 2006
+        claim: 抢劫罪与敲诈勒索罪的本质分界线在于暴力、胁迫是否达到「足以压制一般人反抗」的程度：压制反抗使被害人丧失处分自由的是抢劫，使被害人产生恐惧心理但仍保留瑕疵处分余地的是敲诈勒索。
+      - id: t2
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 抢劫罪还须具备「当场使用暴力、当场劫取财物」的紧迫时空特征；而当行为人同时使用欺骗与恐吓手段（如假冒执法人员威胁罚款）时，只要被害人陷入恐惧心理并基于恐惧交付财物，构成诈骗罪与敲诈勒索罪的想象竞合，择一重罪处断即可，不必陷入非此即彼的僵局。
+        respondsTo: t1
+      - id: t3
+        scholar: bai-langtao
+        work: bai-xingfajiaoyixue
+        year: 2019
+        claim: 实务中最易混淆的是被害人确有把柄或违约在先时的维权索赔：单纯依法维权不构成本罪，但借题发挥漫天要价、明显超出合理赔偿区间并以曝光隐私或恶意举报相要挟的，仍可能成立敲诈勒索罪。
+        respondsTo: t2
+
+  - id: dlg-successive-complicity-debate
+    title: 承继的共犯：中途加入者要为加入前的暴力伤害负责吗？
+    concept: successive-complicity
+    jurisdictions: [de, jp, cn]
+    summary: 甲将被害人打伤压制反抗后，乙路过明知真相而顺手协助甲拿走被害人财物——乙成立抢劫罪共犯还是仅成立盗窃罪？
+    turns:
+      - id: t1
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 依据因果共犯论，人的行为绝不可能对「加入之前已经完成的历史事实与既成伤害结果」产生溯及因果力！因此，中途加入的乙决不对加入前甲已造成的伤害负责；只有当乙积极利用甲先前制造的「仍持续压制被害人反抗的状态」共同取财时，才在肯定说与否定说间存在取财定性的分歧。
+      - id: t2
+        scholar: roxin
+        work: w-roxin-1963
+        year: 1963
+        claim: 德国通说与判例主张区分「已经终了的加重情节」与「尚未完成的实行过程」：只要构成要件实行尚未既遂，后行为人明知并积极利用先行者创造的压制状态共同完成取财，即在其因果贡献范围内成立承继的共同正犯，但严禁把加入前已发生的致伤加重结果归责于后行为人。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 彻底贯彻因果共犯论时，必须警惕全面肯定说导致责任扩张：如果前行为已经全部既遂（哪怕赃物尚未运回窝点），后加入搬运赃物者只能成立掩饰、隐瞒犯罪所得罪而非承继的共犯；在未既遂前中途加入抢劫取财的，也须严格排除对先前轻重伤结果的归责。
+        respondsTo: t2
+
+  - id: dlg-one-sided-complicity-debate
+    title: 暗中帮忙却不让正犯知道：片面共犯能扩展到共同正犯吗？
+    concept: one-sided-complicity
+    jurisdictions: [de, jp, cn]
+    summary: 甲暗中把防盗门插销拔掉，让毫不知情的窃贼乙顺利入室盗窃——通说普遍承认片面帮助犯，但能否进一步承认片面共同正犯或片面教唆？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1963
+        year: 1963
+        claim: 帮助犯的处罚根据在于单向因果促进正犯法益侵害，因此即便正犯毫不知情，暗中提供物理助力的「片面帮助犯」完全符合因果共犯论；但共同正犯要求双方基于共同决意相互分担「功能性行为支配」，缺乏双向意思联络绝不能成立片面共同正犯。
+      - id: t2
+        scholar: hirano
+        work: w-hirano-1975
+        year: 1975
+        claim: 承认片面帮助犯已成为日、德、中三国刑法学通说，因为客观上帮助行为确实提升了正犯法益侵害的现实危险；至于片面教唆，既然教唆本质上是引起他人犯意，被教唆者只要客观上接受了暗中诱导的刺激，在间接正犯之外也存在讨论片面教唆的理论空间，但共同正犯仍须严守双向意思联络。
+        respondsTo: t1
+      - id: t3
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 我国刑法学界同样通说肯定片面帮助犯、否定片面共同正犯：因为共同正犯适用「部分实行全部责任」，若对方根本不知道你的存在，单凭你一厢情愿的暗中配合就将对方全部行为归责于你，显然突破了共同犯罪的实质界限。
+        respondsTo: t2
+
+  - id: dlg-crime-number-debate
+    title: 一罪与数罪的根本标尺：行为标准、法益标准还是构成要件标准？
+    concept: crime-number
+    jurisdictions: [jp, cn]
+    summary: 一枪打死两人、或为诈骗而伪造国家机关公文——区分一罪与数罪的核心标准是什么？牵连犯应当保留还是废除？
+    turns:
+      - id: t1
+        scholar: ono-seiichiro
+        work: w-ono-1953
+        year: 1953
+        claim: 构成要件是刑法评价犯罪类型的定型模板，因此区分一罪与数罪最稳妥的标尺是「构成要件标准说」：一次符合一个构成要件为一罪，数次符合数个构成要件为数罪，再结合想象竞合与吸收关系调节量刑。
+      - id: t2
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 我国刑法总则并未明文规定「牵连犯从一重处断」，实务却动辄以宽泛的牵连犯把手段行为与目的行为打包为一罪，导致大量本应数罪并罚的重罪被轻纵！应当大力限缩乃至废除牵连犯概念，凡实施数个独立危害行为触犯数罪且法律未明文吸收的，原则上实行数罪并罚。
+        respondsTo: t1
+      - id: t3
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 牵连犯虽然不宜随意扩张，但在类型化的高度伴随行为（如伪造少量凭证专门用于实施特定诈骗）中，若一律机械数罪并罚有时会导致刑罚过重；更合理的做法是严格限定牵连关系的「类型性通常伴随标准」，并与法条竞合、想象竞合清晰分流。
+        respondsTo: t2
+
+  - id: dlg-limitation-debate
+    title: 追诉时效的正当根据与「不受追诉期限限制」的溯及边界
+    concept: limitation
+    jurisdictions: [de, cn]
+    summary: 时隔二十余年才破获的旧案，刑法为何原则上放弃追诉？当新法延长追诉时效时，能否适用于尚未过期的旧案？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 追诉时效兼具实体法与程序法双重根据：一方面，随着漫长岁月流逝，社会对旧案的规范震惊逐渐平息、行为人往往已回归正常生活，一般预防与特别预防的刑罚必要性大幅消退；另一方面，证据随时间灭失也会增加错案风险。
+      - id: t2
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 我国 1997 年刑法第 88 条扩大了「不受追诉期限限制」的范围（涵盖立案侦查逃避以及被害人控告应立案未立案情形）。按照从旧兼从轻原则，对于 1997 年之前发生、已按 1979 年刑法规定超过追诉时效的旧案，绝不能溯及适用新法重启追诉。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2012
+        year: 2012
+        claim: 实务中最易争议的是追诉时效起算与法定最高刑档次的挂钩：确定追诉期限所依据的「法定最高刑」，必须是与行为人所实施具体罪行实际对应的量刑幅度法定最高刑，而不能不加区分地一律按该条文最高一档（如无期徒刑）计算，以免变相架空追诉时效制度。
+        respondsTo: t2
+
+  - id: dlg-appropriation-intent-debate
+    title: 偷偷开走别人豪车兜风后完好归还：非法占有目的不可或缺吗？
+    concept: appropriation-intent
+    jurisdictions: [de, jp, cn]
+    summary: 如果只是为了兜风或恶作剧暂用他人财物后迅速归还（使用盗窃），或者偷走手机当场砸毁，为何不构成盗窃罪？
+    turns:
+      - id: t1
+        scholar: mezger
+        work: w-mezger-1931
+        year: 1931
+        claim: 盗窃罪是典型的目的犯，除故意外必须具备超过客观行为的「非法占有目的」（包含永久排除权利人意思 + 遵从财物经济用途加以利用的利用意思），正是这一主观不法要素划清了盗窃罪与不可罚的使用盗窃及故意毁坏财物罪。
+      - id: t2
+        scholar: hirano
+        work: w-hirano-1972
+        year: 1972
+        claim: 现代理论对「利用意思」进行了适度缓和：不仅包括按财物固有用途使用、消费、处分，只要行为人打算获取财物所附带的经济价值或效用即足以满足利用意思；而纯粹为了毁损泄愤将他人财物偷出砸毁的，因完全欠缺利用意思，仅成立故意毁坏财物罪。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 我国刑法虽未在盗窃罪条文中明文写出「以非法占有为目的」，但基于体系解释它是不成文的必备主观要件。对使用盗窃应当实质判断：短时借用完好归还且未实质损耗价值的不构成本罪；但擅自开走汽车长期占有导致巨大折旧、或用后随意丢弃不顾权利人能否找回的，已具备排除意思，应以盗窃罪论处。
+        respondsTo: t2
+
+  - id: dlg-property-loss-debate
+    title: 夸大疗效按市场价卖普通保健品、或黑吃黑骗取赌资：诈骗罪要求「整体财产损失」吗？
+    concept: property-loss
+    jurisdictions: [de, jp, cn]
+    summary: 受骗人付出了金钱，却获得了市场价值相当的商品——诈骗罪保护的是「个别财产的处分自由」还是「整体财产的客观减损」？
+    turns:
+      - id: t1
+        scholar: roxin
+        work: w-roxin-1970
+        year: 1970
+        claim: 德国刑法第 263 条明确要求造成「财产损害（Vermögensschaden）」，因此通说采整体财产说：原则上比较受骗人处分前后的整体财产价值差额；但在「目的落空说」下，如果商品对买方而言完全无法实现交易预设的特定用途，即便名义上值市价，仍可肯定存在实质财产损失。
+      - id: t2
+        scholar: yamaguchi
+        work: w-yamaguchi-2001
+        year: 2001
+        claim: 日本刑法第 246 条未明文规定财产损害要件，通说与判例倾向「个别财产说」：只要行为人使用欺骗手段使被害人丧失了特定财物的占有（即便给了表面等价物，只要被害人知情绝不会交付），即已构成诈骗罪，以避免将交易欺诈彻底放纵。
+        respondsTo: t1
+      - id: t3
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 我国应当结合交易目的实行实质的个别财产损失判断：对于单纯商业广告吹嘘但提供了完全合用等价商品的，宜留给民法撤销与行政处罚；但对于「黑吃黑」骗取赌资、行贿款等不法原因给付物，基于刑法违法相对性与禁止私力掠夺，仍应肯定成立诈骗罪。
+        respondsTo: t2
+
+  - id: dlg-bribery-benefit-debate
+    title: 官员「事后受财」与「感情投资」：受贿罪「为他人谋取利益」究竟是客观要件还是主观要素？
+    concept: bribery-benefit
+    jurisdictions: [cn]
+    summary: 履职时完全秉公办事、事前毫无约定，事后对方送来重礼表达感谢；或者商人常年给官员送礼「提前烧香」但暂未提具体请托——是否构成受贿罪？
+    turns:
+      - id: t1
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 如果把「为他人谋取利益」理解成必须客观上已经为请托人谋得实利，就放纵了大量「收钱不办事」和「先收钱后办事」的权钱交易！其实「为他人谋取利益」本质上只是「承诺或意图以职务行为作为收受财物对价」的主观/行为表示要件，只要明知对方意在换取职务照顾而收财，即已侵害不可收买性。
+      - id: t2
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 尽管「承诺谋利」即可满足要件，但绝不能将「为他人谋取利益」彻底虚置！对于事前毫无约定、履职完全合法公正、退休或事后才突然收受的财物，以及没有任何具体职务请托关联的纯粹情感礼尚往来，必须严审是否存在真实的权钱对价，避免将党纪违纪一概升格为受贿罪。
+        respondsTo: t1
+      - id: t3
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 2016 年两高《贪污贿赂解释》第 13 条确立了精细的实务口径：履职时未收财但事后基于该履职事由收受的构成受贿；国家工作人员收受具有上下级关系下属或行政管理对象财物价值三万元以上、可能影响职权行使的，依法视为承诺为他人谋取利益，在规范廉洁性与罪刑法定间划出可操作边界。
+        respondsTo: t2
+
+  - id: dlg-card-fraud-misuse-debate
+    title: 捡到他人手机通过绑定银行卡转账、或在 ATM 机使用拾得信用卡：盗窃还是信用卡诈骗？
+    concept: card-fraud-misuse
+    jurisdictions: [cn]
+    summary: 1997 年刑法第 196 条第 3 款把「盗窃信用卡并使用」拟制为盗窃罪，却让「拾得信用卡在 ATM 机取款」与「窃取手机微信转账」陷入持续争鸣。
+    turns:
+      - id: t1
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 机器不可能陷入认识错误！因此拾得他人信用卡在 ATM 机取款，在纯教义学上本是打破银行占有的盗窃行为；但鉴于我国 2009 年两高《妨害信用卡管理解释》已明确将拾得信用卡并在 ATM 机使用解释为「冒用他人信用卡」，实务按信用卡诈骗罪处理，而窃取手机秘密操作微信、支付宝绑定的银行卡转账则应严格回归盗窃罪。
+      - id: t2
+        scholar: liu-mingxiang
+        work: w-liu-mingxiang-2000
+        year: 2001
+        claim: 立法者在刑法第 196 条使用「冒用」一词本来就不限于面对自然人柜员，而是包括向发卡行电子验证系统冒充持卡人身份发出支付指令；不过通过拾得或窃取手机直接操作微信零钱、支付宝余额或快捷支付，由于完全未出示实体信用卡信息且多系秘密划转，与传统信用卡冒用有别，实务主流已统一认定为盗窃罪。
+        respondsTo: t1
+      - id: t3
+        scholar: che-hao
+        work: che-ziwodaze
+        year: 2015
+        claim: 解决数字支付时代盗窃罪与信用卡诈骗罪混乱的治本之道，在于明确区隔「无权输入凭证秘密转移电子资金（盗窃/计算机诈骗）」与「面对自然人冒充持卡人骗取处分（信用卡诈骗）」，避免同一手机密码转账因资金来源是零钱还是绑卡而出现悬殊定罪差异。
+        respondsTo: t2
+
+  - id: dlg-rights-exercise-debate
+    title: 债权人用恐吓、扣人或举报隐私方式讨要合法到期债务：成立敲诈勒索罪吗？
+    concept: rights-exercise
+    jurisdictions: [de, jp, cn]
+    summary: 欠债还钱天经地义，但讨债人以威胁曝光商业秘密、打砸财物或索要远超本息的高额违约金施压，罪与非罪的红线划在哪里？
+    turns:
+      - id: t1
+        scholar: hirano
+        work: w-hirano-1972
+        year: 1972
+        claim: 日本早期判例曾以整体财产无损失为由否认合法索债成立恐吓罪，但后来最高裁判例明确转向：即便享有合法到期债权，只要采取超出社会相当性容忍限度的暴力或严重胁迫手段索债，就同样破坏了通过正当程序实现债权的财产秩序，原则上成立恐吓罪。
+      - id: t2
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 应当严格区分「正当债权数额内」与「超出正当债权部分」：在合法到期债权范围内使用轻微不当施压（如扬言向亲友单位曝光欠债）的，因缺乏非法占有目的与财产损失，不构成敲诈勒索罪（暴力伤人或非法拘禁的另按人身罪论处）；但借真实债权顺势漫天要价、敲诈远超合理损失的巨额赔偿的，就超出部分构成敲诈勒索罪。
+        respondsTo: t1
+      - id: t3
+        scholar: che-hao
+        work: che-beihairentongyi
+        year: 2017
+        claim: 在消费维权、工程结算与拆迁谈判中，必须给普通公民留出正常的谈判博弈空间：不能因为消费者索赔金额高于法定三倍赔偿、或提出「不解决就向市监局举报和媒体曝光」，就草率将其打成敲诈勒索罪——唯有编造虚假事实或以完全无关的恶意人身威胁强行勒索巨款，才进入刑法射程。
+        respondsTo: t2
+
+  - id: dlg-misappropriation-debate
+    title: 挪用公款「挪而未用」与「公款公用」：挪用公款罪的实行行为边界
+    concept: misappropriation
+    jurisdictions: [cn]
+    summary: 官员擅自把公款划到自己控制的账户但尚未实际花出去（挪而未用），或者国有单位领导个人决定将公款借给其他民营企业经营，是否构成本罪？
+    turns:
+      - id: t1
+        scholar: zhang-mingkai
+        work: w-zhang-2009
+        year: 2009
+        claim: 挪用公款罪是「挪」与「用」结合的复合行为：仅仅将公款从单位账户转入个人控制账户而尚未实际投入营利活动、非法活动或个人消费（「挪而未用」）的，因尚未现实制造公款使用权丧失的实质风险，只能停留在挪用公款未遂阶段，不能径行认定既遂。
+      - id: t2
+        scholar: chen-xingliang
+        work: chen-jiaoyixingfaxue
+        year: 2010
+        claim: 围绕「归个人使用」的界定，2002 年全国人大常委会立法解释确立了三条清晰标尺：将公款供本人、亲友或其他自然人使用的，以个人名义将公款供其他单位使用的，以及个人决定以单位名义将公款供其他单位使用且「谋取个人利益」的——这彻底厘清了「公款公用」与「归个人使用」的实务难题。
+        respondsTo: t1
+      - id: t3
+        scholar: zhou-guangquan
+        work: zhou-xingweixu
+        year: 2015
+        claim: 对于「挪而未用」，若资金已被转入个人控制账户长达三个月以上且处于随时可供个人支配的脱离单位监管状态，实务中存在肯定已实际控制使用权的观点；但从法益侵害实质看，区分挪用目的（营利/非法活动/超期未还）并严格审查是否已开启实质使用风险，更契合罪刑相适应原则。
+        respondsTo: t2
