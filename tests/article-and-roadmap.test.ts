@@ -61,12 +61,14 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues; all 61 flagship core crimes have >=3 structured elements
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues; all 61 flagship core crimes & all 154 crimes in Ch.1,2,4,5,8,9 have >=3 structured elements
     expect(db.crimes.length).toBe(448);
     expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(45);
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
     expect(coreCrimes.length).toBeGreaterThanOrEqual(61);
     expect(coreCrimes.every((c) => c.elements.length >= 3)).toBe(true);
+    const fullChapters = new Set(["危害国家安全罪", "危害公共安全罪", "侵犯公民人身权利、民主权利罪", "侵犯财产罪", "贪污贿赂罪", "渎职罪"]);
+    expect(db.crimes.filter((c) => fullChapters.has(c.chapter)).every((c) => c.elements.length >= 3)).toBe(true);
     expect(
       db.crimes.every(
         (c) =>
@@ -134,7 +136,7 @@ describe("knowledge-base completeness invariants", () => {
       ),
     ).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
-    expect(db.positions.length).toBeGreaterThanOrEqual(640);
+    expect(db.positions.length).toBeGreaterThanOrEqual(690);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(218);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
