@@ -1,0 +1,311 @@
+# 5 张总论与前沿教义学二维学术光谱扩充（总计达 20 张交互式学术光谱）
+spectra:
+  # ==================== 16. 责任的本质与答责性光谱 ====================
+  - id: sp-culpability
+    title: 责任的本质与答责性光谱
+    concept: culpability-essence
+    description: 横轴刻画责任判断从「心理事实」走向「规范评价」的演进，纵轴对比责任根据究竟锚定「道义非难」还是「预防功能」。
+    axes:
+      - id: x
+        label: 责任结构演进
+        left: 心理事实（故意/过失即责任）
+        right: 纯粹规范评价（非难可能性）
+      - id: y
+        label: 责任根基取向
+        left: 道义自由意志与人格伦理非难
+        right: 刑事政策与社会预防功能
+    placements:
+      - entity: scholar:liszt
+        x: 0.14
+        y: 0.72
+        year: 1882
+        rationale: 古典心理责任论代表，将故意与过失归为心理事实联系，但在刑罚目的上高度强调特别预防与社会防卫。
+      - entity: scholar:beling
+        x: 0.12
+        y: 0.28
+        year: 1906
+        rationale: 坚守古典三阶层客观不法与主观心理责任分工，立足古典报应与法治国自由保障。
+      - entity: scholar:frank
+        x: 0.56
+        y: 0.34
+        year: 1907
+        rationale: 规范责任论奠基人，以「可非难性」与正常附随情状（期待可能性）突破心理事实局限。
+      - entity: scholar:welzel
+        x: 0.84
+        y: 0.22
+        year: 1939
+        rationale: 彻底剥离故意与过失至构成要件，构建以「能够另行行为」为核心的纯粹规范道义责任论。
+      - entity: scholar:otsuka
+        x: 0.78
+        y: 0.30
+        year: 1963
+        rationale: 提倡人格责任论，兼顾行为责任与背后长期形成的人格态度，高度肯定超法规期待可能性。
+      - entity: scholar:roxin
+        x: 0.88
+        y: 0.70
+        year: 1970
+        rationale: 将第三阶层重构为「答责性 = 狭义罪责 + 预防必要性」，以罪责为刑罚上限、以预防必要性决定免责空间。
+      - entity: scholar:jakobs
+        x: 0.94
+        y: 0.94
+        year: 1976
+        rationale: 彻底的功能责任论：放弃经验上无法证明的自由意志，完全依积极一般预防（规范信赖维护）界定罪责。
+      - entity: scholar:moore
+        x: 0.80
+        y: 0.12
+        year: 1997
+        rationale: 英美道德实在论报应主义大师，坚定主张刑事责任源于道德上的应受谴责性，反对任何预防工具化。
+      - entity: scholar:hart
+        x: 0.74
+        y: 0.54
+        year: 1963
+        rationale: 提出「公平机会（fair opportunity to conform）」责任原则，既拒绝纯功利归责，也摆脱形而上学自由意志争论。
+      - entity: scholar:zhang-mingkai
+        x: 0.82
+        y: 0.56
+        year: 2012
+        rationale: 采规范责任论与相对报应限度，强调在两阶层体系的责任层全面检验故意/过失责任、违法性认识可能性与期待可能性。
+
+  # ==================== 17. 过失犯构造与允许风险光谱 ====================
+  - id: sp-negligence-risk
+    title: 过失犯构造与允许风险光谱
+    concept: negligence-structure
+    description: 比较中外学者在过失犯不法核心（结果预见 vs 客观归责）以及注意能力基准（一般人客观标准 vs 行为人个人能力标准）上的分野。
+    axes:
+      - id: x
+        label: 过失不法重心
+        left: 旧过失论（结果惹起与预见可能）
+        right: 客观归责与允许风险/信赖原则
+      - id: y
+        label: 注意能力判断基准
+        left: 行为人本人能力为主（主观标准）
+        right: 社会一般人标准为主（客观标准）
+    placements:
+      - entity: scholar:mezger
+        x: 0.16
+        y: 0.34
+        year: 1931
+        rationale: 新古典体系下的旧过失论代表，过失主要位于责任层，侧重审查行为人本人是否本能预见结果。
+      - entity: scholar:welzel
+        x: 0.64
+        y: 0.80
+        year: 1939
+        rationale: 开创社会相当性与新过失论，将「违反社会一般客观注意义务」前移至构成要件层，大幅限缩现代交通与医疗过失。
+      - entity: scholar:roxin
+        x: 0.90
+        y: 0.74
+        year: 1970
+        rationale: 以客观归责统一重构过失不法（制造并实现不被允许的风险），再在第三阶层答责性顾及行为人个人特别欠缺。
+      - entity: scholar:frisch
+        x: 0.86
+        y: 0.84
+        year: 1988
+        rationale: 强调「不被允许的风险制造」本身即是规范违反的过失构成要件行为，高度客观化界定注意义务边界。
+      - entity: scholar:puppe
+        x: 0.82
+        y: 0.78
+        year: 1980
+        rationale: 严审过失中的合义务替代行为与因果律，反对以风险升高理论放宽结果归责。
+      - entity: scholar:dando
+        x: 0.58
+        y: 0.72
+        year: 1957
+        rationale: 日本新过失论与基准行为说代表，肯定结果回避义务与信赖原则在过失犯罪中的核心出罪功能。
+      - entity: scholar:yamaguchi
+        x: 0.70
+        y: 0.62
+        year: 2001
+        rationale: 立足结果无价值论与危险现实化说，要求在结果回避可能性与客观因果流程两个层面严密限定过失归责。
+      - entity: scholar:zhou-guangquan
+        x: 0.84
+        y: 0.76
+        year: 2015
+        rationale: 在中国积极引入新过失论、信赖原则与客观归责，主张在分工高度细化的生产事故与医疗案件中合理切割责任。
+      - entity: scholar:glanville-williams
+        x: 0.36
+        y: 0.22
+        year: 1953
+        rationale: 英美主观主义先驱，警惕以客观标准处罚未实际意识到风险的普通疏忽（negligence），强调真正重罪须以主观认识为前提。
+      - entity: scholar:ashworth
+        x: 0.44
+        y: 0.28
+        year: 1993
+        rationale: 肯定英国 R v G 确立的主观鲁莽标准，对客观重大过失致死（gross negligence manslaughter）主张严守公平通知底线。
+
+  # ==================== 18. 禁止错误与原因自由行为光谱 ====================
+  - id: sp-mistake-law-alic
+    title: 禁止错误与原因自由行为光谱
+    concept: mistake-of-law
+    description: 聚焦责任主义的两大高压测试场：违法性认识错误如何处理（故意说 vs 责任说），以及自陷醉酒的原因自由行为应采构成要件模式还是严格限缩。
+    axes:
+      - id: x
+        label: 违法性认识体系定位
+        left: 故意说（不知法阻却故意）
+        right: 责任说（仅不可避免时免责）
+      - id: y
+        label: 原因自由行为归责松紧
+        left: 严守同时存在原则（审慎限缩）
+        right: 构成要件 / 例外模式肯定追责
+    placements:
+      - entity: scholar:mezger
+        x: 0.16
+        y: 0.54
+        year: 1931
+        rationale: 传统故意说代表，主张现实违法性认识属于故意不可分割的组成部分。
+      - entity: scholar:welzel
+        x: 0.90
+        y: 0.66
+        year: 1939
+        rationale: 严格责任说奠基人，将违法性认识彻底划归第三阶层，使禁止错误仅在不可避免时免责。
+      - entity: scholar:roxin
+        x: 0.80
+        y: 0.26
+        year: 1970
+        rationale: 支持责任说与法效果限制责任说，但在原因自由行为上深刻质疑构成要件模式扩张实行行为边界，呼吁恪守罪刑法定。
+      - entity: scholar:yamaguchi
+        x: 0.72
+        y: 0.74
+        year: 2001
+        rationale: 兼顾责任主义与处罚必要性，通过「利用自己无责任能力状态作为道具」的构成要件模式证立原因自由行为可罚性。
+      - entity: scholar:huang-rongjian
+        x: 0.28
+        y: 0.22
+        year: 2003
+        rationale: 从彻底罪刑法定与责任主义立场出发，对原因自由行为的构成要件模式与例外模式均提出犀利批判。
+      - entity: scholar:lin-yuxiong
+        x: 0.78
+        y: 0.64
+        year: 2006
+        rationale: 结合台湾地区刑法第 19 条第 3 款立法明文与德国实务，系统整理原因自由行为的例外模式与构成要件模式边界。
+      - entity: scholar:zhang-mingkai
+        x: 0.74
+        y: 0.68
+        year: 2012
+        rationale: 在中国刑法框架下支持违法性认识可能性归入责任层，同时主张结合刑法第 18 条第 4 款与责任主义区分病理性醉酒与原因自由行为。
+      - entity: scholar:ashworth
+        x: 0.86
+        y: 0.72
+        year: 1993
+        rationale: 分析普通法「不知法不免责」的严苛传统与 Majewski 案对自愿醉酒区分特定意图与基本意图的实用折中。
+      - entity: scholar:fletcher
+        x: 0.66
+        y: 0.38
+        year: 1978
+        rationale: 批评普通法盲目坚持不知法不免责与机械处罚自愿醉酒，呼吁引入大陆法系的「可避免禁止错误」与规范免责框架。
+
+  # ==================== 19. 单位（法人）犯罪与组织体责任光谱 ====================
+  - id: sp-corporate-liability
+    title: 单位犯罪与组织体责任光谱
+    concept: corporate-liability
+    description: 比较六法域与学界在法人刑事主体资格、归责模型（代位/同一视 vs 组织体责任）以及刑事合规实体出罪功能上的核心分歧。
+    axes:
+      - id: x
+        label: 法人归责模式
+        left: 否定法人刑责 / 仅自然人代位归责
+        right: 独立组织体责任（制度与文化过错）
+      - id: y
+        label: 刑事合规制度功能
+        left: 仅作程序不起诉或量刑酌减
+        right: 实体法构成要件/责任出罪防火墙
+    placements:
+      - entity: scholar:jakobs
+        x: 0.16
+        y: 0.24
+        year: 1983
+        rationale: 坚守德国传统「社团不能犯罪」立场，主张以行政秩序罚（OWiG § 30）而非刑法罪责处理企业违法。
+      - entity: scholar:schuenemann
+        x: 0.80
+        y: 0.82
+        year: 1971
+        rationale: 深入研究企业内部监督者保证人地位与组织结构缺陷，推动现代欧洲企业组织责任与合规出罪教义学。
+      - entity: scholar:ashworth
+        x: 0.76
+        y: 0.70
+        year: 2007
+        rationale: 批判传统同一视原则纵容大型跨国公司，肯定英国 2007 年《企业过失杀人法》与 2010 年《反贿赂法》「充分预防程序」实体抗辩。
+      - entity: scholar:li-hong
+        x: 0.88
+        y: 0.78
+        year: 2012
+        rationale: 我国系统倡导「组织体责任论」的代表学者，主张单位犯罪不应依附自然人共同决策，而应审查企业自身组织制度与监督失灵。
+      - entity: scholar:chen-xingliang
+        x: 0.78
+        y: 0.86
+        year: 2021
+        rationale: 明确区分事前合规的实体出罪机能与事后合规的程序激励机能，主张借组织体责任论激活有效事前合规的出罪效力。
+      - entity: scholar:zhou-guangquan
+        x: 0.72
+        y: 0.74
+        year: 2021
+        rationale: 主张在涉案企业合规改革中兼顾实质合规验收与罪刑法定，防止「纸面合规」架空刑罚一般预防。
+      - entity: scholar:che-hao
+        x: 0.82
+        y: 0.80
+        year: 2022
+        rationale: 主张以客观归责与组织防线区分企业行为与员工个人越轨行为，为建立真实合规制度的民营企业构筑清晰刑责防火墙。
+      - entity: scholar:zhang-mingkai
+        x: 0.54
+        y: 0.44
+        year: 2021
+        rationale: 强调我国刑法第 30–31 条的法定文本界限，主张审慎协调单位犯罪两罚制与涉案企业合规不起诉的平等适用原则。
+
+  # ==================== 20. 人身与性犯罪保护法益光谱 ====================
+  - id: sp-personal-autonomy
+    title: 人身与性法益自主权光谱
+    concept: consented-injury
+    description: 围绕同意的伤害、参与自杀、婚内强奸、欺骗同意与隔空猥亵，定位学者在「个人自我决定权」与「公共伦理/家长主义保护」之间的坐标。
+    axes:
+      - id: x
+        label: 被害人自主权边界
+        left: 强家长主义与善良风俗限制
+        right: 高度尊重个人自我决定权
+      - id: y
+        label: 构成要件保护重心
+        left: 侧重传统物理接触与形式暴力
+        right: 扩展涵盖心理胁迫、欺骗与网络隔空侵害
+    placements:
+      - entity: scholar:devlin
+        x: 0.12
+        y: 0.24
+        year: 1965
+        rationale: 法律道德主义经典代表，主张社会共同道德底线构成刑法正当限制成年人私密自愿行为的理由。
+      - entity: scholar:hart
+        x: 0.86
+        y: 0.46
+        year: 1963
+        rationale: 在哈特—德夫林论战中捍卫密尔伤害原则，反对刑法以纯粹社会道德厌恶干预无害他人的成年人自愿决定。
+      - entity: scholar:feinberg
+        x: 0.82
+        y: 0.58
+        year: 1984
+        rationale: 系统提出「软家长主义（soft paternalism）」：唯有当同意并非真正自愿（如受骗、胁迫或缺乏判断能力）时，国家方可介入。
+      - entity: scholar:roxin
+        x: 0.78
+        y: 0.62
+        year: 1970
+        rationale: 主张有效被害人承诺统一排除第一阶层构成要件，支持以被害人自我答责界定参与自杀边界，但在重伤生命处分上守住伦理红线。
+      - entity: scholar:che-hao
+        x: 0.76
+        y: 0.72
+        year: 2017
+        rationale: 深入阐述被害人同意中的「法益关系错误说」，精准区分动摇法益处分核心的欺骗（同意无效）与单纯动机欺骗（同意有效）。
+      - entity: scholar:zhang-mingkai
+        x: 0.64
+        y: 0.84
+        year: 2016
+        rationale: 主张强奸罪与强制猥亵罪保护现代意义上的性自主决定权，支持婚内强奸入罪与网络隔空胁迫猥亵实质解释为实行行为。
+      - entity: scholar:wang-huangyu
+        x: 0.68
+        y: 0.76
+        year: 2014
+        rationale: 在医疗承诺、性自主权与家庭暴力防卫领域，主张结合弱势群体处境与「积极同意」标准重塑人身法益保护。
+      - entity: scholar:simester
+        x: 0.70
+        y: 0.70
+        year: 2000
+        rationale: 立足英国 2003 年《性犯罪法》第 74–76 条，系统辨析欺骗性质/身份如何否定性同意效力，以及重伤同意的公共利益界限。
+      - entity: scholar:duff
+        x: 0.62
+        y: 0.66
+        year: 1996
+        rationale: 反思 R v Brown 案的过度道德主义倾向，主张限制伤害同意的正当依据应聚焦于防止严重永久性残害与人身剥削。
