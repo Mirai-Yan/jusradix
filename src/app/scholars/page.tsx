@@ -40,9 +40,15 @@ export default function ScholarsPage() {
             <p className="text-ink-2">
               收录六大法域 {ix.db.scholars.length} 位代表性刑法学家、{teacherEdgesCount} 条正式师承脉络与 {ix.db.works.length} 部代表著作，点任意学者查看完整师承、代表作与权威来源链接。
             </p>
-            <Link href="/jurisdictions/" className="link text-xs">
-              切换到六个法域总览 →
-            </Link>
+            <div className="flex flex-wrap items-center gap-3 text-xs">
+              <Link href="/practice/?kind=scholar-stance" className="link">
+                大师精细立场自测 →
+              </Link>
+              <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+              <Link href="/jurisdictions/" className="text-ink-3 hover:text-ink hover:underline">
+                六个法域总览 →
+              </Link>
+            </div>
           </div>
         </PageHeader>
       </div>
