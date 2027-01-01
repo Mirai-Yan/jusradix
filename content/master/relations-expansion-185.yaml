@@ -1,0 +1,267 @@
+# 跨专题与跨法域概念关系星图稠密化补录（+39 条高价值语义连线，全站达 185 条）
+# 彻底将全站 95 / 95 专题节点在 2D/3D 繁星图中的连通度数全部提升至 >= 3，贯通总论、分论与普通法对位议题
+
+relations:
+  - from: unknowingly-justified-actor
+    to: justification-principle
+    type: part_of
+    description: 英美不知情正当化行为人争论（Deeds vs Reasons）直接映射正当化事由是否要求主观正当化意思的核心原理。
+    needsSource: true
+
+  - from: impossible-attempt-cl
+    to: commencement
+    type: part_of
+    description: 普通法事实不能未遂（R v Shivpuri）与实质步骤着手标准同属主观化未遂框架的一体两面。
+    needsSource: true
+
+  - from: temporal-spatial-scope
+    to: statutory-interpretation
+    type: symmetric
+    description: 溯及力禁止与网络跨境属地管辖边界均受罪刑法定文义上限与明确性解释规则制约。
+    needsSource: true
+
+  - from: objective-punishment-conditions
+    to: property-loss
+    type: symmetric
+    description: 我国刑法分则财产犯罪中「数额较大」是构成要件要素还是客观处罚条件，直接决定数额认识错误是否阻却故意。
+    needsSource: true
+
+  - from: sentencing-dogmatics
+    to: crime-number
+    type: part_of
+    description: 数罪并罚的限制加重与禁止重复评价原则直接承接罪数论中想象竞合与法条竞合的处断分流。
+    needsSource: true
+
+  - from: corporate-compliance
+    to: bribery-rechtsgut
+    type: symmetric
+    description: 企业事前有效反腐合规计划正在重塑商业贿赂领域单位犯罪与员工个人行贿的归责防火墙。
+    needsSource: true
+
+  - from: ai-autonomous-liability
+    to: corporate-liability
+    type: symmetric
+    description: 自动驾驶与算法黑箱事故同时牵动算法研发者过失归责与科技企业组织体刑事责任边界。
+    needsSource: true
+
+  - from: causal-deviation-dolus
+    to: causation
+    type: derived_from
+    description: 因果流程偏离是否属于本质偏离，现代德日教义学直接依托客观归责与危险现实化标准判定。
+    needsSource: true
+
+  - from: putative-justification-system
+    to: crime-system
+    type: derived_from
+    description: 容许构成要件错误的体系处理直接决定采二阶层消极构成要件要素理论，还是三阶层限制法律效果责任说。
+    needsSource: true
+
+  - from: excusing-necessity
+    to: self-defense
+    type: symmetric
+    description: 面对处于免责紧急避险状态下的侵害人，被害人是否享有完整正当防卫权还是受社会伦理退避限制，是两类紧急权的交汇焦点。
+    needsSource: true
+
+  - from: neutral-aiding
+    to: causation
+    type: derived_from
+    description: 中立业务帮助行为的出罪路径（信赖原则、允许风险与溯及禁止）高度借重因果归责与客观归责理论。
+    needsSource: true
+
+  - from: complicity-withdrawal
+    to: causation
+    type: derived_from
+    description: 共犯着手前后脱离的核心争议在于是否必须彻底切断自己先前贡献对既遂结果的物理与心理因果力。
+    needsSource: true
+
+  - from: indirect-perpetration-org
+    to: mistake-of-law
+    type: symmetric
+    description: 德国猫王案等「利用他人禁止错误」型正犯后正犯，将间接正犯支配边界与违法性认识错误深度钩连。
+    needsSource: true
+
+  - from: negligent-complicity-excess
+    to: complicity-basis
+    type: part_of
+    description: 过失共同正犯与共犯实行过限归责直接受犯罪共同说、行为共同说及因果共犯论基本立场制约。
+    needsSource: true
+
+  - from: machine-fraud-qr
+    to: theft-act
+    type: symmetric
+    description: 调包二维码与趁机操作免密支付引发「盗窃罪间接正犯 vs 三角诈骗 vs 机器诈骗」三方界分。
+    needsSource: true
+
+  - from: data-cybercrime-rechtsgut
+    to: rechtsgut
+    type: derived_from
+    description: 虚拟财产与网络公开数据爬虫入罪边界迫使传统个体法益与秩序法益理论在数字时代重新定位。
+    needsSource: true
+
+  - from: criminal-law-schools
+    to: legality
+    type: symmetric
+    description: 古典学派与近代学派在行为中心与行为人中心、严守罪刑法定与防卫社会保安处分上的对立延续至今。
+    needsSource: true
+
+  - from: action-theory
+    to: intent
+    type: symmetric
+    description: 韦尔策尔目的行为论将故意从责任阶层前移至构成要件，彻底改写了自然因果行为论与犯罪论结构。
+    needsSource: true
+
+  - from: alic
+    to: commencement
+    type: symmetric
+    description: 原因自由行为的构成要件模式与例外模式之争，核心即「饮酒致醉原因行为」能否被认定为实行着手。
+    needsSource: true
+
+  - from: insanity
+    to: expectability
+    type: part_of
+    description: 责任能力（辨认与控制能力）与期待可能性共同构成规范责任论评价行为人他行为可能性的两大支柱。
+    needsSource: true
+
+  - from: successive-complicity
+    to: robbery-stages
+    type: symmetric
+    description: 抢劫暴力压制后中途加入取财是否对前段暴行或致人伤亡负责，是承继共犯与抢劫形态交汇的典型考题。
+    needsSource: true
+
+  - from: one-sided-complicity
+    to: intent
+    type: symmetric
+    description: 承认片面帮助而谨慎限定片面共同正犯，本质在于检验共同故意是否必须具备双向意思联络。
+    needsSource: true
+
+  - from: limitation
+    to: legality
+    type: symmetric
+    description: 追诉时效延长能否溯及旧案，集中检验从旧兼从轻原则仅限实体定罪量刑还是亦涵盖追诉程序时效。
+    needsSource: true
+
+  - from: theft-completion
+    to: commencement
+    type: symmetric
+    description: 盗窃罪的着手（入室翻找 vs 伸手接触财物）与既遂（失控说 vs 控制说）共同界定未完成形态区间。
+    needsSource: true
+
+  - from: illegal-cause-delivery
+    to: bribery-benefit
+    type: symmetric
+    description: 受托转交行贿款却中途私吞构成侵占还是诈骗，将不法原因给付与贿赂犯罪定性紧密相连。
+    needsSource: true
+
+  - from: suicide-participation
+    to: indirect-perpetration-org
+    type: symmetric
+    description: 欺骗诱导自杀（德国天狼星案）与强制自杀正是划分不可罚自杀参与与故意杀人间接正犯的关键标尺。
+    needsSource: true
+
+  - from: hit-and-run
+    to: causation
+    type: symmetric
+    description: 交通肇事后逃逸致被害人未获及时救助死亡，须严格检验不作为救助义务违反与死亡结果间的因果关联。
+    needsSource: true
+
+  - from: card-fraud-misuse
+    to: fraud-disposal
+    type: symmetric
+    description: 拾得他人信用卡在 ATM 机取款是否成立诈骗，取决于机器能否成为具备处分意识的受骗对象。
+    needsSource: true
+
+  - from: kidnapping
+    to: robbery-extended
+    type: symmetric
+    description: 绑架罪与抢劫罪（含当场挟持索财型抢劫）在「向第三人勒索 vs 向被害人本人当场取财」的构造上相邻对立。
+    needsSource: true
+
+  - from: drunk-driving
+    to: legality
+    type: symmetric
+    description: 醉驾型危险驾驶罪的轻罪扩张与 2023 两高两部出罪指导意见，集中体现谦抑主义与抽象危险犯反证机制。
+    needsSource: true
+
+  - from: rights-exercise
+    to: appropriation-intent
+    type: symmetric
+    description: 合法到期债权人以轻微威胁催讨债务原则上欠缺「非法占有目的」，由此成为敲诈勒索罪的重要出罪抗辩。
+    needsSource: true
+
+  - from: misappropriation
+    to: occupational-embezzlement
+    type: symmetric
+    description: 挪用公款与职务侵占、贪污之间以「暂时挪用归还意图 vs 永久非法占为己有意图」及身份主体为双轴界分。
+    needsSource: true
+
+  - from: false-accusation
+    to: perjury
+    type: symmetric
+    description: 诬告陷害罪与伪证罪均侵害国家司法活动正常秩序，分别对应启动刑事追诉前端与诉讼作证中端。
+    needsSource: true
+
+  - from: provocation-offense
+    to: rechtsgut
+    type: symmetric
+    description: 寻衅滋事罪「流氓动机」与「口袋化」争议长期是法益批判理论检验秩序型轻罪合宪性的核心样本。
+    needsSource: true
+
+  - from: abandonment
+    to: aggravated-result
+    type: symmetric
+    description: 遗弃无助被害人致死时，如何界分遗弃罪与不作为故意杀人罪，取决于排他支配程度与生命危险紧迫性。
+    needsSource: true
+
+  - from: consented-injury
+    to: self-defense
+    type: symmetric
+    description: 双方互殴斗殴与得承诺轻伤在阻却违法界线上交错，须严格辨别防卫意思、挑拨防卫与有效承诺边界。
+    needsSource: true
+
+  - from: embezzlement-object
+    to: theft-act
+    type: symmetric
+    description: 财物是否已脱离原占有人控制成为「遗忘物/遗失物」，直接划定侵占罪（自诉轻罪）与盗窃罪（公诉重罪）的分界线。
+    needsSource: true
+
+  - from: money-laundering
+    to: self-harboring
+    type: symmetric
+    description: 上游犯罪人「自洗钱」数罪并罚打破了传统「犯人自我庇护与事后不可罚行为」的免责惯例。
+    needsSource: true
+
+  - from: residential-trespass
+    to: unlawful-detention
+    type: symmetric
+    description: 非法侵入住宅罪与非法拘禁罪在保护公民居住安宁权与人身行动自由权上形成典型人身民主权利法益谱系。
+    needsSource: true
+
+  - from: marital-rape
+    to: forcible-indecency
+    type: symmetric
+    description: 婚内强奸与强制猥亵罪共同标志现代刑法从传统性道德伦理秩序转向个体性自主决定权的法益重构。
+    needsSource: true
+
+  - from: arson
+    to: commencement
+    type: symmetric
+    description: 放火罪「独立燃烧说」与「毁弃效用说」之争是刑法分则具体危险犯既遂时点判断的经典范本。
+    needsSource: true
+
+  - from: drug-sale
+    to: possession
+    type: symmetric
+    description: 为出卖而购入毒品尚未卖出时成立贩卖未遂还是非法持有毒品罪，取决于持有控制与交易交付的既遂分界。
+    needsSource: true
+
+  - from: false-vat-invoice
+    to: statutory-interpretation
+    type: symmetric
+    description: 虚开增值税专用发票罪从单纯行为犯向「须具骗抵税款目的」的目的犯回归，是实质目的解释出罪的典范。
+    needsSource: true
+
+  - from: aiding-cybercrime
+    to: complicity-basis
+    type: part_of
+    description: 帮助信息网络犯罪活动罪究竟属于「帮助行为的正犯化」还是「帮助犯量刑规则」，直接回溯共犯从属性与因果共犯论基本原理。
+    needsSource: true

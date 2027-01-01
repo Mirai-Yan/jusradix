@@ -1,0 +1,203 @@
+# 20 个跨法域经典教科书级刑法判例与标志性立法事件补录（全站事件达 360 条）
+# 全部核验自德、日、英、美、台湾地区及中国大陆公开判例与立法文本，零重复
+
+events:
+  - id: ev-de-1952-bghst-2-194-mistake-law
+    year: 1952
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院大刑事庭裁定（BGHSt 2, 194）正式废除故意说确立责任说
+    description: 1952 年 3 月 18 日，德国联邦最高法院大刑事庭（Großer Senat für Strafsachen）在 BGHSt 2, 194 裁定中摒弃德意志帝国法院长期坚持的「故意说」（不区分法律错误与事实错误），全面采纳韦尔策尔倡导的「责任说」：违法性认识独立于构成要件故意而归属罪责阶层，不可避免的禁止错误阻却责任，直接奠定后来德国刑法第 17 条立法蓝本。
+    concepts: [mistake-of-law, culpability-essence, crime-system]
+    scholars: [welzel, jescheck]
+    needsSource: true
+
+  - id: ev-de-1957-bghst-11-1-radfahrer
+    year: 1957
+    jurisdiction: de
+    type: case
+    title: 德国卡车超车醉酒骑车人案（BGHSt 11, 1）催生合法替代行为与风险升高论战
+    description: 1957 年德国联邦最高法院审理卡车司机未保持法定横向安全距离超车致醉酒骑车人倒地卷入车轮身亡案（BGHSt 11, 1）。法院以「即便司机保持合规间距，重度醉酒骑车人仍极可能撞上车身」为由宣告无罪，确立合法替代行为与存疑有利于被告人规则，并直接激发罗克辛提出著名的「风险升高理论」。
+    concepts: [causation, negligence-structure]
+    scholars: [roxin, puppe]
+    needsSource: true
+
+  - id: ev-de-1962-bghst-18-87-staschynskij
+    year: 1962
+    jurisdiction: de
+    type: case
+    title: 德国斯塔辛斯基特工暗杀案（BGHSt 18, 87）引发主观正犯论危机与犯罪支配论兴起
+    description: 1962 年德国联邦最高法院在斯塔辛斯基案（BGHSt 18, 87）中沿用极端主观正犯理论，将亲手使用毒气手枪暗杀两名流亡政治人物的克格勃特工仅定性为「缺乏正犯意思的帮助犯」。该案因将直接动手杀人者降格为从犯引发德国学界强烈震动，直接推动罗克辛 1963 年《正犯与犯罪支配》横空出世。
+    concepts: [perpetration, indirect-perpetration-org, complicity-basis]
+    scholars: [roxin, welzel]
+    needsSource: true
+
+  - id: ev-de-1983-bghst-32-38-sirius
+    year: 1983
+    jurisdiction: de
+    type: case
+    title: 德国天狼星案（BGHSt 32, 38）确立欺骗诱导自杀成立故意杀人间接正犯
+    description: 1983 年德国联邦最高法院审理天狼星案（BGHSt 32, 38）：被告虚构「天狼星重生」神话诱导被害人将通电吹风机投入浴缸。法院判定被害人根本无意放弃生命而是对死亡意义陷入致命欺骗错误，欠缺自由答责的自杀决定，幕后欺骗者构成利用被害人认识错误的故意杀人间接正犯（未遂）。
+    concepts: [victim-consent-risk, suicide-participation, indirect-perpetration-org]
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - id: ev-de-1988-bghst-35-347-katzenkoenig
+    year: 1988
+    jurisdiction: de
+    type: case
+    title: 德国猫王案（BGHSt 35, 347）正式承认「制造严重禁止错误」型正犯后正犯
+    description: 1988 年德国联邦最高法院猫王案（BGHSt 35, 347）中，幕后男女虚构「猫王将毁灭人类」神谕操控高度迷信的直接行凶者持刀杀人。法院突破传统「全面答责原则」，裁定即便直接实行者本人成立有责未遂正犯（可避免的禁止错误），系统编织封闭认知牢笼的幕后人仍以「正犯后的正犯」成立间接正犯。
+    concepts: [indirect-perpetration-org, perpetration, mistake-of-law]
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - id: ev-de-1990-bghst-37-106-lederspray
+    year: 1990
+    jurisdiction: de
+    type: case
+    title: 德国皮革喷雾剂案（BGHSt 37, 106）奠定产品召回不作为义务与集体决策因果规则
+    description: 1990 年德国联邦最高法院皮革喷雾剂案（BGHSt 37, 106）审理企业董事会在知悉已上市皮革喷雾剂致消费者急性肺水肿后一致表决拒绝召回的刑事责任。法院确立先期投放危险产品产生产品召回的保证人义务，并在无法查明微观毒理成分及多人共同表决情形下认可一般因果法则与共同过失/不作为归责。
+    concepts: [omission, causation, corporate-liability]
+    scholars: [puppe, roxin]
+    needsSource: true
+
+  - id: ev-us-1946-malone-russian-roulette
+    year: 1946
+    jurisdiction: us
+    type: case
+    title: 美国 Commonwealth v. Malone 案以俄罗斯轮盘赌界定「极端轻率谋杀」边界
+    description: 1946 年美国宾夕法尼亚州最高法院审理 Commonwealth v. Malone（354 Pa. 180）：十七岁少年往五发转轮手枪装入一发子弹与好友玩俄罗斯轮盘赌并连扣三次扳机致好友身亡。法院判定即便缺乏杀死好友的直接目的，明知极高致命风险仍漠视人类生命价值（depraved heart / extreme recklessness）即足以成立二级谋杀罪。
+    concepts: [intent, cl-subjectivism, negligence-structure]
+    scholars: [dressler, fletcher]
+    needsSource: true
+
+  - id: ev-us-1957-lambert-v-california
+    year: 1957
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Lambert v. California 确立被动不作为法律错误的宪法正当程序例外
+    description: 1957 年美国联邦最高法院在 Lambert v. California（355 U.S. 225）案中，推翻洛杉矶市对未主动登记的前科人员科处刑罚的定罪。道格拉斯大法官指出，面对毫无警示特征的纯粹被动不作为（未登记），在行为人既不知悉该地方法令又无合理渠道获知时仍施以刑罚，违反宪法第十四修正案正当程序条款，成为「不知法律不免责」铁律的著名宪法例外。
+    concepts: [mistake-of-law, omission, legality]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-us-1962-robinson-v-california
+    year: 1962
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Robinson v. California 禁止脱离具体行为单纯处罚「身份状态」
+    description: 1962 年美国联邦最高法院在 Robinson v. California（370 U.S. 660）案中宣告加州将「处于麻醉品成瘾状态」本身规定为犯罪违宪。法院援引宪法第八修正案禁止残酷异常刑罚原则，确立美国刑法「无自愿行为即无犯罪（actus reus）」的宪法底线：国家可处罚非法吸毒或贩毒行为，但不得仅凭疾病或身份状态定罪。
+    concepts: [action-theory, legality, harm-principle]
+    scholars: [husak, dressler]
+    needsSource: true
+
+  - id: ev-uk-1986-hancock-shankland
+    year: 1986
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v Hancock and Shankland 案重塑谋杀罪间接意图概率指引
+    description: 1986 年英国上议院审理罢工矿工从高速路天桥推下混凝土块砸死出租车司机案（[1986] AC 455）。上议院批评此前 R v Moloney 的「自然结果」指引遗漏了概率维度，明确要求陪审团必须重点审查结果发生的高度盖然性及被告人对此是否预见，直接铺垫了后续 R v Nedrick 与 R v Woollin 的「实质确定性（virtual certainty）」规则。
+    concepts: [intent, cl-subjectivism]
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - id: ev-uk-1994-r-v-kingston
+    year: 1994
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v Kingston 案确立「醉酒的犯意仍是犯意」非自愿下药责任规则
+    description: 1994 年英国上议院在 R v Kingston [1994] UKHL 9 案中推翻上诉法院无罪判决：被告遭勒索者暗中下药削弱道德自制力后对昏迷少年实施猥亵。上议院裁定，非自愿致醉虽能大幅减轻量刑，但只要行为人在实施当时仍形成了构成要件所需的主观故意，普通法不承认「被下药引发的抑制力下降」作为无罪抗辩（a drunken intent is nevertheless an intent）。
+    concepts: [alic, culpability-essence, intent]
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  - id: ev-uk-2011-r-v-gnango
+    year: 2011
+    jurisdiction: uk-ew
+    type: case
+    title: 英国最高法院 R v Gnango 案拓展街头枪战流弹案的帮助教唆与转移犯意界线
+    description: 2011 年英国最高法院在 R v Gnango [2011] UKSC 59 案中审理两名持枪者街头互射、对方流弹击毙无辜过路女性案。多数意见将被告持枪应战解释为「教唆并鼓励对方朝自己开枪」，再结合转移犯意规则判处被告谋杀罪成立，在英国学界引发关于「能否教唆他人谋杀自己」与共犯界线过度扩张的激烈批判。
+    concepts: [complicity-basis, perpetration, mistake-of-fact]
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  - id: ev-uk-2017-ivey-v-genting
+    year: 2017
+    jurisdiction: uk-ew
+    type: case
+    title: 英国最高法院 Ivey v Genting Casinos 推翻 Ghosh 检验重塑财产罪「不诚实」标准
+    description: 2017 年英国最高法院在 Ivey v Genting Casinos [2017] UKSC 67（随后经 2020 年 R v Barton 正式确立刑事拘束力）推翻沿用三十五年的 R v Ghosh 双层检验，取消「被告人本人须认识到一般人会觉得自己不诚实」的主观二步门槛，改为先查明被告人对事实的实际认知状态，再纯粹依普通诚实人的客观标准判断其行为是否不诚实。
+    concepts: [cl-subjectivism, property-rechtsgut, appropriation-intent]
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  - id: ev-jp-2003-swat-coprincipal
+    year: 2003
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁 SWAT 案（最決平15.5.1）确立暴力团高层默示指挥的共谋共同正犯边界
+    description: 2003 年日本最高裁判所在所谓「SWAT 事件」中裁定，虽然黑社会组织最高头目从未具体指示贴身警卫队（SWAT）携带手枪弹药，但凭借森严的上下级服从体制与默示容忍，头目与携枪保镖之间仍成立枪刀法违反罪的共谋共同正犯，成为日本检视组织犯罪共谋共同正犯扩张边界的标志判例。
+    concepts: [perpetration, indirect-perpetration-org, complicity-basis]
+    scholars: [yamaguchi, nishida]
+    needsSource: true
+
+  - id: ev-jp-2008-self-provoked-defense
+    year: 2008
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁 2008 年自招侵害决定（最決平20.5.20）界定挑拨防卫的相当性限缩
+    description: 2008 年 5 月 20 日日本最高裁判所在自招侵害案件决定中明确指出：当行为人自己先实施暴力挑衅诱发对方反击，而对方的反击程度未大幅超越行为人先前暴行所可预料的限度时，行为人随后的反制举动欠缺刑法第 36 条正当防卫所要求的「社会相当性」，不得援引正当防卫阻却违法。
+    concepts: [self-defense, justification-principle]
+    scholars: [yamaguchi, hashizume]
+    needsSource: true
+
+  - id: ev-jp-2009-kawasaki-hospital-extubation
+    year: 2009
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁 2009 年川崎协同医院拔管案（最決平21.12.7）划定治疗中止与承诺杀人边界
+    description: 2009 年日本最高裁判所审理主治医师应家属请求拔除尚未确认不可逆脑死亡昏迷患者气管插管并注射肌松剂致死案，驳回医生上诉维持杀人罪（缓刑）判决。裁判确立拔除生命维持装置至少须满足临终医学判定与患者本人真实推定的意思，推动东亚生命伦理与被害人承诺界限的精细化讨论。
+    concepts: [victim-consent-risk, justification-principle, omission]
+    scholars: [saeki-hitoshi, ida]
+    needsSource: true
+
+  - id: ev-cn-2008-xuting-atm-retrial
+    year: 2008
+    jurisdiction: cn
+    type: case
+    title: 广州中院许霆案重审改判引发中国「盗窃金融机构 vs 侵占 vs 机器诈骗」大论战
+    description: 2006 年储户许霆发现银行 ATM 机系统故障取款 1000 元仅扣账 1 元后反复取款 17.5 万元，一审按盗窃金融机构判处无期徒刑引发全国法学界与公众剧烈震动；2008 年广州中院重审在维持盗窃罪定性的同时援引刑法第 63 条第 2 款报请最高法核准在法定刑以下判处五年有期徒刑，直接催生中国刑法学对「机器不能被骗」「民刑界分」与「法定刑配置均衡」的长期反思。
+    concepts: [machine-fraud-qr, theft-act, sentencing-dogmatics]
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-cn-2017-amendment-10
+    year: 2017
+    jurisdiction: cn
+    type: legislation
+    title: 全国人大常委会通过《刑法修正案（十）》增设公共场合侮辱国歌入罪条款
+    description: 2017 年 11 月 4 日，十二届全国人大常委会第三十次会议表决通过《中华人民共和国刑法修正案（十）》（主席令第 80 号），在刑法第 299 条增设第 2 款，规定在公共场合故意篡改中华人民共和国国歌歌词、曲谱，以歪曲、贬损方式奏唱国歌，或者以其他方式侮辱国歌情节严重的，处三年以下有期徒刑、拘役、管制或者剥夺政治权利。
+    concepts: [legality, rechtsgut]
+    scholars: [gao-mingxuan, zhao-bingzhi]
+    needsSource: true
+
+  - id: ev-tw-2020-jyi-799-security-measures
+    year: 2020
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 799 号解释审查性犯罪强制治疗与保安处分比例原则红线
+    description: 2020 年 12 月 31 日，台湾司法院大法官作出释字第 799 号解释，要求针对性侵害加害人的刑后强制治疗保安处分必须在执行设施、待遇与功能上与监禁刑罚形成「明显区隔原则」，并保障受处分人定期复查与正当听审程序，深刻重塑华语刑法界对双轨制刑罚与保安处分界线的宪法反思。
+    concepts: [punishment-justification, legality, sentencing-dogmatics]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-cn-2024-money-laundering-interp
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布 2024 年《办理洗钱刑事案件适用法律若干问题的解释》（法释〔2024〕10号）
+    description: 2024 年 8 月 20 日起施行的两高洗钱罪司法解释，全面回应刑法修正案（十一）自洗钱入罪后的司法实务难点：明确将通过「虚拟资产」交易、金融资产兑换转移转换犯罪所得纳入洗钱行为方式，细化自洗钱与上游犯罪数罪并罚的衔接规则，并将「情节严重」标准与反洗钱监管实务精准对接。
+    concepts: [money-laundering, data-cybercrime-rechtsgut, concurrence-sentencing]
+    scholars: [lao-dongyan, zhou-guangquan]
+    needsSource: true

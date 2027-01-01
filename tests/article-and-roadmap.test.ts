@@ -95,11 +95,11 @@ describe("knowledge-base completeness invariants", () => {
       relationDegree.set(r.to, (relationDegree.get(r.to) ?? 0) + 1);
     }
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
-    expect(db.events.length).toBeGreaterThanOrEqual(340);
+    expect(db.events.length).toBeGreaterThanOrEqual(360);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
-    expect(db.relations.length).toBeGreaterThanOrEqual(145);
-    expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 2)).toBe(true);
+    expect(db.relations.length).toBeGreaterThanOrEqual(185);
+    expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 3)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
       db.questions.every((q) => q.answers.every((a) => Boolean(a.summary && a.summary.trim().length > 0))),
