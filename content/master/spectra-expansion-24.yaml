@@ -1,0 +1,125 @@
+# 2 张高价值二维学术光谱扩充（总计达 24 张交互式学术光谱）
+# 补齐「罪刑法定、法律溯及力与法益批判」与「共犯脱离、过限与片面共犯」两大核心总论坐标图
+
+spectra:
+  # ==================== 23. 罪刑法定、法律溯及力与法益批判光谱 ====================
+  - id: sp-legality-statute
+    title: 罪刑法定、法律溯及力与法益批判光谱
+    concept: legality
+    description: 横轴对比罪刑法定与解释边界偏向「严守文义与形式防线」还是「实质法益与正义修正」，纵轴刻画面对立法扩张时偏向「强批判性法益限缩」还是「尊重立法裁量与规范稳定」。
+    axes:
+      - id: x
+        label: 文义边界与溯及力立场
+        left: 严守文义上限与绝对禁止不利溯及
+        right: 实质目的解释与极端恶法正义修正
+      - id: y
+        label: 立法批判与入罪谦抑力度
+        left: 强法益批判与严格最后手段限缩
+        right: 规范稳定优先与尊重立法裁量
+    placements:
+      - entity: scholar:feuerbach
+        x: 0.10
+        y: 0.24
+        year: 1801
+        rationale: 确立近代罪刑法定格言「无法无罪、无法无刑」，主张唯有成文刑法典预先明确划定的行为方可科刑，彻底排除法官司法类推造法。
+      - entity: scholar:blackstone
+        x: 0.16
+        y: 0.28
+        year: 1769
+        rationale: 在《英国法释义》中以自由保障为核心强调严格解释刑罚法规与「宁纵十恶、不枉一无辜」证明红线。
+      - entity: scholar:chen-xingliang
+        x: 0.18
+        y: 0.30
+        year: 2010
+        rationale: 旗帜鲜明倡导形式解释论，主张形式合理性先于实质合理性，宁可容忍个别立法漏洞也不得突破日常文义上限入罪。
+      - entity: scholar:ashworth
+        x: 0.22
+        y: 0.22
+        year: 1995
+        rationale: 在英国刑法中系统捍卫最大明确性原则（maximum certainty）、严格禁止溯及既往与极简主义入罪准则。
+      - entity: scholar:roxin
+        x: 0.44
+        y: 0.18
+        year: 1970
+        rationale: 以宪法批判性法益概念严控立法扩张，同时主张在文义可能射程内结合刑事政策目的进行体系化目的解释。
+      - entity: scholar:radbruch
+        x: 0.72
+        y: 0.20
+        year: 1946
+        rationale: 提出拉德布鲁赫公式：通常情况下实定法的安定性优先于个案正义，但当制定法背离正义达到不可容忍程度时，极端恶法失去法的效力。
+      - entity: scholar:zhang-mingkai
+        x: 0.64
+        y: 0.34
+        year: 2010
+        rationale: 倡导实质解释论，主张在条文可能文义范围内以法益保护目的作实质判断，既能合理涵摄新型法益侵害，也能及时将无害形式符合行为出罪。
+      - entity: scholar:lao-dongyan
+        x: 0.36
+        y: 0.14
+        year: 2018
+        rationale: 深度反思风险刑法与口袋罪扩张，主张以功能主义法益观结合宪法比例原则严守轻罪入罪门槛。
+      - entity: scholar:jakobs
+        x: 0.58
+        y: 0.88
+        year: 1983
+        rationale: 淡化先于实定法的批判性法益概念，主张刑法的首要功能在于维系实定法规范的期待效力，对立法者划定的规范边界持高度尊重。
+      - entity: scholar:gao-mingxuan
+        x: 0.50
+        y: 0.72
+        year: 1997
+        rationale: 立足中国刑法典立法实践与司法统一需求，强调在罪刑法定基本框架内兼顾社会防卫与司法解释的统一指引功能。
+
+  # ==================== 24. 共犯脱离、过限与片面共犯光谱 ====================
+  - id: sp-complicity-withdrawal-excess
+    title: 共犯脱离、过限与片面共犯光谱
+    concept: complicity-withdrawal
+    description: 横轴对比共犯脱离与过限归责更看重「严格因果切断与共同意思边界」还是「宽缓主观努力或危险连带归责」，纵轴刻画对片面帮助与片面共同正犯的态度偏向「严格意思联络」还是「单方因果促进即可」。
+    axes:
+      - id: x
+        label: 共犯脱离与过限归责标准
+        left: 严格因果切断与严守共同故意界线
+        right: 宽缓脱离或放宽过限连带归责
+      - id: y
+        label: 意思联络与片面共犯态度
+        left: 严格双向意思联络（排斥片面共同正犯）
+        right: 实质因果促进优先（承认片面帮助乃至片面共犯）
+    placements:
+      - entity: scholar:roxin
+        x: 0.22
+        y: 0.18
+        year: 1963
+        rationale: 立足犯罪支配理论，要求共同正犯必须具备共同犯罪决意与功能性分工（否认片面共同正犯），并主张共犯脱离须彻底消除自身先前贡献的物理与心理因果力。
+      - entity: scholar:chen-xingliang
+        x: 0.28
+        y: 0.26
+        year: 2010
+        rationale: 严守共同犯罪双向意思联络界线（原则上仅在片面帮助层面审慎承认），对正犯超出共谋范围的实行过限严格阻断其他共犯的故意归责。
+      - entity: scholar:zhou-guangquan
+        x: 0.34
+        y: 0.42
+        year: 2015
+        rationale: 主张区分着手前脱离与着手后脱离：着手前退出并消除心理物理影响力即可脱离，着手后须积极阻止结果；对暗中默默提供工具的片面帮助肯定成立帮助犯。
+      - entity: scholar:zhang-mingkai
+        x: 0.40
+        y: 0.78
+        year: 2016
+        rationale: 彻底贯彻因果共犯论，不仅肯定片面帮助犯，而且主张在正犯不知情时暗中共同实施实行行为的亦存在讨论片面共同正犯空间；共犯脱离核心在于是否切断与结果的因果关联。
+      - entity: scholar:yamaguchi
+        x: 0.26
+        y: 0.64
+        year: 2007
+        rationale: 以因果性切断作为共犯脱离的统一试尺：无论着手前后，唯有实际消除自身行为对后续既遂结果的物理与心理促进力方阻断既遂归责。
+      - entity: scholar:nishida
+        x: 0.30
+        y: 0.56
+        year: 2006
+        rationale: 在日本共犯论中系统阐述「因果关系遮断说」，同时指出若先前仅提供心理声援，明确撤回且未留存实质推进力的可认定有效脱离。
+      - entity: scholar:ashworth
+        x: 0.24
+        y: 0.36
+        year: 2016
+        rationale: 高度肯定英国最高法院 R v Jogee (2016) 推翻「寄生从犯」旧规，严拒仅因「预见到同伙可能拔刀杀人」即将外围共犯直接升格定谋杀罪。
+      - entity: scholar:kadish
+        x: 0.32
+        y: 0.48
+        year: 1985
+        rationale: 指出共犯归责不同于物理自然因果，而系通过影响他人自主意志发挥作用，故过限行为与有效脱离皆须紧扣行为人自身意图及对正犯行动的实际影响。
