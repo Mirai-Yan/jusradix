@@ -60,8 +60,8 @@ scholarPositions:
   - scholar: jakobs
     question: q-positive-gp
     answer: positive
-    deviatesFrom: retributivism
-    note: 雅科布斯以积极一般预防（规范确证）全面重构刑罚论，认为刑罚旨在向社会公众练习规范认同、巩固对法律秩序的信赖，而非报应或单纯威慑。
+    deviatesFrom: deterrence
+    note: 雅科布斯以积极一般预防（规范确证）全面重构刑罚论，认为刑罚旨在向社会公众练习规范认同、巩固对法律秩序的信赖，而非单纯消极威慑。
 
   - scholar: arthur-kaufmann
     question: q-literal-boundary

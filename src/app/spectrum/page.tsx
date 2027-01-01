@@ -18,11 +18,17 @@ export default function SpectraPage() {
       <div className="grid gap-3 md:grid-cols-2">
         {ix.db.spectra.map((s) => (
           <Link key={s.id} href={`/spectrum/${s.id}/`} className="card block p-4 hover:bg-surface-2">
-            <div className="font-serif text-lg font-bold">{s.title}</div>
-            <p className="mt-1 text-sm text-ink-2">
-              {s.axes[0].left} ↔ {s.axes[0].right} · {s.placements.length} 个定位
+            <div className="font-serif text-lg font-bold text-ink">{s.title}</div>
+            <p className="mt-1.5 flex flex-wrap items-center text-sm text-ink-2">
+              <span>{s.axes[0].left} ↔ {s.axes[0].right}</span>
+              <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+              <span className="font-mono text-xs text-ink-3">{s.placements.length} 个定位</span>
             </p>
-            <p className="mt-1 text-xs text-ink-3">专题：{ix.concept.get(s.concept)?.name}</p>
+            <p className="mt-1.5 inline-flex items-center text-xs text-ink-3">
+              <span>专题</span>
+              <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+              <span className="text-ink-2">{ix.concept.get(s.concept)?.name}</span>
+            </p>
           </Link>
         ))}
       </div>

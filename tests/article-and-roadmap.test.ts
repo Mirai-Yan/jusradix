@@ -97,6 +97,7 @@ describe("knowledge-base completeness invariants", () => {
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
     expect(db.scholars.every((s) => (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id))).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(120);
+    expect(db.positions.length).toBeGreaterThanOrEqual(610);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(100);
     expect(db.terms.length).toBeGreaterThanOrEqual(250);
 

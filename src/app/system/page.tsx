@@ -74,8 +74,8 @@ export default function CrimeSystemPage() {
           <h1 className="font-serif text-2xl font-normal text-ink sm:text-3xl">
             犯罪论阶层体系与知识树
           </h1>
-          <p className="mt-2 max-w-2xl text-sm text-ink-2">
-            先厘清百年犯罪论阶层的流变，再在当前通说（罗克辛目的理性体系）的树状图谱中定位任意刑法理论与专题——学到被害人承诺、假想防卫或期待可能性时，一眼看清它在整个体系中的准确坐落。
+          <p className="mt-2 max-w-2xl text-sm leading-relaxed text-ink-2">
+            先厘清百年犯罪论阶层的流变，再在当前通说（罗克辛目的理性体系）的树状图谱中定位任意刑法理论与专题。学到被害人承诺、假想防卫或期待可能性时，一眼看清它在整个体系中的准确坐落。
           </p>
         </div>
         <div className="flex flex-wrap items-center gap-2.5 text-xs">

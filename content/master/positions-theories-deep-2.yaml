@@ -1,0 +1,262 @@
+# 基础学派跨争点推演立场深化补录（26 条，全库推演立场达 613 条）
+# 均衡充实心理责任论、并合主义、特别预防论、报应刑论、相当因果关系说、本权说与犯罪支配理论
+
+positions:
+  # ==================== 心理责任论（+5 → 12） ====================
+  - theory: psychological-culp
+    question: q-intent-position
+    answer: schuld
+    derivation:
+      - 心理责任论将犯罪结构严格切分为客观外界的不法与主观内心的责任两大板块。
+      - 故意与过失被定义为行为人与危害结果之间的纯粹心理关系，故必然完整安放在有责性阶层作为责任形式。
+    scholars: [beling, liszt]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-neg-structure
+    answer: old
+    derivation:
+      - 既然责任仅由故意与过失两种心理状态构成，过失的核心便在于行为人对结果本来可以预见却欠缺预见。
+      - 因此过失仅在责任阶层作为主观心理疏忽检验，不构成独立于结果的客观行为规范违反（旧过失论）。
+    scholars: [beling, liszt]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-necessity-nature
+    answer: justification
+    derivation:
+      - 在心理责任论看来，紧急避险时行为人主观上完全明知自己在损害他人财产或权益，心理故意毫发无损。
+      - 故无法在责任阶层解释为何免罚，只能尝试把紧急避险整体归入客观利益衡量的阻却违法事由，也由此暴露了该说面对生命避险时的解释困境。
+    scholars: [liszt]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-life-vs-life
+    answer: liable
+    derivation:
+      - 牺牲无辜生命既不具备优越法益以阻却违法，行为人主观上又具备清晰的杀人故意心理联系。
+      - 在欠缺规范责任论与期待可能性概念的纯心理责任框架内，难以导出独立的责任免除结论。
+    scholars: [beling]
+    needsSource: true
+
+  - theory: psychological-culp
+    question: q-intoxication
+    answer: alic
+    derivation:
+      - 心理责任论恪守实行行为与主观心理状态同时存在原则，彻底醉酒无意识状态下实施侵害本身缺乏故意过失心理。
+      - 为防止恶意借酒壮胆脱罪，只得回溯至饮酒前尚具责任能力时的故意或过失来建构原因自由行为。
+    scholars: [liszt]
+    needsSource: true
+
+  # ==================== 并合主义（+5 → 14） ====================
+  - theory: union-theory
+    question: q-recidivism-justification
+    answer: warning-disregard-culp
+    derivation:
+      - 并合主义坚持任何刑罚加重都不能脱离罪责基础而单纯诉诸再犯危险。
+      - 累犯曾受刑罚严肃警告仍不知悔改再次犯罪，既体现更高的责任非难，又叠加特别预防需要，二者结合方能正当化从重处罚。
+    scholars: [roxin, hart, zhang-mingkai]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-withdrawal-basis
+    answer: purpose
+    derivation:
+      - 并合主义认为刑罚须同时受罪责限制并服务于预防目的，二者缺一不可。
+      - 自动中止犯罪使行为人的特别预防需要与动摇规范信赖的一般预防需要显著消退，故即便保留一定既有不法亦应大幅减免刑罚。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-school
+    answer: mixed
+    derivation:
+      - 并合主义调和古典行为主义与近代行为人主义的百年对立。
+      - 在定罪与刑罚上限上死守客观行为与法益侵害，在量刑与行刑处遇上兼顾行为人悔罪态度与回归社会需要。
+    scholars: [roxin, hart, gao-mingxuan]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-corp-possible
+    answer: yes
+    derivation:
+      - 面对现代大型企业系统性污染、金融欺诈与安全事故，单纯追究个别自然人难以实现一般预防与组织整改效果。
+      - 在确立单位自身决策意志或组织过错的前提下承认法人刑事责任，兼顾责任对应与现实预防机能。
+    scholars: [ashworth, chen-xingliang]
+    needsSource: true
+
+  - theory: union-theory
+    question: q-compliance-dogmatic-place
+    answer: exclude-org-fault
+    derivation:
+      - 企业事前建立并有效运行刑事合规体系，既大幅降低了企业自身的组织责任非难，也消除了反复违法的特别预防需要。
+      - 因此有效合规既可在实体上阻却单位组织过错，也可在量刑与涉案企业合规整改中作为出罪或大幅从宽根据。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  # ==================== 特别预防论（+4 → 14） ====================
+  - theory: special-prevention
+    question: q-limitation-basis
+    answer: improvement
+    derivation:
+      - 特别预防论将刑罚的核心正当性系于消除该行为人的再犯危险性。
+      - 犯罪后历经漫长岁月未再实施新罪，足以合理推定行为人已经自我改善、不再具有特别预防的处罚必要，故追诉时效届满即不再追诉。
+    scholars: [liszt, makino]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-sentencing-structure
+    answer: integrated
+    derivation:
+      - 特别预防论反对将量刑机械锁死在报应点上，主张刑期应当围绕矫正教育与再社会化实际需要灵活配置。
+      - 因此量刑须综合考量犯罪人性格、成长环境与再犯风险，在法定幅度内整体确定最有利于矫治的处遇措施。
+    scholars: [liszt]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-culp-ground
+    answer: social
+    derivation:
+      - 既然刑罚着眼于面向未来矫治或隔离危险个体，责任的本质便不是向后追溯形而上学自由意志的道德谴责。
+      - 责任应界定为行为人因具反社会危险性格而依法承受社会防卫与教育处分的资格（社会责任论）。
+    scholars: [liszt, makino]
+    needsSource: true
+
+  - theory: special-prevention
+    question: q-culp-essence
+    answer: functional
+    derivation:
+      - 特别预防论否定脱离刑罚目的的抽象罪责概念，主张罪责判断必须嵌入预防必要性的功能考量。
+      - 若行为人已无再犯风险或矫治必要，则不应机械科处无益于预防的自由刑。
+    scholars: [liszt]
+    needsSource: true
+
+  # ==================== 报应刑论（+4 → 16） ====================
+  - theory: retributivism
+    question: q-limitation-basis
+    answer: norm-feeling
+    derivation:
+      - 严格报应论原本对「拖延时间就能逃脱应得报应」持保留态度。
+      - 唯从社会正义感与规范感情随岁月流逝自然缓和的角度，才可有限度承认一般犯罪设立追诉时效，但对极端残暴重罪应设更长或无期限追诉。
+    scholars: [kant, von-hirsch]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-withdrawal-basis
+    answer: schuld-decrease
+    derivation:
+      - 报应刑论拒绝以功利诱饵（「黄金桥」）解释中止犯减免，认为刑罚轻重必须严格对应罪责轻重。
+      - 行为人自动停止犯罪表明其作恶意志并非顽固坚决，应受道义谴责的罪责程度显著下降，故理应减轻相应报应。
+    scholars: [moore, duff]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-result-relevance
+    answer: relevant
+    derivation:
+      - 以摩尔为代表的客观报应论认为，实际造成他人生命或重大法益毁灭的客观恶果本身构成了更沉重的道德罪孽。
+      - 因此既遂犯理应承受比未遂犯更重的报应刑罚，现实危害结果直接决定应得谴责的份量。
+    scholars: [moore, duff]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-positive-gp
+    answer: positive
+    derivation:
+      - 报应刑论坚决反对把受刑人工具化为吓阻他人的消极威慑手段。
+      - 如须考量一般社会效果，亦只能接纳以公正等价宣告是非、维系社会正义准则与道德沟通的积极规范确证（如达夫的沟通报应论）。
+    scholars: [duff, von-hirsch]
+    needsSource: true
+
+  # ==================== 相当因果关系说（+2 → 14） ====================
+  - theory: adequate-causation
+    question: q-premature-realization
+    answer: completed
+    derivation:
+      - 站在相当因果关系说立场，只要第一阶段氯仿麻醉行为在一般生活经验上本身即蕴含高度致人死亡的相当危险，死亡提前发生便未逾越相当因果范围。
+      - 结合概括杀人故意或非本质因果流程偏离评价，可对提前致死结果肯定故意杀人既遂。
+    scholars: [otsuka, fukuda]
+    needsSource: true
+
+  - theory: adequate-causation
+    question: q-autonomous-driving-fault
+    answer: layered-role-trust
+    derivation:
+      - 相当因果关系说结合经验法则与信赖原则审查现代人机协作事故。
+      - 只有在行为人违反明确角色分工、对系统接管失灵或长尾异常在一般经验上具有相当预见可能性时，才将伤亡结果归属于驾驶人或研发者。
+    scholars: [otsuka]
+    needsSource: true
+
+  # ==================== 本权说（+4 → 16） ====================
+  - theory: title-theory
+    question: q-illegal-cause-delegated-bribe
+    answer: no-embezzlement-illegal-cause
+    derivation:
+      - 本权说认为财产犯罪仅保护民法上合法有效的本权及合法返还请求权。
+      - 委托人基于行贿不法原因交付现金，民法既不赋予其返还请求权，受托人私吞并未侵害受法律保护的合法本权，故倾向否定侵占罪。
+    scholars: [ono-seiichiro, otsuka]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-fraud-illegal-property
+    answer: deny-fraud-legal
+    derivation:
+      - 顺承本权说对合法权利秩序的坚守，诈骗罪保护的财产须与民法合法权利相协调。
+      - 欺骗他人交付赌资、毒品款等绝对不法给付物，被害人对该给付缺乏合法民事权利基础，故原则上否定成立诈骗罪。
+    scholars: [ono-seiichiro]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-mistaken-bank-transfer
+    answer: embezzlement-affirm
+    derivation:
+      - 他人操作失误错汇款项至收款人账户，民法上汇款人享有明确的不当得利返还本权，收款人对错汇资金并无任何合法所有权。
+      - 收款人明知系错汇仍拒绝返还并擅自取走挥霍，实质侵害汇款人的合法财产本权，倾向通过侵占罪加以规制。
+    scholars: [otsuka]
+    needsSource: true
+
+  - theory: title-theory
+    question: q-forgotten-property
+    answer: same
+    derivation:
+      - 从保护合法所有权本权出发，无论是乘客忘在车内的遗忘物还是路人掉在街上的遗失物，失主的合法所有权均丝毫未丧失。
+      - 二者在侵害所有人本权的实质不法上并无二致，故刑法侵占罪的遗忘物可统一涵摄脱离占有的遗失物。
+    scholars: [otsuka]
+    needsSource: true
+
+  # ==================== 犯罪支配理论（+4 → 17） ====================
+  - theory: tatherrschaft
+    question: q-perpetrator-concept
+    answer: differentiated
+    derivation:
+      - 犯罪支配理论建立在严格限制的正犯概念与正共犯区分制之上。
+      - 唯有将居于构成要件实现核心控制地位的「核心人物」（正犯）与外围边缘参与者（教唆犯、帮助犯）清晰切分，方能守住罪刑法定与从轻处罚框架。
+    scholars: [welzel, roxin, lin-yuxiong]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-comp-accessory
+    answer: limited
+    derivation:
+      - 犯罪支配理论严格区分不法阶层的犯罪支配与有责性阶层的个别非难。
+      - 只要直接实行者实施了符合构成要件且违法的行为，即使其欠缺责任能力（若幕后人未达意思支配），狭义共犯仍可依限制从属性成立；若幕后人操控无责工具人则直接升格为间接正犯。
+    scholars: [roxin, jescheck]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-neutral-aiding-criterion
+    answer: roxin-recognizable-purpose
+    derivation:
+      - 罗克辛从客观归责与参与支配视角出发，区分正犯「明显可辨认的犯罪决意」与单纯潜在风险。
+      - 若日常商业提供者确知买方将把物品专门用于具体犯罪，其服务即丧失社会相当性与中立外观，成立可罚帮助犯；仅具模糊怀疑时基于信赖原则出罪。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: tatherrschaft
+    question: q-complicity-withdrawal-standard
+    answer: causal-cut-off
+    derivation:
+      - 在共同正犯（功能支配）与狭义共犯框架下，脱离者前期已向整体犯罪注入支配力或因果贡献。
+      - 因此仅有口头退出不够，必须通过撤回不可或缺的分工角色、收回工具或消除心理强化，彻底切断自身贡献与后续既遂间的支配及因果链条。
+    scholars: [roxin, lin-yuxiong]
+    needsSource: true

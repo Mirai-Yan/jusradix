@@ -88,7 +88,7 @@ export default function CyGraph({
         className="w-full rounded-lg border border-border bg-surface"
         style={{ height }}
       />
-      <div className="pointer-events-none absolute bottom-2 right-3 text-xs text-ink-3">滚轮缩放 · 拖动平移 · 点击节点打开</div>
+      <div className="pointer-events-none absolute bottom-2 right-3 text-xs text-ink-3">滚轮缩放 / 拖动平移 / 点击节点打开</div>
     </div>
   );
 }

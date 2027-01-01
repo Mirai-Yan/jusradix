@@ -247,9 +247,9 @@ export default function CrimeSystemTreeClient({
               <thead>
                 <tr className="border-b border-border text-ink-3">
                   <th className="py-2.5 pr-4 font-medium">体系阶段</th>
-                  <th className="py-2.5 pr-4 font-medium">第一阶层 · 构成要件</th>
-                  <th className="py-2.5 pr-4 font-medium">第二阶层 · 违法性</th>
-                  <th className="py-2.5 font-medium">第三阶层 · 责任（答责性）</th>
+                  <th className="py-2.5 pr-4 font-medium">第一阶层（构成要件）</th>
+                  <th className="py-2.5 pr-4 font-medium">第二阶层（违法性）</th>
+                  <th className="py-2.5 font-medium">第三阶层（责任与答责性）</th>
                 </tr>
               </thead>
               <tbody className="divide-y divide-border/70">
@@ -372,7 +372,7 @@ export default function CrimeSystemTreeClient({
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <h2 id="roxin-tree-heading" className="font-serif text-xl font-normal text-ink sm:text-2xl">
-              二、罗克辛目的理性阶层体系 · 全站知识树
+              二、罗克辛目的理性阶层体系全站知识树
             </h2>
             <p className="mt-1 max-w-3xl text-sm text-ink-2">
               以现今通说（Claus Roxin 目的理性体系）为骨架，将全站 {totalCount} 个刑法专题精确落位到对应阶层，并在存在跨阶层学说分歧处（如被害人承诺、故意、假想防卫）直接标出各派归位。

@@ -130,7 +130,11 @@ function ConceptQuickCheckInner({
   if (!round) {
     return (
       <div className="glass-card space-y-4 rounded-2xl p-6">
-        <div className="text-xs text-ink-3">随堂微测 · 检验「{conceptName}」是否真正掌握</div>
+        <div className="inline-flex items-center text-xs text-ink-3">
+          <span>随堂微测</span>
+          <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+          <span>检验「{conceptName}」是否真正掌握</span>
+        </div>
         <p className="text-sm leading-relaxed text-ink-2">
           从本专题的 {pool.length} 道推演题中优先抽取 {Math.min(5, pool.length)} 道。作答结果自动计入 FSRS 遗忘曲线，与顶栏「检验」完全同步。
         </p>
