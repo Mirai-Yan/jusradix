@@ -1,0 +1,135 @@
+# 大师个人独创立场与细微立场补录（第四批：+22 条，累计达 166 条，实现全站 95 / 95 专题 100% 覆盖）
+# 补齐剩余 19 个分论核心专题的代表学者个人精细立场（醉驾出罪、权利行使、挪用公款、诬告陷害、职务侵占、寻衅滋事、遗弃、盗窃与抢夺、加重抢劫未遂、错汇侵占、洗钱、伪证、本犯毁证、侵入住宅、非法拘禁致死、婚内强奸、隔空猥亵、放火自焚、代购毒品）
+
+scholarPositions:
+  - scholar: fu-liqing
+    question: q-drunk-driving-no-danger
+    answer: tatbestand-substantive-limit
+    deviatesFrom: formal-interpretation
+    note: 付立庆主张对醉驾型危险驾驶罪不应仅靠刑法第 13 条但书作事后宽松裁量，而应在构成要件阶层即通过实质法益解释（反证绝对缺乏公共交通安全危险）将深夜封闭空地挪车等行为直接排除在抽象危险犯之外。
+
+  - scholar: zhang-mingkai
+    question: q-debt-collection-excess-amount
+    answer: deduct-legitimate-claim
+    deviatesFrom: norm-violation
+    note: 张明楷立足财产法益保护立场指出，债权人行使合法债权本身并不造成债务人财产损失；即便催收中漫天要价，敲诈勒索的财产侵害数额也仅应就明显超出合法债权本息的部分计算。
+
+  - scholar: zhou-guangquan
+    question: q-misappropriation-unit-vs-personal
+    answer: collective-no-personal-gain-exempt
+    deviatesFrom: formal-interpretation
+    note: 周光权主张严格区分违规决策与挪用公款犯罪：若确经国有单位领导班子集体研究决定以单位名义出借资金、未谋取任何个人私利，即使违反财经纪律，亦应归入行政或民事追责而非动用重刑。
+
+  - scholar: qu-xinjiu
+    question: q-false-accusation-consent-or-exaggeration
+    answer: core-fact-fabrication-only
+    deviatesFrom: formal-interpretation
+    note: 曲新久强调诬告陷害罪重在规制无中生有捏造足以引起刑事追究的核心犯罪事实；若举报人确实掌握基本违法线索仅在细节上有所夸大失实，应保护公民检举权而不宜轻易入罪。
+
+  - scholar: liu-mingxiang
+    question: q-occupational-embezzlement-convenience
+    answer: authority-control-standard
+    deviatesFrom: possession-theory
+    note: 刘明祥明确划定职务侵占罪与盗窃罪的分界线：唯有对本单位财物具有一定主管、管理或经手处分权限者利用职权侵吞才成立职务侵占；流水线工人、保安等仅凭熟悉环境接触财物顺手牵羊的，属于盗窃罪。
+
+  - scholar: lao-dongyan
+    question: q-provocation-online-speech-limit
+    answer: strict-real-world-disorder
+    deviatesFrom: formal-interpretation
+    note: 劳东燕警示网络言论型寻衅滋事罪极易滑向口袋化扩张，主张必须将「公共场所秩序严重混乱」严格限缩为对现实社会正常运转造成重大实质阻断，不得把纯粹网络争吵或批评言论简单刑事化。
+
+  - scholar: zhang-mingkai
+    question: q-abandonment-vs-omission-homicide
+    answer: rescue-possibility-intent
+    deviatesFrom: objective-imputation
+    note: 张明楷主张以客观上被害人获得第三方及时救助的现实可能性以及行为人主观是否放任死亡为标准，精确区分遗弃罪与不作为故意杀人罪：将新生儿弃置于荒野密闭无救助可能的场所，应直接论不作为故意杀人罪。
+
+  - scholar: zhang-mingkai
+    question: q-theft-vs-snatching-boundary
+    answer: personal-danger-violence
+    deviatesFrom: formal-interpretation
+    note: 张明楷突破传统的「秘密窃取 vs 公然夺取」形式二分，主张盗窃完全可以公然实施，区分盗窃与抢夺的实质标准在于对物施加的暴力在客观上是否具有致人伤亡的紧迫人身危险性。
+
+  - scholar: liu-mingxiang
+    question: q-theft-vs-snatching-boundary
+    answer: secret-vs-open-traditional
+    deviatesFrom: result-disvalue
+    note: 刘明祥坚守罪刑法定下国民对「盗窃」与「抢夺」的日常文义认知，认为盗窃本质上仍以秘密窃取为常态，乘人不备公然夺取手中手机等财物符合抢夺罪文义与法条分工，不应过度扩张盗窃概念架空抢夺罪。
+
+  - scholar: zhou-guangquan
+    question: q-robbery-aggravated-attempt
+    answer: aggravated-result-no-attempt
+    deviatesFrom: substantive-interpretation
+    note: 周光权主张对刑法第 263 条八种加重情形作教义学类型化区分：入户抢劫、持枪抢劫等「行为加重型」存在既遂与未遂之分，而抢劫致人重伤死亡、抢劫数额巨大等「结果加重型」须以加重结果现实发生为前提，不存在独立未遂。
+
+  - scholar: yamaguchi
+    question: q-mistaken-bank-transfer
+    answer: bank-fraud-or-theft
+    deviatesFrom: substantive-interpretation
+    note: 山口厚评析日本最高裁平成 15 年错汇案指出，收款人虽在民事上取得对银行的存款债权，但依诚实信用原则负有告知银行系错汇的义务；明知错汇却在柜台隐瞒真相领款构成对银行的诈骗罪，在 ATM 取款则涉盗窃或电脑诈骗争议。
+
+  - scholar: liu-mingxiang
+    question: q-mistaken-bank-transfer
+    answer: embezzlement-affirm
+    deviatesFrom: formal-interpretation
+    note: 刘明祥立足中国刑法第 270 条文本结构指出，错汇资金在实质上等同于他人基于错误脱离占有而落入收款人控制的财物（类同遗忘物或无因管理下的代为保管物），收款人明知拒不退还的以侵占罪处理更契合罪刑均衡。
+
+  - scholar: wang-zuofu
+    question: q-laundering-rechtsgut
+    answer: order-and-justice
+    deviatesFrom: formal-interpretation
+    note: 王作富等传统通说认为洗钱罪具有复杂客体：既破坏国家正常的金融管理与反洗钱监管秩序，又通过掩饰、隐瞒上游犯罪所得去向直接妨害司法机关查明与追缴赃款的正常司法活动。
+
+  - scholar: lin-yuxiong
+    question: q-perjury-defendant-lying
+    answer: subject-exclusion-defense-right
+    deviatesFrom: normative-culp
+    note: 林钰雄结合刑事诉讼法不自证己罪特权指出，被告人作虚假辩解不构成伪证罪不仅因为缺乏期待可能性，更根本的是成文法将伪证主体严格限定于具结证人、鉴定人等，保障被告人的防御权与陈述自由。
+
+  - scholar: roxin
+    question: q-self-evidence-destruction
+    answer: outside-tatbestand
+    deviatesFrom: normative-culp
+    note: 罗克辛立足目的理性体系与构成要件解释指出，妨害司法或湮灭证据条款在文义与规范保护目的上即排除了本犯自行毁灭自身罪证的行为（自我庇护特权），但教唆第三人毁证则因制造新的违法风险而不受当然豁免。
+
+  - scholar: che-hao
+    question: q-trespass-consent-by-fraud
+    answer: peace-undisturbed-no-trespass
+    deviatesFrom: substantive-interpretation
+    note: 车浩在被害人同意与住宅安宁权研究中指出，若屋主系在自主状态下平和开门允许来访者进入，居住安宁并未在进入瞬间遭到物理侵扰，不应将后续盗窃动机溯及转化为非法侵入住宅罪的「非法侵入」。
+
+  - scholar: zhou-guangquan
+    question: q-detention-escape-suicide-death
+    answer: distinguish-escape-vs-suicide
+    deviatesFrom: result-disvalue
+    note: 周光权引入客观归责理论区分非法拘禁致死的不同路径：被害人为摆脱暴力紧迫控制被迫跳窗逃生坠亡的，死亡系拘禁危险直接实现，应归责为结果加重犯；但拘禁手段平和而被害人纯因个人心理绝望自杀的，应慎重阻断加重归责。
+
+  - scholar: wang-huangyu
+    question: q-marital-rape-divorce-period
+    answer: full-sexual-autonomy-no-immunity
+    deviatesFrom: dual-act-disvalue
+    note: 王皇玉强调强奸罪（强制性交罪）保护的唯一法益是个人性自主决定权，婚姻关系绝不意味着配偶一方永久让渡身体支配权，因此应彻底废除「正常婚姻存续期间豁免」的过时观念，统一以是否违背意愿判断。
+
+  - scholar: zhang-mingkai
+    question: q-indecency-online-remote
+    answer: affirm-remote-indecency
+    deviatesFrom: formal-interpretation
+    note: 张明楷主张猥亵行为的本质在于严重侵害他人性羞耻心与性自主权，并不以线下物理肢体接触为必要；通过网络胁迫或诱骗未成年人自拍裸照、视频裸聊的行为完全落入强制猥亵罪与猥亵儿童罪的实质射程（并已获 2023 年两高司法解释确认）。
+
+  - scholar: yamaguchi
+    question: q-arson-burning-own-property
+    answer: strict-concrete-danger-check
+    deviatesFrom: rechtsgut-protection
+    note: 山口厚在剖析日本刑法放火罪体系时强调，焚烧自己独有财物构成放火罪的前提在于「公共危险」的现实产生，司法裁判不能仅凭点火动作抽象推定危险，而必须具体检验周边建筑间距、风向与火势可控性。
+
+  - scholar: chen-xingliang
+    question: q-drug-agency-purchase
+    answer: no-profit-not-sale
+    deviatesFrom: norm-violation
+    note: 陈兴良结合全国法院毒品犯罪审判工作座谈会纪要主张严格区分「贩卖毒品」与「代购吸食」：吸毒者受托代购且未加价变相牟利的，不具备贩卖牟利与扩散毒品流通的实行行为本质，达量时仅可按非法持有毒品罪论处。
+
+  - scholar: cai-shengwei
+    question: q-self-evidence-destruction
+    answer: punishable-instigation-split
+    deviatesFrom: normative-culp
+    note: 蔡圣伟精细界分本犯自毁罪证与教唆他人毁证：本犯亲自藏匿证据虽属人性常情而不罚，但一旦教唆原本无涉该案的第三人实施湮灭证据罪，即已超越自我防御界限并诱使他人陷入犯罪，应肯定教唆犯可罚性。

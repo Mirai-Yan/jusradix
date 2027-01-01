@@ -125,7 +125,16 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
 
   return (
     <>
-      <PageHeader eyebrow={`${AREA_LABEL[c.area]}  ${c.kind === "foundation" ? "根据论" : "专题"}`} title={c.name}>
+      <PageHeader
+        eyebrow={
+          <span className="inline-flex items-center gap-2">
+            <span>{AREA_LABEL[c.area]}</span>
+            <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+            <span>{c.kind === "foundation" ? "根据论" : "专题"}</span>
+          </span>
+        }
+        title={c.name}
+      >
         <div className="flex flex-wrap items-center gap-2">
           {orig.map((o) => (
             <span key={o as string} className="chip">
@@ -157,14 +166,16 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
             <Link
               href={`/system/?focus=${c.id}`}
-              className="glass-pill inline-flex flex-wrap items-center gap-1.5 rounded-full px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              className="glass-pill inline-flex flex-wrap items-center gap-2 rounded-full px-3.5 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
             >
               <span className="font-medium text-ink">罗克辛阶层定位</span>
-              <span className="font-mono text-[11px] opacity-70">{placement.tierNumeral}</span>
+              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+              <span className="font-mono text-[11px] opacity-75">{placement.tierNumeral}</span>
               <span>{placement.tierTitle.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}</span>
-              <span className="opacity-50">›</span>
+              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
               <span>{placement.branchCode} {placement.branchTitle}</span>
-              <span className="ml-0.5 text-ink">查看阶层树 →</span>
+              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+              <span className="text-ink">查看阶层树 →</span>
             </Link>
             {placement.disputeNote && (
               <span className="text-ink-3">（{placement.disputeNote}）</span>
