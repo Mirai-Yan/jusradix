@@ -85,11 +85,16 @@ describe("knowledge-base completeness invariants", () => {
       if (ev.originOf) seen.add(ev.originOf);
       for (const cid of seen) eventCountByConcept.set(cid, (eventCountByConcept.get(cid) ?? 0) + 1);
     }
-    const connectedConcepts = new Set(db.relations.flatMap((r) => [r.from, r.to]));
+    const relationDegree = new Map<string, number>();
+    for (const r of db.relations) {
+      relationDegree.set(r.from, (relationDegree.get(r.from) ?? 0) + 1);
+      relationDegree.set(r.to, (relationDegree.get(r.to) ?? 0) + 1);
+    }
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
-    expect(db.concepts.every((c) => connectedConcepts.has(c.id))).toBe(true);
+    expect(db.relations.length).toBeGreaterThanOrEqual(145);
+    expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 2)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
       db.questions.every((q) => q.answers.every((a) => Boolean(a.summary && a.summary.trim().length > 0))),

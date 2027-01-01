@@ -1,0 +1,203 @@
+# 繁星概念关系深化补录（+40 条，全站概念关系达 146 条，实现 95 / 95 专题节点全部具备 >= 2 条教义学关联）
+# 让繁星图（2D / 3D）与各专题页的「相邻概念」悬停高亮呈现完整的多维教义脉络
+
+relations:
+  - from: impossible-attempt-cl
+    to: cl-subjectivism
+    type: derived_from
+    description: 英美法系处理事实不能与法律不能未遂的分歧，直接植根于主观主义（重视犯意危险）与客观主义（重视现实危害）的根本对立。
+
+  - from: objective-punishment-conditions
+    to: culpability-essence
+    type: opposes
+    description: 客观处罚条件不要求行为人主观认识即触发可罚性，与责任主义「无责任即无刑罚」之间存在持续的体系张力。
+
+  - from: sentencing-dogmatics
+    to: concurrence-sentencing
+    type: symmetric
+    description: 自首、立功、累犯等量刑情节与罪数竞合中的禁止重复评价共同决定最终宣告刑的规范幅度。
+
+  - from: corporate-compliance
+    to: culpability-essence
+    type: part_of
+    description: 事前有效企业刑事合规计划在组织体责任论下可作为阻却单位自身过错或允许风险的实体出罪根据。
+
+  - from: statutory-interpretation
+    to: rechtsgut
+    type: derived_from
+    description: 实质解释论与形式解释论的拉锯核心在于是否以法益保护目的引导甚至限缩刑法条文的文义射程。
+
+  - from: putative-justification-system
+    to: mistake-of-law
+    type: symmetric
+    description: 容许构成要件错误（如假想防卫）究竟类推事实错误排除故意还是按禁止错误适用严格责任说，是三阶层与二阶层体系之争最著名的分水岭。
+
+  - from: complicity-withdrawal
+    to: complicity-basis
+    type: derived_from
+    description: 共犯脱离的实质标准（因果关系切断说）直接由因果共犯论的处罚根据推演而来。
+
+  - from: indirect-perpetration-org
+    to: complicity-basis
+    type: symmetric
+    description: 幕后操纵者究竟成立间接正犯还是教唆犯，取决于是否对直接实行者形成意思支配或层级化组织支配。
+
+  - from: negligent-complicity-excess
+    to: negligence-structure
+    type: derived_from
+    description: 是否承认过失共同正犯，取决于过失犯构造是否允许将「共同注意义务违反」作为归责共同体基础。
+
+  - from: criminal-law-schools
+    to: culpability-essence
+    type: derived_from
+    description: 古典学派道义责任论与近代学派社会责任论的历史论战，奠定了现代规范责任论与预防刑法的基本框架。
+
+  - from: action-theory
+    to: omission
+    type: symmetric
+    description: 因果行为论、目的行为论与社会行为论能否妥当涵摄不作为犯，历来是检验行为概念体系功能的关键考题。
+
+  - from: mistake-of-law
+    to: culpability-essence
+    type: part_of
+    description: 违法性认识可能性在责任说下居于有责性阶层的核心位置，是判断行为人能否受规范非难的重要前提。
+
+  - from: alic
+    to: culpability-essence
+    type: part_of
+    description: 原因自由行为旨在协调「行为与责任同时存在原则」与自招无责任能力后实施侵害行为的处罚必要性。
+
+  - from: insanity
+    to: culpability-essence
+    type: part_of
+    description: 刑事责任能力（辨认与控制能力）是判断自然人是否具备规范非难可能性的基础前提。
+
+  - from: crime-number
+    to: punishment-justification
+    type: derived_from
+    description: 一罪与数罪的界定及并罚上限规则（吸收、限制加重、并科），直接受罪责相称与禁止重复评价原则约束。
+
+  - from: bribery-benefit
+    to: complicity-status
+    type: symmetric
+    description: 在期权受贿、交易型受贿及亲属特定关系人共同受贿案中，「为他人谋取利益」的认定与共犯身份问题紧密交织。
+
+  - from: card-fraud-misuse
+    to: theft-act
+    type: symmetric
+    description: 窃取手机后通过绑卡快捷支付转走资金或冒用信用卡取现，在实务与学界长期处于盗窃罪与信用卡诈骗罪的界分焦点。
+
+  - from: kidnapping
+    to: extortion-robbery-boundary
+    type: symmetric
+    description: 绑架勒索与抢劫罪、敲诈勒索罪的区分集中在实力控制人质、向第三人勒索还是当场劫取财物。
+
+  - from: drunk-driving
+    to: wrongfulness-essence
+    type: derived_from
+    description: 深夜封闭空旷小区挪车等醉驾场景能否通过构成要件实质限缩或刑法第 13 条但书出罪，直接体现形式违法与实质违法之争。
+
+  - from: misappropriation
+    to: bribery-rechtsgut
+    type: symmetric
+    description: 挪用公款罪保护公款使用权与职务廉洁性，在挪用后无力归还转化为贪污或挪用公款谋取私利时与职务侵财罪群高度关联。
+
+  - from: false-accusation
+    to: statutory-interpretation
+    type: derived_from
+    description: 诬告陷害罪在区分核心犯罪事实捏造与举报情节夸大、错告失实时，须恪守罪刑法定与保障公民监督权的实质边界。
+
+  - from: provocation-offense
+    to: statutory-interpretation
+    type: part_of
+    description: 寻衅滋事罪作为高频口袋罪，其构成要件限缩解释（尤其网络言论型）是刑法明确性原则与谦抑精神的集中体现。
+
+  - from: abandonment
+    to: causation
+    type: symmetric
+    description: 遗弃无自救能力婴儿致死时，究竟定遗弃罪还是不作为故意杀人罪，需结合救助可能性与生命危险现实化综合归责。
+
+  - from: consented-injury
+    to: justification-principle
+    type: part_of
+    description: 被害人承诺伤害身体的效力红线（轻伤 vs 重伤与社会伦理边界）直接检验违法阻却原理对个人自治的尊重程度。
+
+  - from: money-laundering
+    to: bribery-rechtsgut
+    type: symmetric
+    description: 贪污贿赂犯罪是洗钱罪法定七类上游犯罪的核心之一，《刑修十一》自洗钱入罪后两罪并罚成为职务犯罪实务常态。
+
+  - from: perjury
+    to: self-harboring
+    type: symmetric
+    description: 伪证罪排除被告人本人而仅限证人、鉴定人等主体，与本犯自行毁灭罪证不罚共同体现不自证己罪与期待可能性原理。
+
+  - from: self-harboring
+    to: complicity-basis
+    type: symmetric
+    description: 本犯自己隐匿毁证不罚，但教唆他人帮助自己包庇或毁灭证据是否构成教唆犯，集中检验共犯处罚根据与自我庇护界限。
+
+  - from: residential-trespass
+    to: robbery-extended
+    type: symmetric
+    description: 非法侵入住宅罪对「户」的功能界定与欺骗入户的同意效力，直接牵动刑法第 263 条「入户抢劫」的加重认定。
+
+  - from: marital-rape
+    to: victim-consent-risk
+    type: part_of
+    description: 婚内强奸是否彻底废除婚姻豁免例外，核心在于确认个人性自主决定权在婚姻关系存续期间依然不可让渡。
+
+  - from: forcible-indecency
+    to: statutory-interpretation
+    type: derived_from
+    description: 「隔空猥亵」通过网络胁迫诱骗未成年人自拍裸照是否构成猥亵罪，检验刑法实质解释在数字时代对文义射程的适配。
+
+  - from: arson
+    to: causation
+    type: symmetric
+    description: 焚烧自己独有财物构成放火罪须具体检验火势蔓延至不特定多数人公共安全的现实危险与因果流程。
+
+  - from: drug-sale
+    to: statutory-interpretation
+    type: derived_from
+    description: 吸毒者受托平价代购毒品不以贩卖毒品罪论处，体现围绕扩散毒品流通法益进行目的限缩解释的实务路径。
+
+  - from: false-vat-invoice
+    to: rechtsgut
+    type: derived_from
+    description: 2024 年涉税司法解释明确无骗抵税款目的、未造成税款损失的「对开环开」出罪，标志虚开增值税专用发票罪回归国家税款安全法益本位。
+
+  - from: fraud-disposal
+    to: possession
+    type: symmetric
+    description: 诈骗罪要求受骗人基于认识错误作出处分财产的意思与行为，是划开和平转移占有型盗窃与欺骗型诈骗的核心标尺。
+
+  - from: self-defense
+    to: justification-principle
+    type: derived_from
+    description: 正当防卫为何允许反击致伤甚至致死不法侵害人，源于个人保全与法确证原理对一般利益衡量原则的特殊强化。
+
+  - from: necessity
+    to: justification-principle
+    type: derived_from
+    description: 正当化紧急避险是优越利益衡量原理在刑法中的最典型制度化呈现。
+
+  - from: culpability-essence
+    to: crime-system
+    type: part_of
+    description: 有责性（答责性）构成三阶层犯罪论体系的第三道防线，确保国家刑罚权严格止步于个人可非难性上限。
+
+  - from: perpetration
+    to: complicity-basis
+    type: symmetric
+    description: 正犯与共犯的区分标准（行为支配论 vs 形式客观说）与共犯处罚根据（因果共犯论）互为表里。
+
+  - from: withdrawal
+    to: punishment-justification
+    type: derived_from
+    description: 中止犯之所以享受必减免刑优待，在学理上分别由刑事政策黄金桥说、违法与责任减少说及并合预防论加以证成。
+
+  - from: strict-liability
+    to: harm-principle
+    type: symmetric
+    description: 英美法系在监管型公共福利犯罪中有限度承认严格责任，持续与责任主义及最小犯罪化原则形成张力。
