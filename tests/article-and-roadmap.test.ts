@@ -61,17 +61,24 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=168 flagship crimes (including 100% of Ch.1, Ch.4, Ch.5, Ch.8) have >=2 deep disputes & >=2 related distinctions
+    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=205 flagship crimes (including 100% of Ch.1, Ch.4, Ch.5, Ch.7, Ch.8, Ch.9) have >=2 deep disputes & >=2 related distinctions
     expect(db.crimes.length).toBe(448);
-    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(168);
-    const fullChapters = new Set(["危害国家安全罪", "侵犯公民人身权利、民主权利罪", "侵犯财产罪", "贪污贿赂罪"]);
+    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(205);
+    const fullChapters = new Set([
+      "危害国家安全罪",
+      "侵犯公民人身权利、民主权利罪",
+      "侵犯财产罪",
+      "危害国防利益罪",
+      "贪污贿赂罪",
+      "渎职罪",
+    ]);
     expect(
       db.crimes
         .filter((c) => fullChapters.has(c.chapter))
         .every((c) => c.disputes.length >= 2 && c.related.length >= 2),
     ).toBe(true);
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
-    expect(coreCrimes.length).toBeGreaterThanOrEqual(168);
+    expect(coreCrimes.length).toBeGreaterThanOrEqual(205);
     expect(coreCrimes.every((c) => c.disputes.length >= 2 && c.related.length >= 2)).toBe(true);
     expect(
       db.crimes.every(
