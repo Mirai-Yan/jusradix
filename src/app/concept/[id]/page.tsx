@@ -18,6 +18,7 @@ import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/comp
 import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
 import { findConceptPlacement } from "@/lib/crime-system-tree";
+import { casesForConcept } from "@/lib/demo-cases";
 import { WIKI_RE, answerLabel, plainWiki } from "@/lib/graph";
 import { buildRoadmapSequence } from "@/lib/roadmap";
 import { AREA_LABEL, RELATION_LABEL } from "@/lib/schema";
@@ -61,6 +62,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
       cr.issues.some((qid) => questionIdSet.has(qid)) ||
       cr.disputes.some((d) => d.questionId && questionIdSet.has(d.questionId)),
   );
+  const linkedCases = casesForConcept(questions.map((q) => q.id));
   const mainQ = [...questions].sort((a, b) => levelRank[a.level] - levelRank[b.level])[0];
   const theories = ix.db.theories.filter((t) => questions.some((q) => q.id === t.question));
   const dialogues = ix.db.dialogues.filter((d) => d.concept === id);
@@ -252,6 +254,35 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
                       用透镜看它在各问题上的推演 →
                     </Link>
                   </div>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {linkedCases.length > 0 && (
+            <section>
+              <SectionTitle sub="点击直达 0ms 交互式案情剖析与争点拆解">典型研习案</SectionTitle>
+              <div className="grid gap-3 md:grid-cols-2">
+                {linkedCases.map((cs) => (
+                  <Link
+                    key={cs.id}
+                    href={`/case/?demo=${cs.id}`}
+                    className="card group block p-4 transition-colors hover:bg-surface-2/60"
+                  >
+                    <div className="flex items-center gap-2 text-xs text-ink-3">
+                      <span>经典案例</span>
+                      <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                      <span>0ms 秒开剖析</span>
+                    </div>
+                    <div className="mt-1.5 font-serif text-base font-medium text-ink group-hover:underline underline-offset-4">
+                      {cs.title}
+                    </div>
+                    {cs.summary && (
+                      <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink-2">
+                        {cs.summary}
+                      </p>
+                    )}
+                  </Link>
                 ))}
               </div>
             </section>

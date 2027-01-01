@@ -13,6 +13,7 @@ import TocLayout from "@/components/TocLayout";
 import { LevelBadge, SectionTitle, StatusBadge } from "@/components/ui";
 import { sliceBundleForQuestion } from "@/lib/bundle";
 import { getIndex } from "@/lib/content";
+import { casesForQuestion } from "@/lib/demo-cases";
 import { ONLINE_DEMO } from "@/lib/deploy";
 import { WIKI_RE, answerLabel, theoryAnswer } from "@/lib/graph";
 import { guideData } from "@/lib/guide";
@@ -46,6 +47,7 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
     .map((t) => ({ t, ta: theoryAnswer(ix, t.id, q.id) }))
     .filter((x) => x.ta);
   const deviations = ix.db.scholarPositions.filter((sp) => sp.question === q.id);
+  const linkedCases = casesForQuestion(q.id);
   const hasBook = (ix.bookViewsOfQuestion.get(q.id) ?? []).length > 0;
 
   const headTerms = termScope();
@@ -172,6 +174,22 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
         {q.summary && (
           <div className="mt-4 max-w-3xl border-l-2 border-border-2 pl-4">
             <RichText text={q.summary} ix={ix} terms={headTerms} className="prose-cn text-[15px] text-ink-2" />
+          </div>
+        )}
+        {linkedCases.length > 0 && (
+          <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
+            {linkedCases.map((cs) => (
+              <Link
+                key={cs.id}
+                href={`/case/?demo=${cs.id}`}
+                className="glass-pill inline-flex items-center rounded-full px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              >
+                <span className="text-[10px] text-ink-3">典型案例</span>
+                <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-serif text-ink">{cs.title}</span>
+                <span aria-hidden className="ml-1.5 opacity-60">↗</span>
+              </Link>
+            ))}
           </div>
         )}
       </header>
