@@ -1,0 +1,237 @@
+# 高频前沿与总分论核心问题多步推演立场深化补录（第三批：+26 条，全库推演立场达 641 条）
+# 补强结果无价值、二元行为无价值、法益保护主义、规范违反说、客观归责理论、实质/形式解释论与并合主义在 18 道高频核心问题上的多步推演链
+
+positions:
+  - theory: rechtsgut-protection
+    question: q-retroactivity-judicial-interp
+    answer: forbid-retroactive
+    derivation:
+      - 罪刑法定保障国民在行为时能够清晰预测法益侵害行为的刑事边界。
+      - 最高司法机关出台的不利新司法解释在实效上等同于扩大入罪或加重刑罚，溯及适用将架空行为时法益保护的明确性边界。
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-retroactivity-judicial-interp
+    answer: allow-clarification
+    derivation:
+      - 司法解释形式上并非新创立法，而是阐明既有刑法条文自始蕴含的规范含义。
+      - 从一般预防与裁判统一出发，主张新解释随原法条效力溯及适用于尚未审结的旧案。
+    scholars: [gao-mingxuan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-cyber-territorial-jurisdiction
+    answer: strict-conduct-target
+    derivation:
+      - 互联网节点具有跨国流动与偶发中转特征，若将任意途经服务器或普通访问浏览地都拟制为犯罪地，将导致属地管辖无边际扩张。
+      - 应严格恪守刑法第 6 条文义，以实行行为地与直接法益侵害结果发生地作为属地管辖红线。
+    scholars: [chen-xingliang]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-obj-punishment-cond-legitimacy
+    answer: reject-as-strict
+    derivation:
+      - 报应责任主义坚持「无责任即无刑罚」，决定可罚性与刑罚轻重的一切不法要素原则上均须涵盖于行为人的故意或过失认知之中。
+      - 允许脱离主观认识的客观事件直接触发刑罚，实质上是对结果责任与严格责任的妥协，应尽可能还原为构成要件要素或废除。
+    scholars: [arthur-kaufmann]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-amount-element-or-opc
+    answer: tatbestand-element
+    derivation:
+      - 数额较大或情节严重直接表征法益侵害达到值得动用刑罚处罚的实质不法程度，并非游离于不法之外的单纯政策门槛。
+      - 因而属于构成要件结果要素，行为人主观上至少须对数额规模具有概括性认识方成立故意犯罪。
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-amount-element-or-opc
+    answer: obj-condition
+    derivation:
+      - 从刑事政策与规范筛选功能出发，数额或情节门槛重在划定国家司法资源介入的起刑线。
+      - 将部分量性门槛定位为客观处罚条件，既不苛求行为人精确核算财物估价，又能有效滤除轻微失范行为。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: deterrence
+    question: q-compliance-remediation
+    answer: statutory-leniency
+    derivation:
+      - 事后合规整改发生于犯罪既遂之后，无法溯及改变既成不法事实，也须警惕以事后整改换取免责削弱一般威慑。
+      - 因而应严格纳入认罪认罚从宽与法定酌定量刑情节框架审慎适用，不宜突破法条另创实体出罪事由。
+    scholars: [liang-genlin]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-ai-blackbox-foreseeability
+    answer: general-risk-foreseeable
+    derivation:
+      - 即使深度神经网络内部权重不可逐一解释，研发与运营主体仍能对特定场景下的系统失效类型与致害风险保持概括预见。
+      - 过失犯的核心在于违反社会相当的研发测试与风险监控行为规范，而非要求精确预见每一次神经元激活路径。
+    scholars: [zhou-guangquan, hilgendorf]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-theft-store-supermarket-exit
+    answer: size-dependent-control
+    derivation:
+      - 盗窃既遂的关键是法益侵害（打破他人占有并建立新占有）的客观事实完成。
+      - 对于体积微小、揣入贴身衣兜即极易隐匿控制的商品，在开放超市内藏匿即已形成稳定新占有；对大件笨重商品则须待带离收银防盗门。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-card-fraud-bound-wechat-alipay
+    answer: theft-mobile-payment
+    derivation:
+      - 微信、支付宝快捷支付本质上是自动核验密码指令划转资金的机器系统，并无自然人陷入错误并基于错误处分财产的过程。
+      - 实质上行为人是通过违背账户所有人意志的方式秘密转移占有，归入盗窃罪既符合法益侵害本质也避免不当扩张信用卡诈骗罪。
+    scholars: [zhang-mingkai, bai-langtao]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-theft-vs-snatching-boundary
+    answer: tight-possession-force
+    derivation:
+      - 抢夺罪之所以法定刑重于普通盗窃，在于行为人针对被害人紧密占有的财物当场施加直接强力，行为本身即蕴含显著的规范逸脱与人身致伤危险。
+      - 结合「紧密占有」与「对物直接强力」双重标准，既能维持盗窃与抢夺的清晰界分，又能防止公然扒窃泛化。
+    scholars: [zhou-guangquan]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-self-evidence-destruction
+    answer: outside-tatbestand
+    derivation:
+      - 从妨害司法罪的规范保护目的看，法条预设的是禁止第三人不当介入、制造阻碍司法查明真相的额外风险。
+      - 本犯自行隐匿自身罪证属于犯罪后自然延续的防御风险，自始不落入帮助毁灭证据罪的构成要件射程，但教唆第三人毁证则另创法不允许的新风险。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-false-vat-no-tax-loss
+    answer: guilty-of-205-conduct
+    derivation:
+      - 刑法第 205 条条文本身并未明文记载「以骗取国家税款为目的」或「造成税款损失」的限定字样。
+      - 严格依据字面文义与抽象危险犯构造，只要实施无真实交易的虚开专用发票行为即已形式充足构成要件。
+    scholars: [wang-zuofu]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-false-vat-no-tax-loss
+    answer: not-guilty-of-205
+    derivation:
+      - 刑法第 205 条配置极重法定刑（直至无期徒刑），其唯一足以匹配的实质法益是国家增值税税款免遭骗抵流失。
+      - 仅为虚增营收业绩对开环开而既无骗抵目的又无税款损失的行为，缺乏实质法益侵害，应通过目的限缩出罪本罪。
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-option-bribery-timing
+    answer: market-gap-substantive
+    derivation:
+      - 期权受贿与交易型受贿均以延后兑现或表面市场交易掩盖职务行为的对价本质。
+      - 须穿透形式外衣，综合检验在职期间是否存在具体请托谋利约定以及交易价格是否显著偏离公允市价，从而锁定实质权钱交易。
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-consented-injury-boundary
+    answer: autonomy-first-adult
+    derivation:
+      - 个人身体法益属于典型的可处分个人专属法益，法益保护的根本宗旨在于保障法益主体的自主决定而非推行国家家长主义。
+      - 对心智健全、充分知情的成年人作出的身体处分决定，除危及生命或违背重大公共利益外，原则上应充分尊重其同意效力。
+    scholars: [che-hao, feinberg]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-drug-agency-purchase
+    answer: no-profit-not-sale
+    derivation:
+      - 贩卖毒品罪之所以严惩，在于其以牟利为动力不断向社会公众扩散毒品流通网络、制造新的公众健康侵害风险。
+      - 吸毒者受托平价代购自吸并未扩张毒品流通渠道或牟取差价利益，不具贩卖法益侵害实质，仅在达到数量标准时按非法持有毒品罪论处。
+    scholars: [chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-self-endangerment
+    answer: self-responsibility
+    derivation:
+      - 被害人具备完全认知能力并亲手支配危险实现（如自行注射他人递交的毒品）时，最终法益侵害系被害人自我决定的结果。
+      - 既未侵害被害人的自主法益支配权，也不应将被害人自我答责的后果倒推归责于提供条件者。
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-self-endangerment
+    answer: consent-analogy
+    derivation:
+      - 即使被害人同意或自行参与高危活动，行为人违反重大安全行为规范（如违规提供致命烈性毒品或极端危险飙车）仍具有不容忽视的行为无价值。
+      - 因而主张不应仅凭「谁按下最后开关」的物理支配一刀切免责，而应类推被害人承诺的伦理与重伤限度规则综合审查。
+    scholars: [zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-aggravated-basis
+    answer: direct-danger
+    derivation:
+      - 结果加重犯大幅提升法定刑（常至十年以上甚至无期徒刑），必须以基本犯行为本身内在蕴含引发加重结果的典型高度危险为实质根据。
+      - 唯有该固有危险直接现实化为加重结果（而非因无关第三方介入偶发致死），方符合责任主义与罪刑均衡。
+    scholars: [yamaguchi, zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-aggravated-basis
+    answer: adequate-only
+    derivation:
+      - 在成文法未明文写入「直接性要件」时，过度引入复杂不确定的固有危险抽象筛选容易模糊实务判断标准。
+      - 只要基本行为与加重结果之间具备社会一般经验上的相当因果关系且行为人至少具备过失，即已满足成文法要件。
+    scholars: [otsuka]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-literal-boundary
+    answer: teleological-bound
+    derivation:
+      - 刑法解释须同时接受「文义可能射程」的形式底线约束与「法益保护目的」的实质指引。
+      - 既不得突破国民预测可能性的最宽文义搞不利类推，也不得抛开法益目的机械按字面入罪。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-literal-boundary
+    answer: typological-similarity
+    derivation:
+      - 语言日常含义天然具有边缘模糊性，单靠查字典无法划出绝对非黑即白的文义边界。
+      - 必须结合规范所要维护的典型行为类型与事物本质，在规范预期框架内界定构成要件的涵摄范围。
+    scholars: [arthur-kaufmann]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-interpretation-hierarchy
+    answer: literal-ceiling-purpose-guide
+    derivation:
+      - 四种传统解释方法各司其职而非平权混战：文义解释划定不可逾越的外部天花板，目的解释（法益保护）在文义范围内发挥最终决断作用。
+      - 体系解释与历史解释则作为重要校验工具，确保法条间罪刑协调而不自相矛盾。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-voluntary-surrender-essence
+    answer: culpability-reduction
+    derivation:
+      - 规范责任论将犯罪后的真诚悔悟、主动投案接受裁判视为人身非难可能性实质下降的重要表征。
+      - 在既成客观不法不变的前提下，规范责任程度的减轻为自首制度的法定从轻或减轻处罚提供了独立于纯司法效率的实体法支撑。
+    scholars: [frank, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-robbery-vs-extortion-threshold
+    answer: suppress-resistance
+    derivation:
+      - 抢劫罪之所以法定刑远高于敲诈勒索罪，源于其手段在客观上对被害人人身安全与财产支配构成压倒性的紧迫侵害。
+      - 故区分二罪的核心实体基准在于暴力胁迫客观上是否足以压制一般被害人的反抗，而非机械拘泥于是否符合两个当场形式。
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true

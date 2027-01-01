@@ -1,0 +1,134 @@
+# 2 张高价值二维学术光谱扩充（总计达 22 张交互式学术光谱）
+# 补齐「紧急避险、生命衡量与期待可能性」与「罪数竞合与量刑裁量」两大高频总论战场
+spectra:
+  # ==================== 21. 紧急避险、生命衡量与期待可能性光谱 ====================
+  - id: sp-necessity-expectability
+    title: 紧急避险、生命衡量与期待可能性光谱
+    concept: excusing-necessity
+    description: 横轴对比面对生命冲突时究竟坚守「不可功利衡量生命」还是允许阻却违法或阻却责任，纵轴刻画期待可能性基准偏向「行为人具体处境同情」还是「法规范一般预防硬边界」。
+    axes:
+      - id: x
+        label: 生命冲突与避险立场
+        left: 严禁功利衡量生命（仅限严格免责）
+        right: 功利衡量或扩大正当化/宽宥
+      - id: y
+        label: 期待可能性判断基准
+        left: 行为人具体处境与人性脆弱同情
+        right: 法规范秩序与一般预防硬约束
+    placements:
+      - entity: scholar:kant
+        x: 0.08
+        y: 0.82
+        year: 1797
+        rationale: 卡涅阿德斯木板案中提出「紧急状态无法律」：虽承认迫于求生抢夺他人木板在实然上不可遏止（免予可罚性），但绝对禁止把牺牲无辜生命正当化为合法权利。
+      - entity: scholar:bentham
+        x: 0.90
+        y: 0.62
+        year: 1789
+        rationale: 功利主义代表，主张以最大多数人的最大幸福衡量法益得失，倾向以净救生命数量证成紧急避险正当性。
+      - entity: scholar:freudenthal
+        x: 0.34
+        y: 0.14
+        year: 1922
+        rationale: 期待可能性学说奠基人之一，强调应站在行为人本人的具体绝境中判断能否期待其实施合法行为，对人性脆弱保持高度体谅。
+      - entity: scholar:goldschmidt
+        x: 0.28
+        y: 0.36
+        year: 1913
+        rationale: 首创义务规范理论将免责紧急避险系统安置在责任阶层，清晰区隔阻却违法避险与阻却责任避险的体系功能。
+      - entity: scholar:roxin
+        x: 0.24
+        y: 0.56
+        year: 1970
+        rationale: 坚持德国基本法人格尊严底线（绝对禁止以正当化事由牺牲无辜生命，如劫机击落案），同时借「答责性」中的预防必要性缺失证成德国刑法第 35 条免责紧急避险。
+      - entity: scholar:jakobs
+        x: 0.20
+        y: 0.92
+        year: 1976
+        rationale: 以规范稳定与一般预防界定免责边界：仅当法秩序无需借处罚来维系规范信赖（如亲属紧急绝境）时才予宽宥，拒绝纯心理同情式的超法规期待可能性扩张。
+      - entity: scholar:otsuka
+        x: 0.42
+        y: 0.24
+        year: 1963
+        rationale: 高度肯定超法规期待可能性作为责任阻却事由的独立功能，主张结合人格责任论温和对待绝境中的适法期待。
+      - entity: scholar:hirano
+        x: 0.52
+        y: 0.66
+        year: 1972
+        rationale: 倾向规范与结果权衡视角，在承认生命原则上不得衡量的同时，对危难共同体与极端紧急状态保持审慎的教义学分析。
+      - entity: scholar:hsu-yuhsiu
+        x: 0.30
+        y: 0.44
+        year: 1997
+        rationale: 深入引入德式二元避险区隔（阻却违法 vs 阻却责任），强调不得将紧急避险泛化为功利主义式的「少数服从多数」。
+      - entity: scholar:dressler
+        x: 0.38
+        y: 0.32
+        year: 1989
+        rationale: 在英美刑法中深刻剖析 Duress（胁迫）与 Necessity（紧急避险）的道德区分，主张对被迫杀人的胁迫抗辩应立足「合理勇气标准」宽宥而非绝对排除。
+      - entity: scholar:zhang-mingkai
+        x: 0.46
+        y: 0.48
+        year: 2012
+        rationale: 结合中国刑法第 21 条区分违法阻却与责任阻却避险，坚持不能以功利计算合法牺牲无辜者生命，但可在「共同危难」与缺乏期待可能性情形下细致审视出罪或免责。
+
+  # ==================== 22. 罪数竞合与量刑裁量光谱 ====================
+  - id: sp-concurrence-sentencing
+    title: 罪数竞合与量刑裁量光谱
+    concept: concurrence-sentencing
+    description: 横轴对比罪数判断偏向「包容一罪（避免重复评价）」还是「充分评价数个法益」，纵轴刻画量刑裁量更倚重「责任上限刚性约束（幅的理论 / 比例报应）」还是「预防与刑事政策弹性」。
+    axes:
+      - id: x
+        label: 罪数与竞合评价倾向
+        left: 实质一罪与法条竞合优先（严守特别法）
+        right: 想象竞合与数罪充分评价（法益全面体现）
+      - id: y
+        label: 量刑基准导向
+        left: 责任主义上限刚性约束（幅的理论 / 比例报应）
+        right: 预防目的与刑事政策弹性调节
+    placements:
+      - entity: scholar:roxin
+        x: 0.56
+        y: 0.34
+        year: 1970
+        rationale: 主张量刑中「罪责为刑罚不可逾越之上限（单向限制）」，在责任幅度之下允许基于特别预防与宽恕政策适度从轻，兼顾想象竞合的明示功能与禁止重复评价。
+      - entity: scholar:jakobs
+        x: 0.48
+        y: 0.84
+        year: 1983
+        rationale: 以积极一般预防为核心统筹竞合评价与量刑，强调宣告刑须足以回复被犯罪动摇的规范信赖。
+      - entity: scholar:yamaguchi
+        x: 0.78
+        y: 0.30
+        year: 2007
+        rationale: 立足结果无价值论以法益个数为核心判定罪数，在专属人身法益受多方侵害时坚持按被害人数成立数罪并充分评价，同时严守责任上限防止重刑化。
+      - entity: scholar:chen-xingliang
+        x: 0.30
+        y: 0.28
+        year: 2010
+        rationale: 强调严格按法条逻辑包含关系区分法条竞合与想象竞合，反对动辄以「重法优于轻法」架空立法预设的特别法优先格局，捍卫形式罪刑法定与量刑安定性。
+      - entity: scholar:zhang-mingkai
+        x: 0.74
+        y: 0.46
+        year: 2012
+        rationale: 主张从保护法益的全面评价出发审视想象竞合与法条竞合，在特别法条明显无法充分评价重法益侵害且不违背罪刑法定边界时，容许依想象竞合从一重处断避免罪刑失衡。
+      - entity: scholar:zhou-guangquan
+        x: 0.62
+        y: 0.54
+        year: 2015
+        rationale: 强调行为无价值与客观归责在竞合论中的明示宣示功能：想象竞合判决书应明示所触犯的全部罪名，并借规范化的量刑步骤避免将定罪构成事实重复算作从重情节。
+      - entity: scholar:liang-genlin
+        x: 0.54
+        y: 0.64
+        year: 1998
+        rationale: 深入研究刑罚结构与宽严相济政策，主张自首、立功、认罪认罚与累犯等量刑情节须在不法与责任框架下实现规范化、阶梯化调节。
+      - entity: scholar:lin-yuxiong
+        x: 0.40
+        y: 0.32
+        year: 2006
+        rationale: 承继德国竞合论（行为单数与行为复数二分），以严格的法条排斥关系与禁止双罚原则建构清晰的罪数审查阶梯。
+      - entity: scholar:von-hirsch
+        x: 0.64
+        y: 0.14
+        year: 1976
+        rationale: 现代「相称报应（just deserts）」量刑理论旗手，力主量刑必须严格与犯罪严重性成比例，反对以充满不确定性的预测性威慑或矫正名义突破比例底线。

@@ -116,17 +116,17 @@ describe("knowledge-base completeness invariants", () => {
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
     expect(db.scholars.every((s) => (s.links?.length ?? 0) > 0 && scholarsWithWorks.has(s.id))).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
-    expect(db.positions.length).toBeGreaterThanOrEqual(610);
+    expect(db.positions.length).toBeGreaterThanOrEqual(640);
     expect(db.scholarPositions.length).toBeGreaterThanOrEqual(165);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(310);
 
-    // All 40 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=20 spectra & 95/95 concepts have dialogues (>=100)
+    // All 40 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=22 spectra & 95/95 concepts have dialogues (>=100)
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(40);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
-    expect(db.spectra.length).toBeGreaterThanOrEqual(20);
+    expect(db.spectra.length).toBeGreaterThanOrEqual(22);
     expect(db.dialogues.length).toBeGreaterThanOrEqual(100);
     const dialogueConcepts = new Set(db.dialogues.map((d) => d.concept));
     expect(db.concepts.every((c) => dialogueConcepts.has(c.id))).toBe(true);
@@ -137,12 +137,14 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => Boolean(findConceptPlacement(c.id)))).toBe(true);
     expect(SYSTEM_EVOLUTION.every((e) => e.scholars.every((sid) => ix.scholar.has(sid)))).toBe(true);
 
-    // Roadmap stages reference valid spectra & dialogues and cover every dialogue in the DB
+    // Roadmap stages reference valid spectra & dialogues and cover every spectrum & dialogue in the DB
     const dialogueIds = new Set(db.dialogues.map((d) => d.id));
     const spectrumIds = new Set(db.spectra.map((s) => s.id));
     const roadmapDialogues = new Set(ROADMAP_STAGES.flatMap((s) => s.dialogues));
+    const roadmapSpectra = new Set(ROADMAP_STAGES.flatMap((s) => s.spectra));
     expect(ROADMAP_STAGES.every((s) => s.spectra.every((id) => spectrumIds.has(id)))).toBe(true);
     expect(ROADMAP_STAGES.every((s) => s.dialogues.every((id) => dialogueIds.has(id)))).toBe(true);
+    expect(roadmapSpectra.size).toBe(spectrumIds.size);
     expect(roadmapDialogues.size).toBe(dialogueIds.size);
 
     // Entire knowledge base passes structural & wiki validation with 0 errors and 0 warnings

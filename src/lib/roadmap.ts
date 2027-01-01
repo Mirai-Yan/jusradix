@@ -77,7 +77,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     subtitle: "第三部分",
     goal: "理解责任主义、违法性认识可能性、期待可能性、原因自由行为，以及实行着手、未遂、不能犯与犯罪中止。",
     areas: ["schuld", "stages"],
-    spectra: ["sp-culpability", "sp-mistake-law-alic", "sp-attempt", "sp-cl"],
+    spectra: ["sp-culpability", "sp-necessity-expectability", "sp-mistake-law-alic", "sp-attempt", "sp-cl"],
     dialogues: [
       "dlg-culpability-essence-debate",
       "dlg-mistake-of-law-debate",
@@ -101,7 +101,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     subtitle: "第四部分",
     goal: "理清正犯与共犯区分、间接正犯、中立帮助、共犯脱离、过失共犯，以及罪数竞合与量刑原则。",
     areas: ["participation", "sanctions"],
-    spectra: ["sp-complicity"],
+    spectra: ["sp-complicity", "sp-concurrence-sentencing"],
     dialogues: [
       "dlg-complicity-punishment-basis",
       "dlg-duty-offense-competence",
