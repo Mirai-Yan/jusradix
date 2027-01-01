@@ -557,6 +557,12 @@ export type Term = z.infer<typeof TermSchema>;
 
 /* ------------------------------------------------------------------ */
 
+export const QuestionSupplementSchema = z.object({
+  question: z.string(),
+  summary: z.string().min(1),
+});
+export type QuestionSupplement = z.infer<typeof QuestionSupplementSchema>;
+
 export const ContentFileSchema = z
   .object({
     jurisdictions: z.array(JurisdictionSchema),
@@ -578,6 +584,7 @@ export const ContentFileSchema = z
     crimeSupplements: z.array(CrimeSupplementSchema),
     scholarSupplements: z.array(ScholarSupplementSchema),
     workSupplements: z.array(WorkSupplementSchema),
+    questionSupplements: z.array(QuestionSupplementSchema),
     terms: z.array(TermSchema),
   })
   .partial()

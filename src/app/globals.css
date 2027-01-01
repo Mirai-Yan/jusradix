@@ -401,11 +401,12 @@ body::before {
 /* 正文阅读用衬线体 */
 .prose-cn {
   font-family: var(--font-serif);
-  line-height: 1.85;
+  line-height: 1.92;
+  letter-spacing: 0.012em;
   color: var(--ink);
 }
 .prose-cn p + p {
-  margin-top: 0.75em;
+  margin-top: 0.9em;
 }
 
 @layer base {

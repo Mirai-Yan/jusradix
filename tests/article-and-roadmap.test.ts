@@ -74,12 +74,13 @@ describe("knowledge-base completeness invariants", () => {
       ),
     ).toBe(true);
 
-    // 95/95 concepts have >=2 questions, a historical/legislative origin event, AND >=1 direct graph relation
+    // 95/95 concepts have >=2 questions, a historical/legislative origin event, AND >=1 direct graph relation; 243/243 questions have plain-language guides
     const originSet = new Set(db.events.filter((e) => e.originOf).map((e) => e.originOf));
     const connectedConcepts = new Set(db.relations.flatMap((r) => [r.from, r.to]));
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => connectedConcepts.has(c.id))).toBe(true);
+    expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
 
     // 122/122 scholars have verified links and representative works; >=120 works have verified URLs & >=100 master scholarPositions
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));

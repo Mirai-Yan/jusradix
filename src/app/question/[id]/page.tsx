@@ -4,6 +4,7 @@ import BookViews from "@/components/BookViews";
 import BookmarkButton from "@/components/BookmarkButton";
 import LearningGuide from "@/components/LearningGuide";
 import MyLibraryPanel from "@/components/MyLibraryPanel";
+import PrintButton from "@/components/PrintButton";
 import QuestionViewShell from "@/components/QuestionViewShell";
 import QuestionWorkbench from "@/components/QuestionWorkbench";
 import ReportLink from "@/components/ReportLink";
@@ -62,14 +63,14 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
 
   const referenceView = (
     <TocLayout items={toc}>
-      <section id="answers" className="mb-10">
+      <section id="answers" className="mb-12">
         <SectionTitle sub="围绕这个问题的几种回答">可能的答案</SectionTitle>
-        <ul className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <ul className="grid gap-3.5 sm:grid-cols-2 lg:grid-cols-3">
           {q.answers.map((a) => (
-            <li key={a.id} className="card p-3.5">
-              <div className="font-serif font-semibold">{a.label}</div>
+            <li key={a.id} className="card p-4">
+              <div className="font-serif text-[15px] font-semibold text-ink">{a.label}</div>
               {a.summary && (
-                <p className="mt-1 text-sm text-ink-2">
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">
                   <InlineRich text={a.summary} ix={ix} terms={answerTerms} />
                 </p>
               )}
@@ -158,16 +159,21 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
           <span>/</span>
           <LevelBadge level={q.level} />
         </div>
-        <div className="flex flex-wrap items-center gap-4">
+        <div className="flex flex-wrap items-center gap-3">
           <StatusBadge item={q} />
           <BookmarkButton href={`/question/${q.id}/`} title={q.text} kind="问题" />
+          <PrintButton ariaLabel={`打印或导出问题页为 PDF`} />
           <ReportLink target={`questions:${q.id}`} />
         </div>
       </div>
 
-      <header className="mb-8 border-b border-border pb-7">
+      <header className="mb-9 border-b border-border pb-7">
         <h1 className="font-serif text-2xl font-bold leading-snug sm:text-[32px]">{q.text}</h1>
-        {q.summary && <RichText text={q.summary} ix={ix} terms={headTerms} className="prose-cn mt-3 max-w-3xl text-ink-2" />}
+        {q.summary && (
+          <div className="mt-4 max-w-3xl border-l-2 border-border-2 pl-4">
+            <RichText text={q.summary} ix={ix} terms={headTerms} className="prose-cn text-[15px] text-ink-2" />
+          </div>
+        )}
       </header>
 
       <QuestionViewShell

@@ -188,7 +188,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
                       <span className="rung-n" aria-hidden>
                         {i + 1}
                       </span>
-                      <div className="card min-w-0 p-3.5">
+                      <div className="card min-w-0 p-4">
                         <div className="flex flex-wrap items-center gap-2">
                           {i === 0 && (
                             <span className="chip" style={{ background: "var(--accent-soft)", borderColor: "transparent", color: "var(--accent-ink)" }}>
@@ -196,13 +196,24 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
                             </span>
                           )}
                           <LevelBadge level={q.level} />
-                          <Link href={`/question/${q.id}/`} className="font-serif text-base font-normal hover:underline">
+                          <Link href={`/question/${q.id}/`} className="font-serif text-base font-medium leading-snug text-ink hover:underline underline-offset-4">
                             {q.text}
                           </Link>
                         </div>
-                        <div className="mt-1.5 flex flex-wrap gap-x-3 text-xs text-ink-3">
-                          <span>{q.answers.map((a) => a.label).join(" / ")}</span>
-                          <span>{pre ? `先决 ${pre} 问` : "起点问题"}</span>
+                        {q.summary && (
+                          <p className="mt-2 line-clamp-2 text-[13.5px] leading-relaxed text-ink-2">
+                            {plainWiki(ix, q.summary)}
+                          </p>
+                        )}
+                        <div className="mt-2.5 flex flex-wrap items-center gap-y-1 text-xs text-ink-3">
+                          {q.answers.map((a, ai) => (
+                            <span key={a.id} className="inline-flex items-center">
+                              {ai > 0 && <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />}
+                              <span>{a.label}</span>
+                            </span>
+                          ))}
+                          <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border" />
+                          <span className="font-mono text-[11px]">{pre ? `先决 ${pre} 问` : "起点问题"}</span>
                         </div>
                       </div>
                     </li>

@@ -7,6 +7,7 @@ import {
   emptyDb,
   type CrimeSupplement,
   type Db,
+  type QuestionSupplement,
   type ScholarSupplement,
   type WorkSupplement,
 } from "./schema";
@@ -48,6 +49,7 @@ export function parseContentFiles(
   const supplements: { file: string; item: CrimeSupplement }[] = [];
   const scholarSups: { file: string; item: ScholarSupplement }[] = [];
   const workSups: { file: string; item: WorkSupplement }[] = [];
+  const questionSups: { file: string; item: QuestionSupplement }[] = [];
 
   for (const f of files) {
     let raw: unknown;
@@ -89,6 +91,11 @@ export function parseContentFiles(
     if (parsed.data.workSupplements) {
       for (const item of parsed.data.workSupplements) {
         workSups.push({ file: f.path, item });
+      }
+    }
+    if (parsed.data.questionSupplements) {
+      for (const item of parsed.data.questionSupplements) {
+        questionSups.push({ file: f.path, item });
       }
     }
   }
@@ -184,6 +191,20 @@ export function parseContentFiles(
       }
       if (item.url) target.url = item.url;
       if (item.urlLabel) target.urlLabel = item.urlLabel;
+    }
+  }
+
+  if (questionSups.length > 0) {
+    const questionById = new Map(db.questions.map((q) => [q.id, q]));
+    for (const { file, item } of questionSups) {
+      const target = questionById.get(item.question);
+      if (!target) {
+        issues.push({ file, message: `questionSupplements 引用了不存在的问题「${item.question}」` });
+        continue;
+      }
+      if (!target.summary || !target.summary.trim()) {
+        target.summary = item.summary;
+      }
     }
   }
 

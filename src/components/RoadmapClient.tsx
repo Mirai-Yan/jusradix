@@ -49,7 +49,17 @@ export default function RoadmapClient({
   const [hydrated, setHydrated] = useState(false);
   const [activeStage, setActiveStage] = useState<string>("all");
   const [onlyTodo, setOnlyTodo] = useState(false);
+  const [expandedDialogues, setExpandedDialogues] = useState<Set<string>>(new Set());
   const [srsDue, setSrsDue] = useState(0);
+
+  const toggleDialogueExpand = (stageId: string) => {
+    setExpandedDialogues((prev) => {
+      const next = new Set(prev);
+      if (next.has(stageId)) next.delete(stageId);
+      else next.add(stageId);
+      return next;
+    });
+  };
 
   useEffect(() => {
     try {
@@ -118,19 +128,27 @@ export default function RoadmapClient({
         <div className="flex flex-wrap items-end justify-between gap-4">
           <div>
             <div className="text-xs text-ink-3">学习进度（自动保存在本地浏览器）</div>
-            <div className="mt-1.5 flex items-baseline gap-3">
+            <div className="mt-1.5 flex flex-wrap items-baseline gap-x-3 gap-y-1">
               <span className="font-mono text-2xl font-semibold tabular-nums text-ink">
                 {hydrated ? completedCount : 0}
               </span>
               <span className="font-mono text-sm tabular-nums text-ink-3">/ {totalConcepts} 专题</span>
               <span className="font-mono text-xs tabular-nums text-ink-2">{hydrated ? overallPct : 0}%</span>
+              <span className="hidden text-xs text-ink-3 sm:inline-flex sm:items-center">
+                <span aria-hidden className="mr-3 inline-block h-3 w-px bg-border-2" />
+                {stats.questions} 核心问题
+                <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                {stats.crimes} 分则罪名
+              </span>
             </div>
           </div>
-          <div className="flex flex-wrap items-center gap-3 text-xs text-ink-3 font-mono tabular-nums">
-            <span>{stats.questions} 问题</span>
-            <span>{stats.theories} 学说</span>
-            <span>{stats.scholars} 学者</span>
-            <span>{stats.crimes} 罪名</span>
+          <div className="flex flex-wrap items-center gap-2.5 text-xs text-ink-3">
+            <Link
+              href="/system/"
+              className="rounded-full border border-border px-3 py-1 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
+            >
+              阶层知识树 →
+            </Link>
             <button
               type="button"
               onClick={() =>
@@ -140,14 +158,14 @@ export default function RoadmapClient({
                   "text/markdown;charset=utf-8",
                 )
               }
-              className="rounded-full border border-border px-2.5 py-0.5 font-sans text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
+              className="rounded-full border border-border px-3 py-1 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
             >
-              导出 Obsidian 路线
+              导出路线
             </button>
             {hydrated && srsDue > 0 && (
               <Link
                 href="/practice/"
-                className="rounded-full bg-accent px-2.5 py-0.5 font-sans font-medium text-[var(--primary-ink)]"
+                className="rounded-full bg-accent px-3 py-1 font-medium text-[var(--primary-ink)]"
               >
                 {srsDue} 题待复习
               </Link>
@@ -156,9 +174,9 @@ export default function RoadmapClient({
               <button
                 type="button"
                 onClick={() => persist(new Set())}
-                className="ml-1 rounded-full border border-border px-2.5 py-0.5 font-sans text-ink-3 transition-colors hover:border-border-2 hover:text-ink"
+                className="rounded-full border border-border px-3 py-1 text-ink-3 transition-colors hover:border-border-2 hover:text-ink"
               >
-                重置进度
+                重置
               </button>
             )}
           </div>
@@ -265,32 +283,39 @@ export default function RoadmapClient({
       </div>
 
       {/* 各阶段详细卡片 */}
-      <div className="space-y-12">
-        {visibleStages.map((s) => {
+      <div className="space-y-14">
+        {visibleStages.map((s, stageIdx) => {
           const sDone = s.concepts.filter((c) => done.has(c.id)).length;
           const sPct = s.concepts.length > 0 ? Math.round((sDone / s.concepts.length) * 100) : 0;
           const allDone = s.concepts.length > 0 && sDone === s.concepts.length;
           const list = onlyTodo ? s.concepts.filter((c) => !done.has(c.id)) : s.concepts;
+          const showAllDlg = expandedDialogues.has(s.id);
+          const visibleDlgs = showAllDlg ? s.dialogues : s.dialogues.slice(0, 4);
+          const hiddenDlgCount = Math.max(0, s.dialogues.length - visibleDlgs.length);
 
           return (
-            <section key={s.id} className="space-y-5">
+            <section
+              key={s.id}
+              className={`space-y-6 ${stageIdx > 0 ? "border-t border-border/70 pt-10" : ""}`}
+            >
               <div className="flex flex-wrap items-baseline justify-between gap-4">
                 <div>
                   <div className="flex items-center gap-2.5">
                     <span className="font-mono text-xs tabular-nums text-ink-3">{s.num}</span>
+                    <span aria-hidden className="h-3 w-px bg-border-2" />
                     <span className="text-xs text-ink-3">{s.subtitle}</span>
                     <h2 className="font-serif text-xl font-bold text-ink">{s.title}</h2>
                   </div>
-                  <p className="mt-1.5 max-w-3xl text-sm leading-relaxed text-ink-2">{s.goal}</p>
+                  <p className="mt-2 max-w-3xl text-sm leading-relaxed text-ink-2">{s.goal}</p>
                 </div>
-                <div className="flex items-center gap-3 text-xs">
+                <div className="flex items-center gap-2.5 text-xs">
                   <span className="font-mono tabular-nums text-ink-3">
                     {hydrated ? sDone : 0} / {s.concepts.length} ({hydrated ? sPct : 0}%)
                   </span>
                   {s.primaryArea && (
                     <Link
                       href={`/practice/?area=${s.primaryArea}`}
-                      className="rounded-full border border-border px-2.5 py-0.5 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
+                      className="rounded-full border border-border px-3 py-1 text-ink-2 transition-colors hover:border-border-2 hover:text-ink"
                     >
                       测一测这部分 →
                     </Link>
@@ -298,7 +323,7 @@ export default function RoadmapClient({
                   <button
                     type="button"
                     onClick={() => toggleStageAll(s)}
-                    className="rounded-full border border-border px-2.5 py-0.5 text-ink-3 transition-colors hover:border-border-2 hover:text-ink"
+                    className="rounded-full border border-border px-3 py-1 text-ink-3 transition-colors hover:border-border-2 hover:text-ink"
                   >
                     {allDone ? "取消已学标记" : "全部标为已学"}
                   </button>
@@ -307,13 +332,13 @@ export default function RoadmapClient({
 
               {/* 专题网格 */}
               {list.length > 0 ? (
-                <div className="grid gap-2.5 sm:grid-cols-2 lg:grid-cols-3">
+                <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
                   {list.map((c) => {
                     const checked = hydrated && done.has(c.id);
                     return (
                       <div
                         key={c.id}
-                        className={`glass-card group flex items-start gap-3 rounded-xl px-3.5 py-3 transition-opacity ${
+                        className={`glass-card group flex items-start gap-3 rounded-xl px-4 py-3.5 transition-opacity ${
                           checked ? "opacity-65" : ""
                         }`}
                       >
@@ -344,18 +369,24 @@ export default function RoadmapClient({
                           <div className="flex items-baseline justify-between gap-2">
                             <Link
                               href={`/concept/${c.id}/`}
-                              className={`font-serif text-[15px] font-medium text-ink group-hover:underline underline-offset-4 ${
+                              className={`font-serif text-[15px] font-medium leading-snug text-ink group-hover:underline underline-offset-4 ${
                                 checked ? "line-through decoration-ink-3" : ""
                               }`}
                             >
                               {c.name}
                             </Link>
-                            <span className="shrink-0 font-mono text-[11px] tabular-nums text-ink-3">
+                            <span className="inline-flex shrink-0 items-center font-mono text-[11px] tabular-nums text-ink-3">
+                              {c.foundation && (
+                                <>
+                                  <span className="font-sans text-ink-2">根基</span>
+                                  <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                                </>
+                              )}
                               {c.questionCount} 问
                             </span>
                           </div>
                           {c.summary && (
-                            <p className="mt-1 line-clamp-2 text-xs leading-relaxed text-ink-3">{c.summary}</p>
+                            <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-ink-2">{c.summary}</p>
                           )}
                         </div>
                       </div>
@@ -368,27 +399,57 @@ export default function RoadmapClient({
                 </div>
               )}
 
-              {/* 这一部分对应的学术光谱与学者对话 */}
+              {/* 这一部分对应的学术光谱与学者对话（分行舒展排布，竖线隔开标签与标题，长列表按需展开） */}
               {(s.spectra.length > 0 || s.dialogues.length > 0) && (
-                <div className="flex flex-wrap items-center gap-2 pt-1 text-xs">
-                  {s.spectra.map((sp) => (
-                    <Link
-                      key={sp.id}
-                      href={`/spectrum/${sp.id}/`}
-                      className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
-                    >
-                      光谱 {sp.title}
-                    </Link>
-                  ))}
-                  {s.dialogues.map((d) => (
-                    <Link
-                      key={d.id}
-                      href={`/concept/${d.conceptId}/`}
-                      className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
-                    >
-                      对话 {d.title}
-                    </Link>
-                  ))}
+                <div className="space-y-3 rounded-xl border border-border/70 bg-surface-2/40 px-4 py-3.5 text-xs">
+                  {s.spectra.length > 0 && (
+                    <div className="flex flex-wrap items-center gap-2">
+                      {s.spectra.map((sp) => (
+                        <Link
+                          key={sp.id}
+                          href={`/spectrum/${sp.id}/`}
+                          className="glass-pill inline-flex items-center rounded-full px-3 py-1 text-ink-2 transition-colors hover:text-ink"
+                        >
+                          <span className="shrink-0 text-ink-3">光谱</span>
+                          <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                          <span className="text-ink">{sp.title}</span>
+                        </Link>
+                      ))}
+                    </div>
+                  )}
+                  {s.dialogues.length > 0 && (
+                    <div className="flex flex-wrap items-center gap-2">
+                      {visibleDlgs.map((d) => (
+                        <Link
+                          key={d.id}
+                          href={`/concept/${d.conceptId}/?tab=debate`}
+                          className="glass-pill inline-flex items-center rounded-full px-3 py-1 text-ink-2 transition-colors hover:text-ink"
+                        >
+                          <span className="shrink-0 text-ink-3">对话</span>
+                          <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                          <span className="text-ink">{d.title}</span>
+                        </Link>
+                      ))}
+                      {hiddenDlgCount > 0 && (
+                        <button
+                          type="button"
+                          onClick={() => toggleDialogueExpand(s.id)}
+                          className="rounded-full border border-dashed border-border-2 px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+                        >
+                          展开其余 {hiddenDlgCount} 场对话
+                        </button>
+                      )}
+                      {showAllDlg && s.dialogues.length > 4 && (
+                        <button
+                          type="button"
+                          onClick={() => toggleDialogueExpand(s.id)}
+                          className="rounded-full border border-border px-3 py-1 text-ink-3 transition-colors hover:text-ink"
+                        >
+                          收起部分对话
+                        </button>
+                      )}
+                    </div>
+                  )}
                 </div>
               )}
             </section>
