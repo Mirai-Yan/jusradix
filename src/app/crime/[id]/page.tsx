@@ -7,6 +7,7 @@ import { InlineRich, termScope } from "@/components/RichText";
 import TocLayout from "@/components/TocLayout";
 import { LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { getIndex } from "@/lib/content";
+import { casesForConcept } from "@/lib/demo-cases";
 import { NORMATIVE_DOC_KIND_LABEL } from "@/lib/schema";
 import { workCitation } from "@/lib/view";
 
@@ -39,6 +40,11 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
       return { crime: other.id, note: hit.note };
     });
   const hasRelated = c.related.length > 0 || reverseRelated.length > 0;
+  const crimeQuestionIds = [
+    ...c.issues,
+    ...c.disputes.map((d) => d.questionId).filter((qid): qid is string => Boolean(qid)),
+  ];
+  const linkedCases = casesForConcept(crimeQuestionIds);
 
   const mdLines: string[] = [
     `# ${c.name}${c.article ? `（刑法${c.article}）` : ""}`,
@@ -73,6 +79,7 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
     ...(c.interpretations.length > 0 ? [{ id: "interpretations", label: "司法解释与规范性文件" }] : []),
     ...(c.practiceStance || c.disputes.length > 0 ? [{ id: "disputes", label: "争议焦点与实务立场" }] : []),
     ...(hasRelated ? [{ id: "related", label: "此罪与彼罪" }] : []),
+    ...(linkedCases.length ? [{ id: "cases", label: "典型研习案" }] : []),
     ...(c.issues.length ? [{ id: "issues", label: "关联先决问题" }] : []),
   ];
 
@@ -80,9 +87,16 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
     <TocLayout items={toc}>
       <PageHeader
         eyebrow={
-          <Link href="/crimes/" className="hover:underline">
-            分则罪名 / {c.chapter}
-            {c.section ? ` / ${c.section}` : ""}
+          <Link href="/crimes/" className="inline-flex flex-wrap items-center gap-2 hover:underline">
+            <span>分则罪名</span>
+            <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+            <span>{c.chapter}</span>
+            {c.section && (
+              <>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span>{c.section}</span>
+              </>
+            )}
           </Link>
         }
         title={c.name}
@@ -273,7 +287,37 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
             </section>
           )}
 
-          {/* 7. 关联先决问题 */}
+          {/* 7. 典型研习案 */}
+          {linkedCases.length > 0 && (
+            <section id="cases">
+              <SectionTitle sub="点击直达 0ms 交互式经典案情剖析与争点拆解">典型研习案</SectionTitle>
+              <div className="grid gap-3 md:grid-cols-2">
+                {linkedCases.map((cs) => (
+                  <Link
+                    key={cs.id}
+                    href={`/case/?demo=${cs.id}`}
+                    className="card group block p-4 transition-colors hover:bg-surface-2/60"
+                  >
+                    <div className="flex items-center gap-2 text-xs text-ink-3">
+                      <span>经典案例</span>
+                      <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                      <span>0ms 秒开剖析</span>
+                    </div>
+                    <div className="mt-1.5 font-serif text-base font-medium text-ink group-hover:underline underline-offset-4">
+                      {cs.title}
+                    </div>
+                    {cs.summary && (
+                      <p className="mt-1.5 line-clamp-2 text-[13px] leading-relaxed text-ink-2">
+                        {cs.summary}
+                      </p>
+                    )}
+                  </Link>
+                ))}
+              </div>
+            </section>
+          )}
+
+          {/* 8. 关联先决问题 */}
           {c.issues.length > 0 && (
             <section id="issues">
               <SectionTitle sub="这个罪名涉及的刑法争议问题">关联先决问题</SectionTitle>

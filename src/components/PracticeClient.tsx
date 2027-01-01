@@ -457,19 +457,48 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
             返回检验页
           </button>
           {wrongItems.length > 0 && (
-            <button
-              type="button"
-              onClick={() =>
-                downloadTextFile(
-                  "jusradix-wrong-anki.tsv",
-                  buildAnkiTsv(wrongItems, ix),
-                  "text/tab-separated-values;charset=utf-8",
-                )
-              }
-              className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
-            >
-              导出 {wrongItems.length} 道错题至 Anki
-            </button>
+            <>
+              <button
+                type="button"
+                onClick={() => {
+                  const retry = pickQuiz(wrongItems, wrongItems.length, Date.now() & 0xffffffff);
+                  setRound(retry);
+                  setI(0);
+                  setChosen(null);
+                  setRated(false);
+                  setResults([]);
+                }}
+                className="btn !rounded-full !border-ink/40"
+              >
+                只重做这 {wrongItems.length} 道错题
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  downloadTextFile(
+                    "jusradix-wrong-anki.tsv",
+                    buildAnkiTsv(wrongItems, ix),
+                    "text/tab-separated-values;charset=utf-8",
+                  )
+                }
+                className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
+              >
+                导出 {wrongItems.length} 道错题至 Anki
+              </button>
+              <button
+                type="button"
+                onClick={() =>
+                  downloadTextFile(
+                    "jusradix-wrong-review.md",
+                    buildObsidianQuizMd(wrongItems, ix),
+                    "text/markdown;charset=utf-8",
+                  )
+                }
+                className="glass-pill rounded-full px-3.5 py-1.5 text-xs text-ink-2 hover:text-ink"
+              >
+                导出错题复盘 Markdown
+              </button>
+            </>
           )}
         </div>
       </div>
