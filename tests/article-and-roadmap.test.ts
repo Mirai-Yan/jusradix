@@ -67,7 +67,15 @@ describe("knowledge-base completeness invariants", () => {
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
     expect(coreCrimes.length).toBeGreaterThanOrEqual(61);
     expect(coreCrimes.every((c) => c.elements.length >= 3)).toBe(true);
-    const fullChapters = new Set(["危害国家安全罪", "危害公共安全罪", "侵犯公民人身权利、民主权利罪", "侵犯财产罪", "贪污贿赂罪", "渎职罪"]);
+    const fullChapters = new Set([
+      "危害国家安全罪",
+      "危害公共安全罪",
+      "破坏社会主义市场经济秩序罪",
+      "侵犯公民人身权利、民主权利罪",
+      "侵犯财产罪",
+      "贪污贿赂罪",
+      "渎职罪",
+    ]);
     expect(db.crimes.filter((c) => fullChapters.has(c.chapter)).every((c) => c.elements.length >= 3)).toBe(true);
     expect(
       db.crimes.every(
@@ -107,12 +115,12 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (30+ classic cases = 10+10+10) all reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (36+ classic cases = 12+12+12) all reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(30);
+    expect(classicCases.length).toBeGreaterThanOrEqual(36);
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
       expect(Boolean(cs.result?.summary && cs.result.summary.trim().length > 0)).toBe(true);

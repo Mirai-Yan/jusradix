@@ -64,6 +64,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "successive-robbery-aid",
       "complicity-withdrawal-knives",
       "weber-burial-alive-case",
+      "lederriemenfall-dolus-eventualis",
+      "katzenkoenig-indirect-perpetration",
     ].includes(id)
   ) {
     return "stages";
@@ -80,6 +82,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "triangle-litigation-fraud",
       "wechat-card-shortcut-theft",
       "sealed-suitcase-embezzlement",
+      "excess-debt-extortion-boundary",
+      "high-altitude-throwing-boundary",
       "drug-self-endangerment",
       "aiding-cybercrime",
     ].some((k) => id.includes(k))
