@@ -63,6 +63,7 @@ describe("knowledge-base completeness invariants", () => {
 
     // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, elements, normative docs, disputes, practice stance, related crimes & linked issues
     expect(db.crimes.length).toBe(448);
+    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(45);
     expect(
       db.crimes.every(
         (c) =>
@@ -127,8 +128,8 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(310);
 
-    // All 40 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=22 spectra & 95/95 concepts have dialogues (>=100)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(40);
+    // All 44 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=22 spectra & 95/95 concepts have dialogues (>=110)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(44);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(22);
