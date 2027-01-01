@@ -2,16 +2,18 @@
  * 练习题生成：完全从知识库确定性地出题，不调用大模型。
  * 设计原则：每道题只能有一个正确答案——凡是可能同时成立的选项（阵营内另说、同结论的学说、间接先决问题）一律不作为干扰项。
  */
+import { ROXIN_TREE } from "./crime-system-tree";
 import { ancestors, answerLabel, descendants, plainWiki, theoryAnswer, type Index } from "./graph";
 import { PREREQ_KIND_LABEL, type Area, type Theory } from "./schema";
 
-export type QuizKind = "theory-conclusion" | "conclusion-theory" | "prereq" | "scholar-theory";
+export type QuizKind = "theory-conclusion" | "conclusion-theory" | "prereq" | "scholar-theory" | "system-tier";
 
 export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "theory-conclusion": "学说 → 结论",
   "conclusion-theory": "结论 → 学说",
   prereq: "先决问题",
   "scholar-theory": "学者 → 学说",
+  "system-tier": "阶层定位",
 };
 
 export type QuizOption = { id: string; label: string };
@@ -176,6 +178,49 @@ export function allQuizItems(ix: Index): QuizItem[] {
           foundation: fq,
           questions: [fq],
           verified: t.status === "verified" && s.status === "verified",
+        });
+      }
+    }
+  }
+
+  /* ---- 5. 罗克辛犯罪论阶层定位（95 专题全覆盖） ---- */
+  const tierLabels = ROXIN_TREE.map((tier) => ({
+    id: tier.id,
+    label: `${tier.numeral} ${tier.title}`,
+  }));
+  let tierSeed = 0;
+  for (const tier of ROXIN_TREE) {
+    for (const branch of tier.branches) {
+      for (const item of branch.items) {
+        const c = ix.concept.get(item.conceptId);
+        if (!c) continue;
+        const otherTiers = tierLabels.filter((x) => x.id !== tier.id);
+        const distractors: QuizOption[] = [];
+        for (let k = 0; k < MAX_OPTIONS - 1 && k < otherTiers.length; k++) {
+          distractors.push(otherTiers[(tierSeed + k * 2) % otherTiers.length]);
+        }
+        tierSeed++;
+        const qs = (ix.questionsOfConcept.get(c.id) ?? []).map((q) => q.id);
+        const explain = [
+          `归属位置：${tier.numeral} ${tier.title} → ${branch.code} ${branch.title}。`,
+          item.placementNote,
+        ];
+        if (item.disputeNote) explain.push(`他派与跨阶层争议：${item.disputeNote}`);
+        items.push({
+          id: `stier:${c.id}`,
+          kind: "system-tier",
+          prompt: `在当代通说（罗克辛目的理性犯罪论体系）中，「${c.name}」通常位于哪一阶层？`,
+          context: `专题定位测验 · 共 7 大阶层模块`,
+          options: [{ id: tier.id, label: `${tier.numeral} ${tier.title}` }, ...distractors],
+          correct: tier.id,
+          explain,
+          links: [
+            { href: `/system/?focus=${c.id}`, label: "在阶层知识树中定位" },
+            { href: `/concept/${c.id}/`, label: `${c.name}专题页` },
+          ],
+          area: c.area,
+          questions: qs,
+          verified: true,
         });
       }
     }

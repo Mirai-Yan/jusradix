@@ -85,6 +85,12 @@ export default function CrimeSystemPage() {
             ariaLabel="复制罗克辛阶层体系 95 专题 Obsidian 知识树"
           />
           <PrintButton ariaLabel="打印或导出罗克辛阶层体系知识树为 PDF" />
+          <Link
+            href="/practice/?kind=system-tier"
+            className="glass-pill inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs text-ink-2 transition-colors hover:text-ink"
+          >
+            阶层定位自测 →
+          </Link>
           <div
             className="glass-pill inline-flex items-center gap-0.5 rounded-full p-1"
             role="navigation"

@@ -8,9 +8,10 @@ const ix = buildIndex(loadContent(path.resolve(__dirname, "../content")).db);
 const items = allQuizItems(ix);
 
 describe("练习题生成", () => {
-  it("四种题型都能出题", () => {
-    for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory"] as const)
+  it("五种题型都能出题（含罗克辛阶层定位全 95 专题）", () => {
+    for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory", "system-tier"] as const)
       expect(items.filter((i) => i.kind === k).length).toBeGreaterThan(5);
+    expect(items.filter((i) => i.kind === "system-tier").length).toBe(ix.db.concepts.length);
   });
 
   it("每道题的选项唯一、至少两个、正确答案在选项中", () => {

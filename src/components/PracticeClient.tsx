@@ -3,7 +3,7 @@
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
 import type { Bundle } from "@/lib/bundle";
-import { allQuizItems, filterQuiz, pickQuiz, QUIZ_KIND_LABEL, type QuizItem } from "@/lib/quiz";
+import { allQuizItems, filterQuiz, pickQuiz, QUIZ_KIND_LABEL, type QuizItem, type QuizKind } from "@/lib/quiz";
 import { AREA_LABEL, AREA_ORDER, type Area } from "@/lib/schema";
 import { readLocal, setSynced, SYNC_EVENT } from "@/lib/account";
 import {
@@ -73,6 +73,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const all = useMemo(() => allQuizItems(ix), [ix]);
   const [area, setArea] = useState<Area | "all">("all");
   const [foundation, setFoundation] = useState<string>("all");
+  const [kind, setKind] = useState<QuizKind | "all">("all");
   const [showCustom, setShowCustom] = useState(false);
   const [showHeatmap, setShowHeatmap] = useState(false);
   const [round, setRound] = useState<QuizItem[] | null>(null);
@@ -84,13 +85,18 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const [srs, setSrs] = useState<SrsStore>({});
   const [nowTs, setNowTs] = useState<number>(0);
 
-  // 支持从「循序」路线带 ?area=xxx 一键验收本境
+  // 支持从「循序」路线带 ?area=xxx 或从「阶层树」带 ?kind=system-tier 一键验收
   useEffect(() => {
     try {
       const sp = new URLSearchParams(window.location.search);
       const a = sp.get("area");
+      const k = sp.get("kind") as QuizKind | null;
       if (a && AREA_ORDER.includes(a as Area)) {
         setArea(a as Area);
+        setShowCustom(true);
+      }
+      if (k && k in QUIZ_KIND_LABEL) {
+        setKind(k);
         setShowCustom(true);
       }
     } catch {
@@ -110,7 +116,16 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
     return () => window.removeEventListener(SYNC_EVENT, on);
   }, []);
 
-  const pool = useMemo(() => filterQuiz(all, { area, foundation, verifiedOnly: false }), [all, area, foundation]);
+  const pool = useMemo(
+    () =>
+      filterQuiz(all, {
+        area,
+        foundation,
+        kinds: kind === "all" ? undefined : [kind],
+        verifiedOnly: false,
+      }),
+    [all, area, foundation, kind],
+  );
   const foundations = useMemo(() => [...new Set(ix.db.theories.map((t) => t.question))], [ix.db.theories]);
   const dueCount = useMemo(() => (nowTs ? countDue(all, srs, nowTs) : 0), [all, srs, nowTs]);
   const heatmap = useMemo(
@@ -121,7 +136,12 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   const startWith = (useMode: PracticeMode, customArea?: Area | "all") => {
     const targetArea = customArea ?? area;
     if (customArea !== undefined) setArea(customArea);
-    const targetPool = filterQuiz(all, { area: targetArea, foundation, verifiedOnly: false });
+    const targetPool = filterQuiz(all, {
+      area: targetArea,
+      foundation,
+      kinds: customArea === undefined && kind !== "all" ? [kind] : undefined,
+      verifiedOnly: false,
+    });
     const now = Date.now();
     const nextRound =
       useMode === "srs"
@@ -301,6 +321,21 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
                     ...foundations.map((q) => ({ value: q, label: ix.question.get(q)?.text ?? q })),
                   ]}
                   menuClassName="min-w-[18rem]"
+                />
+              </div>
+              <div className="flex min-w-0 max-w-full items-center gap-2 text-sm">
+                <span className="shrink-0 text-ink-2">题型</span>
+                <GlassSelect
+                  value={kind}
+                  onChange={(v) => setKind(v as QuizKind | "all")}
+                  ariaLabel="题型"
+                  options={[
+                    { value: "all", label: "全部五种题型" },
+                    ...(Object.entries(QUIZ_KIND_LABEL) as [QuizKind, string][]).map(([k, label]) => ({
+                      value: k,
+                      label,
+                    })),
+                  ]}
                 />
               </div>
             </div>
