@@ -6,12 +6,23 @@ import { emptyDb, type Db } from "./schema";
  * 交给客户端组件的数据子集（可序列化）。
  * 客户端用 buildIndex(bundleToDb(bundle)) 重建索引，再调用 graph.ts 里的纯函数。
  */
+export type BundleCoreCrime = {
+  id: string;
+  name: string;
+  chapter: string;
+  article?: string;
+  legalInterest: string;
+  issues: string[];
+};
+
 export type Bundle = Pick<
   Db,
   "questions" | "prerequisites" | "theories" | "positions" | "scholarPositions" | "concepts" | "relations" | "terms"
 > & {
   scholars: Pick<Db["scholars"][number], "id" | "name" | "jurisdiction">[];
   jurisdictions: Db["jurisdictions"];
+  /** 核心高频分则罪名精简索引（供 /practice/ 分则法益自测，约 8 KB） */
+  coreCrimes?: BundleCoreCrime[];
 };
 
 /** 去掉仅用于静态构建/编辑审校、客户端交互无需消费的冗余元数据字段，控制 /bundle.json 体积 */
@@ -38,6 +49,16 @@ export function makeBundle(ix: Index): Bundle {
     terms: db.terms.map(stripClaim),
     jurisdictions: db.jurisdictions,
     scholars: db.scholars.map((s) => ({ id: s.id, name: s.name, jurisdiction: s.jurisdiction })),
+    coreCrimes: db.crimes
+      .filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3))
+      .map((c) => ({
+        id: c.id,
+        name: c.name,
+        chapter: c.chapter,
+        article: c.article,
+        legalInterest: c.legalInterest!,
+        issues: c.issues,
+      })),
   };
 }
 
@@ -173,5 +194,19 @@ export function bundleToDb(b: Bundle): Db {
     terms: b.terms,
     jurisdictions: b.jurisdictions,
     scholars: b.scholars as Db["scholars"],
+    crimes: (b.coreCrimes ?? []).map((c) => ({
+      id: c.id,
+      name: c.name,
+      chapter: c.chapter,
+      article: c.article,
+      legalInterest: c.legalInterest,
+      elements: [],
+      interpretations: [],
+      disputes: [],
+      related: [],
+      issues: c.issues,
+      status: "verified" as const,
+      sources: [],
+    })),
   };
 }

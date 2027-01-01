@@ -8,11 +8,12 @@ const ix = buildIndex(loadContent(path.resolve(__dirname, "../content")).db);
 const items = allQuizItems(ix);
 
 describe("练习题生成", () => {
-  it("六种题型都能出题（含罗克辛阶层定位全 95 专题与 166 条大师精细立场）", () => {
-    for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory", "system-tier", "scholar-stance"] as const)
+  it("七种题型都能出题（含罗克辛阶层定位 95 专题、166 条大师立场与 61 个分则核心罪名法益）", () => {
+    for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory", "system-tier", "scholar-stance", "crime-interest"] as const)
       expect(items.filter((i) => i.kind === k).length).toBeGreaterThan(5);
     expect(items.filter((i) => i.kind === "system-tier").length).toBe(ix.db.concepts.length);
     expect(items.filter((i) => i.kind === "scholar-stance").length).toBeGreaterThanOrEqual(160);
+    expect(items.filter((i) => i.kind === "crime-interest").length).toBeGreaterThanOrEqual(60);
   });
 
   it("每道题的选项唯一、至少两个、正确答案在选项中", () => {

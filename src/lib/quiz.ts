@@ -12,7 +12,8 @@ export type QuizKind =
   | "prereq"
   | "scholar-theory"
   | "system-tier"
-  | "scholar-stance";
+  | "scholar-stance"
+  | "crime-interest";
 
 export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "theory-conclusion": "学说 → 结论",
@@ -21,6 +22,7 @@ export const QUIZ_KIND_LABEL: Record<QuizKind, string> = {
   "scholar-theory": "学者 → 学说",
   "system-tier": "阶层定位",
   "scholar-stance": "大师精细立场",
+  "crime-interest": "分则罪名法益",
 };
 
 export type QuizOption = { id: string; label: string };
@@ -263,6 +265,55 @@ export function allQuizItems(ix: Index): QuizItem[] {
       foundation: dev.question,
       questions: [q.id],
       verified: sp.status === "verified",
+    });
+  }
+
+  /* ---- 7. 分则核心高频罪名保护法益（覆盖 61 个核心罪名，跨章干扰确保唯一正确答案） ---- */
+  const CHAPTER_TO_AREA: Record<string, Area> = {
+    危害公共安全罪: "sp-public",
+    破坏社会主义市场经济秩序罪: "sp-economy",
+    "侵犯公民人身权利、民主权利罪": "sp-person",
+    侵犯财产罪: "sp-property",
+    妨害社会管理秩序罪: "sp-order",
+    贪污贿赂罪: "sp-duty",
+    渎职罪: "sp-duty",
+  };
+  const coreCrimes = ix.db.crimes.filter(
+    (c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3 || c.elements.length === 0),
+  );
+  let crimeSeed = 0;
+  for (const c of coreCrimes) {
+    const li = c.legalInterest!.trim();
+    const otherChap = coreCrimes.filter((o) => o.chapter !== c.chapter && o.legalInterest!.trim() !== li);
+    if (otherChap.length < 3) continue;
+    const pickedDistractors: QuizOption[] = [];
+    const usedChap = new Set<string>([c.chapter]);
+    for (let k = 0; k < otherChap.length && pickedDistractors.length < MAX_OPTIONS - 1; k++) {
+      const cand = otherChap[(crimeSeed * 7 + k * 5) % otherChap.length];
+      if (usedChap.has(cand.chapter)) continue;
+      usedChap.add(cand.chapter);
+      pickedDistractors.push({ id: cand.id, label: cand.legalInterest!.trim() });
+    }
+    if (pickedDistractors.length < MAX_OPTIONS - 1) continue;
+    crimeSeed++;
+    items.push({
+      id: `ci:${c.id}`,
+      kind: "crime-interest",
+      prompt: `中国现行刑法中，「${c.name}」${c.article ? `（${c.article}）` : ""}保护的核心法益是什么？`,
+      context: `刑法分则核心罪名法益辨析`,
+      options: [{ id: c.id, label: li }, ...pickedDistractors],
+      correct: c.id,
+      explain: [
+        `所属章节：${c.chapter}${c.article ? `（刑法${c.article}）` : ""}。`,
+        `核心保护法益：${li}`,
+      ],
+      links: [
+        { href: `/crime/${c.id}/`, label: `${c.name}完整罪名页` },
+        ...(c.issues[0] ? [{ href: `/question/${c.issues[0]}/`, label: "关联总论先决问题" }] : []),
+      ],
+      area: CHAPTER_TO_AREA[c.chapter] ?? "special",
+      questions: c.issues,
+      verified: true,
     });
   }
 

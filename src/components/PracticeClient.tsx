@@ -330,7 +330,7 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
                   onChange={(v) => setKind(v as QuizKind | "all")}
                   ariaLabel="题型"
                   options={[
-                    { value: "all", label: "全部六种题型" },
+                    { value: "all", label: "全部七种题型" },
                     ...(Object.entries(QUIZ_KIND_LABEL) as [QuizKind, string][]).map(([k, label]) => ({
                       value: k,
                       label,
