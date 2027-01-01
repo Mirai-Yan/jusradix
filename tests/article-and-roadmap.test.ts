@@ -66,7 +66,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(100);
     const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
     expect(coreCrimes.length).toBeGreaterThanOrEqual(100);
-    expect(coreCrimes.every((c) => c.disputes.length >= 2)).toBe(true);
+    expect(coreCrimes.every((c) => c.disputes.length >= 2 && c.related.length >= 2)).toBe(true);
     expect(
       db.crimes.every(
         (c) =>
@@ -95,6 +95,7 @@ describe("knowledge-base completeness invariants", () => {
       relationDegree.set(r.to, (relationDegree.get(r.to) ?? 0) + 1);
     }
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
+    expect(db.events.length).toBeGreaterThanOrEqual(340);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
     expect(db.relations.length).toBeGreaterThanOrEqual(145);

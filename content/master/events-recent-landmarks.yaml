@@ -1,0 +1,143 @@
+# 2016–2025 六法域最新标志性刑法立法与里程碑判例节点补录（+14 条，全站事件达 340 条）
+# 全部基于真实公开立法文本与各国最高法院公开判例，丰富 /jurisdiction/[id]/ 与各专题历史演化泳道
+
+events:
+  - id: ev-uk-2016-jogee
+    year: 2016
+    jurisdiction: uk-ew
+    type: case
+    title: 英国最高法院 R v Jogee 判决推翻三十年「寄生从犯」预见谋杀规则
+    description: 2016 年英国最高法院与枢密院司法委员会联席判决 R v Jogee [2016] UKSC 8 明确宣告 1985 年 Chan Wing-Siu 案走偏：仅凭外围同伙「预见到」主犯可能拔刀杀人不足以构成谋杀罪共犯，必须回归证明其具有协助或鼓励重伤杀人的意图（intention），终结了大量过限共同犯罪冤假错判。
+    concepts: [perpetration, negligent-complicity-excess, cl-subjectivism]
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - id: ev-de-2020-bverfg-assisted-suicide
+    year: 2020
+    jurisdiction: de
+    type: case
+    title: 德国联邦宪法法院宣告刑法第 217 条禁止商业协助自杀违宪失效
+    description: 2020 年 2 月 26 日，德国联邦宪法法院（BVerfGE 153, 182）从《基本法》人格尊严与一般人格权推导出「自主决定死亡权」（Recht auf selbstbestimmtes Sterben），宣告 2015 年增设的刑法第 217 条实质掏空自杀自主权而违宪无效，成为比较法自杀参与教义学与宪法法益批判的标志判决。
+    concepts: [suicide-participation, rechtsgut, harm-principle]
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - id: ev-tw-2020-jyi-791-adultery
+    year: 2020
+    jurisdiction: tw
+    type: case
+    title: 台湾地区大法官释字第 791 号宣告刑法第 239 条通奸罪违宪并即日失效
+    description: 2020 年 5 月 29 日，台湾司法院大法官作出释字第 791 号解释，援引宪法性自主权与比例原则指出，以刑罚干预私人婚姻忠诚既难以有效维系婚姻，又造成过度隐私侵害，正式将通奸行为除罪化，树立东亚宪法比例原则约束刑事立法的典范。
+    concepts: [harm-principle, rechtsgut, marital-rape]
+    scholars: [hsu-yuhsiu, xue-zhiren]
+    needsSource: true
+
+  - id: ev-tw-2019-jyi-775-recidivism
+    year: 2019
+    jurisdiction: tw
+    type: case
+    title: 台湾地区大法官释字第 775 号宣告累犯「一律加重最低本刑」违宪
+    description: 2019 年台湾司法院释字第 775 号指出，刑法第 47 条第 1 项不分前罪后罪性质与情节轻重一律机械加重累犯最低本刑，违背宪法罪刑相当与比例原则，要求法官在个案中具体审查被告是否确具特别恶性及对刑罚反应力薄弱，方决定是否加重。
+    concepts: [sentencing-dogmatics, punishment-justification]
+    scholars: [hsu-yuhsiu, xue-zhiren]
+    needsSource: true
+
+  - id: ev-cn-2020-amendment-11-core
+    year: 2020
+    jurisdiction: cn
+    type: legislation
+    title: 《中华人民共和国刑法修正案（十一）》通过并全面重塑轻罪、自洗钱与金融证券犯罪
+    description: 2020 年 12 月 26 日第十三届全国人大常委会第二十四次会议通过（2021 年 3 月 1 日施行），增设高空抛物罪、妨害安全驾驶罪、危险作业罪、袭警罪、负有照护职责人员性侵罪、冒名顶替罪、催收非法债务罪，并将自洗钱正式入罪、下调极端恶性重罪最低刑事责任年龄至十二周岁（须最高检核准）。
+    concepts: [money-laundering, endangerment-offenses, forcible-indecency]
+    scholars: [zhang-mingkai, zhou-guangquan, chen-xingliang]
+    needsSource: true
+
+  - id: ev-cn-2023-amendment-12-private
+    year: 2023
+    jurisdiction: cn
+    type: legislation
+    title: 《中华人民共和国刑法修正案（十二）》强化民营企业内部腐败治理与行贿从重惩罚
+    description: 2023 年 12 月 29 日第十四届全国人大常委会第七次会议通过（2024 年 3 月 1 日施行），将非法经营同类营业罪、为亲友非法牟利罪、徇私舞弊低价折股出售资产罪的适用范围由国有公司企业平等扩展至民营等其他公司企业，并调整行贿罪起刑点与七项从重情节。
+    concepts: [bribery-rechtsgut, occupational-embezzlement, corporate-liability]
+    scholars: [zhou-guangquan, zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - id: ev-us-2023-twitter-taamneh
+    year: 2023
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Twitter v. Taamneh 判决确立互联网平台中立帮助高门槛
+    description: 2023 年美国联邦最高法院一致判决（598 U.S. 471）重申普通法协助归责（aiding and abetting）的严格边界：互联网平台面向公众普遍提供常规算法推荐与通信服务，即便明知有极端分子利用平台活动，若未有意识、积极实质性地专门协助特定不法行为，不构成帮助归责。
+    concepts: [neutral-aiding, aiding-cybercrime, complicity-basis]
+    scholars: [kadish, dressler]
+    needsSource: true
+
+  - id: ev-cn-2024-tax-crimes-interp
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《关于办理危害税收征管刑事案件适用法律若干问题的解释》限缩虚开专票罪
+    description: 2024 年 3 月最高人民法院、最高人民检察院联合发布新税收犯罪司法解释，正式吸纳学界多年实质法益限缩主张：明确为虚增业绩、融资贷款不以骗抵税款为目的且未造成国家税款损失的虚开行为「不以虚开增值税专用发票罪论处」，并细化逃税罪行政前置补税出罪衔接。
+    concepts: [false-vat-invoice, objective-punishment-conditions, statutory-interpretation]
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-cn-2024-refusal-execute-interp
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《关于办理拒不执行判决、裁定刑事案件适用法律若干问题的解释》
+    description: 2024 年 11 月两高最新司法解释系统厘清裁判生效前恶意隐藏转移财产致生效后无法执行、案外人通谋协助转移财产共犯认定以及提起公诉前履行执行义务从宽或不起诉等实务痛点，兼顾司法权威兑现与刑罚谦抑。
+    concepts: [expectability, sentencing-dogmatics]
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-cn-2023-minors-sexual-interp
+    year: 2023
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《关于办理强奸、猥亵未成年人刑事案件适用法律若干问题的解释》
+    description: 2023 年 5 月两高司法解释全面细化刑法修正案（十一）新增的负有照护职责人员性侵罪、隔空网络猥亵儿童、公共场所当众猥亵及胁迫诱骗未成年人拍摄隐私视频的入罪与加重标准，强化未成年人性自主与身心健康特殊保护。
+    concepts: [forcible-indecency, victim-consent-risk]
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - id: ev-cn-2023-drunk-driving-opinion
+    year: 2023
+    jurisdiction: cn
+    type: legislation
+    title: 两高两部联合印发《关于办理醉酒危险驾驶刑事案件的意见》重构醉驾出罪与轻重分层
+    description: 2023 年 12 月新醉驾意见彻底扭转「唯血液酒精含量 80mg/100ml 一律入罪」的机械化做法，明确对酒精含量不满 150mg/100ml 且无十五项从重情节、小区挪车或急救送医等情节显著轻微危害不大的情形依法不作为犯罪处理，实现醉驾治理实质化与行刑衔接。
+    concepts: [drunk-driving, endangerment-offenses, rechtsgut]
+    scholars: [fu-liqing, zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - id: ev-tw-2023-money-laundering-account
+    year: 2023
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区修订《洗钱防制法》增设「先告诫、再犯入罪」的无正当理由交付账户罪
+    description: 面对电信诈骗收购「人头账户」案件暴增及以未必故意帮助犯定罪引发的争议，台湾 2023 年修法采取阶梯治理：首次无正当理由交付账户先由警方书面告诫，五年内再犯或一次交付三个以上账户方予刑罚制裁，兼顾打击电诈与罪责比例。
+    concepts: [aiding-cybercrime, money-laundering, neutral-aiding]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-jp-2023-penal-code-sexual-reform
+    year: 2023
+    jurisdiction: jp
+    type: legislation
+    title: 日本 2023 年刑法大修将「强制性交等罪」改名为「不同意性交等罪」并提高性同意年龄至 16 岁
+    description: 2023 年 6 月日本国会通过刑法修正案，废除旧法过度严苛的「暴行胁迫压制反抗」门槛，列举八类难以形成或表达不同意意思的情形以实质保护性自主权，同时将法定性同意年龄由沿用百年的 13 岁提高至 16 岁，并延长性犯罪追诉时效。
+    concepts: [victim-consent-risk, marital-rape, limitation]
+    scholars: [saeki-hitoshi, hashizume]
+    needsSource: true
+
+  - id: ev-uk-2020-sentencing-code
+    year: 2020
+    jurisdiction: uk-ew
+    type: legislation
+    title: 英国颁布《2020 年量刑法典》（Sentencing Act 2020）系统整合量刑指南与程序规则
+    description: 英国议会经法律委员会多年编纂通过《2020 年量刑法典》，首次将散见于数十部单行法的量刑程序、监禁门槛、社区刑与量刑委员会指南拘束力统一法典化，大幅提升普通法量刑的可预测性与一致性。
+    concepts: [sentencing-dogmatics, legality]
+    scholars: [ashworth, von-hirsch]
+    needsSource: true
