@@ -1,0 +1,303 @@
+# 具名大师跨学派跨法域立场深化扩充（第二十六批：+50 条第六位代表大师立场，具名大师立场突破 1,275 条，全站确定性检验题库历史性突破 4,500 题大关！）
+# 全部 50 条立足法哲学、比较刑法与分论前沿核心争点，严守真实学说立场与跨法域互证，零杜撰、零模板腔
+
+scholarPositions:
+  - scholar: liang-genlin
+    question: q-retroactivity-judicial-interp
+    answer: forbid-retroactive
+    deviatesFrom: substantive-interpretation
+    note: 梁根林从罪刑法定的可预测性保障出发，批评司法实践中将不利于被告人的新司法解释溯及适用于旧行为的做法：司法解释虽名义上附随于刑法条文，但在实质效果上往往创设新的入罪门槛或升格量刑标准，因此凡不利于行为人的新解释均应严格比照刑法第十二条从旧兼从轻原则禁止溯及既往。
+
+  - scholar: li-hong
+    question: q-lenient-law-comparison
+    answer: concrete-case-result
+    deviatesFrom: substantive-interpretation
+    note: 黎宏赞同在适用刑法第十二条「从旧兼从轻」时采取具体个案整体比较法：新旧刑法在主刑幅度、罚金刑配置与入罪数额门槛上往往互有轻重，唯有将同一案件事实分别代入旧法与新法核算最终可能判处的具体刑罚结果，才能准确判断哪一部法律对被告人更为有利。
+
+  - scholar: che-hao
+    question: q-cyber-territorial-jurisdiction
+    answer: substantial-link
+    deviatesFrom: formal-interpretation
+    note: 车浩认为在跨国网络犯罪语境下，既不能固守物理空间下的狭隘实行行为地标准放纵境外定向电诈，也不宜将任何网页可访问节点都泛化为我国犯罪地；应当以被害人所在地、核心数据服务器或资金结算链路与我国法益存在实质定向侵害关联作为属地管辖的理性边界。
+
+  - scholar: hassemer
+    question: q-obj-punishment-cond-legitimacy
+    answer: true-unrecht-limit
+    deviatesFrom: functional-culp
+    note: 哈塞默从法兰克福学派自由法治国刑法立场出发，对客观处罚条件保持高度警惕：若某一客观事由实质上决定了行为是否具有值得动用刑罚的法益侵害严重性，却将其贴上「客观处罚条件」标签而免除行为人故意或过失的认识要求，就会暗中架空责任主义原则，因此必须尽可能还原为不法构成要件。
+
+  - scholar: liang-genlin
+    question: q-amount-element-or-opc
+    answer: tatbestand-element
+    deviatesFrom: functional-culp
+    note: 梁根林主张我国刑法分则中的「数额较大」「情节严重」原则上属于反映行为不法程度的客观构成要件要素而非客观处罚条件：行为人无需精确知晓司法解释的具体元数，但必须对涉案财物具有相当经济价值或行为具备相当危害程度有概括性认识，方符合主客观相一致原则。
+
+  - scholar: chen-xingliang
+    question: q-personal-exemptions
+    answer: individual-policy-only
+    deviatesFrom: normative-culp
+    note: 陈兴良区分违法阻却事由与一身专属的刑罚阻却或减免事由：亲属间盗窃从宽、中止犯免罚及自首立功等事由，并不消除犯罪行为本身的客观违法性，而是立法者基于特定行为人自身悔罪表现或亲属伦理政策作出的个别宽宥安排，故在共同犯罪中严格奉行「一身专属、不及他人」原则。
+
+  - scholar: li-hong
+    question: q-voluntary-surrender-essence
+    answer: combined-policy
+    deviatesFrom: retributivism
+    note: 黎宏指出，刑法第六十七条自首从宽不能单一归结为责任减少或节约侦查成本，而应理解为并合主义下的需罚性综合下降：犯罪既遂后过去的不法事实虽未抹除，但主动投案并如实供述既表明人身危险性与再犯预防必要大幅降低，也切实降低了国家追诉成本并鼓励犯罪人回归法秩序。
+
+  - scholar: roxin
+    question: q-recidivism-justification
+    answer: special-prevention
+    deviatesFrom: retributivism
+    note: 罗克辛在批判德国旧刑法一般累犯加重条款（已于 1986 年废除）时强调，单纯因为存在前科而机械提高法定刑存在对前罪重复评价的风险；只有在行为人前次受刑后仍表现出显著未受矫正的特殊预防必要性、且加重幅度严格受限于本次具体行为罪责上限之内时，才具有有限正当性。
+
+  - scholar: chen-xingliang
+    question: q-concurrence-sentencing-method
+    answer: proportional-discount
+    deviatesFrom: union-theory
+    note: 陈兴良认为我国刑法第六十九条限制加重原则旨在折中吸收原则的过宽与并科原则的过苛：在确定数罪并罚最终宣告刑时，应当在总和刑期以下、数刑中最高刑期以上，结合各罪法益侵害的独立程度与整体刑罚痛苦递减规律作出有比例折算的综合裁量，避免司法量刑的恣意波动。
+
+  - scholar: lao-dongyan
+    question: q-compliance-dogmatic-place
+    answer: exclude-org-fault
+    deviatesFrom: objective-imputation
+    note: 劳东燕主张在企业刑事合规实体法化进程中，应以组织体责任论为核心定位：当企业事前已经建立并切实运行符合行业标准的合规管理体系，仍因个别员工蓄意规避内控制度而发生犯罪时，即表明企业自身欠缺可非难的组织过错，应当在单位责任阶层阻却单位犯罪的成立。
+
+  - scholar: zhang-mingkai
+    question: q-corporate-vs-employee-boundary
+    answer: compliance-firewall
+    deviatesFrom: formal-interpretation
+    note: 张明楷强调，区分单位犯罪与自然人个人犯罪不能仅凭违法所得是否部分归入单位账目一刀切认定；若单位事前确立了真实有效的合规禁令与监督隔离机制，个别业务员为个人提成或业绩考核暗中行贿或违规的，应当通过合规防火墙将其切割为员工个人犯罪，避免株连守法企业。
+
+  - scholar: che-hao
+    question: q-compliance-remediation
+    answer: statutory-leniency
+    deviatesFrom: special-prevention
+    note: 车浩在肯定涉案企业合规整改实践价值的同时，提醒实体法定罪与程序法从宽应当保持清晰界分：事后合规整改无法回溯消除犯罪发生时已经实现的单位不法，而应主要作为检验企业再犯风险显著下降的依据，纳入认罪认罚从宽、酌定不起诉或量刑大幅减让的规范框架内运作。
+
+  - scholar: che-hao
+    question: q-autonomous-driving-fault
+    answer: layered-role-trust
+    deviatesFrom: dual-act-disvalue
+    note: 车浩主张在 L3 以上有条件自动驾驶事故的过失归责中引入精细化的角色分工与双向信赖原则：在系统明确提示处于自动接管状态且未发出接管警报期间，驾驶人得以信赖合规量产算法的安全运行；唯当系统发出接管请求后驾驶人怠于响应，或研发者明知感知算法存在致命缺陷仍放任上路时，方分别触发各自注意义务违反。
+
+  - scholar: zhang-mingkai
+    question: q-ai-blackbox-foreseeability
+    answer: permitted-risk-standard
+    deviatesFrom: norm-violation
+    note: 张明楷认为，面对深度神经网络不可完全解释的算法黑箱特征，过失犯归责既不能因技术不确定性而一律无罪放任高危产品投入市场，也不能以事后结果反推研发者承担严格责任；核心标尺在于研发部署方是否遵守了经权威测试认证的行业安全标准与持续监测纠偏义务，未逾越允许风险的即不构成过失犯罪。
+
+  - scholar: zhang-mingkai
+    question: q-ai-tool-or-agent
+    answer: instrument-direct-principal
+    deviatesFrom: norm-violation
+    note: 张明楷指出，当前大语言模型与生成式影像工具尚不具备独立刑法责任能力，行为人利用其批量生成诈骗剧本或伪造色情视频的，在刑法上仍属利用智能工具实施犯罪的直接正犯；对于开源模型开发者或通用云平台提供者，须严守中立技术帮助的出罪边界，仅在明知他人专用于犯罪且提供实质定制协助时方构成帮助犯或拒不履行信息网络安全管理义务罪。
+
+  - scholar: fletcher
+    question: q-cl-legal-vs-factual-impossibility
+    answer: objective-danger-limit
+    deviatesFrom: cl-subjectivism
+    note: 弗莱彻在比较法视域下强烈反思美国模范刑法典全面倒向主观未遂论的做法：即便形式上区分事实不能与纯法律不能，但如果连完全缺乏客观法益危险的迷信犯或绝对荒诞手段都以「事实不能未遂」定罪，刑法就会沦为单纯惩罚恶念的工具，因此必须引入理性行为标准与客观危险维度对不能犯加以限缩。
+
+  - scholar: li-hong
+    question: q-theft-store-supermarket-exit
+    answer: size-dependent-control
+    deviatesFrom: formal-interpretation
+    note: 黎宏赞同对大型开放式超市盗窃既遂节点采取类型化实质判断：对于体积微小、易于藏匿于贴身衣袋内的珠宝、化妆品或芯片等贵重商品，行为人一旦撕毁防盗标签并藏入随身隐蔽处，超市方面事实上即已丧失排查控制力，故在走出收银台前即已成立盗窃既遂；而对于体积庞大、难以隐匿的大件商品，则须待其运出出口监控区方告既遂。
+
+  - scholar: zhou-guangquan
+    question: q-illegal-cause-delegated-bribe
+    answer: distinguish-fraud-vs-embezzlement
+    deviatesFrom: formal-interpretation
+    note: 周光权主张对委托转交行贿款却被中间人截留私吞的案件作事前与事后精细区分：若中间人自始根本没有代为行贿的意思而虚构关系骗取请托人款项，构成诈骗罪；若中间人起初确系代为保管转交、事后临时起意据为己有的，尽管委托原因不法，刑法仍不得鼓励黑吃黑式侵夺，结合我国实务立场亦可肯定侵占罪成立。
+
+  - scholar: liu-mingxiang
+    question: q-hit-and-run-unaware-victim
+    answer: require-awareness-of-accident
+    deviatesFrom: norm-violation
+    note: 刘明祥坚持责任主义底线，认为刑法第一百三十三条「交通运输肇事后逃逸」属于故意加重要件：如果司机在漆黑雨夜确实误以为仅仅刮擦路边护栏或动物，对已经撞击并伤害他人的基本事实完全欠缺认识，则不存在逃避法律追究与救助义务的故意，只能就先前违章驾驶导致死亡的结果评价为普通交通肇事罪。
+
+  - scholar: chen-xingliang
+    question: q-card-fraud-bound-wechat-alipay
+    answer: theft-mobile-payment
+    deviatesFrom: formal-interpretation
+    note: 陈兴良支持在移动支付时代将偷看密码并利用他人手机绑定微信、支付宝快捷支付转走银行卡资金的行为统一认定为盗窃罪：快捷支付链路仅通过支付密码与自动化接口指令完成资金划转，并不存在对银行工作人员的欺骗处分，更不宜通过过度扩张「冒用他人信用卡」概念将其一律拉入量刑更重的信用卡诈骗罪。
+
+  - scholar: li-hong
+    question: q-debt-collection-excess-amount
+    answer: deduct-legitimate-claim
+    deviatesFrom: norm-violation
+    note: 黎宏赞同在债权人借真实到期债权索债却漫天要价的场景中采用扣除法计算财产犯罪数额：在真实合法本息范围内，行为人具有民法上的给付请求权且欠缺非法占有目的，不构成敲诈勒索罪的财产损失；唯对其明显超出合理赔偿范围、借机额外勒索的巨额所谓精神损失费或违约金部分，方计入敲诈勒索罪数额。
+
+  - scholar: zhao-bingzhi
+    question: q-misappropriation-unit-vs-personal
+    answer: npc-2002-three-prongs
+    deviatesFrom: rechtsgut-protection
+    note: 赵秉志强调，2002 年全国人大常委会关于刑法第三百八十四条第一款的立法解释已为「挪用公款归个人使用」确立了具有最高效力的三项实务标准：除直接供自然人使用外，唯有以个人名义将公款供其他单位使用，或者个人决定以单位名义将公款供其他单位使用且谋取个人利益的，方归入挪用公款罪调整。
+
+  - scholar: wang-zuofu
+    question: q-false-accusation-consent-or-exaggeration
+    answer: core-fact-fabrication-only
+    deviatesFrom: formal-interpretation
+    note: 王作富在解释刑法第二百四十三条诬告陷害罪时指出，必须严格区分「捏造核心犯罪事实」与「基本事实存在但部分细节夸大失实」：唯有无中生有虚构足以引发刑事追究的核心犯罪事实，方构成诬告陷害罪；若举报人因法律认知偏差或情绪激动对真实违纪线索有所夸大，应当依据该条第三款作为检举失实坚决出罪。
+
+  - scholar: li-hong
+    question: q-occupational-embezzlement-convenience
+    answer: authority-control-standard
+    deviatesFrom: possession-theory
+    note: 黎宏坚持职务侵占罪与盗窃罪的界分核心在于「职务便利」与「工作便利」的实质区别：职务便利是指基于岗位职责对单位财物享有主管、管理、经手的支配或处置权限；工厂流水线工人、超市理货员或快递分拣员仅因劳务接触而熟悉环境、顺手窃取货物的，属于利用工作便利，应认定为盗窃罪。
+
+  - scholar: li-hong
+    question: q-provocation-online-speech-limit
+    answer: strict-real-world-disorder
+    deviatesFrom: formal-interpretation
+    note: 黎宏主张对网络言论型寻衅滋事罪严守法益限缩立场：2013 年两高司法解释将编造虚假信息在信息网络散布纳入寻衅滋事，必须从严审查是否实质引发了现实社会公共秩序的严重混乱，切忌将一般网络口角、过激批评或单纯高点击率转发轻易拔高为寻衅滋事罪，以免不当压制正常言论空间。
+
+  - scholar: liu-mingxiang
+    question: q-abandonment-vs-omission-homicide
+    answer: rescue-possibility-intent
+    deviatesFrom: formal-interpretation
+    note: 刘明祥主张区分遗弃罪与不作为故意杀人罪应当坚持主客观双维检验：如果父母将婴儿放置在医院门口、派出所旁或人流密集处等极易被路人发现救助的场所，仅具逃避抚养义务的故意，应定遗弃罪；若蓄意将毫无自救能力的初生婴儿丢弃在偏僻荒野或寒冬密闭垃圾桶内，客观上几乎断绝生机且主观放任死亡的，则构成不作为故意杀人罪。
+
+  - scholar: wang-zuofu
+    question: q-robbery-aggravated-attempt
+    answer: aggravated-result-no-attempt
+    deviatesFrom: substantive-interpretation
+    note: 王作富赞同对刑法第二百六十三条八种法定加重抢劫情形作「行为加重与结果加重二分」处理：入户抢劫、持枪抢劫、在公共交通工具上抢劫等属于实行行为本身即具备加重不法的情形，即便分文未得亦成立加重抢劫未遂并依法从轻或减轻处罚；而抢劫致人重伤死亡或数额巨大则以特定加重结果实际出现为前提，原则上不存在未遂形态。
+
+  - scholar: liang-genlin
+    question: q-perjury-defendant-lying
+    answer: subject-exclusion-defense-right
+    deviatesFrom: normative-culp
+    note: 梁根林从现代刑事诉讼不自证己罪原则与我国刑法第三百零五条明文规定出发，阐明被告人虚假供述不构成伪证罪的双重根基：条文将伪证罪主体严格限定于证人、鉴定人、记录人与翻译人，既体现了对公民自然自保心理的理性体谅，更防止侦查控诉机关动辄以伪证罪威慑被告人变相逼供。
+
+  - scholar: chen-xingliang
+    question: q-trespass-consent-by-fraud
+    answer: distinguish-identity-vs-motive
+    deviatesFrom: formal-interpretation
+    note: 陈兴良对欺骗入室是否构成非法侵入住宅罪采取实质折中立场：住宅权核心在于居住者的进入同意自由，若行为人仅隐瞒附随动机（如借口借东西实则顺手行窃），屋主对「允许此人进入住宅」的基本同意并未根本落空，不宜另定非法侵入住宅罪；但若冒充公检法人员查案或编造紧急险情迫使屋主开门，则因直接破坏法益核心同意而成立非法侵入住宅罪。
+
+  - scholar: fu-liqing
+    question: q-detention-escape-suicide-death
+    answer: distinguish-escape-vs-suicide
+    deviatesFrom: formal-interpretation
+    note: 付立庆运用客观归责理论精细切割非法拘禁期间被害人坠亡与自杀的结果加重犯责任：若被害人因遭受持续殴打威胁，在合理紧迫情境下冒险翻窗逃生不慎失足坠亡，该死亡属于非法拘禁直接制造的典型逃生危险实现，应归责于「致人死亡」；反之，若在和平看管状态下被害人出于自我决定绝望自杀，则通常因被害人自我答责而中断结果加重犯归属。
+
+  - scholar: chen-xingliang
+    question: q-marital-rape-divorce-period
+    answer: abnormal-marriage-pragmatic
+    deviatesFrom: substantive-interpretation
+    note: 陈兴良在评析我国「王卫明强奸案」等标志性判例时认为，婚姻关系非正常存续期间（如已提起离婚诉讼、协议离婚冷静期或长期分居感情破裂）否定丈夫豁免并认定强奸罪，是兼顾性自主权保护与现阶段家庭取证现实的务实渐进路径，未来应随社会观念演进逐步收窄直至取消婚姻豁免例外。
+
+  - scholar: wang-huangyu
+    question: q-indecency-online-remote
+    answer: affirm-remote-indecency
+    deviatesFrom: formal-interpretation
+    note: 王皇玉立足性自主决定权与未成年人身心健康法益，明确肯定网络「隔空猥亵」的构成要件符合性：强制猥亵罪与猥亵儿童罪的实行核心并非机械要求线下肢体直接触碰，凡通过网络胁迫或诱骗使被害人暴露隐私部位、实施自慰动作并实时观看录像的，已实质达到同等强度的性尊严侵害，理应以猥亵犯罪论处。
+
+  - scholar: li-hong
+    question: q-arson-burning-own-property
+    answer: public-danger-determines-arson
+    deviatesFrom: objective-imputation
+    note: 黎宏强调放火罪的保护法益是不特定多数人的生命、身体与重大公私财产安全（公共安全），而非单纯财物所有权归属：因此即便行为人焚烧的是完全归自己独有的住宅或汽车，只要火势客观上足以蔓延波及邻近建筑、山林或路人安全，即构成放火罪；若在四面空旷无人的隔离荒地焚烧自己旧物且绝对可控，则不构成放火罪。
+
+  - scholar: duff
+    question: q-paternalism-offense-limit
+    answer: strict-harm-only
+    deviatesFrom: norm-violation
+    note: 达夫在论证刑事化正当界限时主张以「公共不法」（Public Wrong）与伤害原则严格约束国家刑罚权：刑法是政治共同体追究公共责任的最后手段，绝不能仅仅为了替成年公民管教私人道德或阻止单纯自我损害而动用强硬父权主义刑罚；即便涉及严重冒犯，也须谨慎划界以防刑事化滑坡。
+
+  - scholar: che-hao
+    question: q-putative-defense-negligence-check
+    answer: objective-situated-person
+    deviatesFrom: cl-subjectivism
+    note: 车浩认为假想防卫阻却故意后，检验行为人是否成立过失犯罪绝不能站在事后上帝视角苛求防卫人，而必须还原至行为当时瞬息万变的紧迫情境，以处于同等环境与认知条件下的理性一般人能否识别不存在现实不法侵害作为客观注意义务标准；若一般人在同等惊恐紧迫场景下亦难免误判，则应按意外事件彻底无罪。
+
+  - scholar: li-hong
+    question: q-one-sided-coprincipal
+    answer: aid-only-limit
+    deviatesFrom: result-disvalue
+    note: 黎宏赞同仅在帮助犯范围内承认片面共犯，而谨慎否认片面共同正犯：共同正犯适用「部分实行、全部责任」的严厉归责法则，必须以各正犯之间存在双向意思联络与互为补充的功能性分工为前提；若一方暗中配合而实行人全不知情，欠缺共同犯罪支配的心理纽带，仅应依其各自实际行为及片面帮助贡献独立评价。
+
+  - scholar: chen-xingliang
+    question: q-sealed-container-possession
+    answer: split-box-and-contents
+    deviatesFrom: title-theory
+    note: 陈兴良支持学界通说对封缄包装物采取「整体与内容物区分占有说」：委托人将上锁皮箱或加封包裹交予承运人保管时，承运人仅取得对外部容器整体的委托占有，箱内上锁财物依然处于委托人实质排他控制之下；因此承运人原封不动将整个箱包非法变卖的构成侵占罪，而私自撬锁开封窃取箱内财物的构成盗窃罪。
+
+  - scholar: che-hao
+    question: q-fraud-illegal-property
+    answer: affirm-fraud-economic
+    deviatesFrom: formal-interpretation
+    note: 车浩支持从经济财产说与法秩序统一性的缓和立场出发，肯定黑吃黑骗取赌资、行贿款或一般不法原因给付物同样构成诈骗罪：民法上拒绝保护不法原因给付人的返还请求权，仅意在避免民事法院充当非法交易讨债工具，绝不意味着刑法将不法占有物降格为任何人皆可肆意诈骗窃取的无主物。
+
+  - scholar: liu-mingxiang
+    question: q-deceptive-suicide-indirect
+    answer: rechtsgut-error-homicide
+    deviatesFrom: norm-violation
+    note: 刘明祥赞同运用「法益关系错误说」界定欺骗自杀何时成立故意杀人罪间接正犯：若行为人隐瞒毒药真相或假装相约殉情，致使被害人对「自己正在放弃生命」或「与对方共同赴死」这一生死核心法益意义产生重大认识错误，则被害人自杀决定欠缺有效自我答责，欺骗者应负故意杀人罪间接正犯责任；反之，若仅编造失恋破产等外围动机促使心智健全者自寻短见，原则上不成立间接正犯。
+
+  - scholar: che-hao
+    question: q-aiding-cybercrime-knowledge
+    answer: objective-abnormal-plus-knowledge
+    deviatesFrom: formal-interpretation
+    note: 车浩主张严格规范帮信罪「明知他人利用信息网络实施犯罪」的司法证明标准：为防止将正常电信、支付、云服务或普通大学生出租出借零星账户一概入罪，必须综合审查交易价格明显偏离市价、通信刻意加密规避监管、被预警后拒不停止等客观异常指标，并与行为人主观概括明知相互印证，严守中立帮助出罪防线。
+
+  - scholar: lao-dongyan
+    question: q-drunk-driving-no-danger
+    answer: tatbestand-substantive-limit
+    deviatesFrom: deterrence
+    note: 劳东燕主张对深夜封闭空旷停车场挪车数米等完全不存在现实交通危险的醉驾场景，应当在构成要件阶层通过「抽象危险犯的实质可反证限缩」直接出罪：刑法第一百三十三条之一归入危害公共安全罪章，若案件客观条件足以确切排除对任何道路公共安全的抽象危险，即根本不符合构成要件，无需仅依赖裁量弹性过大的第十三条但书。
+
+  - scholar: fu-liqing
+    question: q-theft-vs-snatching-boundary
+    answer: personal-danger-violence
+    deviatesFrom: formal-interpretation
+    note: 付立庆支持以「是否伴随致人伤亡的人身危险性对物暴力」作为划定盗窃罪与抢夺罪的实质基准：我国刑法抢夺罪法定刑重于同档盗窃罪，根本原因在于飞车抢夺或强力拉扯紧密持有物蕴含拖拽致被害人摔伤跌亡的人身危险；若仅趁被害人低头分神、以迅雷不及掩耳之势平和抽出其松握手机而无伤人危险的，评价为盗窃罪更为精准。
+
+  - scholar: che-hao
+    question: q-mistaken-bank-transfer
+    answer: civil-unjust-enrichment-only
+    deviatesFrom: result-disvalue
+    note: 车浩对将他人错转银行资金后拒不退还一律套入侵占罪持审慎限缩态度：收款人并未基于任何委托合同受托「代为保管」该笔误汇存款，电子账面债权亦很难严格归入刑法第二百七十条所称「遗忘物」；在缺乏明确立法修法前提下，优先通过民法不当得利返还与民事强制执行救济，更符合罪刑法定原则与刑法谦抑精神。
+
+  - scholar: zhou-guangquan
+    question: q-self-evidence-destruction
+    answer: lack-expectability
+    deviatesFrom: objective-imputation
+    note: 周光权认为，犯罪人实施本罪后自行隐匿或毁灭自身犯罪证据不另行构罪，核心教义学理据在于缺乏期待可能性：法律不能苛求犯罪人主动坐以待毙、完好保存定罪铁证交予侦查机关；但若行为人教唆本无涉案牵连的第三人实施毁灭证据行为，因已将其余公民拉入新的司法妨害风险，则应结合是否滥用防御权审慎衡量教唆犯可罚性。
+
+  - scholar: li-hong
+    question: q-false-vat-no-tax-loss
+    answer: not-guilty-of-205
+    deviatesFrom: formal-interpretation
+    note: 黎宏坚决支持对企业为刷高流水业绩、满足银行授信或上市对赌而实施的对开、环开增值税专用发票行为，在刑法第二百零五条层面上予以出罪：虚开增值税专用发票罪的保护法益是国家增值税税收利益，主观上无骗抵税款目的、客观上完整进销抵扣链条未造成国家税款损失的，欠缺本罪核心法益侵害；2024 年两高危害税收征管司法解释第十条第二款已正式吸纳这一出罪规则。
+
+  - scholar: lao-dongyan
+    question: q-option-bribery-timing
+    answer: prior-agreement-bribery
+    deviatesFrom: formal-interpretation
+    note: 劳东燕指出，期权受贿与低买高卖交易型受贿的本质仍是国家工作人员对职务行为不可收买性的权钱交易：只要双方在职权存续期间就「谋利—事后兑现利益」达成明确合意，即便具体财物在退休离职后方交付，亦已完整具备职务行为与财物之间的实质对价关系，自应认定受贿罪；但若离职前毫无约定、退休后因念旧情事后赠与的，则须严守构成要件边界谨慎区分。
+
+  - scholar: chen-xingliang
+    question: q-consented-injury-boundary
+    answer: serious-injury-social-purpose
+    deviatesFrom: formal-interpretation
+    note: 陈兴良对被害人承诺伤害的违法阻却边界持实质平衡立场：公民对自身身体轻伤享有原则上的处分自由，故经真挚有效承诺的轻伤一般阻却违法；而针对重伤，则既非一概无效亦非放任自流，必须审查该承诺是否服务于正当医疗救治、亲属活体器官捐献、规范竞技体育等被社会伦理高度肯定的正当目的，且不存在危及生命的高度不可控风险。
+
+  - scholar: che-hao
+    question: q-drug-agency-purchase
+    answer: no-profit-not-sale
+    deviatesFrom: norm-violation
+    note: 车浩赞同最高人民法院《武汉会议纪要》及《昆明会议纪要》对吸毒者代购毒品确立的「以牟利目的为分水岭」规则：刑法第三百四十七条贩卖毒品罪打击的是毒品有偿流通扩散链条，吸毒者受毒友委托代购仅用于共同吸食、未加价变相牟利的，绝不应按贩卖毒品罪论处，唯在代购数量达到较大标准时方依刑法第三百四十八条定非法持有毒品罪。
+
+  - scholar: zhou-guangquan
+    question: q-consent-vs-agreement
+    answer: bipartite
+    deviatesFrom: objective-imputation
+    note: 周光权倾向于在体系上保留德日传统「阻却构成要件的合意」与「阻却违法的承诺」之二元区分：对于强奸罪、非法侵入住宅罪等法条本身即以「违背被害人意志」为不法前提的犯罪，被害人同意直接使行为丧失构成要件符合性；而对于故意伤害、毁坏财物等以法益物理受损为构成要件的犯罪，被害人承诺则在第二阶层阻却违法，二者在错误审查与防卫限度上亦各有体系实益。
+
+  - scholar: zhou-guangquan
+    question: q-deceptive-consent
+    answer: rechtsgut-error
+    deviatesFrom: cl-subjectivism
+    note: 周光权赞同以「法益关系错误说」检验受欺骗作出的被害人承诺效力：唯有欺骗直接涉及所处分法益的种类、范围、危险程度或核心属性（例如欺骗被害人抽血仅用于体检实则大量抽取贩卖），承诺方因重大法益关系错误归于无效；若欺骗仅关涉事后报酬兑现或感情诺言等外围动机，则原则上不影响承诺阻却伤害或性侵害犯罪的效力，另依财产或民事救济处理即可。

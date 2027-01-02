@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十八批：25 条，核心法学术语辞典突破 775 条，全站题库突破 4,500+ 题！）
+# 全部词条经全站非分则正文核心语料实测验证、零别名与零前缀遮蔽冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-harboring-775
+    term: 窝藏
+    original: { de: "Strafvereitelung durch Verbergen", ja: "犯人蔵匿" }
+    short: 明知是犯罪的人而为其提供隐藏处所或财物帮助其逃匿的妨害司法犯罪行为
+    definition: 我国刑法第三百一十条窝藏、包庇罪的前半实行行为。指向正在逃避侦查或追诉的犯罪人提供藏身住所、转移路线、交通工具或盘缠财物等实质逃匿协助；本犯自己逃匿或隐藏，因缺乏期待可能性而不构成本罪。
+    concept: self-harboring
+    needsSource: true
+
+  - id: term-sheltering-775
+    term: 包庇
+    original: { de: "Strafvereitelung durch Falschaussage", ja: "犯人隠避" }
+    short: 明知是犯罪的人而作假证明向司法机关掩盖其罪行或顶替受罚的妨害司法行为
+    definition: 我国刑法第三百一十条窝藏、包庇罪的后半实行行为。典型表现为向公安、检察、审判机关出具虚假不在场证明、冒名顶替投案或者作虚假证言开脱罪责；与窝藏罪同属保护国家正常刑事追诉司法活动的犯罪。
+    concept: self-harboring
+    needsSource: true
+
+  - id: term-autonomous-driving-775
+    term: 自动驾驶
+    original: { de: "autonomes Fahren", en: "Autonomous Driving" }
+    short: 车辆依托传感器与算法部分或全面替代自然人操控，引发新型过失归责与信赖划分
+    definition: 人工智能刑法的核心实证场景。依据国际 SAE 分级（L0–L5），L3 以上有条件及高度自动驾驶彻底打破了传统交通肇事罪「驾驶人单一控制」预设，要求在驾驶人接管义务、车企产品安全义务与算法供应商注意义务之间确立分层信赖原则。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-info-network-775
+    term: 信息网络
+    original: { en: "Information Network", ja: "情報ネットワーク" }
+    short: 以计算机、移动终端、通信链路与云端服务器互联构成的数字传输与交易公共空间
+    definition: 我国刑法第二百八十六条之一、第二百八十七条之一及之二（帮信罪）等网络犯罪规范的核心场域概念。涵盖互联网、局域网、移动通信网及各类支付结算与社交平台，其技术中立性与高扩散性深刻重塑了帮助犯正犯化与平台监管义务边界。
+    concept: aiding-cybercrime
+    needsSource: true
+
+  - id: term-qr-code-775
+    term: 二维码
+    original: { en: "QR Code" }
+    short: 承载收付款账户指令的二维图形编码，偷换商户二维码引发盗窃与诈骗罪名经典之争
+    definition: 移动支付普及后最具代表性的教义学争议载体。行为人暗中用自己的收款二维码覆盖商家收款码截留顾客货款（「调包二维码案」），因直接关涉三角诈骗中顾客是否具有处分商家财产的权限以及占有归属节点，成为检验盗窃罪与诈骗罪划界的焦点。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-mutual-invoicing-775
+    term: 对开
+    original: { en: "Mutual Cross-Invoicing" }
+    short: 两家企业在无真实交易背景下互相开具等额增值税专用发票以虚增营收业绩的行为
+    definition: 涉税刑事案件中无骗抵税款目的的典型虚开形态。两企业彼此互开同等金额与税额的专用发票，双方进项税额与销项税额互相抵消，客观上并未造成国家增值税税款实际损失；依据 2024 年两高危害税收征管司法解释，不以虚开增值税专用发票罪论处。
+    concept: false-vat-invoice
+    needsSource: true
+
+  - id: term-circular-invoicing-775
+    term: 环开
+    original: { en: "Circular Invoicing" }
+    short: 三家以上企业形成闭环链条在无真实货物流转下循环开具增值税专用发票的行为
+    definition: 实务中企业为冲刺上市流水、完成融资对赌或获取银行授信而采取的闭环虚开手法（甲开给乙、乙开给丙、丙再开回甲）。因整个闭环链条销项与进项首尾相抵，主观无骗抵税款目的且客观未造成国家税款损失时，通说与最新司法解释均支持在刑法第二百零五条层面出罪。
+    concept: false-vat-invoice
+    needsSource: true
+
+  - id: term-false-invoicing-775
+    term: 虚开
+    original: { en: "False Invoicing" }
+    short: 没有真实货物购销或应税服务而为他人、为自己或让他人开具不实发票的涉税行为
+    definition: 我国刑法第二百零五条与第二百零五条之一的核心实行行为，包括无中生有虚开、有真实交易但故意抬高或压低金额数量虚开以及介绍他人虚开。当代教义学强调区分以骗抵国家税款为目的的实质虚开与仅用于夸大营收业绩的形式虚开。
+    concept: false-vat-invoice
+    needsSource: true
+
+  - id: term-judicial-minutes-775
+    term: 会议纪要
+    original: { en: "Judicial Conference Minutes" }
+    short: 最高司法机关就重大疑难刑事法律适用问题召开专题会议形成的实务指导性文件
+    definition: 我国刑事司法解释体系之外极具实际约束力的规范性文件（如《全国法院审理毒品犯罪案件工作座谈会纪要》《全国法院维护农村稳定刑事审判工作座谈会纪要》等）。虽在裁判文书中通常不直接作为法定裁判依据援引，但实质统一了全国法院在量刑边界与罪名区分上的裁判尺度。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-personal-liberty-775
+    term: 人身自由
+    original: { de: "Fortbewegungsfreiheit", ja: "身体活動の自由" }
+    short: 公民依照自主意志自由决定身体移动、停留与进出特定空间的宪法及刑法核心法益
+    definition: 非法拘禁罪、绑架罪与拐卖妇女儿童罪的共同核心保护法益。在德国与日本刑法教义学上，围绕人身自由究竟保护「现实的身体活动自由」还是「潜在的身体活动自由」（如捆绑熟睡者是否构成非法拘禁），展开了经典的法益形态之争。
+    concept: unlawful-detention
+    needsSource: true
+
+  - id: term-illegal-drug-possession-775
+    term: 非法持有毒品
+    original: { en: "Illegal Possession of Narcotics" }
+    short: 明知是毒品而非法持有达到法定较大数量标准、且无法查明走私贩卖意图时的兜底罪名
+    definition: 我国刑法第三百四十八条规定的持有型犯罪。在吸毒者代购毒品未牟利、或者查获大量毒品但缺乏证据证明行为人意欲贩卖运输时，非法持有毒品罪承担了防止轻纵大宗涉毒行为同时避免以无证据推定重判贩卖毒品罪的缓冲功能。
+    concept: drug-sale
+    needsSource: true
+
+  - id: term-compliance-firewall-775
+    term: 防火墙
+    original: { en: "Compliance Firewall" }
+    short: 企业通过有效事前合规禁令与内控隔离机制，将个别员工违规犯罪与单位责任切割的防线
+    definition: 现代企业刑事合规教义学的核心隐喻机制。当企业建立了涵盖风险评估、审批隔离、违规举报与常态审计的真实合规计划，而个别高管或业务员蓄意绕开内控为个人私利行贿违规时，有效合规防火墙可以阻断向单位归责，避免守法企业遭受刑事追诉。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-smuggling-775
+    term: 走私
+    original: { de: "Schmuggel", en: "Smuggling", ja: "密輸" }
+    short: 违反海关法规逃避监管、非法运输携带邮寄国家禁止限制或应税货物物品进出境的行为
+    definition: 我国刑法分则第三章第二节及第六章第七节严厉规制的跨境犯罪群，涵盖走私武器弹药、走私毒品及走私普通货物物品等罪名。因行为横跨国境线与海关监管区，走私案件常涉及跨境属地管辖连接点界定及既未遂通关节点判定。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-artificial-intelligence-775
+    term: 人工智能
+    original: { de: "Künstliche Intelligenz", en: "Artificial Intelligence" }
+    short: 依托大规模数据与深度学习模型自主决策或生成内容的技术系统，引发刑法主体与归责新题
+    definition: 当代前沿刑法学的核心挑战领域。围绕弱人工智能是否属于单纯犯罪工具、强人工智能未来能否具备独立刑事责任能力，以及生成式模型深度伪造、算法歧视和自主系统伤人时的研发者与部署者过失边界，全球刑法学界正展开深入建构。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-evidence-destruction-775
+    term: 毁灭证据
+    original: { de: "Beweisvernichtung", ja: "証拠隠滅" }
+    short: 故意销毁、藏匿或篡改刑事案件物证书证以阻碍司法机关查明案件真相的妨害司法行为
+    definition: 我国刑法第三百零七条第二款帮助毁灭、伪造证据罪的实行行为。条文冠以「帮助」二字，明确排除了本犯自己毁灭自己犯罪证据的可罚性；而围绕本犯教唆第三人帮自己毁灭证据是否成立教唆犯，学界存在缺乏期待可能性出罪与可罚二分说之争。
+    concept: self-harboring
+    needsSource: true
+
+  - id: term-cyberspace-775
+    term: 网络空间
+    original: { en: "Cyberspace", de: "Cyberspace" }
+    short: 由数字网络基础设施与虚拟交互环境构成的独立公共领域，催生数据安全与虚拟财产法益
+    definition: 现代信息社会继陆、海、空、天之后的第五维公共活动领域。网络空间的去中心化、跨地域性与匿名特征，迫使刑法学重新审视属地管辖边界、网络公共秩序的法益边界以及针对计算机信息系统与数据的独立法益保护体系。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-public-official-775
+    term: 公职人员
+    original: { de: "Amtsträger", en: "Public Official", ja: "公務員" }
+    short: 依法履行公共职务的国家机关及国有企事业单位人员，系贪污贿赂与渎职罪的法定身份主体
+    definition: 我国刑法第九十三条「国家工作人员」与监察法「公职人员」所涵盖的核心特殊身份群体。由于公职人员掌握公共权力与公共资源配置职能，其利用职务便利收受财物或滥用职权直接侵害职务行为廉洁性与不可收买性，构成纯正身份犯。
+    concept: bribery-rechtsgut
+    needsSource: true
+
+  - id: term-data-security-775
+    term: 数据安全
+    original: { en: "Data Security", de: "Datensicherheit" }
+    short: 保障电子数据在采集存储传输处理全生命周期中的机密性、完整性与可用性的新兴法益
+    definition: 数字时代计算机信息系统犯罪从单纯保护「硬件系统运行安全」迈向独立保护「数据本体安全」的标志性法益。涵盖未经授权非法获取、非法控制、非法删除修改及跨境违规传输核心数据等侵害形态，并与个人信息自决权相互衔接。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-private-key-775
+    term: 私钥
+    original: { en: "Private Key" }
+    short: 区块链数字资产签名转移的唯一加密凭证，窃取他人私钥转移虚拟货币引发占有与罪名之争
+    definition: 非对称加密体系中唯一能够签署并支配链上数字资产（如比特币、稳定币）的排他控制密钥。行为人通过木马或社会工程窃取他人私钥并将链上资产转入自己地址的行为，在司法实践中引发了盗窃罪与非法获取计算机信息系统数据罪的激烈竞合争论。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-jurisdiction-power-775
+    term: 管辖权
+    original: { de: "Strafgewalt / Zuständigkeit", en: "Criminal Jurisdiction", ja: "刑事管轄権" }
+    short: 主权国家依法对特定空间、人员或法益侵害行为行使刑事立法与司法追诉的法定权限
+    definition: 我国刑法第六条至第九条所确立的刑法空间效力体系，依次由属地管辖、属人管辖、保护管辖与普遍管辖四大原则构成。随着跨境网络犯罪与涉外企业合规案件激增，国家刑事管辖权的合理边界与国际冲突协调日益凸显。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-neural-network-775
+    term: 神经网络
+    original: { en: "Neural Network", de: "Neuronales Netz" }
+    short: 通过多层参数权重自学习完成感知与预测的深度学习架构，其不透明性考验过失预见规则
+    definition: 现代人工智能与自动驾驶感知决策系统的底层算法模型。由于深度神经网络在高维参数空间自主迭代形成输出，连开发者都难以逐一还原单次误判的精确内部因果链路（「算法黑箱」），从而对传统刑法过失犯的结果预见可能性判断提出严峻挑战。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-mobile-payment-775
+    term: 移动支付
+    original: { en: "Mobile Payment" }
+    short: 依托智能手机客户端绑定银行卡或第三方余额完成的电子支付模式，重塑财产犯罪界分
+    definition: 以微信支付、支付宝快捷支付为代表的新型金融结算工具。捡拾或窃取他人手机后通过破解密码、免密支付或验证码重置划转账户余额及绑卡资金的案件，促使刑法学重新检讨「机器能否被骗」以及盗窃罪与信用卡诈骗罪的界限。
+    concept: card-fraud-misuse
+    needsSource: true
+
+  - id: term-right-to-life-775
+    term: 生命权
+    original: { de: "Recht auf Leben", en: "Right to Life", ja: "生命権" }
+    short: 刑法法益序列中位阶最高的绝对不可替代个人法益，原则上排除他人基于承诺予以剥夺
+    definition: 现代各国宪法与刑法居于金字塔顶端的最高法益。生命一旦丧失即不可逆转，因此即便经被害人真挚恳求或同意，教唆、帮助他人自杀或实施积极安乐死在多数法域仍原则上不被被害人承诺所正当化，凸显了生命法益的不可处分性。
+    concept: suicide-participation
+    needsSource: true
+
+  - id: term-loan-fraud-775
+    term: 骗取贷款
+    original: { en: "Fraudulently Obtaining Loans" }
+    short: 以欺骗手段取得银行或其他金融机构贷款给金融机构造成重大损失但不具非法占有目的之罪
+    definition: 我国刑法第一百七十五条之一规定的金融秩序犯罪。与重刑的贷款诈骗罪核心区别在于行为人主观上不具有非法占有目的（如虚增营收、伪造合同以获取企业正常经营周转资金）；刑法修正案（十一）删除「其他严重情节」后，必须造成重大损失方构成本罪。
+    concept: false-vat-invoice
+    needsSource: true
+
+  - id: term-state-owned-company-775
+    term: 国有公司
+    original: { en: "State-Owned Enterprise" }
+    short: 由国家全资出资或国家出资控股的企业法人，其内部受委派管理人员属国家工作人员主体
+    definition: 我国刑法贪污罪、挪用公款罪与非国家工作人员受贿罪、职务侵占罪划界的关键单位属性概念。依刑法第九十三条第二款，国有公司、企业中从事公务的人员以及国有公司委派到非国有公司从事公务的人员，一律以国家工作人员论处。
+    concept: misappropriation
+    needsSource: true
