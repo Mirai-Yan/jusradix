@@ -106,21 +106,25 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (84+ classic cases = 28+28+28) all reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (96+ classic cases = 32+32+32) cover 100.0% (95/95!) of ALL concepts, reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(84);
+    expect(classicCases.length).toBeGreaterThanOrEqual(96);
+    const caseCoveredConcepts = new Set<string>();
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
       expect(Boolean(cs.result?.summary && cs.result.summary.trim().length > 0)).toBe(true);
       for (const iss of cs.result?.issues ?? []) {
         for (const qid of iss.questionIds ?? []) {
           expect(ix.question.has(qid)).toBe(true);
+          const q = ix.question.get(qid);
+          if (q) caseCoveredConcepts.add(q.concept);
         }
       }
     }
+    expect(db.concepts.every((c) => caseCoveredConcepts.has(c.id))).toBe(true);
 
     // 122/122 scholars have deep bios (>=95 chars), verified links, representative works, and >=1 master scholarPosition; >=123 works have verified URLs & >=218 scholarPositions & >=310 terms
     const scholarsWithWorks = new Set(db.works.flatMap((w) => w.authors));
