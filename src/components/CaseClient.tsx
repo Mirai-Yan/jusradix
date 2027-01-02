@@ -90,6 +90,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "uk-r-v-cunningham-subjective-recklessness",
       "de-bghst-40-138-continuous-crime",
       "de-second-bullet-fehlschlag-withdrawal",
+      "de-stgb30-vs-tw-failed-instigation",
+      "cn-provocateur-entrapment-instigation",
     ].includes(id)
   ) {
     return "stages";
@@ -132,6 +134,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "tw-jyi-791-adultery-decriminalization",
       "cn-biscuit-box-watch-disposal",
       "de-anstellungsbetrug-fake-diploma",
+      "uk-r-v-andrewes-2022-fake-phd",
+      "cn-taxi-backseat-forgotten-bag",
       "drug-self-endangerment",
       "aiding-cybercrime",
     ].some((k) => id.includes(k))

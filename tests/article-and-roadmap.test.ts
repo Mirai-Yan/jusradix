@@ -106,12 +106,12 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (108+ classic cases = 36+36+36) cover 100.0% (95/95!) of ALL concepts, reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (114+ classic cases = 38+38+38) cover 100.0% (95/95!) of ALL concepts, reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(108);
+    expect(classicCases.length).toBeGreaterThanOrEqual(114);
     const caseCoveredConcepts = new Set<string>();
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
@@ -149,7 +149,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 5)).toBe(true);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
-    expect(db.terms.length).toBeGreaterThanOrEqual(725);
+    expect(db.terms.length).toBeGreaterThanOrEqual(750);
 
     // All 128 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=50 spectra & 95/95 concepts have >=2 dialogues (>=211)
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(128);

@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十七批：25 条，核心法学术语辞典突破 750 条大关，总题库突破 4,425+ 题！）
+# 全部词条经全站非分则正文核心语料实测验证、零别名与零前缀遮蔽冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-justification-750
+    term: 违法阻却
+    original: { de: "Rechtfertigung", ja: "違法性阻却" }
+    short: 行为虽形式符合构成要件，但因正当防卫、紧急避险或被害人承诺等排除违法性
+    definition: 三阶层犯罪论第二阶层的核心出罪机制。具备违法阻却事由的行为在法秩序整体评价上属于合法正当行为，不产生犯罪不法，且相对人原则上负有容忍义务（不能对正当防卫或正当化紧急避险再行反击防卫），亦阻断共犯的限制从属成立。
+    concept: justification-principle
+    needsSource: true
+
+  - id: term-partial-execution-750
+    term: 部分实行
+    original: { de: "arbeitsteilige Tatausführung", ja: "一部実行" }
+    short: 共同正犯各参与人仅分担构成要件一部分实行动作即对整体既遂结果承担全部责任
+    definition: 共同正犯归责核心原则「部分实行、全部责任」的前半支柱。只要二人以上基于共同犯罪故意形成功能性分工协作（如一人持刀控制被害人、另一人翻找财物），即便各自仅实施了构成要件的部分动作，彼此行为互为补充构成整体犯罪支配，皆应对全部既遂结果负责。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-overlap-limit-750
+    term: 重合限度
+    original: { de: "Schnittmengenprinzip", ja: "重なり合いの限度" }
+    short: 部分犯罪共同说下，数人犯意或实行行为轻重不同时仅在共同重合罪名内成立共犯
+    definition: 处理共犯过限、教唆轻罪正犯行重罪以及不同身份者共同犯罪的核心归责公式。例如甲乙共谋盗窃，乙中途临时起意使用暴力转化为抢劫，二人在「盗窃罪」的重合限度内成立共同犯罪，超出重合限度的抢劫暴力仅由过限者乙单独承担。
+    concept: negligent-complicity-excess
+    needsSource: true
+
+  - id: term-material-wrong-750
+    term: 实质违法
+    original: { de: "materielles Unrecht", ja: "実質的違法" }
+    short: 立足法益侵害或行为规范受损实质内容而非单纯字面违背条文的违法性评价核心
+    definition: 与形式违背成文法规的「形式违法」相对。实质违法观使刑法得以在构成要件之外甄别微末无害行为、正当业务行为与超法规违法阻却事由，并区分结果无价值论与行为无价值论对违法实质的不同锚定。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-ban-adverse-retroactivity-750
+    term: 禁止不利溯及
+    original: { de: "Rückwirkungsverbot zu Ungunsten" }
+    short: 罪刑法定核心派生防线，禁止将不利于被告人的新刑法或新司法解释适用于先前行为
+    definition: 我国刑法第十二条从旧兼从轻原则与现代法治国宪法的共同铁律。不仅立法机关不得事后溯及入罪或加重法定刑，学界通说亦主张最高司法机关发布的不利于被告人的变更性司法解释，原则上同样不得溯及适用于解释发布前实施的行为。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-purpose-frustration-750
+    term: 目的落空
+    original: { de: "Zweckverfehlung" }
+    short: 德国诈骗罪财产损失修正标准，指虽名义等价但被害人核心经济或公益目的彻底落空
+    definition: 德国联邦最高法院在整体财产差额说基础上发展出的个人化财产损失修正规则（Zweckverfehlungslehre）。例如捐款人受骗将善款捐给假慈善组织，或雇主高薪聘请假博士专门用于申报科研补贴，尽管表象存在交付或劳务，仍因预设核心目的彻底落空而肯定财产损失。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-necessary-limit-750
+    term: 必要限度
+    original: { de: "Erforderlichkeit", ja: "必要限度" }
+    short: 我国刑法第二十条划定正当防卫与防卫过当的基准，指足以制止侵害且不过度失衡
+    definition: 判断正当防卫是否过当的核心法律尺度。依 2020 年两高一部《正当防卫指导意见》，审查防卫行为是否「明显超过必要限度」必须立足防卫人所处紧迫现场情境作事前综合判断，兼顾制止不法侵害的必需强度与所保法益和受损法益的基本相当性。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-major-harm-750
+    term: 重大损害
+    original: { de: "erheblicher Schaden" }
+    short: 我国刑法防卫过当的法定结果门槛，通常指造成不法侵害人重伤、死亡等严重后果
+    definition: 我国刑法第二十条第二款规定防卫过当必须同时具备「明显超过必要限度」与「造成重大损害」两项要件。若反击虽略显激烈但仅造成不法侵害人轻微伤或轻伤，因未造成重大损害，绝不能认定为防卫过当。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-domestic-peace-750
+    term: 住宅安宁
+    original: { de: "Hausfrieden", ja: "住居の平穏" }
+    short: 公民在私密起居空间内免受他人非法闯入、骚扰与窥探的平稳生活安宁状态
+    definition: 非法侵入住宅罪保护法益的核心侧面之一（平稳说）。在行为人伪装身份骗得屋主开门平和进入住宅但未破坏居住平稳的场景中，坚持住宅安宁说与坚持住宅管理许可权说（新住宅权说）会得出截然不同的入罪结论。
+    concept: residential-trespass
+    needsSource: true
+
+  - id: term-locomotion-freedom-750
+    term: 行动自由
+    original: { de: "Fortbewegungsfreiheit", ja: "行動の自由" }
+    short: 自然人自主决定停留或离开特定物理场所的身体移动自由，乃非法拘禁罪核心法益
+    definition: 德国刑法典第 239 条与我国刑法第 238 条非法拘禁罪直接保护的个人法益。围绕反锁熟睡者或极度醉酒者是否构成非法拘禁，学界分化为「现实的行动自由说」（须被害人现实想离开而受阻）与「可能的行动自由说」（只要想离开即无法离开）。
+    concept: unlawful-detention
+    needsSource: true
+
+  - id: term-sexual-shame-750
+    term: 性羞耻心
+    original: { de: "sexuelles Schamgefühl", ja: "性的羞恥心" }
+    short: 公民受刑法保护的性尊严与性自主感情领域，决定强制猥亵与隔空猥亵的法益边界
+    definition: 强制猥亵罪与猥亵儿童罪保护法益的重要维度。当代东亚刑法（含 2017 年日本最高裁大法庭判决与 2023 年我国两高司法解释）强调猥亵的本质在于违背被害人意志侵害其性自主权与性羞耻心，不再要求行为人主观上必须出于满足性欲的内心倾向。
+    concept: forcible-indecency
+    needsSource: true
+
+  - id: term-human-dignity-750
+    term: 人格尊严
+    original: { de: "Menschenwürde", en: "human dignity" }
+    short: 现代宪法不可侵犯的终极价值底线，禁止将无辜自然人工具化为拯救他人的手段
+    definition: 德国基本法第 1 条第 1 款确立的宪法最高原则，亦是德国联邦宪法法院 2006 年「航空安全法击落劫持客机案（BVerfGE 115, 118）」宣告授权条款违宪的决定性根基。人格尊严决定了刑法紧急避险绝不能仅凭人数算术将无辜公民牺牲为工具。
+    concept: excusing-necessity
+    needsSource: true
+
+  - id: term-computer-fraud-750
+    term: 电脑诈骗
+    original: { de: "Computerbetrug", ja: "電子計算機使用詐欺罪" }
+    short: 德日刑法单设专门罪名，规制操控计算机划转财产以补足机器不能被骗漏洞
+    definition: 为应对自动柜员机、网络支付后台与电子清算系统无法像自然人一样陷入心理错误而专门创设的独立罪名。凡未经授权使用数据、干扰程序或不正当输入指令操控计算机自动划转财产权益的，德日法均直接依电脑诈骗罪处断，而我国现行法多在盗窃罪与信用卡诈骗罪间协调适用。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-express-payment-750
+    term: 快捷支付
+    original: { en: "express mobile payment" }
+    short: 手机微信、支付宝绑定银行卡后凭支付密码或免密授权直接划扣银行存款的方式
+    definition: 移动互联网时代引发盗窃罪与信用卡诈骗罪界分热议的高频场景。窃得或拾得他人手机并通过快捷支付秘密转走绑定储蓄卡内资金，因未直接出示实体银行卡欺骗柜员或商户，当代中国刑法通说与晚近司法实务日益趋向统一认定为盗窃罪。
+    concept: card-fraud-misuse
+    needsSource: true
+
+  - id: term-virtual-assets-750
+    term: 虚拟资产
+    original: { en: "virtual assets" }
+    short: 比特币、泰达币（USDT）等基于区块链流转且具市场经济价值的数字化加密财产
+    definition: 2024 年 8 月两高《关于办理洗钱刑事案件适用法律若干问题的解释》明文将「虚拟资产交易、金融资产兑换」纳入刑法第 191 条洗钱罪典型手段；同时在盗窃冷钱包私钥转移巨额虚拟货币案件中，亦引发盗窃财产性利益与非法获取计算机信息系统数据罪的竞合探讨。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-compliance-system-750
+    term: 合规体系
+    original: { de: "Compliance-Management-System", en: "compliance program" }
+    short: 企业事前搭建并实质运转的内部反腐、数据风控、独立审计与违规惩戒治理架构
+    definition: 现代企业刑法（英国《2010 年反贿赂法》第 7 条「充分程序」、美国联邦量刑指南第八章及我国涉案企业合规改革）用以评估单位自身组织过错的核心实体指标。真正落地运转的合规体系可作为防火墙切割企业责任与个别员工越轨犯罪，以区别于流于形式的纸面合规。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-compliance-remediation-750
+    term: 合规整改
+    original: { en: "compliance remediation" }
+    short: 涉案企业在案发后投入实质资源修补治理漏洞并通过第三方评估验收的宽宥机制
+    definition: 我国检察机关与法院推进涉案企业合规改革的核心制度环节。在实体法理上，案发后彻底完成合规整改、退赔法益损失并重建有效风控，表明企业再犯风险与特殊预防必要性显著消除，为依法作出相对不起诉或大幅从宽量刑提供正当根据。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-safety-guardrails-750
+    term: 安全护栏
+    original: { en: "AI safety guardrails" }
+    short: 大语言模型与生成式人工智能平台预防诈骗话术、深度伪造滥用的技术合规防线
+    definition: 当代人工智能刑法探讨平台保证人义务边界的新兴概念。在区分中立开源模型研发与平台不作为刑事责任时，服务提供者是否按行业标准部署并维护合理内容安全护栏、接到涉诈涉黄明确预警后是否及时处置，成为判断其是否逾越允许风险的关键指标。
+    concept: ai-autonomous-liability
+    needsSource: true
+
+  - id: term-witness-tampering-750
+    term: 妨害作证
+    original: { de: "Verleitung zur Falschaussage", en: "witness tampering" }
+    short: 以暴力、威胁、贿买等手段阻止证人作证或者指使他人作伪证的妨害司法独立罪名
+    definition: 我国刑法第三百零七条第一款明文设立的罪名。虽然犯罪嫌疑人、被告人自己撒谎辩解受不自证己罪特权保护而不构成伪证罪，但一旦其越过自身防线花钱收买或威逼证人作虚假陈述，即直接构成妨害作证罪，严守司法证据真实性底线。
+    concept: perjury
+    needsSource: true
+
+  - id: term-false-statement-750
+    term: 虚假陈述
+    original: { de: "falsche Aussage", ja: "虚偽の陳述" }
+    short: 证人、鉴定人、记录人、翻译人在刑事诉讼中对重要案件事实所作的不实陈述
+    definition: 伪证罪的核心客观实行行为。围绕「虚假」的判定标准，学界历来存在「主观说」（违背证人自身记忆与体验即为虚假）与「客观说」（陈述内容与客观案件真相不符方为虚假）之争，直接影响「意在撒谎却碰巧说对真相」案的罪与非罪。
+    concept: perjury
+    needsSource: true
+
+  - id: term-prior-agreement-750
+    term: 事前约定
+    original: { de: "vorherige Unrechtsvereinbarung" }
+    short: 公职人员在履职之前或履职当时就谋利与收受财物达成的明示或默示权钱对价合意
+    definition: 区分受贿罪（含离职后收钱的期权受贿）与无罪事后馈赠／纯粹礼尚往来的关键时间与意思界碑。2024 年美国最高法院 Snyder 案与中国、日本主流通说均强调，存在事前对价约定即锁定了职务行为的可收买性不法，即便收钱时点延后至退休亦构受贿罪。
+    concept: bribery-benefit
+    needsSource: true
+
+  - id: term-armed-robbery-750
+    term: 持枪抢劫
+    original: { de: "bewaffneter Raub", en: "armed robbery" }
+    short: 我国刑法第二百六十三条八种法定加重抢劫情节之一，起刑十年以上直至死刑
+    definition: 行为人在抢劫过程中携带并向被害人显示、使用真枪（不含仿真玩具枪）压制反抗的严重暴力抢劫类型。通说将其归类为「行为加重型」抢劫，即便行为人持真枪威逼后未劫得财物亦未致人轻伤，仍可成立持枪抢劫未遂并在十年以上法定刑幅度内依法从轻或减轻。
+    concept: robbery-stages
+    needsSource: true
+
+  - id: term-criminal-law-amendment-750
+    term: 刑法修正案
+    original: { en: "Criminal Law Amendment" }
+    short: 我国全国人大常委会自 1999 年起采行的刑法典局部增删修订立法体例
+    definition: 我国现行 1997 年刑法典迄今已经历十二次《刑法修正案》（1999–2023）持续演进，涵盖增设危险驾驶罪、帮信罪、高空抛物罪、自洗钱独立入罪、下调最低刑事责任年龄至十二周岁、重构民营企业背信犯罪等重大实体法变革。
+    concept: legality
+    needsSource: true
+
+  - id: term-non-prosecution-750
+    term: 不起诉
+    original: { de: "Einstellung des Verfahrens", ja: "不起訴" }
+    short: 检察机关对不构成犯罪、情节轻微依法无需判刑或经合规整改达标案件终止追诉
+    definition: 刑事诉讼程序中的重要出罪与轻罪分流闸门，分为法定不起诉（无罪）、存疑不起诉（证据不足）、酌定不起诉（微罪相对不起诉）与未成年人附条件不起诉。在醉驾新规与涉案企业合规整改实践中，相对不起诉正发挥着落实刑法谦抑性的关键枢纽作用。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-lawful-alternative-750
+    term: 合法替代行为
+    original: { de: "rechtmäßiges Alternativverhalten", ja: "合法的代替行為" }
+    short: 假定行为人当时遵守注意义务危害结果是否仍必然发生，用于检验过失客观归责
+    definition: 德国联邦最高法院「卡车超车醉酒骑车人案（BGHSt 11, 1）」与「山羊毛消毒案（RGSt 63, 211）」奠定的客观归责核心检测工具。若遵守法规时结果仍会必然发生（欠缺结果避免可能性），说明注意义务违反与结果间缺乏规范关联，原则上阻断过失归责。
+    concept: causation
+    needsSource: true
