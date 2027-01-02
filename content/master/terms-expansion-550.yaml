@@ -1,0 +1,195 @@
+# 高频刑法总论与分则核心教义学术语扩充（第九批：25 条，核心法学术语辞典达 550 条里程碑！）
+# 全部词条均经全站核心语料核验存在真实高频引用、无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-official-duty-convenience-550
+    term: 职务便利
+    original: { ja: "職務上の便宜" }
+    short: 行为人基于岗位职责对单位财物享有的主管、管理或经手控制权
+    definition: 区分贪污罪、职务侵占罪与普通盗窃罪的核心标尺。我国实务与通说强调「利用职务上的便利」须依托职权产生的决定、经手或实际管理支配关系，不同于普通员工仅借在场或熟悉环境的「工作便利」。
+    concept: occupational-embezzlement
+    needsSource: true
+
+  - id: term-predicate-offense-550
+    term: 上游犯罪
+    original: { de: "Vortat", en: "predicate offense", ja: "前提犯罪" }
+    short: 产生违法所得并作为洗钱罪或掩饰隐瞒犯罪所得罪前提的基础犯罪
+    definition: 反洗钱刑法中的基础概念。我国刑法第 191 条洗钱罪将上游犯罪限定于毒品、黑社会、恐怖、走私、贪污贿赂、破坏金融秩序与金融诈骗七类，其余犯罪的赃物漂白则由第 312 条掩饰、隐瞒犯罪所得罪承接；德国 2021 年修法则转向全上游犯罪制。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-secret-taking-550
+    term: 秘密窃取
+    short: 传统通说主张盗窃罪须采取自认为财物占有人不会发觉的方法取财
+    definition: 我国刑法学界围绕盗窃罪实行行为的经典争点之一（与「公开盗窃」相对）。刘明祥、陈兴良等坚持秘密窃取说以明确区分盗窃与抢夺；张明楷、周光权等则指出和平公然拿走他人非紧密占有财物同样属于盗窃，不以秘密性为绝对要件。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-insanity-defense-550
+    term: 精神失常
+    original: { en: "insanity", de: "Schuldunfähigkeit wegen seelischer Störungen" }
+    short: 行为人因严重精神障碍在行为时丧失辨认或控制能力的免责抗辩
+    definition: 责任能力教义学的核心议题。大陆法系采取医学与心理学混合判断方法，英美法系则演化出 M'Naghten 纯认知规则、不可抗拒冲动规则、Durham 产物规则以及美国《模范刑法典》实质辨认与控制双标准；成立精神失常无罪后通常配套强制医疗保安处分。
+    concept: insanity
+    needsSource: true
+
+  - id: term-theft-from-criminal-550
+    term: 黑吃黑
+    short: 窃取、抢劫或欺骗他人非法持有的违禁品、赃物或赌资贿赂款的情形
+    definition: 财产罪保护法益与法秩序统一性的前沿检验场。无论是德国 BGHSt 47, 1 案、英国 R v Smith [2011] 抢劫毒贩海洛因案，还是中国实务骗取他人行贿款案，现代六法域普遍拒绝以被害人持有财物来源不法为由放纵地下掠夺，原则上仍以盗窃、抢劫或诈骗论处。
+    concept: illegal-cause-delivery
+    needsSource: true
+
+  - id: term-relationship-investment-550
+    term: 感情投资
+    short: 请托人暂未提出具体请托事项但基于职务关联预先向官员输送财物
+    definition: 当代职务犯罪实务高频形态。2016 年两高贪污贿赂司法解释第 13 条明确，国家工作人员收受具有上下级或行政管理关系的下属及被管理对象价值三万元以上可能影响职权行使的财物，即便当下无具体请托事项，亦视为「为他人谋取利益」以受贿罪论处；德国则以 §331 接受利益罪精准规制。
+    concept: bribery-benefit
+    needsSource: true
+
+  - id: term-workplace-access-550
+    term: 工作便利
+    short: 仅因工作场所、上下班作息或熟悉门禁环境而易于接近财物的客观条件
+    definition: 与「职务便利」相对。工厂流水线工人、超市理货员或仅负责大门巡逻而不经手保管货物的保安，趁值班偷走公司物品时，并非滥用对财物的管理经手职权，仅系利用熟悉工作环境的便利条件，应按盗窃罪而非职务侵占罪定罪。
+    concept: occupational-embezzlement
+    needsSource: true
+
+  - id: term-diverted-unused-funds-550
+    term: 挪而未用
+    short: 国家工作人员已将公款移出公账归个人控制但尚未实际投入使用的状态
+    definition: 挪用公款罪既遂与构罪界限的经典争议。形式解释论（陈兴良、王作富）强调刑法第 384 条要求「挪用归个人使用」，挪而未用尚欠缺「用」的行为环节；实质解释论（张明楷）则认为将公款私自转入个人账户已现实剥夺单位对公款的占有与使用权，即构成挪用公款。
+    concept: misappropriation
+    needsSource: true
+
+  - id: term-superior-interest-550
+    term: 优越利益
+    original: { de: "wesentlich überwiegendes Interesse", ja: "優越的利益" }
+    short: 正当化紧急避险要求所保全法益显著重于所牺牲法益的法益衡量原则
+    definition: 德国刑法第 34 条与大陆法系正当化紧急避险的核心正当化依据。因为避险损害的是无辜第三人的合法权益（正对正），法秩序唯有在被保护的利益显著优越于受侵害的利益且别无他法时，才赋予避险行为阻却违法的正当化效力；生命与生命不可作价值高低衡量。
+    concept: necessity
+    needsSource: true
+
+  - id: term-tatbestand-model-alic-550
+    term: 构成要件模式
+    original: { de: "Tatbestandsmodell", ja: "構成要件モデル" }
+    short: 将原因自由行为中自陷无责任能力的原因设定行为视为实行行为开端的学说
+    definition: 解释原因自由行为可罚性的主流教义路径（罗克辛、山口厚等支持）。主张行为人在尚具完全责任能力时以犯罪故意或过失让自己陷入醉酒昏迷等状态、将丧失辨认控制能力的自己当作「工具」引发危害，原因设定行为本身即已迈入实行行为，从而严守同时存在原则。
+    concept: alic
+    needsSource: true
+
+  - id: term-self-favoring-privilege-550
+    term: 自我庇护
+    original: { de: "Selbstbegünstigung", ja: "自己庇護" }
+    short: 犯罪人出于趋利避害本能自行逃匿或隐匿自己罪证不受妨害司法追诉的特权
+    definition: 期待可能性理论在妨害司法犯罪中的经典体现。犯罪人本人逃跑、毁灭自己罪证原则上不另构窝藏或毁灭证据罪；但若本犯主动教唆第三人窝藏自己或作伪证，德国 §258 Abs. 5 仍免罚窝藏教唆而处罚伪证教唆，日本与英美法则普遍成立教唆犯或妨碍司法罪。
+    concept: self-harboring
+    needsSource: true
+
+  - id: term-norm-trust-550
+    term: 规范信赖
+    original: { de: "Normvertrauen", ja: "規範信頼" }
+    short: 社会公众确信刑法规范持续有效并可作为生活行为预期指南的集体信赖
+    definition: 积极一般预防论（罗克辛、雅科布斯、周光权）的核心刑罚目的概念。认为刑罚并非单纯用酷刑恐吓潜在犯人，而是通过公正稳定地宣告与执行刑罚，向全社会确认被犯罪动摇的法规范依然稳固有效，从而维系与强化守法国民的规范认同。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-risk-realization-550
+    term: 风险实现
+    original: { de: "Risikorealisierung", ja: "危険の現実化" }
+    short: 客观归责论第二阶层要件，要求最终危害结果正是前行为所创不被容许风险的兑现
+    definition: 筛选因果关系与介入因素的核心规范标尺。即便行为人制造了不被容许的危险（如开枪打伤被害人手臂），若最终死亡系由医院意外大火、救护车车祸或第三人独立故意杀害造成，该死亡便非最初枪击风险的现实化，依法阻却既遂结果归责。
+    concept: causation
+    needsSource: true
+
+  - id: term-supervision-garant-550
+    term: 监督义务
+    original: { de: "Überwachungsgarant", ja: "危険源の監督義務" }
+    short: 保证人因支配特定危险源而负有防止该危险向外扩散侵害他人法益的作为义务
+    definition: 考夫曼与罗克辛「功能二分说」中保证人地位的两大支柱之一（与保护义务并列）。涵盖对危险物品或设施（烈犬、剧毒化学品、缺陷商品召回）的管控义务、对无责任能力受监护人的管束义务，以及因违反义务先行行为制造危险后的排除救助义务。
+    concept: omission
+    needsSource: true
+
+  - id: term-principal-determines-charge-550
+    term: 主犯决定说
+    short: 无身份者与有身份者共同利用各自职务侵占财物时按主犯身份确定全案罪名的观点
+    definition: 最高人民法院 2000 年司法解释处理国家工作人员与非国家工作人员混合身份共同侵占本单位财物案件所采的实务规则。陈兴良（正犯决定说）与张明楷、周光权（逐人认定＋想象竞合说）批评该说混淆量刑作用分类与定罪构成要件定型。
+    concept: complicity-status
+    needsSource: true
+
+  - id: term-assisted-suicide-550
+    term: 帮助自杀
+    original: { de: "Beihilfe zum Suizid", en: "assisted suicide", ja: "自殺幇助" }
+    short: 为具有完全自主决定能力的自杀者提供自杀工具或便利条件的行为
+    definition: 生命法益处分边界与共犯从属性的经典焦点。德、中无独立帮助自杀罪（德国更于 2020 年宣告禁止商业协助自杀违宪），依共犯从属性单纯帮助理性成年人自杀原则不构故意杀人罪；日、台、英则单设轻于普通杀人的帮助自杀罪，美国部分州对绝症患者合法化医生协助死亡。
+    concept: suicide-participation
+    needsSource: true
+
+  - id: term-open-theft-550
+    term: 公开盗窃
+    short: 采取平和非暴力手段当面公然取走他人并非紧密占有财物亦成立盗窃罪的学说
+    definition: 张明楷、周光权等当代中国刑法有力说对传统「秘密窃取说」的重大突破。主张盗窃罪与抢夺罪的本质区别在于行为手段是否具有致人伤亡的高度暴力危险性（夺取紧密占有财物），而非行为人是否背着被害人，因此当着昏睡者或老人面平和拿走非随身紧握财物仍定盗窃罪。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-protection-garant-550
+    term: 保护义务
+    original: { de: "Beschützergarant", ja: "特定法益の保護義務" }
+    short: 保证人基于特定紧密关系或自愿承接而负有保护脆弱法益免受一切外来侵害的义务
+    definition: 不真正不作为犯保证人地位功能二分说的另一核心支柱（与监督义务并列）。典型包括父母对未成年子女的法定抚养保护义务、共同探险登山队友间的危险共同体互助义务、以及救生员或值班医生自愿排他接管病人或泳客安全后产生的法益保护义务。
+    concept: omission
+    needsSource: true
+
+  - id: term-exception-model-alic-550
+    term: 例外模式
+    original: { de: "Ausnahmemodell", ja: "例外モデル" }
+    short: 承认原因自由行为系行为与责任同时存在原则之例外并归责于结果行为的学说
+    definition: 与「构成要件模式」针锋相对的原因自由行为理论（赫鲁施卡等代表）。认为买酒喝醉本身距离杀人或强奸实行行为过于遥远，无法解释为着手实行；真正构成要件行为仍是醉酒后的加害举动，只是行为人因事前有责自陷丧失能力，规范上不得援引无责任能力免责。
+    concept: alic
+    needsSource: true
+
+  - id: term-voluntary-renunciation-550
+    term: 自愿放弃
+    original: { en: "abandonment / renunciation" }
+    short: 美国模范刑法典承认的未遂犯主动彻底放弃犯罪企图的肯定抗辩事由
+    definition: 英美法系中对应大陆法系「犯罪中止」的制度。传统英格兰普通法拒绝承认未遂既已成立后的事后放弃为无罪抗辩（仅酌情减刑）；而美国《模范刑法典》（MPC §5.01(4)）采纳刑事政策激励理念，规定行为人基于真正悔悟而非惧怕被捕或待机再犯「完全且自愿放弃」犯行时，可阻却未遂罪责。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-full-intoxication-offense-550
+    term: 完全醉酒
+    original: { de: "Vollrausch (StGB §323a)" }
+    short: 故意或过失饮酒致陷入无责任能力状态并实施违法行为时适用的独立兜底罪名
+    definition: 德国刑法第 323a 条确立的著名立法方案（罗克辛亦大力推崇）。当自愿醉酒者彻底丧失责任能力后实施暴力侵害却因同时存在原则难以按原因自由行为定主罪时，直接以「故意或过失使自己陷入醉酒并实施违法行为」追究最高五年刑罚，既捍卫罪责原则又填补处罚漏洞。
+    concept: alic
+    needsSource: true
+
+  - id: term-loss-and-control-theory-550
+    term: 失控加控制说
+    short: 主张盗窃罪既遂须同时满足被害人丧失财物控制且行为人已实际控制财物的学说
+    definition: 我国司法实务长期沿用的盗窃罪既遂通说标准（陈兴良等亦予支持）。要求判断既遂时既考察原占有人是否已脱离对财物的现实支配（失控），又确认行为人或其同伙是否已建立稳定排他的新占有（控制），防止仅使财物遗失而行为人未控财物即草率论既遂。
+    concept: theft-completion
+    needsSource: true
+
+  - id: term-premature-realization-550
+    term: 提前实现
+    original: { de: "vorzeitiger Erfolgseintritt", ja: "構成要件の早すぎた実現" }
+    short: 计划分两阶段实施犯罪却在第一阶段预备或准备举动中即意外引发既遂结果的情形
+    definition: 日本「氯仿事件（最决平成 16·3·22）」等经典案例集中检验的着手与因果错误难题。当行为人打算先用氯仿迷晕被害人再推入大海溺杀，却在注射氯仿阶段意外致其提前死亡时，需严审第一阶段行为本身是否已达致杀人的实行着手并具备高度致死危险。
+    concept: commencement
+    needsSource: true
+
+  - id: term-cognitive-capacity-550
+    term: 辨认能力
+    original: { de: "Einsichtsfähigkeit", ja: "是非弁別能力" }
+    short: 行为人认识自己行为在自然事实与社会规范意义上属于违法有害的能力
+    definition: 刑事责任能力的心理学基础要件之一（与控制能力并列）。依据我国刑法第 18 条及各国混合责任能力标准，精神病人若因严重妄想或智力重度缺损在行为时彻底无法辨认自己行为的违法危害性质，即欠缺规范可交谈性，依法阻却罪责而不负刑事责任。
+    concept: insanity
+    needsSource: true
+
+  - id: term-instigated-suicide-550
+    term: 教唆自杀
+    original: { de: "Anstiftung zum Suizid", ja: "自殺教唆" }
+    short: 唆使具有完全自主决定能力的他人产生自杀决意并自行结束生命的行为
+    definition: 区别于利用无刑事责任能力儿童、精神病人或施以致命欺骗胁迫的「间接正犯型故意杀人」。对于教唆理性成年人自杀，我国学界在「情节较轻故意杀人罪说（周光权等）」与「共犯从属性无罪说（张明楷、车浩等）」间分歧显著；日本刑法第 202 条与台湾刑法第 275 条则明文单设教唆自杀罪。
+    concept: suicide-participation
+    needsSource: true

@@ -65,6 +65,7 @@ export default function ExplorePage() {
           <Link href="/concepts/" className="text-ink-2 hover:text-ink hover:underline">
             全部 {db.questions.length} 问
           </Link>
+          <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
           <Link href="/concepts/?tab=terms" className="text-ink-2 hover:text-ink hover:underline">
             {db.terms.length} 条术语辞典
           </Link>
