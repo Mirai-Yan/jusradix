@@ -12,7 +12,9 @@ import { InlineRich, RichText, termScope } from "@/components/RichText";
 import TocLayout from "@/components/TocLayout";
 import { LevelBadge, SectionTitle, StatusBadge } from "@/components/ui";
 import { sliceBundleForQuestion } from "@/lib/bundle";
+import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { getIndex } from "@/lib/content";
+import { findConceptPlacement } from "@/lib/crime-system-tree";
 import { casesForQuestion } from "@/lib/demo-cases";
 import { ONLINE_DEMO } from "@/lib/deploy";
 import { WIKI_RE, answerLabel, theoryAnswer } from "@/lib/graph";
@@ -48,6 +50,8 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
     .filter((x) => x.ta);
   const deviations = ix.db.scholarPositions.filter((sp) => sp.question === q.id);
   const linkedCases = casesForQuestion(q.id);
+  const placement = findConceptPlacement(concept.id);
+  const linkedCompares = COMPARE_MATRIX.filter((r) => r.conceptId === concept.id);
   const hasBook = (ix.bookViewsOfQuestion.get(q.id) ?? []).length > 0;
 
   const headTerms = termScope();
@@ -129,16 +133,25 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
         )}
         {deviations.length > 0 && (
           <div className="mt-5">
-            <h3 className="mb-2 text-sm font-semibold">代表学者个人立场</h3>
-            <ul className="space-y-2 text-sm">
+            <h3 className="mb-2.5 text-sm font-semibold">代表学者个人立场（{deviations.length} 位）</h3>
+            <ul className="space-y-2.5 text-sm">
               {deviations.map((d) => (
-                <li key={d.scholar} className="card p-3">
-                  <Link href={`/scholar/${d.scholar}/`} className="font-medium hover:underline">
-                    {ix.scholar.get(d.scholar)?.name}
-                  </Link>
-                  （不同于{ix.theory.get(d.deviatesFrom)?.name}）主张「{answerLabel(ix, q.id, d.answer)}」{" "}
-                  <StatusBadge item={d} compact />
-                  {d.note && <p className="mt-1 text-ink-2">{d.note}</p>}
+                <li key={d.scholar} className="card p-3.5">
+                  <div className="flex flex-wrap items-center gap-y-1">
+                    <Link href={`/scholar/${d.scholar}/`} className="font-serif font-semibold text-ink hover:underline">
+                      {ix.scholar.get(d.scholar)?.name}
+                    </Link>
+                    <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                    <span className="text-xs text-ink-3">不同于{ix.theory.get(d.deviatesFrom)?.name}</span>
+                    <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                    <span className="font-serif text-[13px] font-medium text-accent-ink">
+                      主张「{answerLabel(ix, q.id, d.answer)}」
+                    </span>
+                    <span className="ml-2">
+                      <StatusBadge item={d} compact />
+                    </span>
+                  </div>
+                  {d.note && <p className="mt-1.5 text-[13.5px] leading-relaxed text-ink-2">{d.note}</p>}
                 </li>
               ))}
             </ul>
@@ -176,8 +189,33 @@ export default async function QuestionPage({ params }: { params: Promise<{ id: s
             <RichText text={q.summary} ix={ix} terms={headTerms} className="prose-cn text-[15px] text-ink-2" />
           </div>
         )}
-        {linkedCases.length > 0 && (
+        {(placement || linkedCompares.length > 0 || linkedCases.length > 0) && (
           <div className="mt-4 flex flex-wrap items-center gap-2 text-xs">
+            {placement && (
+              <Link
+                href={`/system/?focus=${concept.id}`}
+                className="glass-pill inline-flex items-center rounded-full px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              >
+                <span className="text-[10px] text-ink-3">罗克辛阶层</span>
+                <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-mono text-[11px] opacity-75">{placement.tierNumeral}</span>
+                <span className="ml-1 font-serif text-ink">
+                  {placement.tierTitle.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}
+                </span>
+                <span aria-hidden className="ml-1.5 opacity-60">→</span>
+              </Link>
+            )}
+            {linkedCompares.length > 0 && (
+              <Link
+                href={`/compare/?concept=${concept.id}`}
+                className="glass-pill inline-flex items-center rounded-full px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              >
+                <span className="text-[10px] text-ink-3">六法域对照</span>
+                <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-serif text-ink">{linkedCompares.length} 项同题对比</span>
+                <span aria-hidden className="ml-1.5 opacity-60">→</span>
+              </Link>
+            )}
             {linkedCases.map((cs) => (
               <Link
                 key={cs.id}
