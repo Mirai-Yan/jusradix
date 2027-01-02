@@ -1,0 +1,198 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十一批：25 条，核心法学术语辞典达 600 条大关！）
+# 全部词条均经全站核心语料高频核验、无别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-fixed-term-imprisonment-600
+    term: 有期徒刑
+    original: { de: "zeitige Freiheitsstrafe", en: "fixed-term imprisonment", ja: "有期懲役" }
+    short: 剥夺犯罪人一定期限人身自由并在监狱执行改造的最主要自由刑种
+    definition: 我国刑法第 45 条规定的主刑核心刑种，单罪期限通常为六个月以上十五年以下；数罪并罚总和刑期不满三十五年的最高不超过二十年，总和刑期在三十五年以上的最高不超过二十五年。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-criminal-detention-600
+    term: 拘役
+    original: { ja: "拘留", en: "criminal detention" }
+    short: 短期剥夺人身自由并由公安机关就近执行的轻度自由刑主刑
+    definition: 我国刑法第 42 条规定的短期自由刑，期限为一个月以上六个月以下（数罪并罚最高不超过一年）。拘役犯每月可回家一至两天，参加劳动的可酌量发给报酬，主要适用于危险驾驶等轻罪。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-public-surveillance-600
+    term: 管制
+    original: { en: "public surveillance" }
+    short: 不予关押但限制一定人身自由并依法实行社区矫正的我国特有主刑
+    definition: 我国刑法第 38 条规定的最轻主刑，期限为三个月以上二年以下（数罪并罚最高不超过三年）。被判处管制的罪犯在社区接受矫正，在劳动中同工同酬，并可同时适用禁止令限制进入特定场所或接触特定人员。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-confiscation-of-property-600
+    term: 没收财产
+    original: { de: "Vermögenseinziehung", en: "confiscation of property" }
+    short: 将犯罪分子个人所有财产的一部或者全部强制无偿收归国有的附加刑
+    definition: 我国刑法第 59 条规定的严厉财产型附加刑，主要适用于危害国家安全罪、严重经济犯罪、贪污受贿与毒品重罪。没收全部财产时必须为犯罪分子个人及其扶养的家属保留必需的生活费用，且不得没收属于家属所有或者应有的财产。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-deprivation-political-rights-600
+    term: 剥夺政治权利
+    original: { en: "deprivation of political rights" }
+    short: 依法剥夺罪犯选举权、言论出版等政治自由及担任公职资格的附加刑
+    definition: 我国刑法第 54 条规定的资格刑，涵盖选举权与被选举权、宪法第 35 条各项政治自由、担任国家机关职务权以及担任国有企业事业单位和人民团体领导职务权；对判处死刑、无期徒刑的犯罪分子应当剥夺政治权利终身。
+    concept: punishment-justification
+    needsSource: true
+
+  - id: term-life-without-parole-600
+    term: 终身监禁
+    original: { en: "life imprisonment without parole" }
+    short: 对特大贪污受贿死缓犯期满减为无期徒刑后不得减刑假释的严厉措施
+    definition: 《刑法修正案（九）》在刑法第 383 条第 4 款增设的特别刑罚执行制度。法院在判处死刑缓期执行的同时可决定在其死缓二年期满依法减为无期徒刑后，终身监禁，不得减刑、假释，以作为慎用死刑立即执行的重刑替代方案。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-felony-600
+    term: 重罪
+    original: { de: "Verbrechen", en: "felony" }
+    short: 法定最低刑较高、社会危害性重大且常伴随特殊追诉规则的严重犯罪
+    definition: 刑法学对犯罪轻重的基本分层。德国刑法第 12 条将最低法定刑为一年以上自由刑的犯罪界定为重罪（Verbrechen），未遂一概可罚；我国虽未在总则明文划分，但学界与实务常以法定最高刑或基准刑三年以上有期徒刑作为划分重罪与轻罪的参考界线。
+    concept: legality
+    needsSource: true
+
+  - id: term-misdemeanor-600
+    term: 轻罪
+    original: { de: "Vergehen", en: "misdemeanor" }
+    short: 法定刑较轻、对应微罪治理与宽缓程序分流的低度危害犯罪类型
+    definition: 与重罪相对的犯罪层级（德国刑法第 12 条指最低法定刑低于一年自由刑或科处罚金的犯罪）。随着危险驾驶罪、帮信罪等轻罪案件在当代刑事司法中占比攀升，我国刑法学界正围绕轻罪治理体系、前科消灭与不起诉分流展开深度探讨。
+    concept: legality
+    needsSource: true
+
+  - id: term-criminalization-600
+    term: 入罪
+    original: { de: "Kriminalisierung", en: "criminalization" }
+    short: 立法将某类行为设为犯罪或司法解释认定具体行为符合犯罪构成的过程
+    definition: 刑事政策与刑法教义学的核心张力一端（与「出罪」相对）。现代法治要求入罪必须同时经受形式上罪刑法定明确性原则的约束，以及实质上法益保护原则与刑法最后手段性（谦抑性）的严格检验。
+    concept: legality
+    needsSource: true
+
+  - id: term-decriminalization-600
+    term: 出罪
+    original: { de: "Entkriminalisierung", en: "decriminalization / exoneration" }
+    short: 借助构成要件限缩、违法阻却、责任阻却或但书机制排除犯罪成立的路径
+    definition: 犯罪论阶层体系的核心人权保障机能所在。在三阶层体系下，司法者依次通过客观归责排除、被害人承诺、正当防卫、紧急避险、违法性认识不可避免错误与缺乏期待可能性层层出罪；我国刑法第 13 条但书亦发挥兜底微罪出罪功能。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-ringleader-600
+    term: 首要分子
+    short: 在犯罪集团或者聚众犯罪中起组织、策划、指挥作用的核心犯罪分子
+    definition: 我国刑法第 97 条明文界定的共犯关键角色。犯罪集团的首要分子一律属于主犯且须对集团所犯的全部罪行承担刑事责任；在聚众斗殴、聚众扰乱社会秩序等部分聚众犯罪中，刑法分则甚至仅处罚首要分子及积极参加者。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-huge-amount-600
+    term: 数额巨大
+    short: 财产与经济犯罪中触发第二档升格法定刑的定量入罪加重门槛
+    definition: 我国刑法分则特有的「立法定性＋定量」升格量刑标尺（介于「数额较大」与「数额特别巨大」之间）。具体人民币起点由两高针对不同罪名（如盗窃、诈骗、受贿、非法集资等）通过司法解释结合各地经济社会发展水平分别划定。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-especially-huge-amount-600
+    term: 数额特别巨大
+    short: 财产与经济犯罪中触发最高一档重刑法定刑幅度的顶格定量标准
+    definition: 我国刑法分则数额犯的最高定量升格要件，在盗窃、诈骗、职务侵占、贪污受贿等重罪中往往对应十年以上有期徒刑、无期徒刑乃至死刑（贪污受贿罪）。司法认定中须严格区分犯罪既遂数额与未遂数额，避免机械叠加导致量刑畸重。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-especially-serious-circumstances-600
+    term: 情节特别严重
+    short: 综合危害后果、手段恶劣度与社会影响而适用最高法定刑档次的要件
+    definition: 我国刑法分则广泛采用的综合性加重构成要件（如受贿罪、侵犯公民个人信息罪、帮信罪关联重罪等）。最高司法机关通常通过司法解释将「情节特别严重」细化为数额倍数、信息条数、违法所得或致人重伤死亡等可操作量化指标，以保障明确性。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-egregious-circumstances-600
+    term: 情节恶劣
+    short: 表征行为手段卑劣、持续时间长或引发强烈社会公愤的入罪定性要件
+    definition: 常见于遗弃罪、虐待罪、寻衅滋事罪与危险驾驶追逐竞驶条款中的规范性构成要件要素。司法适用中不能仅凭道德反感笼统认定「情节恶劣」，而须围绕法益侵害紧迫性、被害人脆弱程度、反复实施次数及实际危害后果进行实质限缩审查。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-admin-illegality-600
+    term: 行政违法
+    original: { de: "Ordnungswidrigkeit / Verwaltungsunrecht", en: "administrative illegality" }
+    short: 违反行政管理法规、依法应受行政处罚但尚未达刑事追诉门槛的违法
+    definition: 与刑事违法相衔接的前置违法层级（典型如《治安管理处罚法》规制的轻微盗窃、殴打他人或小额无证经营）。在违法一元论与违法相对论争鸣中，厘清行政违法与刑事犯罪的「量的差异」与「质的界限」是行刑衔接的核心课题。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-criminal-illegality-600
+    term: 刑事违法
+    original: { de: "strafrechtliche Rechtswidrigkeit", en: "criminal unlawfulness" }
+    short: 符合刑法构成要件且不具备正当化事由、达到应受刑罚惩罚程度的违法
+    definition: 区别于一般民事违约或行政违法的最高强度违法评价。缓和的违法一元论与违法相对论均强调，刑事违法不仅要求行为为整体法秩序所不容，还必须达到值得动用刑罚这一最后手段的「可罚的违法性」高度。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-civil-fraud-600
+    term: 民事欺诈
+    original: { de: "arglistige Täuschung", en: "civil fraud" }
+    short: 市场交易中夸大履约能力或隐瞒瑕疵但缺乏非法占有目的的违约欺骗
+    definition: 刑民交叉领域区分合同诈骗罪／普通诈骗罪与民事纠纷的关键对照概念。若行为人虽在缔约时存在虚构资质或夸大宣传，但仍具备真实履约意愿与基础能力并实际推进交易，应通过民法典撤销权与违约赔偿救济，严禁动辄以诈骗罪插手经济纠纷。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-crime-constitution-600
+    term: 犯罪构成
+    original: { ru: "состав преступления", de: "Tatbestand" }
+    short: 刑法规定决定某种行为成立犯罪所必须具备的主客观要件有机整体
+    definition: 我国传统刑法学承继苏联刑法理论形成的核心基石概念，由犯罪客体、犯罪客观方面、犯罪主体、犯罪主观方面四大耦合要件构成；当代中国刑法学正围绕传统平面四要件犯罪构成与德日递进式三阶层／二阶层体系展开深度对话与转型。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-crime-dogmatic-system-600
+    term: 犯罪论体系
+    original: { de: "Straftatsystem", ja: "犯罪論体系" }
+    short: 将成立犯罪的各项要件按逻辑位阶严密排列组合而成的教义学分析框架
+    definition: 刑法教义学的总骨架，承载着指引法官依序检验、防止遗漏出罪事由与保障裁判统一的功能。百年来历经古典三阶层（贝林—李斯特）、新古典体系（梅茨格）、目的论体系（韦尔策尔）、罗克辛目的理性体系以及德日二阶层与英美双层抗辩结构的演进。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-subject-of-crime-600
+    term: 犯罪主体
+    original: { en: "subject of crime", de: "Täter" }
+    short: 依法具备刑事责任能力或法定身份而能够独立承担刑事责任的自然人或单位
+    definition: 我国刑法传统犯罪构成四大要件之一，包括达到法定刑事责任年龄并具备辨认控制能力的自然人主体，以及刑法分则明文规定可构成单位犯罪的公司、企业、事业单位、机关与团体；在身份犯中还涵盖国家工作人员、司法人员等特殊主体资格。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-individual-rechtsgut-600
+    term: 个人法益
+    original: { de: "Individualrechtsgut", ja: "個人的法益" }
+    short: 归属于具体自然人个体享有并原则上可由个人处分的生命健康财产自由
+    definition: 与国家法益、社会法益（超个人法益）相对应的法益核心类别，涵盖生命、身体、人身自由、性自主权、名誉、隐私与财产。法兰克福学派「人的法益论」主张，即使超个人法益最终也须能还原并服务于具体个人的自由发展，方具刑法保护正当性。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-disposition-of-rechtsgut-600
+    term: 法益处分
+    original: { de: "Dispositionsbefugnis über das Rechtsgut" }
+    short: 法益主体在自治范围内放弃或同意他人干预自身可处分法益的权利
+    definition: 被害人承诺与被害人自陷风险教义学的核心前提。财产、隐私、名誉与轻伤害通常属于个人可处分法益，经真实有效承诺即可阻却构成要件或阻却违法；而生命权、重大身体机能以及国家与公共安全等超个人法益则原则上不可任意处分。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-guiding-cases-600
+    term: 指导性案例
+    original: { en: "guiding cases" }
+    short: 最高人民法院与最高人民检察院遴选发布并要求各级司法机关参照的典型判例
+    definition: 我国成文法体系下统一法律适用、填补抽象法条与具体个案落差的关键机制。虽然指导性案例不具有英美法意义上的正式先例法源效力，但依据最高法规定，各级法院审理类似案件时应当参照其裁判要点，并在裁判说理中加以引述回应。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-frustrated-attempt-600
+    term: 障碍未遂
+    original: { de: "fehlgeschlagener / gehinderter Versuch", ja: "障害未遂" }
+    short: 行为人已经着手实行犯罪却因意志以外的客观阻碍而未能既遂的普通未遂
+    definition: 与行为人出于自动意思放弃犯罪或有效防止结果发生的「中止未遂（犯罪中止）」相对的未遂基本形态（我国刑法第 23 条）。因行为人并非主动回归法规范，障碍未遂仅得比照既遂犯从轻或者减轻处罚，而不享有中止犯的必减或免除处罚优待。
+    concept: withdrawal
+    needsSource: true
