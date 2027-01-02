@@ -50,8 +50,18 @@ export default function RoadmapClient({
   const [activeStage, setActiveStage] = useState<string>("all");
   const [onlyTodo, setOnlyTodo] = useState(false);
   const [query, setQuery] = useState("");
+  const [expandedSpectra, setExpandedSpectra] = useState<Set<string>>(new Set());
   const [expandedDialogues, setExpandedDialogues] = useState<Set<string>>(new Set());
   const [srsDue, setSrsDue] = useState(0);
+
+  const toggleSpectrumExpand = (stageId: string) => {
+    setExpandedSpectra((prev) => {
+      const next = new Set(prev);
+      if (next.has(stageId)) next.delete(stageId);
+      else next.add(stageId);
+      return next;
+    });
+  };
 
   const toggleDialogueExpand = (stageId: string) => {
     setExpandedDialogues((prev) => {
@@ -349,6 +359,9 @@ export default function RoadmapClient({
           const sPct = s.concepts.length > 0 ? Math.round((sDone / s.concepts.length) * 100) : 0;
           const allDone = s.concepts.length > 0 && sDone === s.concepts.length;
           const list = onlyTodo ? s.concepts.filter((c) => !done.has(c.id)) : s.concepts;
+          const showAllSp = expandedSpectra.has(s.id);
+          const visibleSps = showAllSp ? s.spectra : s.spectra.slice(0, 6);
+          const hiddenSpCount = Math.max(0, s.spectra.length - visibleSps.length);
           const showAllDlg = expandedDialogues.has(s.id);
           const visibleDlgs = showAllDlg ? s.dialogues : s.dialogues.slice(0, 4);
           const hiddenDlgCount = Math.max(0, s.dialogues.length - visibleDlgs.length);
@@ -464,7 +477,7 @@ export default function RoadmapClient({
                 <div className="space-y-3 rounded-xl border border-border/70 bg-surface-2/40 px-4 py-3.5 text-xs">
                   {s.spectra.length > 0 && (
                     <div className="flex flex-wrap items-center gap-2">
-                      {s.spectra.map((sp) => (
+                      {visibleSps.map((sp) => (
                         <Link
                           key={sp.id}
                           href={`/spectrum/${sp.id}/`}
@@ -475,6 +488,24 @@ export default function RoadmapClient({
                           <span className="text-ink">{sp.title}</span>
                         </Link>
                       ))}
+                      {hiddenSpCount > 0 && (
+                        <button
+                          type="button"
+                          onClick={() => toggleSpectrumExpand(s.id)}
+                          className="rounded-full border border-dashed border-border-2 px-3 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+                        >
+                          展开其余 {hiddenSpCount} 张光谱
+                        </button>
+                      )}
+                      {showAllSp && s.spectra.length > 6 && (
+                        <button
+                          type="button"
+                          onClick={() => toggleSpectrumExpand(s.id)}
+                          className="rounded-full border border-border px-3 py-1 text-ink-3 transition-colors hover:text-ink"
+                        >
+                          收起部分光谱
+                        </button>
+                      )}
                     </div>
                   )}
                   {s.dialogues.length > 0 && (

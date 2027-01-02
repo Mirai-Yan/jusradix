@@ -18,11 +18,14 @@ const PRESETS: { label: string; jurs: JurId[] }[] = [
   { label: "中德日精读", jurs: ["cn", "de", "jp"] },
 ];
 
+const VISIBLE_DEFAULT = 12;
+
 export default function CompareClient() {
   const [cat, setCat] = useState<CompareCategory | "全部">("全部");
   const [selectedJurs, setSelectedJurs] = useState<JurId[]>(["cn", "de", "jp", "tw", "uk-ew", "us"]);
   const [query, setQuery] = useState("");
   const [conceptFilter, setConceptFilter] = useState<string | null>(null);
+  const [expanded, setExpanded] = useState(false);
   const [copied, setCopied] = useState(false);
 
   useEffect(() => {
@@ -34,6 +37,7 @@ export default function CompareClient() {
         setConceptFilter(cid);
       }
       if (focus && COMPARE_MATRIX.some((r) => r.id === focus)) {
+        setExpanded(true);
         window.setTimeout(() => {
           const el = document.getElementById(`compare-${focus}`);
           if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
@@ -101,6 +105,10 @@ export default function CompareClient() {
   }, [cat, query, selectedJurs, conceptFilter]);
 
   const activeJurObjs = COMPARE_JUR_ORDER.filter((j) => selectedJurs.includes(j.id));
+  const isFiltered = Boolean(conceptFilter || query.trim() || cat !== "全部");
+  const showAll = expanded || isFiltered || rows.length <= VISIBLE_DEFAULT;
+  const visibleRows = showAll ? rows : rows.slice(0, VISIBLE_DEFAULT);
+  const hiddenCount = rows.length - visibleRows.length;
 
   const copyMarkdown = async () => {
     const header = `| 争点 | ${activeJurObjs.map((j) => j.name).join(" | ")} |`;
@@ -244,16 +252,17 @@ export default function CompareClient() {
         )}
       </div>
 
-      {/* 对照卡片流：大屏多列矩阵、小屏自动折叠，保持清晰阅读密度 */}
+      {/* 对照卡片流：大屏多列矩阵、小屏自动折叠，未筛选时首屏精简展示 12 项以保持清爽阅读密度 */}
       <div className="space-y-6">
-        {rows.map((r, idx) => (
+        {visibleRows.map((r, idx) => (
           <article key={r.id} id={`compare-${r.id}`} className="glass-card overflow-hidden rounded-2xl">
             <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-border px-5 py-4">
               <div className="min-w-0">
-                <div className="flex flex-wrap items-center gap-2.5">
+                <div className="flex flex-wrap items-center gap-2">
                   <span className="font-mono text-xs tabular-nums text-ink-3">
                     {String(idx + 1).padStart(2, "0")}
                   </span>
+                  <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
                   <span className="rounded-full bg-accent-soft px-2 py-0.5 text-[11px] text-ink-2">
                     {r.category}
                   </span>
@@ -313,6 +322,29 @@ export default function CompareClient() {
             </div>
           </article>
         ))}
+
+        {hiddenCount > 0 && (
+          <div className="flex justify-center pt-2">
+            <button
+              type="button"
+              onClick={() => setExpanded(true)}
+              className="glass-pill rounded-full px-5 py-2 text-xs text-ink-2 transition-colors hover:text-ink"
+            >
+              展开其余 {hiddenCount} 项六法域对照（共 {rows.length} 项）
+            </button>
+          </div>
+        )}
+        {!isFiltered && expanded && rows.length > VISIBLE_DEFAULT && (
+          <div className="flex justify-center pt-2">
+            <button
+              type="button"
+              onClick={() => setExpanded(false)}
+              className="glass-pill rounded-full px-4 py-1.5 text-xs text-ink-3 transition-colors hover:text-ink"
+            >
+              收起至前 {VISIBLE_DEFAULT} 项对照
+            </button>
+          </div>
+        )}
 
         {rows.length === 0 && (
           <div className="glass-card rounded-2xl py-12 text-center text-sm text-ink-3">

@@ -15,6 +15,8 @@ export type GlossaryItem = {
 
 type LangFilter = "all" | "de" | "ja" | "en";
 
+const TERMS_DEFAULT_CAP = 30;
+
 export default function GlossaryBrowser({
   terms,
   topicSlot,
@@ -29,6 +31,7 @@ export default function GlossaryBrowser({
   const [tab, setTab] = useState<"topics" | "terms">("topics");
   const [q, setQ] = useState("");
   const [lang, setLang] = useState<LangFilter>("all");
+  const [termsExpanded, setTermsExpanded] = useState(false);
 
   useEffect(() => {
     const p = new URLSearchParams(window.location.search).get("tab");
@@ -160,40 +163,64 @@ export default function GlossaryBrowser({
               </button>
             </div>
           ) : (
-            <div className="grid gap-3 md:grid-cols-2">
-              {filtered.map((t) => {
-                const origs: [string, string][] = [
-                  ...(t.original?.de ? ([["德", t.original.de]] as [string, string][]) : []),
-                  ...(t.original?.ja ? ([["日", t.original.ja]] as [string, string][]) : []),
-                  ...(t.original?.en ? ([["英", t.original.en]] as [string, string][]) : []),
-                ];
-                return (
-                  <article key={t.id} className="card p-4.5">
-                    <div className="flex flex-wrap items-baseline justify-between gap-2">
-                      <h2 className="font-serif text-base font-bold text-ink">{t.term}</h2>
-                      {t.conceptId && t.conceptName && (
-                        <Link href={`/concept/${t.conceptId}/`} prefetch={false} className="link text-xs">
-                          {t.conceptName} →
-                        </Link>
-                      )}
-                    </div>
-                    {origs.length > 0 && (
-                      <div className="mt-1.5 flex flex-wrap gap-1.5 font-mono text-[11px] text-ink-3">
-                        {origs.map(([langLabel, word]) => (
-                          <span key={`${langLabel}-${word}`} className="inline-flex items-center rounded bg-surface-2 px-2 py-0.5">
-                            <span className="font-sans text-ink-3">{langLabel}</span>
-                            <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
-                            <span className="text-ink-2">{word}</span>
-                          </span>
-                        ))}
+            <>
+              <div className="grid gap-3 md:grid-cols-2">
+                {(termsExpanded || q.trim().length > 0 || lang !== "all" ? filtered : filtered.slice(0, TERMS_DEFAULT_CAP)).map((t) => {
+                  const origs: [string, string][] = [
+                    ...(t.original?.de ? ([["德", t.original.de]] as [string, string][]) : []),
+                    ...(t.original?.ja ? ([["日", t.original.ja]] as [string, string][]) : []),
+                    ...(t.original?.en ? ([["英", t.original.en]] as [string, string][]) : []),
+                  ];
+                  return (
+                    <article key={t.id} className="card p-4.5">
+                      <div className="flex flex-wrap items-baseline justify-between gap-2">
+                        <h2 className="font-serif text-base font-bold text-ink">{t.term}</h2>
+                        {t.conceptId && t.conceptName && (
+                          <Link href={`/concept/${t.conceptId}/`} prefetch={false} className="link text-xs">
+                            {t.conceptName} →
+                          </Link>
+                        )}
                       </div>
-                    )}
-                    <p className="mt-2.5 text-sm font-medium leading-relaxed text-ink">{t.short}</p>
-                    <p className="mt-1.5 text-sm leading-[1.85] text-ink-2">{t.definition}</p>
-                  </article>
-                );
-              })}
-            </div>
+                      {origs.length > 0 && (
+                        <div className="mt-1.5 flex flex-wrap gap-1.5 font-mono text-[11px] text-ink-3">
+                          {origs.map(([langLabel, word]) => (
+                            <span key={`${langLabel}-${word}`} className="inline-flex items-center rounded bg-surface-2 px-2 py-0.5">
+                              <span className="font-sans text-ink-3">{langLabel}</span>
+                              <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                              <span className="text-ink-2">{word}</span>
+                            </span>
+                          ))}
+                        </div>
+                      )}
+                      <p className="mt-2.5 text-sm font-medium leading-relaxed text-ink">{t.short}</p>
+                      <p className="mt-1.5 text-sm leading-[1.85] text-ink-2">{t.definition}</p>
+                    </article>
+                  );
+                })}
+              </div>
+              {!termsExpanded && q.trim().length === 0 && lang === "all" && filtered.length > TERMS_DEFAULT_CAP && (
+                <div className="flex justify-center pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setTermsExpanded(true)}
+                    className="glass-pill rounded-full px-5 py-2 text-xs text-ink-2 transition-colors hover:text-ink"
+                  >
+                    展开其余 {filtered.length - TERMS_DEFAULT_CAP} 条刑法术语（共 {filtered.length} 条）
+                  </button>
+                </div>
+              )}
+              {termsExpanded && q.trim().length === 0 && lang === "all" && filtered.length > TERMS_DEFAULT_CAP && (
+                <div className="flex justify-center pt-2">
+                  <button
+                    type="button"
+                    onClick={() => setTermsExpanded(false)}
+                    className="glass-pill rounded-full px-4 py-1.5 text-xs text-ink-3 transition-colors hover:text-ink"
+                  >
+                    收起至前 {TERMS_DEFAULT_CAP} 条术语
+                  </button>
+                </div>
+              )}
+            </>
           )}
         </div>
       )}
