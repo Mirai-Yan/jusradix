@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十六批：25 条，核心法学术语辞典达 725 条，全站确定性测验题库突破 4,400+ 题！）
+# 全部词条经全站非分则正文核心语料实测验证、无别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-subjective-theory-725
+    term: 主观说
+    original: { de: "subjektive Theorie", ja: "主観説" }
+    short: 以行为人内心意思或犯意表现作为正犯共犯区分及未遂着手核心判断基准的学说
+    definition: 在德国早期判例（如浴盆案与斯塔辛斯基案）与近代学派中影响深远的刑法学说。在共犯论中，主观说以行为人是否抱有「为自己犯罪的正犯意思（animus auctoris）」划分正犯与帮助犯；在未遂论中，则以危险犯意确定外化作为实行着手起点。现代通说普遍批判其削弱构成要件客观定型功能。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-cognition-theory-725
+    term: 认识说
+    original: { de: "Vorstellungstheorie", ja: "認識説" }
+    short: 主张犯罪故意的本质在于行为人对构成要件事实与结果高度盖然性的认识与预见
+    definition: 与强调希望或放任的「意欲说」相对，由弗兰克、施密德豪泽及当代德国学者普珀、弗里施等人大力发展。该说认为凡行为人在清楚认识到行为蕴含不可容忍的高危法益侵害概率后仍决意实施者，即已具备故意的核心认知基础，不必再追问其内心隐秘情感态度。
+    concept: intent
+    needsSource: true
+
+  - id: term-organizational-liability-725
+    term: 组织责任
+    original: { de: "Organisationsverschulden", en: "organizational liability" }
+    short: 立足企业自身内控与合规管理缺陷而非单纯转嫁个别员工过错的法人归责模式
+    definition: 当代比较企业刑法（许迺曼、阿什沃斯、黎宏等）力主的新一代单位犯罪归责路径，用以克服传统「替代责任」与「同一视原则」的弊端。若企业事前建立并切实运转有效刑事合规体系，即使个别员工蓄意违规，企业自身因无组织管理过错而得以阻却单位责任。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-material-objective-725
+    term: 实质客观说
+    original: { de: "materiell-objektive Theorie", ja: "実質的客観説" }
+    short: 超越法条字面动作，立足对法益侵害的实质支配力或紧迫危险判断正犯与着手
+    definition: 针对形式客观说过于机械而发展出的教义路径。在正犯与共犯区分中，表现为犯罪支配说与重要作用说；在实行着手认定中，表现为实质行为说与实质结果说（法益侵害危险达到现实紧迫程度即告着手），成为当代德日与中国刑法通说的主流方法论。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-unrechtstypus-725
+    term: 违法类型
+    original: { de: "Unrechtstypus", ja: "違法類型" }
+    short: 现代三阶层体系将构成要件界定为征表实质不法的行为定型而非价值无涉外形
+    definition: 由迈耶、梅茨格与罗克辛逐步深化的构成要件定位，用以超越贝林早期「纯粹描述性、价值中立」的古典构成要件观。一旦某行为符合刑法分则构成要件，在规范上即原则性征表其具备违法性，仅在例外存在正当防卫、紧急避险等违法阻却事由时方排除违法。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-volition-theory-725
+    term: 意欲说
+    original: { de: "Willenstheorie", ja: "意思説" }
+    short: 主张犯罪故意不仅要求认识事实，还必须包含希望或容认危害结果发生的意志要素
+    definition: 德国联邦最高法院（如皮带勒颈案）、罗克辛与中国刑法第十四条明文采纳的故意本质通说。正因「希望或放任」这一意志要素的存在，刑法得以在心理和规范层面将法定刑极重的未必故意（间接故意）同轻得多的有认识过失清晰切割开来。
+    concept: intent
+    needsSource: true
+
+  - id: term-mixed-insanity-method-725
+    term: 混合方法
+    original: { de: "gemischte Methode", ja: "混合的方法" }
+    short: 结合医学精神疾病诊断与心理学辨认控制能力丧失两重标准判定责任能力的方法
+    definition: 德国刑法第 20 条、中国刑法第 18 条及台湾刑法第 19 条普遍采纳的责任能力判断通说，克服了纯粹「生物学方法」只要患病即免责与纯粹「心理学方法」脱离医学基础恣意认定的缺陷，要求因果查明系精神病理原因导致行为时辨认或控制能力丧失。
+    concept: insanity
+    needsSource: true
+
+  - id: term-important-role-theory-725
+    term: 重要作用说
+    original: { ja: "重要な役割説" }
+    short: 以参与人在共同犯罪中是否承担不可或缺的核心推动作用作为认定正犯的实质标准
+    definition: 日本刑法学（如平野龙一、山口厚）及中国刑法学（张明楷）在改造形式客观说与吸收德国犯罪支配说基础上形成的主流正犯区分标准。即使幕后主谋未亲手实施最后一击，只要其在策划指挥与资源调配上发挥核心重要作用，即可成立共同正犯。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-animus-auctoris-725
+    term: 正犯意思
+    original: { de: "animus auctoris", ja: "正犯の意思" }
+    short: 德国早期主观正犯论用于区分正犯与帮助犯的核心心理标尺，即「为自己犯罪」
+    definition: 与「帮助意思（animus socii，为他人犯罪）」相对，曾支配德意志帝国法院「浴盆案」与联邦最高法院「斯塔辛斯基特工暗杀案」，导致亲手杀害被害人者仅因缺乏个人私利而被轻判为帮助犯。该学说最终被罗克辛犯罪支配论与现代德国刑法典第 25 条彻底取代。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-peaceful-possession-725
+    term: 平稳占有说
+    original: { ja: "平穏占有説" }
+    short: 折中于本权说与占有说之间，主张盗窃罪保护具有合理理由或平稳状态的事实占有
+    definition: 日本与中国盗窃罪保护法益论战中的代表性中间立场（山口厚、张明楷、周光权各有细化）。该说既避免纯粹占有说连小偷刚抢到手尚未站稳的赃物也无条件保护的弊端，又防止纯粹本权说纵容债权人或所有权人绕开司法程序暴力或秘密私力抢夺。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-camp-theory-725
+    term: 阵营说
+    original: { de: "Lagertheorie", ja: "陣営説" }
+    short: 德国通说判定三角诈骗中受骗第三人具备处分被害人财产权限的核心实质标准
+    definition: 又称「地位说」，用以补充纯民法授权说在三角诈骗中的局限。只要受骗第三人（如保姆、仓库管理员、承办法官）在客观事实上处于被害人财产保护阵营之中、与被害人存在特定信赖或管理关系而能事实上处分该财产，欺骗该第三人交付即构成三角诈骗。
+    concept: fraud-disposal
+    needsSource: true
+
+  - id: term-policy-theory-725
+    term: 政策说
+    original: { de: "kriminalpolitische Theorie", ja: "刑事政策説" }
+    short: 主张中止犯减免处罚的根据在于以法定宽宥鼓励犯罪人中途自动退却保护被害人
+    definition: 又称「黄金桥理论（goldene Brücke）」，由李斯特发扬光大，与着眼于不法或责任实质减轻的「法律说」相对。该说强调在实行尚未既遂前为悬崖勒马的行为人保留明确免刑或大幅减刑通道，能够最有效地激励行为人自动停手，从而在实害酿成前挽救被害人法益。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-single-intent-theory-725
+    term: 一故意说
+    original: { ja: "一故意説" }
+    short: 法定符合说内部处理打击错误的主流分支，主张仅成立对实际受害人的单一故意既遂
+    definition: 与主张「对预定目标未遂＋对实际击中者既遂成立想象竞合」的数故意说相对，为日本最高裁判所判例及山口厚、张明楷等学者采纳。因行为人自始仅怀有一个杀人故意且仅造成一名自然人死亡，直接按单一故意杀人既遂处罚既无重复评价亦符合罪刑均衡。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-character-culpability-725
+    term: 人格责任论
+    original: { de: "Charakterschuldlehre", ja: "人格責任論" }
+    short: 团藤重光与大塚仁倡导的责任学说，将行为责任与背后长期形成的人格形成责任结合
+    definition: 试图调和古典道义责任论（绝对自由意志假设）与近代社会责任论（纯决定论）的日本特色责任理论。该说指出单个违法行为虽在刹那间受环境与性格制约，但行为人对其素行与人格的长期养成负有主体形成责任，从而同时说明累犯加重与个别责任非难。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-individual-objective-725
+    term: 个别客观说
+    original: { de: "individuell-objektive Theorie" }
+    short: 德国刑法典第 22 条确立的实行着手通说，立足行为人犯罪计划判断直接逼近既遂
+    definition: 兼具主观视角与客观限制的折中着手基准：先以行为人具体的犯罪计划（Tatplan）理解动作含义，再依客观一般人标准检验该动作是否已经毫无中间实质障碍地直接紧迫逼近构成要件实现。该说兼顾罪刑法定清晰度与事前危险防控，深刻影响德、台与我国通说。
+    concept: commencement
+    needsSource: true
+
+  - id: term-biological-method-725
+    term: 生物学方法
+    original: { de: "biologische Methode", ja: "生物学的方法" }
+    short: 仅依据医学上是否患有特定精神疾病或病理状态来径直否定刑事责任能力的方法
+    definition: 与纯心理学方法及当代通说混合方法相对。该方法虽然高度尊重精神医学客观诊断，但忽视了不同精神疾病程度差异以及间歇性精神病人在清醒期间完全具备正常辨认与控制能力的事实，因此现代主要刑法典均将其改造为混合判断的第一前置步骤。
+    concept: insanity
+    needsSource: true
+
+  - id: term-psychological-method-725
+    term: 心理学方法
+    original: { de: "psychologische Methode", ja: "心理学的方法" }
+    short: 不以特定精神疾病诊断为前提，直接审查行为时辨认与控制心理能力是否丧失的方法
+    definition: 责任能力判断方法之一，直接聚焦行为人行为瞬间的辨认是非能力与意志控制能力。由于缺乏客观医学病理门槛，单采心理学方法极易把正常人暴怒、狂喜或冲动失控也错误纳入无责任能力抗辩，故当代各国刑法普遍将其与生物学病理要件合并为混合方法。
+    concept: insanity
+    needsSource: true
+
+  - id: term-material-termination-725
+    term: 实质性终了
+    original: { de: "materielle Beendigung", ja: "終了" }
+    short: 犯罪在构成要件形式既遂之后，不法侵害状态彻底结束或赃物最终安全落袋的终局节点
+    definition: 区分于形式「既遂（Vollendung）」的犯罪时间概念，对追诉时效起算、继续犯正当防卫窗口及承继共犯时间边界具有重大意义。尽管德国早期判例曾允许在既遂后至实质性终了前成立承继共犯，但当代多数通说已将承继共犯严格限缩至既遂之前。
+    concept: successive-complicity
+    needsSource: true
+
+  - id: term-restrictive-perpetrator-725
+    term: 限制的正犯概念
+    original: { de: "restriktiver Täterbegriff", ja: "制限的正犯概念" }
+    short: 区分制共犯体系的基础前提，认为只有亲手或实质支配构成要件实行者才属于正犯
+    definition: 与单一正犯体系的「扩张的正犯概念」相对。依限制的正犯概念，刑法分则条文仅直接描写正犯的实行行为，教唆犯与帮助犯本不落入分则构成要件之内，必须依靠总则共犯条款作为「刑罚扩张事由」才能依法追究责任，从而最严密贯彻罪刑法定明确性。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-appropriateness-clause-725
+    term: 相当性条款
+    original: { de: "Angemessenheitsklausel" }
+    short: 德国刑法第 34 条第 2 句确立的避险尊严底线，禁止强行抽血等侵犯人格尊严手段
+    definition: 正当化紧急避险除要求保全法益本质优越于受损法益之外，还必须通过相当性条款的独立规范审查。即便强行绑住无辜路人抽取 400 毫升罕见血液在功利算术上可救回濒死病人，亦因严重违背人性尊严与身体自主权而绝对不具正当避险手段相当性。
+    concept: necessity
+    needsSource: true
+
+  - id: term-self-determination-725
+    term: 自己决定权
+    original: { de: "Selbstbestimmungsrecht", ja: "自己決定権" }
+    short: 公民依法自主支配个人身体、隐私、性自主与可处分财产法益的宪法核心自由权利
+    definition: 现代刑法解释被害人同意、医疗知情同意、性犯罪法益重构与参与自杀界限的核心价值支点。在个人法益领域，尊重心智成熟成年人的真实自由决定既是法益保护原则的内在要求，亦构成抵御国家过度家长主义干预私人生活空间的根本防线。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-strict-intent-theory-725
+    term: 严格故意说
+    original: { de: "strenge Vorsatztheorie", ja: "厳格故意説" }
+    short: 主张行为人必须具备现实的违法性认识方能成立犯罪故意，不知法即一律排除故意
+    definition: 德国早年帝国法院与宾丁规范论衍生的违法性错误学说。该说虽然形式上高度贯彻责任主义，但一旦面对法盲、狂热分子或根本不屑了解法律的常习犯，极易因无法证明其「现实知法」而放纵严重故意犯罪，最终在德国刑法第 17 条中被责任说取代。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-limited-intent-theory-725
+    term: 限制故意说
+    original: { de: "eingeschränkte Vorsatztheorie", ja: "制限故意説" }
+    short: 修正严格故意说，认为具备违法性认识的可能性即可成立故意，唯无法认识时排除故意
+    definition: 日本刑法学界（平野龙一、团藤重光等）颇具影响力的中间学说。该说将违法性认识可能性留在故意之内，与严格故意说相比避免了轻易放纵漠视法律者，但德国通说批评其将「应当认识却未认识」的过失性非难混入了故意范畴，不如责任说阶层分明。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-official-integrity-725
+    term: 职务行为的廉洁性
+    original: { de: "Integrität der Amtsführung" }
+    short: 我国刑法传统通说界定的受贿罪核心保护法益，强调公职人员依法履职不得以权谋私
+    definition: 与「职务行为的不可收买性说」「职务行为公正性说」及「国民信赖说」并立的中国受贿罪法益四大学说之一。该说概括涵盖了违背职责枉法受贿与不违背职责单纯收钱办事两类案型，同时提示对纯私人亲友馈赠与职务行为毫无关联者应予精准出罪。
+    concept: bribery-rechtsgut
+    needsSource: true
+
+  - id: term-continuing-transaction-725
+    term: 连续交易
+    original: { en: "continuing transaction / single transaction" }
+    short: 英美普通法处理事前故意（误认已死抛尸致死）的判例规则，将连贯加害视为单一事件
+    definition: 确立于英国枢密院 Thabo Meli v R [1954] 与上诉法院 R v Le Brun [1992] 等著名判例。面对先击晕误以为已死、后抛下悬崖才真正致死的「行为与犯意同时存在原则」困境，英美法院以务实整体视角将前后紧密衔接的加害与掩饰动作合并为一个连续交易，直接维持谋杀罪成立。
+    concept: causal-deviation-dolus
+    needsSource: true
