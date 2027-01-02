@@ -1,0 +1,197 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十三批：25 条，核心法学术语辞典达 650 条大关，总题库突破 4,100 题！）
+# 全部词条经全站语料高频核验、无别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-serious-consequence-650
+    term: 严重后果
+    original: { de: "schwere Folge" }
+    short: 刑法分则过失犯罪或结果加重犯中触发入罪或升格重刑的重大实害结果
+    definition: 我国刑法分则交通肇事罪、重大责任事故罪、玩忽职守罪等过失及渎职犯罪的核心成罪与升格标志。最高法、最高检通常通过司法解释将「严重后果」量化为死亡人数、重伤人数、直接经济损失数额或恶劣社会影响，确保构成要件明确性。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-public-safety-danger-650
+    term: 危害公共安全
+    original: { de: "Gemeingefährdung", ja: "公共の危険" }
+    short: 危及不特定或者多数人的生命、健康或者重大公私财产安全的法益侵害状态
+    definition: 我国刑法分则第二章的核心保护法益与入罪分水岭（涵盖放火、爆炸、投放危险物质、以危险方法危害公共安全、高空抛物升级等罪）。判断行为是否危害公共安全，关键在于危险扩散是否脱离行为人控制并指向不特定或多数人的生命财产。
+    concept: arson
+    needsSource: true
+
+  - id: term-mala-in-se-650
+    term: 刑事犯
+    original: { de: "Kriminaldelikt", en: "mala in se" }
+    short: 又称自然犯，指行为本身即明显违背社会基本伦理与人类共同生活底线的犯罪
+    definition: 与依赖行政法规前置禁止方具违法性的「行政犯（法定犯、mala prohibita）」相对，典型如杀人、抢劫、强奸、盗窃、放火。刑事犯通常无需复杂的前置法授权即可推定行为人具备违法性认识可能性。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-substantive-judgment-650
+    term: 实质判断
+    original: { de: "materielle Beurteilung" }
+    short: 立足法益侵害实质与规范保护目的而非单纯字面外形的刑法评价方法
+    definition: 与形式判断相对的教义学分析路径。在实行行为定型、客观归责、正当化事由衡量与但书出罪中，实质判断旨在防止机械适用法条导致实质不公；但实质解释论亦公认实质判断不得突破罪刑法定可能文义的外部天花板。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-formal-judgment-650
+    term: 形式判断
+    original: { de: "formelle Beurteilung" }
+    short: 严格对照刑法条文文义与构成要件外形特征先行筛查入罪边界的方法
+    definition: 形式解释论与古典三阶层体系强调的首要筛选环节。先以形式判断排除明显超出法条日常语义的行为，再辅以实质判断进行出罪过滤（形式入罪、实质出罪），被普遍视为保障国民预测可能性的关键法治闸门。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-right-of-self-defense-650
+    term: 正当防卫权
+    original: { de: "Notwehrrecht", en: "right of self-defense" }
+    short: 公民面对正在进行的不法侵害依法采取必要反击制止侵害的法定防卫权利
+    definition: 我国刑法第 20 条及各法域刑法普遍赋予公民的强力正当化权利。2018 年昆山反杀案与 2020 年两高一部正当防卫指导意见全面激活了正当防卫权，确立「法不能向不法让步」司法理念，纠正长期以来「唯结果论」「谁死伤谁有理」的偏向。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-normative-evaluation-650
+    term: 规范评价
+    original: { de: "normative Bewertung" }
+    short: 依据法规范保护目的与价值尺度而非纯自然物理因果作出的刑法归责判断
+    definition: 新古典体系、规范责任论、客观归责论与功能刑法学的共同方法论基石。刑法中的行为、危险实现、作为义务、占有归属与期待可能性均非纯自然科学事实描述，而必须经过法规范价值尺度的规范性评价。
+    concept: causation
+    needsSource: true
+
+  - id: term-ex-ante-judgment-650
+    term: 事前判断
+    original: { de: "Ex-ante-Urteil", ja: "事前判断" }
+    short: 立足行为人实施行为当时的客观情境而非事后结果倒推的刑法评估视角
+    definition: 广泛应用于正当防卫必要性判断、行为危险创设、注意义务违反与具体危险说中的基准时点。在防卫过当审查中坚持事前判断，可防止裁判者以事后从容不迫的上帝视角苛责猝然遇袭的防卫人精确控制反击分寸。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-telecom-cyber-fraud-650
+    term: 电信网络诈骗
+    short: 利用电信通讯与互联网技术远程编造虚假事实骗取不特定被害人财物的诈骗
+    definition: 当代刑事司法中发案量最高的新型财产犯罪形态，催生了我国刑法第 287 条之二帮信罪、第 312 条掩饰隐瞒犯罪所得罪与跨境犯罪集团共同犯罪治理的密集司法解释（如 2021 年「断卡」行动与两高一部意见）。
+    concept: aiding-cybercrime
+    needsSource: true
+
+  - id: term-corporate-compliance-reform-650
+    term: 涉案企业合规
+    original: { en: "corporate compliance reform" }
+    short: 对涉嫌犯罪企业通过督促建立有效合规整改机制换取从宽不起诉的治理机制
+    definition: 我国检察机关自 2020 年起全面推行的涉案企业合规改革试点（借鉴美国暂缓起诉协议 DPA 与英国合规抗辩），旨在防止「办一个案子、垮掉一家企业」，同时在教义学上倒逼单位犯罪从传统替代责任转向现代组织体合规责任论。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-occupational-ban-650
+    term: 从业禁止
+    original: { de: "Berufsverbot", en: "occupational disqualification" }
+    short: 禁止利用职业便利犯罪的罪犯自刑满或假释起三至五年内从事相关职业的措施
+    definition: 《刑法修正案（九）》增设于我国刑法第 37 条之一的保安处分性质非刑罚预防措施（典型适用于侵害未成年人、食品药品安全、金融证券违法与醉驾营运等案件），旨在通过隔离特定职业风险源实现精准特别预防。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-negate-negligence-650
+    term: 阻却过失
+    short: 因信赖原则、不可预见性或结果无法避免而排除过失犯罪成立的法律效果
+    definition: 在过失犯教义学中，当行为人已尽社会一般注意义务、合理信赖其他交通或医疗参与者会遵守规则（信赖原则），或者即便实施合义务替代行为结果仍不可避免发生时，即阻却过失不法或过失归责，宣告无罪。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-protective-jurisdiction-650
+    term: 保护管辖
+    original: { de: "Schutzprinzip", en: "protective principle" }
+    short: 外国人在境外实施严重侵害本国国家或国民重大法益犯罪时适用本国刑法
+    definition: 我国刑法第 8 条确立的空间效力补充原则：外国人在中华人民共和国领域外对中华人民共和国国家或者公民犯罪，而按我国刑法规定的最低刑为三年以上有期徒刑的，可以适用我国刑法，但是按照犯罪地的法律不受处罚的除外（双重犯罪原则限制）。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-multiple-offenses-650
+    term: 数罪
+    original: { de: "Tatmehrheit / Verbrechensmehrheit", ja: "数罪" }
+    short: 行为人实施数个独立犯罪构成行为且不具竞合吸收关系而须依法并罚的形态
+    definition: 罪数论中与「一罪」相对的核心概念（分为同种数罪与异种数罪）。实质数罪适用我国刑法第 69 条数罪并罚（吸收原则、限制加重原则与并科原则），以全面评价行为人多次或多重独立的法益侵害。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-single-offense-650
+    term: 一罪
+    original: { de: "Tateinheit / Handlungseinheit", ja: "一罪" }
+    short: 行为人的犯罪活动依法仅成立单一犯罪而不适用数罪并罚的罪数形态
+    definition: 罪数论中涵盖实质的一罪（继续犯、想象竞合犯、结果加重犯）、法定的一罪（结合犯、集合犯）与处断的一罪（连续犯、牵连犯、吸收犯）的总称，其核心功能在于贯彻禁止重复评价原则、避免对同一不法事实叠加科刑。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-seek-benefits-for-others-650
+    term: 谋取利益
+    short: 我国刑法受贿罪中表征公职人员许诺或实施职务回报行为的关键法定要件
+    definition: 刑法第 385 条规定国家工作人员非法收受他人财物须「为他人谋取利益」方成立受贿罪。两高 2016 年贪污贿赂司法解释采新客观要件说：实际或承诺谋利、明知他人有具体请托事项，乃至履职时收受下属或管理服务对象可能影响公正履职之财物，均视为为他人谋取利益。
+    concept: bribery-benefit
+    needsSource: true
+
+  - id: term-state-organ-functionary-650
+    term: 国家机关工作人员
+    short: 在国家权力、行政、监察、审判、检察机关及军事机关依法从事公务的人员
+    definition: 我国刑法第九章渎职罪（滥用职权罪、玩忽职守罪、徇私枉法罪等）的特殊身份主体，范围窄于刑法第 93 条的「国家工作人员」；依据全国人大常委会 2002 年立法解释，在依照法律、法规规定行使国家行政管理职权的组织中从事公务的人员亦以国家机关工作人员论。
+    concept: complicity-status
+    needsSource: true
+
+  - id: term-elements-of-tatbestand-650
+    term: 构成要件要素
+    original: { de: "Tatbestandsmerkmale", ja: "構成要件要素" }
+    short: 组成刑法分则具体犯罪构成要件的记述性、规范性以及主客观具体要素总称
+    definition: 贝林以来阶层体系的精密分析工具，分为客观构成要件要素（主体、行为、客体、结果、因果关系）与主观构成要件要素（故意、过失、特定目的），以及记述的构成要件要素（如人、物）与需要价值补充的规范的构成要件要素（如猥亵、淫秽物品、他人财物）。
+    concept: crime-system
+    needsSource: true
+
+  - id: term-objective-tatbestand-650
+    term: 客观构成要件
+    original: { de: "objektiver Tatbestand", ja: "客観的構成要件" }
+    short: 构成要件中表征外部客观行为、危害结果、因果流程与客观归责的要素集合
+    definition: 三阶层体系中构成要件审查的第一子阶段。在客观构成要件阶段，法官须先行检验行为人是否实施了符合定型性的实行行为、是否发生法定结果或危险，以及该结果能否依客观归责规则归属于行为人制造的不被允许的风险。
+    concept: causation
+    needsSource: true
+
+  - id: term-directly-responsible-exec-650
+    term: 直接负责的主管人员
+    short: 在单位犯罪中起决定、批准、授意、纵容或指挥作用的公司企业核心负责人
+    definition: 我国刑法第 31 条单位犯罪双罚制下承担自然人刑责的两类主体之首（与「其他直接责任人员」并列），通常是单位的法定代表人、董事长、总经理或分管业务的部门负责人，体现单位决策意志与个人主管失职的双重结合。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-other-direct-liable-staff-650
+    term: 其他直接责任人员
+    short: 在单位犯罪中具体实施犯罪行为并发挥较大作用的企业内部直接经办人员
+    definition: 我国刑法第 31 条双罚制下除主管领导外承担刑责的自然人范围。司法实践严格区分「起较大作用的其他直接责任人员」与单纯听命从事劳务、不知情或情节显著轻微的普通基层员工，避免将单位犯罪责任无限制株连至底层职工。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-harmful-result-650
+    term: 危害结果
+    original: { de: "Erfolg", ja: "構成要件的結果" }
+    short: 犯罪实行行为对刑法所保护的具体法益所造成的现实损害或法定危险状态
+    definition: 实害犯与结果加重犯成立既遂的核心客观要件。在结果无价值论中，危害结果（法益侵害及其现实危险）是决定行为违法性与不法重度的基石；行为与危害结果之间必须具备条件因果关系与客观归责风险实现关联。
+    concept: causation
+    needsSource: true
+
+  - id: term-culpability-element-650
+    term: 责任要素
+    original: { de: "Schuldmerkmale", ja: "責任要素" }
+    short: 犯罪论有责性阶层中决定能否对实施不法行为之人进行个人非难的要件集合
+    definition: 规范责任论下的完整责任要素包括责任能力（年龄与精神状态）、故意或过失的责任形式、违法性认识可能性以及期待可能性（无免责紧急避险等责任阻却事由）；罗克辛答责性理论则进一步叠加预防必要性审查。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-judicial-order-650
+    term: 司法秩序
+    original: { de: "Rechtspflege", ja: "司法作用" }
+    short: 国家侦查、起诉、审判与刑罚执行活动正常、公正且准确查明真相的制度秩序
+    definition: 我国刑法分则第六章第二节妨害司法罪（伪证罪、虚假诉讼罪、窝藏包庇罪、拒不执行判决裁定罪等）的共同保护法益。在审理本犯自我庇护、亲属窝藏与证人伪证界限时，须在维护司法秩序与尊重人伦期待可能性之间谨慎衡平。
+    concept: perjury
+    needsSource: true
+
+  - id: term-recidivism-risk-650
+    term: 再犯危险
+    original: { de: "Wiederholungsgefahr / Rückfallgefahr", en: "recidivism risk" }
+    short: 行为人将来再次实施犯罪的经验概率，作为缓刑、假释与特别预防的核心考量
+    definition: 特别预防论与现代并合主义量刑的关键评估维度。我国刑法第 72 条缓刑与第 81 条假释均明确以「没有再犯罪的危险」作为法定实质条件；但依责任上限原则，即使被告人再犯危险较高，宣告刑亦绝不得突破其本次罪行所对应的责任刑上限。
+    concept: sentencing-dogmatics
+    needsSource: true
