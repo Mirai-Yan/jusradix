@@ -149,7 +149,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 4)).toBe(true);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
-    expect(db.terms.length).toBeGreaterThanOrEqual(600);
+    expect(db.terms.length).toBeGreaterThanOrEqual(625);
 
     // All 112 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=40 spectra & 95/95 concepts have dialogues (>=168)
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(112);

@@ -24,16 +24,30 @@ export default function JurisdictionsPage() {
         </div>
       </PageHeader>
       <div className="mb-10 grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        {jurs.map((j) => (
-          <Link key={j.id} href={`/jurisdiction/${j.id}/`} className="card block p-4 hover:bg-surface-2">
-            <div className="flex items-center gap-2">
-              <JurDot id={j.id} size={10} />
-              <span className="font-serif text-lg font-bold">{j.name}</span>
-              <span className="ml-auto text-xs text-ink-3">{j.tradition === "common" ? "英美法系" : "大陆法系"}</span>
-            </div>
-            <p className="mt-1 text-sm text-ink-2">{j.summary}</p>
-          </Link>
-        ))}
+        {jurs.map((j) => {
+          const sCount = ix.db.scholars.filter((s) => s.jurisdiction === j.id).length;
+          const eCount = ix.db.events.filter((e) => e.jurisdiction === j.id).length;
+          const wCount = ix.db.works.filter((w) => w.jurisdiction === j.id).length;
+          return (
+            <Link key={j.id} href={`/jurisdiction/${j.id}/`} className="card flex flex-col justify-between p-4 transition-colors hover:bg-surface-2">
+              <div>
+                <div className="flex items-center gap-2">
+                  <JurDot id={j.id} size={10} />
+                  <span className="font-serif text-lg font-bold">{j.name}</span>
+                  <span className="ml-auto text-xs text-ink-3">{j.tradition === "common" ? "英美法系" : "大陆法系"}</span>
+                </div>
+                <p className="mt-1.5 text-sm leading-relaxed text-ink-2">{j.summary}</p>
+              </div>
+              <div className="mt-3 flex flex-wrap items-center gap-2 border-t border-border/60 pt-2.5 font-mono text-[11px] tabular-nums text-ink-3">
+                <span>{sCount} 位学者</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span>{eCount} 条里程碑</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span>{wCount} 部文献</span>
+              </div>
+            </Link>
+          );
+        })}
       </div>
       <SectionTitle sub="所有专题的事件放在一起">全部演化事件</SectionTitle>
       <EvolutionLanes events={toLaneEvents(ix, ix.db.events)} jurisdictions={ix.db.jurisdictions} />

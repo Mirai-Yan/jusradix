@@ -1,25 +1,35 @@
 import Link from "next/link";
 import TocLayout from "@/components/TocLayout";
 import { PageHeader, SectionTitle } from "@/components/ui";
+import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { getIndex } from "@/lib/content";
+import { getClassicCases } from "@/lib/demo-cases";
+import { allQuizItems } from "@/lib/quiz";
 
 export const metadata = { title: "关于" };
 
 export default function AboutPage() {
-  const { db } = getIndex();
+  const ix = getIndex();
+  const { db } = ix;
+  const classicCases = getClassicCases();
+  const quizCount = allQuizItems(ix).length;
   const stats: [string, number][] = [
     ["法域", db.jurisdictions.length],
     ["总论专题", db.concepts.length],
     ["核心问题", db.questions.length],
     ["先决关系", db.prerequisites.length],
     ["学说立场", db.positions.length],
+    ["代表学者立场", db.scholarPositions.length],
     ["刑法学者", db.scholars.length],
     ["著作与判例", db.works.length],
     ["演化事件", db.events.length],
     ["学者对话", db.dialogues.length],
     ["学术光谱", db.spectra.length],
+    ["六法域对照", COMPARE_MATRIX.length],
+    ["经典研习案", classicCases.length],
     ["分则罪名", db.crimes.length],
     ["法学术语", db.terms.length],
+    ["练习题库", quizCount],
   ];
 
   const layers = [
@@ -63,7 +73,7 @@ export default function AboutPage() {
 
       <section id="scale" className="mb-12">
         <SectionTitle sub="由内容文件实时自动统计">规模</SectionTitle>
-        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-6">
+        <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
           {stats.map(([label, n]) => (
             <div key={label} className="rounded-lg bg-surface-2 px-3 py-2.5">
               <div className="text-xs text-ink-3">{label}</div>
@@ -71,8 +81,8 @@ export default function AboutPage() {
             </div>
           ))}
         </div>
-        <p className="mt-3 text-sm text-ink-3">
-          覆盖中国大陆、德国、日本、台湾地区、英格兰与威尔士、美国六个法域；现行刑法分则 448 个罪名均已录齐法条原文、保护法益、构成要件、配套法律与司法解释、争议焦点、各家学说、现行实务立场、此罪彼罪与先决关联；全部 {db.concepts.length} 个专题与 {db.questions.length} 个核心问题均配齐通俗导读并接入罗克辛目的理性阶层知识树与 {db.dialogues.length} 场经典学者对话，累计收录 {db.scholarPositions.length} 条代表学者精细立场与 {db.terms.length} 条随文弹显的法学术语。
+        <p className="mt-3 text-sm leading-relaxed text-ink-3">
+          覆盖中国大陆、德国、日本、台湾地区、英格兰与威尔士、美国六个法域；现行刑法分则 448 个罪名均已录齐法条原文、保护法益、构成要件、配套法律与司法解释、争议焦点、各家学说、现行实务立场、此罪彼罪与先决关联；全部 {db.concepts.length} 个专题均接入罗克辛目的理性阶层知识树、{COMPARE_MATRIX.length} 项六法域制度对照、{classicCases.length} 件 0ms 经典研习案与 {db.dialogues.length} 场跨法域学者对话，全部 {db.questions.length} 个核心问题均实现「四学派推导 × 四大师具名对照」双千矩阵（{db.positions.length} 条学派推导、{db.scholarPositions.length} 条代表学者精细立场），并配套 {db.terms.length} 条随文弹显法学术语与 {quizCount} 道八题型练习题库。
         </p>
       </section>
 

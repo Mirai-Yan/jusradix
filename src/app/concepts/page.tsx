@@ -35,7 +35,7 @@ export default function ConceptsPage() {
           <div className="grid gap-3 md:grid-cols-2">
             {g.list.map((c) => (
               <div key={c.id} className="card p-4">
-                <div className="flex flex-wrap items-baseline gap-2">
+                <div className="flex flex-wrap items-center gap-y-1">
                   <Link href={`/concept/${c.id}/`} prefetch={false} className="font-serif text-lg font-bold hover:underline">
                     {c.kind === "foundation" && (
                       <span className="mr-1 text-accent-ink">
@@ -45,8 +45,13 @@ export default function ConceptsPage() {
                     )}
                     {c.name}
                   </Link>
+                  <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
                   <span className="text-xs text-ink-3">
                     {c.tradition === "common" ? "英美法系" : c.tradition === "both" ? "两大法系" : "大陆法系"}
+                  </span>
+                  <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                  <span className="font-mono text-xs tabular-nums text-ink-3">
+                    {(ix.questionsOfConcept.get(c.id) ?? []).length} 个争点
                   </span>
                 </div>
                 <ul className="mt-2 space-y-1 text-sm">
