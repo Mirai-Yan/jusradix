@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第八批：25 条，核心法学术语辞典突破 525 条！）
+# 全部词条均经全站核心语料核验存在真实高频引用、无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-objective-duty-of-care-525
+    term: 客观注意义务
+    original: { de: "objektive Sorgfaltspflicht", ja: "客観的注意義務" }
+    short: 过失犯中以理性一般人标准衡量、要求行为人预见并避免不被容许风险的规范义务
+    definition: 现代新过失论与客观归责论的核心要件。行为人虽客观上造成法益侵害结果，但若其行为遵守了交通、医疗、工业等领域的客观注意规范，则处于容许风险范围之内，直接阻却过失犯的构成要件该当性。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-permitted-risk-525
+    term: 允许的风险
+    original: { de: "erlaubtes Risiko", ja: "許された危険" }
+    short: 现代社会因重大有益功能而容忍的、处于安全规范限度内的固有风险
+    definition: 客观归责论第一道核心过滤规则（又称容许风险）。高速铁路、现代外科手术、自动驾驶测试等活动虽伴随不可彻底归零的事故概率，但只要行为人严格遵守安全规范与行业标准，所制造的风险即为法秩序所允许，即便意外发生实害结果亦不归责。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-equivalence-omission-525
+    term: 等价性
+    original: { de: "Entsprechungsklausel / Gleichwertigkeit", ja: "作為との同価値性" }
+    short: 不真正不作为犯在规范不法程度上须与相应作为犯处于同等可罚程度的要件
+    definition: 德国刑法第 13 条等明文规定的法治底线。对于不仅要求造成结果、还要求特定行为方式的构成要件（如诈骗罪、遗弃致死与故意杀人界分），除查明行为人负有保证人义务外，还须独立检验该不作为在规范意义上是否与积极作为具有等价性。
+    concept: omission
+    needsSource: true
+
+  - id: term-golden-bridge-525
+    term: 黄金桥
+    original: { de: "goldene Brücke", ja: "黄金の橋" }
+    short: 李斯特提出的经典比喻，以减免刑罚鼓励未遂行为人自动悬崖勒马防止实害
+    definition: 中止犯减免处罚「刑事政策说」最著名的形象概括：刑法为已经着手实行犯罪但尚未造成既遂结果的行为人架起一座「退回合法彼岸的黄金桥」，通过承诺自动中止即可大幅减轻或免除刑罚，激励其在最后关头主动保护被害人法益。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-unfavorable-analogy-525
+    term: 不利类推
+    original: { de: "Analogie zuungunsten des Täters", ja: "不利な類推解釈" }
+    short: 超出刑法条文可能文义范围、比照类似规定创设犯罪或加重刑罚的解释方法
+    definition: 罪刑法定原则绝对禁止的法治红线（Analogieverbot）。哪怕某一社会危害行为在实质上与成文罪名极其相似，只要超出了普通国民对法条文字的最大可能预测范围，法官就绝不能借不利类推入罪或加重，只能交由立法机关修法补漏。
+    concept: legality
+    needsSource: true
+
+  - id: term-narrow-complicity-525
+    term: 狭义共犯
+    original: { de: "Teilnahme im engeren Sinne", ja: "狭義の共犯" }
+    short: 正犯与共犯区分制下，区别于正犯的教唆犯与帮助犯的统称
+    definition: 在德日及我国主流区分制刑法体系中，广义共犯涵盖共同正犯、教唆犯与帮助犯，而「狭义共犯」专指本身未支配核心构成要件实行、仅通过引起他人犯意（教唆）或提供物理心理协助（帮助）而从属于正犯不法的参与者。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-economic-property-theory-525
+    term: 经济的财产说
+    original: { de: "wirtschaftlicher Vermögensbegriff", ja: "経済的財産説" }
+    short: 凡具有客观经济价值、可金钱衡量之利益均属刑法财产对象的学说
+    definition: 财产犯罪（尤其是诈骗罪）保护对象的三大经典学说之一。突破纯民法权利形式，将一切具有现实经济交易价值的利益（含事实占有、商誉客户流乃至部分民法无效交易中的资金）纳入财产范围，但易因涵盖违禁品与非法利益引发民刑冲突，故通说多修正为法律—经济的财产说。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-ex-ante-compliance-525
+    term: 事前合规
+    original: { de: "Ex-ante-Compliance", en: "adequate compliance procedures" }
+    short: 企业在涉案之前即已真实搭建并有效运转的刑事风险防控与内控体系
+    definition: 区别于案发后补救的「事后合规整改」。英国《2010 年反贿赂法》第 7 条第 2 款及当代企业组织体责任理论主张，若企业事前已建立充分有效的合规防火墙，个别员工蓄意绕开内控私自舞弊的，事前合规可直接阻却单位犯罪归责或作为法定显著减罚依据。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-illegal-cause-entrustment-525
+    term: 不法原因委托
+    original: { ja: "不法原因寄託" }
+    short: 基于行贿、赌博等违法目的将财物临时交由中间人转交或代管的法律关系
+    definition: 区别于终局转移所有权的「不法原因给付」。例如请托人将 50 万元交给中间人托其转交官员行贿，中间人却私吞据为己有。张明楷两分说与日本最高裁判例均认为，委托物所有权尚未终局转移给中间人，受托人私吞构成侵占罪或诈骗罪。
+    concept: illegal-cause-delivery
+    needsSource: true
+
+  - id: term-preventive-penalty-525
+    term: 预防刑
+    original: { de: "Präventionsstrafe", ja: "予防刑" }
+    short: 基于一般预防（维护规范信赖）与特别预防（防止再犯）需要考量的量刑调节维度
+    definition: 现代并合主义量刑教义学中与「责任刑」并列的双柱之一。依照罗克辛「点的理论」与当代责任主义通说，责任刑划定绝不可逾越的刑罚天花板，预防刑不得突破责任刑向上加码重罚，而应在责任刑幅度内或向下发挥精准宽缓与复归社会的调节功能。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-juristic-economic-property-525
+    term: 法律—经济的财产说
+    original: { de: "juristisch-ökonomischer Vermögensbegriff", ja: "法律的・経済的財産説" }
+    short: 要求财产既具客观经济价值又须受整体法秩序承认保护的现代通说
+    definition: 综合法律财产说与经济财产说之长的当代德日中主流立场。一方面肯定财产须有客观经济价值（排除纯感情纪念物），另一方面强调必须不违背法秩序整体保护意旨（排除纯粹违禁品交易债权与违法杀手报酬），在财产保护周延性与法秩序统一性之间达成平衡。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-direct-danger-nexus-525
+    term: 直接危险关联
+    original: { de: "Unmittelbarkeitszusammenhang", ja: "直接的危険性関連" }
+    short: 结果加重犯中要求加重结果系基本犯罪固有高度危险直接实现的规范归责要件
+    definition: 德国刑法与当代德日中通说限缩结果加重犯（如伤害致死、抢劫致死、非法拘禁致死）的核心教义。仅有条件因果关系不足以触发十年以上至死刑的加重刑罚，死亡或重伤必须是基本行为本身所蕴含的典型致命危险的直接兑现，借此排除异常介入或偶然副产品导致的过苛加重。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-ultima-ratio-525
+    term: 最后手段性
+    original: { de: "Ultima-Ratio-Prinzip", ja: "最終手段性" }
+    short: 刑法作为国家最严厉制裁手段，唯有民事、行政手段不足以保护法益时方可动用的原则
+    definition: 刑法谦抑性与法治国比例原则的集中体现（又称刑法补充性原则）。面对一般经济违约、轻微行政违规或道德失范，应优先依托民事赔偿、行政罚款与行业监管解决，绝不可动辄将刑法作为社会治理的首选或万能工具。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-honest-belief-525
+    term: 诚实相信
+    original: { en: "honest belief" }
+    short: 英格兰刑法检验假想防卫与犯意错误时只要求信念真诚、不强制要求客观合理的标准
+    definition: 英国上诉法院 Williams (Gladstone) 案、枢密院 Beckford 案及《2008 年刑事司法与移民法》第 76 条确立的经典主观标准：若行为人真诚地误信自己正面临不法暴力侵害而反击，即便该误信在理性人看来不够合理，仍应按其诚实相信的事实评价自卫，合理性仅作为陪审团检验其是否真信的证据参考。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-legal-moralism-525
+    term: 法律道德主义
+    original: { en: "legal moralism", de: "Rechtsmoralismus" }
+    short: 主张国家有权仅因某行为严重违背社会共享传统道德（即使未伤害他人）而将其入罪的立场
+    definition: 1959 年英国德夫林勋爵在哈特—德夫林大辩论中系统阐发的刑法哲学立场。该理论认为共同道德是维系社会凝聚的基石，国家可借刑法强制维护道德；当代自由主义法哲学（哈特、范伯格、胡萨克）与宪法判例（如 Lawrence v. Texas）则以伤害原则与法益保护论对其予以根本否定。
+    concept: harm-principle
+    needsSource: true
+
+  - id: term-essential-deviation-525
+    term: 本质偏离
+    original: { de: "wesentliche Abweichung des Kausalverlaufs", ja: "本質的錯誤" }
+    short: 现实因果发展显著超出一般生活经验预见范围、从而阻却故意既遂归责的因果流程偏离
+    definition: 构成要件事实认识错误中区分故意既遂与未遂的核心界限。例如开枪仅击伤被害人手臂，被害人乘救护车送医途中因医院失火或救护车车祸身亡，现实致死进程与行为人预想及一般经验存在本质偏离，阻却故意杀人既遂，仅成立杀人未遂。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-earnest-effort-525
+    term: 真挚努力
+    original: { de: "ernsthaftes Bemühen", ja: "真摯な努力" }
+    short: 实行终了未遂中，行为人竭尽全力且认真采取有效措施防止结果发生的规范要求
+    definition: 德国刑法第 24 条第 1 款第 2 句及德日中中止犯教义学的核心要件。在结果因行为人之外的原因未发生（例如他人碰巧抢救或本系不能犯）时，行为人必须出于自动性竭尽客观所能实施认真、持续、足资信赖的防果救助（真挚努力），方能享有中止犯减免刑罚待遇。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-exercise-of-rights-525
+    term: 权利行使
+    original: { de: "Rechtsausübung", ja: "権利行使" }
+    short: 债权人以胁迫催讨合法到期债权时与敲诈勒索等财产罪交界的教义专题
+    definition: 比较财产刑法中的经典界限难题：行为人享有真实合法债权却采取胁迫或不当施压手段催讨时，围绕其是否欠缺非法占有目的或是否因手段逾越社会相当性而整体成立敲诈勒索罪、强制罪或无罪，德、日、英、美与中国法呈现显著路径分化。
+    concept: rights-exercise
+    needsSource: true
+
+  - id: term-actual-liberty-theory-525
+    term: 现实自由说
+    original: { ja: "現実的自由説" }
+    short: 主张非法拘禁罪仅保护被害人现实上已经产生并受阻的身体活动自由的学说
+    definition: 与「可能自由说」相对立的非法拘禁罪法益学说（山口厚、张明楷等支持）。据此观点，在被害人熟睡或深度昏迷期间短暂反锁房门，且在被害人醒来产生外出意愿之前又悄悄开锁的，被害人自始未经历现实活动受阻，原则上不成立非法拘禁罪既遂。
+    concept: unlawful-detention
+    needsSource: true
+
+  - id: term-subjective-recklessness-525
+    term: 主观轻率
+    original: { en: "subjective recklessness", de: "bewusste Fahrlässigkeit / bedingter Vorsatz" }
+    short: 英美刑法要求行为人本人实际意识到不合理风险仍执意冒险的鲁莽罪过标准
+    definition: 英国 Cunningham 案确立并经上议院 R v G [2003] 案彻底推翻 Caldwell 客观标准后回归的现代通说标准。强调定罪必须查明被告个人在行为当下确实预见到风险存在且冒险在客观上不合理，避免把因年幼或智力局限未意识到风险者按重罪定罪。
+    concept: intent
+    needsSource: true
+
+  - id: term-non-essential-deviation-525
+    term: 非本质偏离
+    original: { de: "unwesentliche Abweichung des Kausalverlaufs", ja: "非本質的錯誤" }
+    short: 现实因果发展未超出一般社会生活经验可预见范围、因而不阻却故意既遂的因果流程偏离
+    definition: 与「本质偏离」相对。例如意欲将被害人推下桥淹死，被害人却在坠落途中撞上桥墩直接颅脑损伤身亡，或者德国「粪坑案」中联邦最高法院对事前故意的评价——只要最终结果仍落在行为人所创设危险的通常实现路径之内，即不排除故意既遂。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-superstitious-attempt-525
+    term: 迷信犯
+    original: { de: "abergläubischer Versuch", ja: "迷信犯" }
+    short: 企图借助符咒、扎小人、祈祷诅咒等超自然力量加害他人的绝对不可罚情形
+    definition: 不能犯教义学中各国无争议绝对无罪的典型情形。即便在主观未遂论色彩较浓的德国法中，迷信犯也被视为根本不具备现实因果支配可能的纯粹思想与幻想表达，既不侵害法益也不动摇国民法规范信赖，自始排除刑法干预。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-execution-accessoriness-525
+    term: 实行从属性
+    original: { de: "Ausführungsakzessorietät", ja: "実行従属性" }
+    short: 共犯的可罚性须以正犯至少已经着手实行犯罪为前提的原则
+    definition: 共犯从属性理论的核心维度之一（区别于共犯独立性说）。若教唆者竭力怂恿他人杀人，但被教唆者根本未动身着手实行犯罪（教唆未遂），依据实行从属性与因果共犯论，因法益尚未陷入紧迫现实危险，原则上不处罚教唆者（除非刑法分则或总则另有独立特别规定）。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-possession-of-dead-person-525
+    term: 死者的占有
+    original: { ja: "死者の占有" }
+    short: 被害人死亡后行为人临时起意取走其随身财物，究竟成立盗窃罪还是侵占罪的经典专题
+    definition: 财产罪占有论中的经典分界考题：自然人死亡后客观上已丧失现实支配意思，故无关路人顺手拿走死者遗留财物原则上仅定侵占脱离占有物罪；但若杀害者本人在刚杀完人后当场临时起意取财，学理在否定说（侵占）、肯定说与折中说（结合时间场所紧密性论盗窃）间持续论争。
+    concept: possession
+    needsSource: true
+
+  - id: term-avoidability-525
+    term: 回避可能性
+    original: { de: "Vermeidbarkeit", ja: "結果回避可能性" }
+    short: 行为人遵守法定义务实施合义务替代行为时，客观上能够避免法益侵害结果发生的可能性
+    definition: 过失犯客观归责与禁止错误审查中的双重关键标尺。在过失犯中，若即便行为人完全遵守注意义务结果仍不可避免地发生（欠缺结果回避可能性，如卡车超车案），则结果不得归责于违反义务行为；在禁止错误中，唯有违法性认识错误客观上具有回避可能性，行为人才负罪责。
+    concept: causation
+    needsSource: true
