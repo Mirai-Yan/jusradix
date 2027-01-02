@@ -16,6 +16,7 @@ import SpectrumView from "@/components/SpectrumView";
 import Tabs from "@/components/Tabs";
 import { Empty, LevelBadge, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
 import { sliceBundleForQuestion } from "@/lib/bundle";
+import { COMPARE_MATRIX } from "@/lib/compare-matrix";
 import { getIndex } from "@/lib/content";
 import { findConceptPlacement } from "@/lib/crime-system-tree";
 import { casesForConcept } from "@/lib/demo-cases";
@@ -72,6 +73,7 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
   const local = conceptGraphData(ix, id);
   const origin = ix.db.events.find((e) => e.originOf === id);
   const placement = findConceptPlacement(id);
+  const linkedCompares = COMPARE_MATRIX.filter((r) => r.conceptId === id);
   const directRelations = ix.db.relations.filter((r) => r.from === id || r.to === id);
 
   const upstream = new Map<string, number>();
@@ -164,22 +166,36 @@ export default async function ConceptPage({ params }: { params: Promise<{ id: st
             {ix.jurisdiction.get(origin.jurisdiction)?.name} {origin.title}
           </p>
         )}
-        {placement && (
+        {(placement || linkedCompares.length > 0) && (
           <div className="mt-3 flex flex-wrap items-center gap-2 text-xs">
-            <Link
-              href={`/system/?focus=${c.id}`}
-              className="glass-pill inline-flex flex-wrap items-center gap-2 rounded-full px-3.5 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
-            >
-              <span className="font-medium text-ink">罗克辛阶层定位</span>
-              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
-              <span className="font-mono text-[11px] opacity-75">{placement.tierNumeral}</span>
-              <span>{placement.tierTitle.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}</span>
-              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
-              <span>{placement.branchCode} {placement.branchTitle}</span>
-              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
-              <span className="text-ink">查看阶层树 →</span>
-            </Link>
-            {placement.disputeNote && (
+            {placement && (
+              <Link
+                href={`/system/?focus=${c.id}`}
+                className="glass-pill inline-flex flex-wrap items-center gap-2 rounded-full px-3.5 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              >
+                <span className="font-medium text-ink">罗克辛阶层定位</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-mono text-[11px] opacity-75">{placement.tierNumeral}</span>
+                <span>{placement.tierTitle.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span>{placement.branchCode} {placement.branchTitle}</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span className="text-ink">查看阶层树 →</span>
+              </Link>
+            )}
+            {linkedCompares.length > 0 && (
+              <Link
+                href={`/compare/?concept=${c.id}`}
+                className="glass-pill inline-flex flex-wrap items-center gap-2 rounded-full px-3.5 py-1 text-ink-2 transition-colors hover:border-ink/40 hover:text-ink"
+              >
+                <span className="font-medium text-ink">六法域对照</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span className="font-mono text-[11px] tabular-nums opacity-75">{linkedCompares.length} 项同题对比</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span className="text-ink">中德日台英美 →</span>
+              </Link>
+            )}
+            {placement?.disputeNote && (
               <span className="text-ink-3">（{placement.disputeNote}）</span>
             )}
           </div>

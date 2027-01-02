@@ -80,6 +80,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "jp-2012-successive-injury",
       "cn-mixed-status-embezzlement-case",
       "uk-sweet-v-parsley-strict-liability",
+      "jp-2006-trunk-detention-death",
+      "cn-closed-courtyard-drunk-moving",
     ].includes(id)
   ) {
     return "stages";
@@ -112,6 +114,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "us-kelly-bridgegate-fraud",
       "tw-jyi-630-quasi-robbery",
       "uk-r-v-brown-consented-injury",
+      "jp-1983-bank-poster-trespass",
+      "jp-2017-grand-bench-indecency",
       "drug-self-endangerment",
       "aiding-cybercrime",
     ].some((k) => id.includes(k))

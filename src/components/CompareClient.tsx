@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useMemo, useState } from "react";
+import { useEffect, useMemo, useState } from "react";
 import {
   COMPARE_CATEGORIES,
   COMPARE_JUR_ORDER,
@@ -22,7 +22,27 @@ export default function CompareClient() {
   const [cat, setCat] = useState<CompareCategory | "全部">("全部");
   const [selectedJurs, setSelectedJurs] = useState<JurId[]>(["cn", "de", "jp", "tw", "uk-ew", "us"]);
   const [query, setQuery] = useState("");
+  const [conceptFilter, setConceptFilter] = useState<string | null>(null);
   const [copied, setCopied] = useState(false);
+
+  useEffect(() => {
+    try {
+      const sp = new URLSearchParams(window.location.search);
+      const cid = sp.get("concept");
+      const focus = sp.get("focus");
+      if (cid && COMPARE_MATRIX.some((r) => r.conceptId === cid)) {
+        setConceptFilter(cid);
+      }
+      if (focus && COMPARE_MATRIX.some((r) => r.id === focus)) {
+        window.setTimeout(() => {
+          const el = document.getElementById(`compare-${focus}`);
+          if (el) el.scrollIntoView({ behavior: "smooth", block: "center" });
+        }, 80);
+      }
+    } catch {
+      /* ignore */
+    }
+  }, []);
 
   const toggleJur = (id: JurId) => {
     setSelectedJurs((prev) => {
@@ -41,6 +61,7 @@ export default function CompareClient() {
     counts.set("全部", 0);
     for (const c of COMPARE_CATEGORIES) counts.set(c, 0);
     for (const r of COMPARE_MATRIX) {
+      if (conceptFilter && r.conceptId !== conceptFilter) continue;
       if (q) {
         const hit =
           r.title.toLowerCase().includes(q) ||
@@ -59,11 +80,12 @@ export default function CompareClient() {
       counts.set(r.category, (counts.get(r.category) ?? 0) + 1);
     }
     return counts;
-  }, [query, selectedJurs]);
+  }, [query, selectedJurs, conceptFilter]);
 
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
     return COMPARE_MATRIX.filter((r) => {
+      if (conceptFilter && r.conceptId !== conceptFilter) return false;
       if (cat !== "全部" && r.category !== cat) return false;
       if (!q) return true;
       if (r.title.toLowerCase().includes(q) || r.coreDivergence.toLowerCase().includes(q)) return true;
@@ -76,7 +98,7 @@ export default function CompareClient() {
         );
       });
     });
-  }, [cat, query, selectedJurs]);
+  }, [cat, query, selectedJurs, conceptFilter]);
 
   const activeJurObjs = COMPARE_JUR_ORDER.filter((j) => selectedJurs.includes(j.id));
 
@@ -205,14 +227,27 @@ export default function CompareClient() {
         </div>
       </section>
 
-      <div className="text-xs text-ink-3">
-        共展示 {rows.length} 项核心制度对照，点击争点标题可进入完整先决根系图与各家学说推演。
+      <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-ink-3">
+        <span>
+          {conceptFilter
+            ? `当前已按专题定位筛选出 ${rows.length} 项六法域同题对照。`
+            : `共展示 ${rows.length} 项核心制度对照，点击争点标题可进入完整先决根系图与各家学说推演。`}
+        </span>
+        {conceptFilter && (
+          <button
+            type="button"
+            onClick={() => setConceptFilter(null)}
+            className="glass-pill rounded-full px-3 py-1 text-ink-2 transition-colors hover:text-ink"
+          >
+            显示全部 {COMPARE_MATRIX.length} 项对照
+          </button>
+        )}
       </div>
 
       {/* 对照卡片流：大屏多列矩阵、小屏自动折叠，保持清晰阅读密度 */}
       <div className="space-y-6">
         {rows.map((r, idx) => (
-          <article key={r.id} className="glass-card overflow-hidden rounded-2xl">
+          <article key={r.id} id={`compare-${r.id}`} className="glass-card overflow-hidden rounded-2xl">
             <div className="flex flex-wrap items-baseline justify-between gap-3 border-b border-border px-5 py-4">
               <div className="min-w-0">
                 <div className="flex flex-wrap items-center gap-2.5">
