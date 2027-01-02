@@ -98,7 +98,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.jurisdictions.every((j) => (evByJur.get(j.id) ?? 0) >= 50)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 3)).toBe(true);
-    expect(db.relations.length).toBeGreaterThanOrEqual(285);
+    expect(db.relations.length).toBeGreaterThanOrEqual(300);
     expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 5)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
@@ -106,12 +106,12 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (114+ classic cases = 38+38+38) cover 100.0% (95/95!) of ALL concepts, reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (120+ classic cases = 40+40+40) cover 100.0% (95/95!) of ALL concepts, reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(114);
+    expect(classicCases.length).toBeGreaterThanOrEqual(120);
     const caseCoveredConcepts = new Set<string>();
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);

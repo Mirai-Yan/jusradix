@@ -1,0 +1,93 @@
+# 繁星图谱概念关系第十五批扩充（+15 条跨总分论与跨法系语义脉络，全站突破 300 条直接关系大关！）
+# 精准连接行为论、责任能力、伤害原则、罪刑法定、企业合规、人工智能、量刑、时效、客观处罚条件、免责避险与分则重罪的高阶脉络
+
+relations:
+  - from: action-theory
+    to: insanity
+    type: opposes
+    description: 自动化状态与梦游伤人在英国普通法中按外部诱因（排除行为性无罪）与内部精神疾病（归入精神错乱医疗监管）划界，凸显行为论与责任能力的体系分工。
+    needsSource: true
+
+  - from: harm-principle
+    to: marital-rape
+    type: derived_from
+    description: 伤害原则与现代性自主权保护共同推动英、美、台、日及中国全面反思并破除普通法与传统婚内强奸豁免特权。
+    needsSource: true
+
+  - from: legality
+    to: false-vat-invoice
+    type: derived_from
+    description: 虚开增值税专用发票罪配置最高无期徒刑，围绕无骗抵目的融资型对开环开应否出罪的二十年争论，集中检验形式文义与实质法益的罪刑法定张力。
+    needsSource: true
+
+  - from: legality
+    to: aiding-cybercrime
+    type: derived_from
+    description: 帮信罪以「帮助行为正犯化」方式缓解网络犯罪从属性证明难题，但也对罪刑法定明确性与概括明知边界提出了更高限制要求。
+    needsSource: true
+
+  - from: corporate-compliance
+    to: money-laundering
+    type: derived_from
+    description: 金融机构与科技企业事前搭建反洗钱合规风控与可疑交易监测体系，是切割单位洗钱罪与个别员工违规走账的核心合规防火墙。
+    needsSource: true
+
+  - from: ai-autonomous-liability
+    to: neutral-aiding
+    type: derived_from
+    description: 开源大语言模型与通用生成式人工智能被下游滥用于电信诈骗或深度伪造时，模型研发者的出罪防线直接依托中立技术帮助犯理论。
+    needsSource: true
+
+  - from: sentencing-dogmatics
+    to: limitation
+    type: symmetric
+    description: 量刑教义学中的预防必要性递减与追诉时效制度的规范感情缓和原理同源，均体现时间流逝与再犯风险消退对国家刑罚权的实质限缩。
+    needsSource: true
+
+  - from: objective-punishment-conditions
+    to: endangerment-offenses
+    type: opposes
+    description: 抽象危险犯的实质反证出罪与限制「伪装的客观处罚条件」共同捍卫责任主义底线，防止立法者绕开故意过失与法益危险检验直接重罚。
+    needsSource: true
+
+  - from: excusing-necessity
+    to: self-harboring
+    type: derived_from
+    description: 德国刑法典第 35 条免责紧急避险与第 258 条第 6 款近亲属窝藏包庇免罚共享「极端情法冲突下期待不可能」的免责法理根基。
+    needsSource: true
+
+  - from: victim-consent-risk
+    to: forcible-indecency
+    type: derived_from
+    description: 成年人性自主决定权与未成年人绝对免受性侵保护界限，决定强制猥亵罪与网络「隔空猥亵」中被害人同意的有效射程。
+    needsSource: true
+
+  - from: possession
+    to: robbery-extended
+    type: derived_from
+    description: 德国刑法第 252 条准强盗罪以盗窃既遂建立新占有且为「保赃」施暴为限，清晰展现刑法占有转移节点对事后转化抢劫的决定性制约。
+    needsSource: true
+
+  - from: mistake-of-law
+    to: false-vat-invoice
+    type: derived_from
+    description: 面对复杂多变的增值税税收政策与挂靠代开实务，纳税人信赖税务机关指引或专业会计意见而误认合规时，集中触发禁止错误不可避免性审查。
+    needsSource: true
+
+  - from: statutory-interpretation
+    to: bribery-benefit
+    type: derived_from
+    description: 我国受贿罪「为他人谋取利益」从旧客观要件演进至新客观要件与感情投资规制，构成当代刑法目的解释与可能文义边界的经典样本。
+    needsSource: true
+
+  - from: perpetration
+    to: occupational-embezzlement
+    type: derived_from
+    description: 在非国家工作人员与国家工作人员内外勾结侵吞企业财物案中，义务犯正犯理论与传统主犯职权定性说直接决定职务侵占罪与贪污罪的归属。
+    needsSource: true
+
+  - from: unlawful-detention
+    to: extortion-robbery-boundary
+    type: symmetric
+    description: 索债型非法拘禁（刑法第 238 条第 3 款）与合法债权胁迫催收在敲诈勒索罪中的出罪考量形成总分联动，共同防止私力讨债越界被过度拔高为极重罪。
+    needsSource: true

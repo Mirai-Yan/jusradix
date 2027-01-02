@@ -92,6 +92,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "de-second-bullet-fehlschlag-withdrawal",
       "de-stgb30-vs-tw-failed-instigation",
       "cn-provocateur-entrapment-instigation",
+      "uk-dpp-v-majewski-voluntary-intoxication",
+      "cn-mixed-official-private-bribery-complicity",
     ].includes(id)
   ) {
     return "stages";
@@ -136,6 +138,8 @@ function classifyDemoId(id: string): Exclude<CasePresetCat, "all"> {
       "de-anstellungsbetrug-fake-diploma",
       "uk-r-v-andrewes-2022-fake-phd",
       "cn-taxi-backseat-forgotten-bag",
+      "us-ciminelli-2023-right-to-control-fraud",
+      "de-stgb258-6-mother-harboring-son",
       "drug-self-endangerment",
       "aiding-cybercrime",
     ].some((k) => id.includes(k))
