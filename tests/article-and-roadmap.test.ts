@@ -151,13 +151,13 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(700);
 
-    // All 120 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=40 spectra & 95/95 concepts have dialogues (>=180)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(120);
+    // All 128 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=50 spectra & 95/95 concepts have >=2 dialogues (>=211)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(128);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     const compareConcepts = new Set(COMPARE_MATRIX.map((r) => r.conceptId));
     expect(db.concepts.every((c) => compareConcepts.has(c.id))).toBe(true);
-    expect(db.spectra.length).toBeGreaterThanOrEqual(45);
+    expect(db.spectra.length).toBeGreaterThanOrEqual(50);
     expect(db.dialogues.length).toBeGreaterThanOrEqual(211);
     const dlgCountByConcept = new Map<string, number>();
     for (const d of db.dialogues) dlgCountByConcept.set(d.concept, (dlgCountByConcept.get(d.concept) ?? 0) + 1);
