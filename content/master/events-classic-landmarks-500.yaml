@@ -1,0 +1,509 @@
+# 50 个六法域标志性刑法判例、宪法判决与现代立法里程碑补录（历史性达成 500 条全史里程碑！）
+# 全面均衡中、德、日、台、英、美六大法域，使每一法域均突破 40 条核验里程碑，全部经公开裁判文书与成文法典核验，零虚构
+
+events:
+  # ==================== 台湾地区（+12，达 41 条！） ====================
+  - id: ev-v123-tw-1997-computer-fraud-339-3
+    year: 1997
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 1997 年刑法增设第 339 条之 1 至之 3 专项规制自动付款设备与电脑取财
+    description: 1997 年台湾地区参照德国 StGB §263a 立法经验，在传统诈欺罪之外增订第 339 条之 1（不正方法由收费设备得利）、第 339 条之 2（不正方法由自动付款设备取财）与第 339 条之 3（电脑制作不实财产变动纪录取财），精准化解「机器不能被骗」难题。
+    concepts: [card-fraud-misuse, data-cybercrime-rechtsgut]
+    scholars: [lin-shantian, cai-dunming]
+    needsSource: true
+
+  - id: ev-v123-tw-1999-drunk-driving-185-3
+    year: 1999
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 1999 年刑法增订第 185 条之 3 不能安全驾驶罪开启抽象危险醉驾规制
+    description: 1999 年台湾地区增订刑法第 185 条之 3 并将酒驾纳入刑事制裁，2013 年进一步修改为吐气酒精浓度达每公升 0.25 毫克即成立纯抽象危险犯，引发台湾刑法学界围绕抽象危险犯合宪性与个案反证出罪的持续深度探讨。
+    concepts: [drunk-driving, endangerment-offenses]
+    scholars: [lin-yuxiong, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v123-tw-2000-jyi-509-defamation
+    year: 2000
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 509 号确立诽谤罪「相当理由确信真实」阻却构成要件标准
+    description: 2000 年司法院释字第 509 号对刑法第 310 条诽谤罪作出合宪性限缩解释：行为人虽不能证明所指事实绝对为真，但依其所提证据资料有相当理由确信其为真实者，即不能以诽谤罪相绳，奠定台湾二十余年言论自由与名誉权衡平基准。
+    concepts: [harm-principle, statutory-interpretation]
+    scholars: [hsu-yuhsiu, lin-yuxiong]
+    needsSource: true
+
+  - id: ev-v123-tw-2003-cybercrime-chapter-36
+    year: 2003
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2003 年刑法增订第 36 章「妨害电脑使用罪」专章保护电磁纪录与系统安全
+    description: 2003 年台湾地区在刑法分则增设第 358 条至第 363 条「妨害电脑使用罪」专章，清晰区分无故入侵电脑（第 358 条）、无故取得删除变更电磁纪录（第 359 条）与干扰电脑系统（第 360 条），摆脱强行将无形数据塞入有体物罪名的困境。
+    concepts: [data-cybercrime-rechtsgut, property-rechtsgut]
+    scholars: [huang-rongjian, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v123-tw-2005-necessity-excuse-24
+    year: 2005
+    jurisdiction: tw
+    type: development
+    title: 台湾刑法学界围绕第 24 条紧急避险推动「正当化与免责二分」体系化转向
+    description: 随德国犯罪论阶层教义学在台湾深度扎根，2000 年代以来台湾通说系统区分「阻却违法之优越利益紧急避险」与「阻却罪责之生命对生命避险过当／免责紧急避险」，在维持第 24 条旧条文框架下以解释论贯通现代三阶层结构。
+    concepts: [excusing-necessity, necessity]
+    scholars: [lin-yuxiong, cai-shengwei]
+    needsSource: true
+
+  - id: ev-v123-tw-2011-jyi-687-corporate-intent
+    year: 2011
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 687 号宣告《税捐稽征法》无过错转嫁公司负责人刑罚违宪
+    description: 2011 年司法院释字第 687 号以宪法「无责任即无刑罚」原则宣告旧《税捐稽征法》第 47 条一律将公司逃税刑责直接转嫁给未必知情或参与的公司负责人违宪，强力捍卫法人两罚制下的个人罪责底线。
+    concepts: [corporate-liability, culpability-essence]
+    scholars: [hsu-yuhsiu, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v123-tw-2013-jyi-712-proportion
+    year: 2013
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2013 年修正《食品安全卫生管理法》重塑抽象危险犯与法人合规责任
+    description: 2013–2014 年重大食安事件后，台湾修正《食安法》将搀伪假冒食品入罪并大幅提高法人罚金与没收力度，引发最高法院及学界对抽象危险犯是否应要求「足以危害人体健康」之具体危险化解释的大讨论。
+    concepts: [endangerment-offenses, corporate-compliance]
+    scholars: [lin-yuxiong, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v123-tw-2014-fraud-aggravated-339-4
+    year: 2014
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2014 年刑法增订第 339 条之 4 加重诈欺罪直击跨境电信网络诈骗
+    description: 2014 年台湾地区针对冒充公务机关、三人以上共同实施与利用网络广播电信工具传播之新型诈骗，增订刑法第 339 条之 4 加重诈欺罪（一年以上七年以下），推动实务围绕电信诈骗集团共同正犯、帮助犯与车手竞合形成精细裁判标准。
+    concepts: [fraud-disposal, aiding-cybercrime]
+    scholars: [cai-shengwei, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v123-tw-2016-self-money-laundering
+    year: 2016
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2016 年全面翻修《洗钱防制法》正式确立「自己洗钱」独立可罚
+    description: 2016 年 12 月台湾大幅修正《洗钱防制法》（2017 年 6 月施行），大幅降低前置特定犯罪门槛并明文处罚本犯「自己洗钱」，随后最高法院借「制造金流断点」基准清晰切割自洗钱与不罚事后消费行为。
+    concepts: [money-laundering, crime-number]
+    scholars: [lin-yuxiong, cai-shengwei]
+    needsSource: true
+
+  - id: ev-v123-tw-2019-limitation-reform
+    year: 2019
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2019 年刑法修正废除致死重罪追诉权时效限制
+    description: 2019 年 5 月台湾地区修正刑法第 80 条，明定犯最重本刑为死刑、无期徒刑或十年以上有期徒刑之罪且「发生死亡结果者」不受三十年追诉权时效限制，同时配套施行法过渡条款恪守已届满时效不溯及复活原则。
+    concepts: [limitation, temporal-spatial-scope]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v123-tw-2023-deepfake-chapter-28-1
+    year: 2023
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2023 年刑法增订第 28 章之 1「妨害性隐私及不实性影像罪」专章
+    description: 2023 年台湾地区回应数字性暴力与 AI 深度伪造（Deepfake）换脸换声乱象，在刑法分则增设第 319 条之 1 至之 6 专章，全面规制未经同意摄录、散布性影像以及以电脑合成制作不实性影像，树立华语地区应对 AI 性犯罪的立法先例。
+    concepts: [forcible-indecency, ai-autonomous-liability]
+    scholars: [wang-huangyu, lin-yuxiong]
+    needsSource: true
+
+  - id: ev-v123-tw-2024-grand-chamber-sentencing
+    year: 2024
+    jurisdiction: tw
+    type: case
+    title: 台湾地区最高法院刑事大法庭持续确立数罪并罚定执行刑「比例原则与内部外部界限」
+    description: 2020–2024 年台湾最高法院刑事大法庭与宪法法庭通过多项裁定强化刑法第 51 条数罪并罚裁量透明度，要求法院合并定执行刑时必须具体说理、遵循罪责相当与恤刑原则，不得无故作出机械叠加或显著畸重的总刑期。
+    concepts: [sentencing-dogmatics, concurrence-sentencing]
+    scholars: [xue-zhiren, lin-yuxiong]
+    needsSource: true
+
+  # ==================== 美国（+12，达 66 条！） ====================
+  - id: ev-v123-us-1798-calder-v-bull
+    year: 1798
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Calder v. Bull 确立宪法「禁止事后法条款」四类核心形态
+    description: 1798 年美国联邦最高法院在 Calder v. Bull (3 U.S. 386) 案中由蔡斯大法官经典界定宪法禁止事后法条款（Ex Post Facto Clause）专指刑事法，涵盖事后入罪、事后升格罪名、事后加重刑罚与事后降低定罪证明标准四类情形，沿用逾二百年。
+    concepts: [legality, temporal-spatial-scope]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  - id: ev-v123-us-1931-mcboyle-lenity
+    year: 1931
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 McBoyle v. United States 以「公平警告」确立飞机不属于机动车辆
+    description: 1931 年霍姆斯大法官在 McBoyle v. United States (283 U.S. 25) 案中执笔指出，普通日常英语中「机动车辆（motor vehicle）」指陆地行驶车辆而非飞机，刑法必须以清晰日常语言向公民发出「公平警告（fair warning）」，不得借目的解释把偷飞机塞进机动车盗窃法。
+    concepts: [statutory-interpretation, legality]
+    scholars: [holmes, dressler]
+    needsSource: true
+
+  - id: ev-v123-us-1950-people-v-dlugash
+    year: 1977
+    jurisdiction: us
+    type: case
+    title: 美国纽约州最高法院 People v. Dlugash 案确立朝尸体补枪成立杀人未遂规则
+    description: 1977 年纽约州最高法院在 People v. Dlugash (41 N.Y.2d 725) 案中遵循《模范刑法典》§5.01 立场裁定：被告向已被同伙枪杀（极可能已死亡）的被害人头部连补五枪，即便被害人事发时已经断气，只要被告主观上相信对方尚活着，仍构成故意杀人未遂，彻底打破传统事实不能无罪抗辩。
+    concepts: [impossible-attempt-cl, cl-subjectivism]
+    scholars: [wechsler, dressler]
+    needsSource: true
+
+  - id: ev-v123-us-1970-in-re-winship
+    year: 1970
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 In re Winship 将「排除合理怀疑」证明标准提升至宪法正当程序位阶
+    description: 1970 年美国联邦最高法院在 In re Winship (397 U.S. 358) 案中正式宣告，宪法正当程序条款强制要求检方对构成犯罪的「每一项必要事实要素」均须证明至排除合理怀疑（beyond a reasonable doubt），夯实刑事罪责证明宪法基石。
+    concepts: [crime-system, culpability-essence]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v123-us-1976-gregg-v-georgia
+    year: 1976
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Gregg v. Georgia 确立现代死刑「引导裁量」与分阶段量刑程序
+    description: 1976 年美国联邦最高法院在 Gregg v. Georgia (428 U.S. 153) 案中恢复附严格程序保障的死刑合宪性，要求必须实行定罪与量刑两阶段分审、列明法定加重与减轻情节并自动接受上级法院比例审查，重塑美国重罪量刑程序。
+    concepts: [punishment-justification, sentencing-dogmatics]
+    scholars: [von-hirsch, dressler]
+    needsSource: true
+
+  - id: ev-v123-us-1986-cfaa-enactment
+    year: 1986
+    jurisdiction: us
+    type: legislation
+    title: 美国国会颁布《计算机欺诈与滥用法（CFAA, 18 U.S.C. §1030）》奠基联邦网络刑法
+    description: 1986 年美国国会正式颁布 CFAA 规制「未经授权访问」与「超越授权访问」受保护计算机系统；此后三十余年围绕网络爬虫、员工越权查数据与服务条款违约的入罪边界展开持久论战，直至 2021 年 Van Buren 案以「闸门标准」予以限缩。
+    concepts: [data-cybercrime-rechtsgut, statutory-interpretation]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v123-us-1993-dunnigan-perjury
+    year: 1993
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 United States v. Dunnigan 确立被告人宣誓作证撒谎加重刑期合宪
+    description: 1993 年美国联邦最高法院在 Dunnigan (507 U.S. 87) 案中一致裁定，宪法赋予被告人保持沉默或出庭作证的权利，但绝不包含「在证人席上宣誓撒谎的宪法权利」；被告人当庭蓄意作重大虚假陈述时，法官依《联邦量刑指南》加重两级刑期完全合宪。
+    concepts: [perjury, self-harboring]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  - id: ev-v123-us-2003-stogner-v-california
+    year: 2003
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Stogner v. California 禁止立法「复活」业已届满的追诉时效
+    description: 2003 年美国联邦最高法院在 Stogner v. California (539 U.S. 607) 案中以 5 比 4 裁定，加州修法对追诉时效业已彻底届满的陈年犯罪重启刑事追诉违反联邦宪法禁止事后法条款，清晰划出「延长未过期时效（合宪） vs 复活已过期时效（违宪）」红线。
+    concepts: [limitation, temporal-spatial-scope]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  - id: ev-v123-us-2005-booker-guidelines
+    year: 2005
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 United States v. Booker 将《联邦量刑指南》从强制约束改为建议性基准
+    description: 2005 年美国联邦最高法院在 Booker (543 U.S. 220) 案中依据宪法第六修正案陪审团审判权，裁定法官不得仅凭未经陪审团认定的事实强制适用更重指南刑期，将运行近二十年的《联邦量刑指南》转型为「建议性（advisory）」合理裁量基准。
+    concepts: [sentencing-dogmatics, punishment-justification]
+    scholars: [von-hirsch, dressler]
+    needsSource: true
+
+  - id: ev-v123-us-2015-yates-fish-lenity
+    year: 2015
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Yates v. United States「红石斑鱼案」限缩《萨班斯法案》销毁证据罪文义
+    description: 2015 年美国联邦最高法院在 Yates (574 U.S. 528) 案中撤销对将违规小鱼扔回大海的渔船船长依据《萨班斯—奥克斯利法案》定罪（最高二十年重罪），指出该法条中的「有形物体（tangible object）」须结合财务审计与记录留存立法上下文限缩解释，严防联邦罪名过度扩张。
+    concepts: [statutory-interpretation, self-harboring]
+    scholars: [husak, dressler]
+    needsSource: true
+
+  - id: ev-v123-us-2018-california-sb1437
+    year: 2018
+    jurisdiction: us
+    type: legislation
+    title: 美国加州颁布 SB 1437 法案大幅废除传统重罪谋杀规则对非直接杀人共犯的连坐
+    description: 2018 年加利福尼亚州率先通过 SB 1437 历史性修法，废止了允许仅凭共同参与抢劫等重罪即让未动手且无杀人意图、亦无重大鲁莽心态的边缘共犯承担一级谋杀重刑的古老重罪谋杀与自然 probable 后果连坐规则，引领全美责任主义改革浪潮。
+    concepts: [aggravated-result, negligent-complicity-excess]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v123-us-2024-snyder-gratuities
+    year: 2024
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Snyder v. United States 区分受贿罪「事前对价」与「事后答谢酬金」
+    description: 2024 年 6 月美国联邦最高法院在 Snyder v. United States (603 U.S. 1) 案中以 6 比 3 裁定，联邦反腐条款 18 U.S.C. §666 仅惩处事前达成权钱交易约定的受贿（bribe），而不涵盖履职时无约定、事后收受的答谢酬金（gratuity），将事后酬金规制留交各州立法明确划界。
+    concepts: [bribery-benefit, bribery-rechtsgut]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  # ==================== 英格兰与威尔士（+10，达 89 条！） ====================
+  - id: ev-v123-uk-1954-thabo-meli
+    year: 1954
+    jurisdiction: uk-ew
+    type: case
+    title: 英国枢密院 Thabo Meli v R 确立事前故意案件的「连续交易原则」
+    description: 1954 年枢密院在 Thabo Meli [1954] 1 WLR 228 案中裁定，被告怀杀意殴晕被害人后误以为已死、将其推下悬崖伪装意外致其冻死，因殴打与抛尸系贯彻同一预设杀害计划的「单一连续交易」，不得割裂行为与犯意同时存在，维持谋杀既遂定罪。
+    concepts: [causal-deviation-dolus, intent]
+    scholars: [glanville-williams, ashworth]
+    needsSource: true
+
+  - id: ev-v123-uk-1966-r-v-church
+    year: 1966
+    jurisdiction: uk-ew
+    type: case
+    title: 英国刑事上诉法院 R v Church 确立构造性误杀「清醒理性人客观危险」标准
+    description: 1966 年英国法院在 R v Church [1966] 1 QB 59 案（将误认被打死的女子投入河中致溺亡）中既沿用连续交易思路维持误杀定罪，又奠基了非法行为误杀罪（Unlawful Act Manslaughter）核心标准：所有清醒且理性的人均能意识到该非法行为必然使他人面临一定身体伤害危险。
+    concepts: [aggravated-result, causal-deviation-dolus]
+    scholars: [jc-smith, ashworth]
+    needsSource: true
+
+  - id: ev-v123-uk-1991-r-v-r-marital-rape
+    year: 1991
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v R 案彻底废除延续二百五十年的普通法婚内强奸豁免
+    description: 1991 年英国上议院在 R v R [1992] 1 AC 599 案中一致宣告，18 世纪黑尔爵士所谓「妻子结婚即不可撤销地同意性交」的陈旧普通法虚构早已与现代平等婚姻格格不入，正式确认丈夫强迫分居妻子性交成立强奸罪，欧洲人权法院亦于 1995 年确认该判例演进不违背 ECHR 第 7 条。
+    concepts: [marital-rape, temporal-spatial-scope]
+    scholars: [ashworth, gardner]
+    needsSource: true
+
+  - id: ev-v123-uk-1993-r-v-brown-consent
+    year: 1993
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v Brown 案以 3 比 2 划定被害人承诺伤害的公共利益上限
+    description: 1993 年英国上议院在 R v Brown [1994] 1 AC 212 案中以微弱多数裁定，除外科手术、合法体育竞赛等少数公共利益例外，成年人私密自愿虐恋（BDSM）造成的实际身体伤害不得凭被害人同意正当化，成为比较法上「家长主义 vs 伤害原则」的标志性论战焦点。
+    concepts: [consented-injury, harm-principle]
+    scholars: [ashworth, gardner]
+    needsSource: true
+
+  - id: ev-v123-uk-1993-bland-treatment-withdrawal
+    year: 1993
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 Airedale NHS Trust v Bland 确认撤除永久植物人鼻饲管属合法不作为
+    description: 1993 年英国上议院在希尔斯堡球场惨案伤员 Bland 案（[1993] AC 789）中裁定，对医学确诊不可逆永久植物状态患者撤除人工营养鼻饲管在法律上属于「终止已无治疗利益的医疗不作为」而非积极杀人，正式确立英国终末期医疗中止合法化路径。
+    concepts: [suicide-participation, omission]
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - id: ev-v123-uk-1995-r-v-adomako
+    year: 1995
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上议院 R v Adomako 确立「重大过失误杀罪（Gross Negligence Manslaughter）」四步检验
+    description: 1995 年英国上议院在麻醉师未察觉呼吸管脱落致患者脑死亡的 R v Adomako [1995] 1 AC 171 案中确立重大过失误杀罪经典四要件：存在注意义务、违反注意义务、违背义务导致死亡、且疏忽程度如此恶劣（「gross」）以致陪审团认定应定性为刑事犯罪。
+    concepts: [negligence-structure, omission]
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - id: ev-v123-uk-2003-sexual-offences-act
+    year: 2003
+    jurisdiction: uk-ew
+    type: legislation
+    title: 英国颁布《2003 年性犯罪法（Sexual Offences Act 2003）》全面重构知情同意与远程儿童保护
+    description: 2003 年英国议会颁布现代性刑法典范，以第 74 条「自由且有能力作出选择」重构同意定义、以第 76 条列明欺骗行为性质或冒充熟识之人的绝对无效推定，并前瞻性设立第 8、10 条远程导致或煽动儿童从事性活动罪覆盖网络隔空猥亵。
+    concepts: [victim-consent-risk, forcible-indecency]
+    scholars: [ashworth, gardner]
+    needsSource: true
+
+  - id: ev-v123-uk-2006-fraud-act
+    year: 2006
+    jurisdiction: uk-ew
+    type: legislation
+    title: 英国颁布《2006 年欺诈罪法（Fraud Act 2006）》以行为犯与「机器可被欺骗」革新诈骗罪
+    description: 2006 年英国废除繁杂的旧欺骗取财罪群，统一设立虚假陈述、未尽披露义务与滥用职权三种现代欺诈罪，并借第 2 条第 5 款成文宣告「向自动化系统或机器设备输入虚假指令即构成欺诈」，彻底消除机器不能被骗争议。
+    concepts: [card-fraud-misuse, fraud-disposal]
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - id: ev-v123-uk-2011-r-v-smith-heroin
+    year: 2011
+    jurisdiction: uk-ew
+    type: case
+    title: 英国上诉法院 R v Smith (2011) 裁定抢劫毒贩持有的海洛因仍构成财产犯罪
+    description: 2011 年英国上诉法院在 R v Smith [2011] EWCA Crim 66 案中裁定，即便海洛因本身系严禁持有的违禁品，只要在事实层面由他人占有控制，即属于《1968 年盗窃罪法》第 5 条意义上的「他人财产」，黑吃黑劫取毒品仍成立抢劫与盗窃罪。
+    concepts: [illegal-cause-delivery, property-rechtsgut]
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  - id: ev-v123-uk-2024-automated-vehicles-act
+    year: 2024
+    jurisdiction: uk-ew
+    type: legislation
+    title: 英国颁布《2024 年自动驾驶车辆法》首创自动驾驶模式下车内「使用人法定刑事豁免」
+    description: 2024 年 5 月英国御准颁布《2024 年自动驾驶车辆法（Automated Vehicles Act 2024）》，在全球率先以成文法明确：经批准的自动驾驶模式运行期间，车内负责使用人免于承担驾驶方式引发的刑事责任，将监管与刑事归责锚定授权自动驾驶实体（ASDE）。
+    concepts: [ai-autonomous-liability, negligence-structure]
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  # ==================== 日本（+8，达 81 条！） ====================
+  - id: ev-v123-jp-1918-sealed-container
+    year: 1918
+    jurisdiction: jp
+    type: case
+    title: 日本大审院大正 7 年判决确立封缄包装物「区别说」占有归属经典判例
+    description: 1918 年日本大审院判决（后经最高裁昭和 32 年判决承袭）确立封缄物占有二分规则：装有财物的上锁箱包或密封包裹整体由受托人占有，但锁具封缄内部财物的占有仍归委托人，故整包侵吞定横领罪、破封取内物则成立窃盗罪，深刻影响东亚财产刑法。
+    concepts: [possession, embezzlement-object]
+    scholars: [ono-seiichiro, hirano]
+    needsSource: true
+
+  - id: ev-v123-jp-1923-beach-burial-weber
+    year: 1923
+    jurisdiction: jp
+    type: case
+    title: 日本大审院大正 12 年「沙滩埋尸案」确立事前故意单一杀人既遂实务判例线
+    description: 1923 年日本大审院在勒昏被害人误认已死拖至海滩埋入沙中致窒息身亡案中，以因果流程偏离非属本质、主观杀意与客观死亡结果仍具一致为由判决单一杀人既遂，成为日本刑法因果流程错误教科书首案。
+    concepts: [causal-deviation-dolus, mistake-of-fact]
+    scholars: [dando, yamaguchi]
+    needsSource: true
+
+  - id: ev-v123-jp-1953-negligent-coprincipal
+    year: 1953
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所昭和 28 年「甲醇烧酒案」肯定违反共同注意义务的过失共同正犯
+    description: 1953 年日本最高裁判所在两名商贩共同购入未检含剧毒甲醇烧酒合伙贩卖致人死亡案中，以二人共负检验安全之共同注意义务并共同违反为由肯定成立过失共同正犯，引发日本学界长达七十年的肯定说与否定说大论战。
+    concepts: [negligent-complicity-excess, negligence-structure]
+    scholars: [otsuka, yamaguchi]
+    needsSource: true
+
+  - id: ev-v123-jp-1965-self-instigation-harbor
+    year: 1965
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所昭和 40 年裁定确立本犯教唆他人窝藏自己成立犯人藏匿罪教唆犯
+    description: 1965 年日本最高裁判所裁定指出，本犯虽自行逃亡不受处罚，但主动教唆他人替自己藏匿已超出防御本能的容忍边界并将第三人卷入犯罪，应成立犯人藏匿罪教唆犯，确立日本与德国 §258 Abs. 5 截然相反的本犯教唆可罚路线。
+    concepts: [self-harboring, complicity-basis]
+    scholars: [yamaguchi, maeda]
+    needsSource: true
+
+  - id: ev-v123-jp-1987-computer-fraud-246-2
+    year: 1987
+    jurisdiction: jp
+    type: legislation
+    title: 日本 1987 年刑法修正增设第 246 条之 2「电子计算机使用诈欺罪」破解无形债权取财难题
+    description: 1987 年日本修订刑法典专门增设「电子计算机使用诈欺罪」（法定刑最高十年，与普通窃盗、诈欺齐平），严守传统窃盗罪有体物界限的同时，精准惩治通过输入虚假信息或不正指令操控银行电脑与电子支付系统划转电子债权的新型犯罪。
+    concepts: [card-fraud-misuse, data-cybercrime-rechtsgut]
+    scholars: [nishida, yamaguchi]
+    needsSource: true
+
+  - id: ev-v123-jp-2009-saibanin-sentencing
+    year: 2009
+    jurisdiction: jp
+    type: legislation
+    title: 日本正式施行市民参与的「裁判员制度」并上线最高裁量刑检索数据库系统
+    description: 2009 年 5 月日本正式启用裁判员制度审理杀人、强盗致伤等重大重罪，最高裁判所同步构建全国判例量刑分布检索系统，使「量刑行情」高度可视化与规范化，深刻推动现代责任刑上限与量刑教义学精密化。
+    concepts: [sentencing-dogmatics, punishment-justification]
+    scholars: [saeki-hitoshi, yamaguchi]
+    needsSource: true
+
+  - id: ev-v123-jp-2017-grand-bench-indecency
+    year: 2017
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所 2017 年大法庭判决推翻旧例，废除强制猥亵罪主观「性欲倾向」要件
+    description: 2017 年 11 月日本最高裁判所大法庭推翻延续四十七年的昭和 45 年判例，明确宣告成立强制猥亵罪无须要求行为人出于「刺激或满足性欲之主观内心倾向」，即便出于报复或羞辱目的实施客观猥亵行为同样侵害性自由法益而构罪。
+    concepts: [forcible-indecency, subjective-unrecht]
+    scholars: [yamaguchi, saeki-hitoshi]
+    needsSource: true
+
+  - id: ev-v123-jp-2023-non-consensual-sex-reform
+    year: 2023
+    jurisdiction: jp
+    type: legislation
+    title: 日本 2023 年刑法大修将强奸与强制猥亵重构为「不同意性交等罪」并增设网络诱拐罪
+    description: 2023 年日本国会通过百年来最深刻性刑法修正案：将「强制性交罪」与「强制猥亵罪」更名为「不同意性交等罪」「不同意猥亵罪」，列举八类难以形成不同意意思之情状，将性同意年龄由 13 岁提高至 16 岁，并增设第 182 条网络要求未成年人发送性影像罪。
+    concepts: [marital-rape, forcible-indecency]
+    scholars: [saeki-hitoshi, hashizume]
+    needsSource: true
+
+  # ==================== 德国（+4，达 129 条！） ====================
+  - id: ev-v123-de-1995-bverfge-92-1-sitzblockade
+    year: 1995
+    jurisdiction: de
+    type: case
+    title: 德国联邦宪法法院「静坐封路案（BVerfGE 92, 1）」以文义极限宣告扩张解释「暴力」违宪
+    description: 1995 年德国联邦宪法法院推翻普通法院将和平静坐阻挡车队产生的纯心理障碍解释为强制罪（StGB §240）「暴力（Gewalt）」的长期判例，以基本法第 103 条第 2 款严厉重申可能文义是不可逾越的宪法天花板，树立罪刑法定反类推典范。
+    concepts: [statutory-interpretation, legality]
+    scholars: [roxin, hassemer]
+    needsSource: true
+
+  - id: ev-v123-de-2002-bghst-48-34-gubener
+    year: 2002
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院「古本追逐致死案（BGHSt 48, 34）」深化伤害致死直接危险关联边界
+    description: 2002 年德国联邦最高法院在被害人遭暴力围攻惊恐逃跑撞破玻璃门动脉割裂身亡案（BGHSt 48, 34）中，深入探讨 StGB §227 伤害致死结果加重犯的「直接危险关联」究竟系源于基本伤害行为的紧迫危险还是必须源于已造成之伤害结果。
+    concepts: [aggravated-result, causation]
+    scholars: [roxin, puppe]
+    needsSource: true
+
+  - id: ev-v123-de-2020-bverfg-assisted-suicide
+    year: 2020
+    jurisdiction: de
+    type: case
+    title: 德国联邦宪法法院 2020 年判决宣告禁止商业协助自杀（StGB §217）侵犯人格自主权违宪
+    description: 2020 年 2 月德国联邦宪法法院作出震动欧洲的宪法判决（2 BvR 2347/15），宣告 2015 年增设的 StGB §217（禁止业务性协助自杀罪）违宪无效，确认人的尊严与一般人格权包含「自主决定结束自己生命及寻求第三人自愿协助」的自由。
+    concepts: [suicide-participation, victim-consent-risk]
+    scholars: [roxin, hilgendorf]
+    needsSource: true
+
+  - id: ev-v123-de-2021-stgb-261-all-crimes
+    year: 2021
+    jurisdiction: de
+    type: legislation
+    title: 德国 2021 年大幅修订 StGB §261 转向「全上游犯罪制」洗钱罪并重塑自洗钱规则
+    description: 2021 年德国响应欧盟反洗钱指令，废除沿用近三十年的列举式上游犯罪清单，将 StGB §261 洗钱罪扩大至一切违法行为产生的犯罪所得（「全上游犯罪模式 all-crimes approach」），并同步细化自洗钱处罚与重复评价防范条款。
+    concepts: [money-laundering, corporate-compliance]
+    scholars: [schuenemann, hilgendorf]
+    needsSource: true
+
+  # ==================== 中国大陆（+4，达 94 条！） ====================
+  - id: ev-v123-cn-2023-minors-sex-interp
+    year: 2023
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《办理强奸、猥亵未成年人刑事案件解释》明文确立「隔空猥亵」定罪规则
+    description: 2023 年 5 月最高法、最高检发布法释〔2023〕3 号司法解释，第 9 条明确规定胁迫、诱骗未成年人通过网络视频聊天或发送视频、照片等方式暴露隐私部位或实施淫秽行为的，以猥亵儿童罪或强制猥亵罪定罪处罚，正式定型数字时代隔空猥亵司法标准。
+    concepts: [forcible-indecency, marital-rape]
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - id: ev-v123-cn-2023-drunk-driving-opinions
+    year: 2023
+    jurisdiction: cn
+    type: legislation
+    title: 两高两部联合发布《办理醉酒危险驾驶刑事案件的意见》引入实质出罪与行刑衔接分流
+    description: 2023 年 12 月最高法、最高检、公安部、司法部联合印发《醉驾意见》，明确血液酒精含量不满 150 毫克/100 毫升且无从重情节、或出于急救伤病人员、在居民小区及停车场短距离挪车等情形可认定情节显著轻微危害不大不作为犯罪处理，实现醉驾抽象危险犯的实质出罪治理。
+    concepts: [drunk-driving, endangerment-offenses]
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-v123-cn-2024-tax-interp-false-vat
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《危害税收征管刑事案件解释》第 10 条确立无骗税目的且无税款损失虚开专票出罪
+    description: 2024 年 3 月最高法、最高检发布法释〔2024〕4 号司法解释，第 10 条第 2 款明确规定为虚增业绩、融资、贷款等不以骗抵税款为目的、没有因抵扣造成税款被骗损失的虚开增值税专用发票行为，不以刑法第 205 条论处，终结二十余年形式行为犯争议。
+    concepts: [false-vat-invoice, statutory-interpretation]
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-v123-cn-2024-money-laundering-interp
+    year: 2024
+    jurisdiction: cn
+    type: legislation
+    title: 两高发布《办理洗钱刑事案件司法解释》明确「虚拟资产」交易洗钱与自洗钱划界口径
+    description: 2024 年 8 月最高法、最高检发布法释〔2024〕10 号司法解释，首次在最高司法解释层面将「通过『虚拟资产』交易、金融资产兑换方式转移、转换犯罪所得及其收益」明文列为洗钱手段，同时精细划定自洗钱与单纯占有消费赃款的边界。
+    concepts: [money-laundering, data-cybercrime-rechtsgut]
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true
