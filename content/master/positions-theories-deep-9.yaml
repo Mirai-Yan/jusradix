@@ -1,0 +1,417 @@
+# 总分论核心问题第四学派多步推演立场补录（第九批：+46 条，全库学说推演立场达 946 条！）
+# 推进全站 243 道核心问题向 100% 均具备 ≥4 个竞争学派多步推理链迈进（上半批次 46 问）
+
+positions:
+  - theory: norm-violation
+    question: q-attempt-intent
+    answer: yes
+    derivation:
+      - 刑法规范作为指引国民行动的决定规范，在未遂犯欠缺既遂客观损害的场合，必须依托行为人的犯罪决意（主观故意）方能界定其究竟违反了哪一具体行为禁令。
+      - 若不把故意纳入不法构成要件，举枪扣扳机却未击中便无从在客观层面区分杀人未遂与合法打靶练习。
+    scholars: [welzel, zhou-guangquan]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-unrecht-core
+    answer: dual
+    derivation:
+      - 机能主义体系虽将刑事政策目标注入不法与答责阶层，但在不法结构上仍须兼顾法益侵害危险（结果无价值）与违反行为规范（行为无价值）。
+      - 单一依赖客观结果无法合理说明未遂犯，单一依赖内心意愿又会滑向心情刑法，故以二元结构最为稳健。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-cl-basis
+    answer: objectivism
+    derivation:
+      - 刑事责任的轻重与发动须与客观法益侵害或现实危险程度挂钩，而不能完全由行为人主观内心恶意决定。
+      - 即便行为人主观上怀有强烈犯罪意图，客观上未发生既遂结果或未制造现实危险者，其可罚性理应显著低于既遂犯罪。
+    scholars: [fletcher, moore]
+    needsSource: true
+
+  - theory: monist-act-disvalue
+    question: q-ad-intent-content
+    answer: purpose
+    derivation:
+      - 一元行为无价值论强调正当防卫之所以彻底消除行为的反规范性，是因为行为人出于保卫合法秩序的积极目的而反击。
+      - 仅消极认识到对方正在施暴却借机泄私愤报复者，其主观目的仍具反规范性，须以防卫目的说严格把关。
+    scholars: [welzel]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-ad-attempt-or-complete
+    answer: attempt
+    derivation:
+      - 在偶然防卫场合，行为人主观上怀抱杀人故意向仇人开枪，构成了完整的反规范行为无价值；但客观上仇人正欲引爆炸弹，开枪实际上挽救了无辜路人而无净法益损害。
+      - 类推不能犯未遂按故意犯罪未遂论处，最准确地表达了「有行为无价值、无结果无价值」的规范判断。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-ujs-treatment
+    answer: acquit
+    derivation:
+      - 依纯粹结果无价值论与行为说（deeds theory），不法的根基在于客观上对法益造成了净减损。
+      - 不知情正当化行为人在客观上挽救了优越法益、实现了法律所鼓励的结果，既无结果无价值，便应直接宣告无罪。
+    scholars: [zhang-mingkai, robinson]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-formal-material
+    answer: formal
+    derivation:
+      - 罪刑法定原则通过成文构成要件向全社会确立清晰的行为预期，任何突破条文字面可能文义的实质入罪都会破坏法规范的安定性。
+      - 在实质解释与形式边界发生张力时，形式文义天花板构成绝不可退让的法治国红线。
+    scholars: [chen-xingliang, jakobs]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-free-will
+    answer: soft
+    derivation:
+      - 现代规范责任论并不要求在形而上学层面证明脱离一切因果律的绝对自由意志，而只需以社会交往中通常理性人具备「规范响应能力（他行为可能性）」作为前提。
+      - 这种相容论（软决定论）立场既尊重现代脑科学经验认识，又稳固守住了罪责非难的规范根基。
+    scholars: [roxin, hart]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-school
+    answer: act
+    derivation:
+      - 罪责刑法坚持以行为人实际实施的具体违法行为作为定罪量刑起点（行为刑法），严禁仅因行为人性格孤僻、前科累累或具抽象人身危险性就施加刑罚。
+      - 行为人的个人悔悟与矫治需求只能在行为责任所框定的刑罚上限内部作为预防因素考量。
+    scholars: [jescheck, roxin]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-negative-elements
+    answer: no
+    derivation:
+      - 消极构成要件要素理论将违法阻却事由直接压入构成要件，抹平了「自始与刑法无关的日常举动」与「侵害法益但例外获法秩序允许的防卫避险」之间的重大规范层级差异。
+      - 保持构成要件符合性与违法性两阶分立，更利于精准区分事实错误与容许构成要件错误。
+    scholars: [jescheck, welzel]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-cl-voluntary-act
+    answer: no-liability
+    derivation:
+      - 梦游、癫痫大发作或突遭蜂群蜇刺引发的纯生理反射欠缺人类意识对躯体动作的支配可能性，自始不构成刑法意义上的「行为」。
+      - 在行为人事前并无明知发病风险仍执意驾车等先期过错时，应直接否定实行行为而宣告无罪。
+    scholars: [hart, dressler]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-causation-test
+    answer: adequacy
+    derivation:
+      - 传统相当因果关系说以一般社会生活经验中的通常发生概率过滤条件公式的无限溯及，既克服了条件说过度扩张的弊端，又避免客观归责标准过于抽象灵活而削弱罪刑法定可预测性。
+      - 在常规结果犯案件中，以经验相当性划定因果边界具有较高的司法操作安定性。
+    scholars: [otsuka, chen-xingliang]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-adequacy-basis
+    answer: objective
+    derivation:
+      - 评估风险创设与因果进程是否符合规范归责条件，不能受限于行为人当时狭隘的个人无知，而应立于客观理性观察者视角并结合行为人持有的特别认知进行全面判断。
+      - 客观基准确保了同样危险的外部举动在法益风险评价上获得统一尺度。
+    scholars: [roxin, hirano]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-epidemiological
+    answer: no
+    derivation:
+      - 刑事诉讼严守排除合理怀疑与存疑有利于被告原则，流行病学群体统计高度相关并不等同于具体被害人发病必然由该单一污染源引起。
+      - 若在缺乏自然法则机理确证的情况下径以疫学统计定罪，存在把民事侵权举证倒置不当引入重罪刑法的严重风险。
+    scholars: [puppe]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-omission-equivalence
+    answer: equivalence
+    derivation:
+      - 不真正不作为犯并非所有道义上见危不救都能直接套用作为犯法条，而须以行为人居于特定法益保护或危险源管辖的「保证人地位」且不作为对法益的支配与积极作为等价为前提。
+      - 德国刑法第 13 条明确写入作为等价性条款，正是为了在处罚漏洞与罪刑法定之间筑牢教义屏障。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-prior-conduct
+    answer: unlawful-only
+    derivation:
+      - 先前行为产生救助保证人义务的规范根据在于行为人先前创设了法不容许的异常风险，从而对由此引发的危险外溢负有排他性消除管辖。
+      - 倘若先前行为完全合法（如正当防卫击伤行凶者或遵守交规行驶被醉酒者撞上），强加保证人救助义务将不当扭曲自由行动的规范边界。
+    scholars: [jakobs, roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-cl-omission
+    answer: no-general
+    derivation:
+      - 普通法历来将刑事责任严格锚定于积极侵害行为与法定特殊照护义务，反对把纯粹路人未主动施救的道德冷漠一律犯罪化。
+      - 仅当行为人基于法定身份、契约接管或先行制造危险形成排他性法益依赖时，不作为才具有值得动用刑罚的法益侵害性。
+    scholars: [ashworth, feinberg]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-intent-essence
+    answer: volition
+    derivation:
+      - 故意之所以在刑罚轻重上远重于过失，根本在于行为人不仅在理智上预见到危险，而且在意志上作出了「宁可牺牲法益也要推行自身计划」的敌对法规范决断。
+      - 唯有包含意志因素（容认或追求）的故意概念，才能精准将未必故意与轻信避免的有认识过失区分开来。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-cl-intention
+    answer: virtual-certainty
+    derivation:
+      - 在英国 R v Woollin 等判例确立的斜故意（oblique intention）框架下，当行为人明知死亡或重伤是其行为在客观上几乎必然发生的后果（实质确定性）仍执意行动，其罪责可非难性与直接追求死亡已无实质高下之分。
+      - 将实质确定性作为认定间接意图的严格门槛，既涵盖放火骗保炸飞机等极端恶行，又防止将普通冒险轻率混同于谋杀故意。
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-cl-recklessness
+    answer: subjective
+    derivation:
+      - 责任主义要求行为人仅对自身能够认识并规避的风险承担主观重罪非难；把根本未曾意识到危险的未成年人或疏忽者按客观轻率（Caldwell 标准）定性为纵火重罪，实质上滑向了客观归罪。
+      - 英国上议院 R v G 案全面回归主观轻率标准，完美契合现代规范罪责原理。
+    scholars: [ashworth, simester]
+    needsSource: true
+
+  - theory: norm-violation
+    question: q-unity
+    answer: strict
+    derivation:
+      - 法律规范体系作为统一的行为指引整体，不应就同一事实向公民发出相互矛盾的命令（民法禁止而刑法允许，或反之）。
+      - 坚守违法一元论基调并在可罚违法性层面精细把握出罪尺度，有助于维护整体法秩序的内在融贯与权威。
+    scholars: [jakobs, binding]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-excessive-defense
+    answer: ex-ante
+    derivation:
+      - 审查防卫手段是否必要且未明显超过限度，必须还原至不法侵害正在发生的瞬间，评估一般防卫人在紧迫恐惧中能够识别的现实危险与有效制止手段。
+      - 严禁以事后法医鉴定结论和上帝视角苛求防卫人精确控制打击力度，方能真正贯彻「法不能向不法让步」。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-cl-belief
+    answer: reasonable
+    derivation:
+      - 在致人死亡的假想防卫案件中，要求防卫误判具备「客观合理根据（reasonable belief）」才能完全免责，既能保护合理惊恐下的无辜防卫人，又能防止极度偏执或鲁莽开枪者借「我真诚相信」毫无代价脱罪。
+      - 对诚实但不合理的误判通过过失杀人或不完全防卫减轻处罚，最为契合罪责均衡原则。
+    scholars: [dressler, fletcher]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-necessity-nature
+    answer: differentiated
+    derivation:
+      - 紧急避险二分说清晰分离了两类性质截然不同的危机应对：以小利换大利（保护显著优越法益）在违法性阶层即属法秩序认可的正当化行为（他人负忍受义务）。
+      - 而在生命对生命的绝境避险中，行为虽仍属违法（被害人有权防卫），但在答责阶层因欠缺期待可能与预防必要性而免除刑罚。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-culp-essence
+    answer: normative
+    derivation:
+      - 二元不法论将故意与过失移入不法构成要件后，有责性阶层彻底净化为以「规范可非难性（他行为可能性）」为核心的评价阶层。
+      - 责任能力、违法性认识可能性与期待可能性共同构成规范责任论的三根支柱。
+    scholars: [welzel, jescheck]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-reliance-on-advice
+    answer: excused
+    derivation:
+      - 在专业性极强的金融、税务、环保等行政法定犯领域，普通公民即便尽最大谨慎亦难以独立把握繁复的部门规章边界。
+      - 当行为人如实披露全部事实并合理信赖权威主管机关书面答复或独立专业律师审慎意见时，其禁止错误具有不可避免性，理应阻却罪责。
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-alic-model
+    answer: tatbestand
+    derivation:
+      - 责任主义铁律要求实行行为与责任能力同时存在，不允许脱离成文法明文授权创设「无责任能力仍直接追责」的例外模型。
+      - 将行为人明知醉后必将行凶却故意灌酒的「原因设定行为」本身界定为启动法益侵害风险的实行行为（构成要件模型），既严格守住罪刑法定又堵住借酒杀人漏洞。
+    scholars: [roxin, zhang-mingkai]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-intoxication
+    answer: alic
+    derivation:
+      - 对自愿醉酒后陷入无责任能力并犯罪者，既不能无视责任能力缺失一概强行归责，也不能放任「先灌醉自己再杀人」的恶性规避行为。
+      - 以原因自由行为理论精准追溯饮酒原因阶段的故意或过失，并在难以证明原因阶段针对具体结果之罪过时辅以类似德国 §323a 的完全醉酒罪，最契合责任主义。
+    scholars: [jescheck, zhang-mingkai]
+    needsSource: true
+
+  - theory: functional-culp
+    question: q-insanity-method
+    answer: mixed
+    derivation:
+      - 现代刑事责任能力鉴定普遍采「生物学（医学精神障碍前提）＋心理学（行为时辨认或控制能力丧失）」双层混合标准。
+      - 仅凭精神病诊断不能自动免责，仅凭一时情绪冲动也不能假借无控制能力脱罪，唯有二者兼备且具因果关联方阻却罪责。
+    scholars: [roxin, jescheck]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-insanity-test
+    answer: mpc
+    derivation:
+      - 传统 M'Naghten 规则仅看认知缺陷（是否知道行为性质与对错），忽视了部分严重精神疾病患者虽在理智上知道杀人不对却因病态妄想彻底丧失意志控制能力的临床现实。
+      - 美国《模范刑法典》（MPC §4.01）兼具认知障碍与实质意志控制障碍双分支，更准确反映道义可非难性的真实边界。
+    scholars: [wechsler, dressler]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-statutory-mens-rea
+    answer: presume
+    derivation:
+      - 现代法治国刑法以罪责主义为基石，只要立法条文对某罪的主观要件未作明文排除，司法机关就必须首先推定该罪要求故意或至少过失犯意。
+      - 严守犯意推定原则（如英国 Sweet v Parsley 与美国 Morissette 案）是防止普通公民因毫无过错的意外陷入刑事污名的最后防线。
+    scholars: [ashworth, dressler]
+    needsSource: true
+
+  - theory: objective-imputation
+    question: q-premature-realization
+    answer: attempt-plus-negligence
+    derivation:
+      - 在氯仿迷晕准备后续抛海却在第一阶段即意外致死的「构成要件提前实现」案中，若行为人在喂氯仿阶段尚处于准备而非实行杀人着手阶段，则死亡结果早于杀人实行行为发生。
+      - 依客观归责与行为责任同时存在原则，应认定为故意杀人预备／未遂与过失致人死亡的想象竞合，避免强行拟制故意既遂。
+    scholars: [roxin]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-cl-attempt-actus
+    answer: more-than-preparatory
+    derivation:
+      - 未遂犯的实行着手必须在「法益已进入紧迫危险」与「保障行为人悬崖勒马的自由空间」之间划出清晰红线。
+      - 英国「超出单纯预备」标准与德日「直接开始实现构成要件」高度契合，既避免美国实质步骤标准把过早预备一律拉入重罪未遂，又防止机械等到扣动扳机最后一毫秒才允许警方干预。
+    scholars: [ashworth, roxin]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-voluntariness
+    answer: frank
+    derivation:
+      - 弗兰克公式（「能达目的而不欲」为中止，「欲达目的而不能」为未遂）以简洁清晰的经验心理结构作为自动性判断的基准起点。
+      - 在此基础上结合一般社会理性规范审查外部障碍是否达到足以迫使通常人停手的心理强制强度，能精准界分真中止与伪中止。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: retributivism
+    question: q-cl-abandonment
+    answer: recognized
+    derivation:
+      - 当未遂行为人出于完全自主的内心悔悟彻底放弃犯罪计划，既证明其主观恶性与法规范敌意大幅消退，又在现实中保护了潜在被害人免遭实质损害。
+      - 英国普通法僵化拒绝承认自愿放弃抗辩，既违背罪责相当性，也丧失了诱导犯罪人及时收手的重大刑事政策激励。
+    scholars: [ashworth, dressler]
+    needsSource: true
+
+  - theory: causal-complicity
+    question: q-perpetrator-criterion
+    answer: important-role
+    derivation:
+      - 实质客观说与重要作用说主张综合考量参与者在犯罪计划制定、关键工具提供、现场实行分工与赃物控制中的实质贡献度划分正犯与共犯。
+      - 该立场在吸收犯罪支配理论精华的同时，更贴合东亚及中国刑法主犯、从犯量刑分工的司法实践。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: normative-culp
+    question: q-cl-joint-enterprise
+    answer: intention
+    derivation:
+      - 仅凭从犯「预见到」同伙可能在斗殴中突然掏刀杀人就一律按谋杀罪判处终身监禁（旧 Chan Wing-Siu 规则），严重混淆了「过失预见」与「故意协助杀人」之间的罪责鸿沟。
+      - 英国最高法院 R v Jogee [2016] 案废除寄生从属性并回归「意图协助或鼓励主犯实施重罪」标准，彻底挽救了普通法共犯的责任主义底线。
+    scholars: [simester, ashworth]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-theft-rechtsgut
+    answer: intermediate
+    derivation:
+      - 盗窃罪保护法益既不能僵化死守民法本权（否则无法禁止物主暴力窃回已被司法扣押或合法留置的财物），也不能极端奉行纯粹事实占有（否则小偷刚偷走财物被失主立刻夺回竟也成盗窃）。
+      - 采平稳占有／合理依据占有说（中间说），将盗窃罪保护对象界定为所有权以及对抗所有权人的合法或合理平稳占有，最为契合实质正义。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-self-help-recovery
+    answer: not-theft
+    derivation:
+      - 物主采取平和方式悄悄取回被盗贼窃走或被他人毫无合法占有依据强行扣留的自有财物，对方对该物根本不享有值得刑法对抗所有权人加以保护的法益。
+      - 在未造成人身伤害或扰乱公共秩序前提下，不具备盗窃罪的实质法益侵害性，应宣告无罪。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-fraud-property
+    answer: economic
+    derivation:
+      - 诈骗罪保护具有客观市场交换价值的现实经济财产，而非抽象的民法债权名义。
+      - 采经济财产说可及时覆盖对无有效民法凭证却具现实经济价值的事实占有与数字资产的欺骗转移，防止形成明显的财产法益保护漏洞。
+    scholars: [zhang-mingkai, hirano]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-corp-model
+    answer: organizational
+    derivation:
+      - 组织体责任论超越了古老的「雇主无过错替代责任」与过于狭隘的「董事会同一视原则」，直击现代公司治理结构缺陷。
+      - 只要企业内部合规管理、风险预警与监督机制存在系统性失灵导致业务犯罪发生，企业本身即具备独立的组织体不法与罪责。
+    scholars: [li-hong, zhou-guangquan]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-successive-time
+    answer: until-completion
+    derivation:
+      - 犯罪实行行为在构成要件全部要素实现（既遂）之时即已完结；既遂之后才介入协助搬运、藏匿或销赃的，已无法参与构成要件本身的实行进程。
+      - 将承继共犯的介入上限严守在既遂时点，能够清晰切割前罪共犯与事后掩饰隐瞒犯罪所得罪的法定界限。
+    scholars: [roxin, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-objective
+    question: q-successive-nature
+    answer: partial
+    derivation:
+      - 后行为人在先行为人已经完成暴力殴打或重伤之后才中途加入取财，其本人从未实施亦未促使先前的暴力压制行为。
+      - 严守个人行为责任与因果限制原则，后行为人仅就自己中途加入之后所参与实现的法益侵害部分承担责任，不得溯及承继先前已既成的暴行加重结果。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-successive-liability
+    answer: no
+    derivation:
+      - 基于结果无价值与因果共犯论，任何共犯人对结果的归责都必须以其参与行为与该结果之间存在物理或心理因果性为铁律。
+      - 既然先行为造成的伤害或既遂结果在后行为人到场之前即已客观发生，后行为人绝不可能在时间上倒流对其施加因果影响，故必须坚决否定对先行为加重结果的责任。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-status-complicity
+    answer: by-perpetrator
+    derivation:
+      - 在真正身份犯（如贪污罪、受贿罪）中，不法核心系于国家工作人员违背职务廉洁性并滥用公权力支配公共财物或职务行为。
+      - 无身份者教唆或协助国家工作人员利用职务便利犯罪的，从属于有身份正犯的实行不法结构，应依正犯身份罪名统一定罪并按从犯量刑。
+    scholars: [zhou-guangquan, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-mixed-status-embezzlement
+    answer: by-principal
+    derivation:
+      - 当国家工作人员与公司普通职员内外勾结共同利用各自职务便利侵吞混合所有制单位财产时，须识别整个共同犯罪中占据核心支配地位的主犯身份。
+      - 遵循最高法司法解释确立的「主犯决定说」，以主要实行支配者的职务身份统一定性共同犯罪罪名，既兼顾整体评价又防止同案定性割裂。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true

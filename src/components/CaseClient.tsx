@@ -114,6 +114,7 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
   const [stage, setStage] = useState<Stage>("input");
   const [presetCat, setPresetCat] = useState<CasePresetCat>("all");
   const [presetQuery, setPresetQuery] = useState("");
+  const [presetExpanded, setPresetExpanded] = useState(false);
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -263,7 +264,10 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
                       type="button"
                       role="tab"
                       aria-selected={active}
-                      onClick={() => setPresetCat(cat.id)}
+                      onClick={() => {
+                        setPresetCat(cat.id);
+                        setPresetExpanded(false);
+                      }}
                       className={`inline-flex items-center rounded-full px-3 py-1 transition-colors ${active ? "pill-active" : "text-ink-2 hover:text-ink"}`}
                     >
                       <span>{cat.label}</span>
@@ -338,9 +342,13 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
                     </span>
                   );
                 }
+                const showAll = presetExpanded || q.length > 0;
+                const INITIAL_LIMIT = 10;
+                const shownDemos = showAll ? visibleDemos : visibleDemos.slice(0, INITIAL_LIMIT);
+                const hiddenCount = visibleDemos.length - shownDemos.length;
                 return (
                   <div className="flex w-full flex-wrap items-center gap-1.5 text-xs text-ink-3">
-                    {visibleDemos.map((d) => (
+                    {shownDemos.map((d) => (
                       <button
                         key={d.id}
                         type="button"
@@ -362,6 +370,24 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
                         {d.title}
                       </button>
                     ))}
+                    {hiddenCount > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => setPresetExpanded(true)}
+                        className="rounded-full border border-border-2 bg-surface-2/80 px-3 py-1 font-medium text-ink transition-colors hover:bg-surface-2"
+                      >
+                        展开全部 {visibleDemos.length} 案（+{hiddenCount}）
+                      </button>
+                    )}
+                    {presetExpanded && !q && visibleDemos.length > INITIAL_LIMIT && (
+                      <button
+                        type="button"
+                        onClick={() => setPresetExpanded(false)}
+                        className="rounded-full border border-border px-3 py-1 text-ink-3 transition-colors hover:text-ink"
+                      >
+                        收起列表
+                      </button>
+                    )}
                   </div>
                 );
               })()}
