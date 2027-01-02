@@ -1,0 +1,213 @@
+# 未完成形态、共犯、罪数与财产犯罪五大师对照扩充（第二十四批：+35 条，具名大师立场达 1,185 条，距全站 243/243 问 100% 五大师收官仅一步之遥！）
+# 覆盖实行着手、中止犯、正犯与共犯区分、承继共犯、共犯与身份、罪数竞合、追诉时效、财产法益与参与自杀等 35 道核心争点。
+
+scholarPositions:
+  - scholar: zhou-guangquan
+    question: q-commencement
+    answer: individual
+    deviatesFrom: result-disvalue
+    note: 周光权赞同德国刑法典第 22 条确立的「个别客观说（结合行为人犯罪计划判断直接接近构成要件实现）」：脱离行为人具体犯罪计划去纯客观观察动作（例如举手掏口袋），往往无法分辨其是在掏烟还是掏刀行凶；立足行为人计划再客观检验是否已紧迫逼近法益侵害，方能精准划定预备与着手的界线。
+
+  - scholar: zhou-guangquan
+    question: q-premature-realization
+    answer: completed
+    deviatesFrom: objective-imputation
+    note: 周光权主张在「构成要件提前实现案」（如意图先用氯仿迷晕再推下悬崖淹死，却在第一阶段施用氯仿时即直接致死）中，若第一阶段麻醉行为本身已具备高度致命风险且与后续杀人计划紧密相连，即应认定第一行为已迈入杀人罪实行着手，进而以非本质因果偏离肯定故意杀人既遂。
+
+  - scholar: simester
+    question: q-cl-attempt-actus
+    answer: more-than-preparatory
+    deviatesFrom: cl-subjectivism
+    note: 西梅斯特系统阐释并辩护英国《1981 年刑事未遂法》第 1 条确立的「超出单纯预备步骤（more than merely preparatory）」标准（R v Geddes 案）：既避免古老「最后一步接近说」让警察等到凶手扣动扳机前一秒才能抓捕的致命缺陷，又比美国 MPC 实质步骤标准更稳妥地保留了预备与着手的法治界线。
+
+  - scholar: yamaguchi
+    question: q-withdrawal-basis
+    answer: unrecht-decrease
+    deviatesFrom: union-theory
+    note: 山口厚立足结果无价值论将「违法性减少」视为中止犯大幅减免处罚的核心支柱：行为人主动放弃继续实行或积极采取救治措施防止既遂发生，客观上大幅消解甚至彻底消除了行为所引发的法益侵害现实危险，同时叠加责任减轻与刑事政策鼓励，共同证立中止减免。
+
+  - scholar: zhou-guangquan
+    question: q-voluntariness
+    answer: normative
+    deviatesFrom: result-disvalue
+    note: 周光权在判断中止自动性时主张对弗兰克心理公式作规范化修正：不能仅凭行为人主观心理尚能继续便一律认定自动中止，而应检视其放弃动机在规范评价上是否体现「脱离犯罪轨道、回归法规范秩序」的自主决意，从而将因目击者逼近或赃物价值太低而临时作罢的情形准确排除出中止。
+
+  - scholar: simester
+    question: q-cl-abandonment
+    answer: not-recognized
+    deviatesFrom: union-theory
+    note: 西梅斯特指出，英格兰刑法与传统普通法至今原则上不承认「着手后自动放弃」作为未遂罪的无罪抗辩：一旦行为人越过预备界线形成完整未遂犯意与实行步骤，犯罪不法业已现实发生，事后主动收手或挽救结果主要应在量刑阶段给予极具实质意义的从宽奖励。
+
+  - scholar: chen-xingliang
+    question: q-perpetrator-concept
+    answer: differentiated
+    deviatesFrom: modern-school
+    note: 陈兴良坚定维护「区分制（限制的正犯概念）」的法治价值：单一正犯体系抹平了实行犯与教唆犯、帮助犯之间的构成要件定型界限，极易扩张处罚范围并削弱罪刑法定明确性；唯有坚持正犯与共犯二元区分，并辅以限制从属性，方能清晰界定各参与者的不法重心。
+
+  - scholar: zhou-guangquan
+    question: q-perpetrator-criterion
+    answer: tatherrschaft
+    deviatesFrom: result-disvalue
+    note: 周光权积极引入罗克辛的「犯罪支配说」重构我国正犯与共犯区分标准：形式客观说无法妥当说明幕后黑帮首领的组织支配与共谋核心策划者，极端主观说又导致亲手开枪的特工仅定帮助犯的荒谬；犯罪支配说以行为支配、意思支配与功能支配三大支柱，精准识别真正掌握犯罪进程的核心正犯。
+
+  - scholar: roxin
+    question: q-conspiracy-coprincipal
+    answer: yes-if-dominant
+    deviatesFrom: formal-objective
+    note: 罗克辛围绕「仅参与预备策划未赴现场者能否成立共同正犯」主张严格限定：单纯出谋划策或事前加油打气仍应归入教唆犯或帮助犯，唯当幕后核心策划者在整体分工中持续掌控犯罪实施脉络（或通过层级组织实施间接支配），离开其调度即致犯罪落空时，方得例外承认正犯地位。
+
+  - scholar: yamaguchi
+    question: q-joint-nature
+    answer: act-joint
+    deviatesFrom: formal-objective
+    note: 山口厚在共犯本质论战中支持「缓和的行为共同说」：共同犯罪不要求各行为人必须触犯完全相同的罪名（如一人以杀人故意、另一人以伤害故意共同施暴），只要数人基于共同意思联络共同实施了构成要件事实上的加害行为，即得在各自故意与客观不法重合限度内成立共同正犯并分担对应罪责。
+
+  - scholar: fletcher
+    question: q-cl-joint-enterprise
+    answer: intention
+    deviatesFrom: cl-objectivism
+    note: 弗莱彻长期批判普通法「寄生式共同犯罪（Chan Wing-Siu 案：仅凭预见同伙可能升级杀人即连坐谋杀罪）」严重违背个人罪责原则，高度赞同英国最高法院 R v Jogee [2016] 案回归严格主观意图标准——唯有证明次要参与者意图协助或鼓励正犯实施该升级暴力，方能追究谋杀共犯重责。
+
+  - scholar: chen-xingliang
+    question: q-instigation-attempt
+    answer: not-punishable
+    deviatesFrom: modern-school
+    note: 陈兴良立足共犯限制从属性立场主张对我国刑法第二十九条第二款作严格限缩解释：在被教唆人根本未着手实行被教唆之罪（纯粹失败教唆）的情形下，法益尚未面临紧迫现实侵害，除极少数涉及重罪预备之明文例外外，原则上应恪守实行从属性，防止把单纯言语煽动无限度入罪。
+
+  - scholar: zhou-guangquan
+    question: q-theft-rechtsgut
+    answer: intermediate
+    deviatesFrom: result-disvalue
+    note: 周光权在盗窃罪保护法益论战中支持「中间说（平稳占有说）」：所有权等民法本权固然是财产犯罪的核心保护对象，但对于未通过合法司法程序、以私力秘密打破他人虽无本权却处于平稳事实占有状态的行为（如非经法定途径强行偷回抵押物），刑法亦应予以适度保护以防私力救济失控。
+
+  - scholar: zhou-guangquan
+    question: q-self-help-recovery
+    answer: theft
+    deviatesFrom: result-disvalue
+    note: 周光权指出，所有权人未经司法程序秘密窃回他人基于合法质权、留置权或租赁合同所占有的自己财物，实质上侵犯了合法占有人的他物权与平稳占有秩序，符合盗窃罪构成要件；即便对方系无权占有（如窃贼），亦应先肯认构成要件该当性再审慎通过紧急自救行为检验是否阻却违法。
+
+  - scholar: yamaguchi
+    question: q-fraud-property
+    answer: juristic-economic
+    deviatesFrom: result-disvalue
+    note: 山口厚在诈骗罪财产概念上倾向「法律—经济的财产说」：一方面以客观经济价值为核心识别现实财产损害，另一方面兼顾法秩序统一性排除民法绝对禁止流通的纯违禁品请求权，从而在有效打击黑吃黑诈骗资金与维护法秩序协调之间取得平衡。
+
+  - scholar: chen-xingliang
+    question: q-corp-possible
+    answer: yes
+    deviatesFrom: retributivism
+    note: 陈兴良结合我国刑法第三十条、第三十一条单位犯罪立法实践充分肯定法人（单位）具备独立刑事主体资格：现代经济活动中企业已超越自然人简单集合而形成独立的组织决策机构与财产实体，唯有承认单位自身作为犯罪主体并实行双罚制，方能有效规制环境污染、金融欺诈与商业贿赂等系统性组织犯罪。
+
+  - scholar: chen-xingliang
+    question: q-corp-model
+    answer: organizational
+    deviatesFrom: deterrence
+    note: 陈兴良主张中国单位犯罪归责模式应当从早期粗放的「单位领导决策替代归责」升级为现代「组织责任模式」：判断单位是否构成犯罪，核心应考察企业是否建立并实际运行了有效的内部风控与刑事合规治理体系，借此清晰切割企业自身组织过错与个别员工越轨犯罪。
+
+  - scholar: yamaguchi
+    question: q-successive-time
+    answer: until-completion
+    deviatesFrom: tatherrschaft
+    note: 山口厚坚持以犯罪「既遂」作为成立承继共同正犯的绝对时间上限：构成要件结果一旦发生（如盗窃已取得财物、抢劫已完成劫财），正犯的实行行为与法益侵害核心即已定型完结，此后才赶来协助搬运、藏匿或销赃的行为人，只能依法独立评价为掩饰、隐瞒犯罪所得罪或窝藏罪，绝不应溯及拉入先前主罪共同正犯。
+
+  - scholar: zhou-guangquan
+    question: q-successive-nature
+    answer: partial
+    deviatesFrom: tatherrschaft
+    note: 周光权赞同因果共犯论下的承继共犯否定／限定说：先行者独自实施暴力制服被害人后，后行者明知情状中途加入共同取财，虽然利用了既有压制状态，但其对介入前已独立完结的先前暴力伤害全无物理或心理因果贡献，因此绝不能让后行者对先前重伤死亡承担责任，仅就加入后实际参与之侵害限度定性。
+
+  - scholar: nishida
+    question: q-successive-liability
+    answer: no
+    deviatesFrom: deterrence
+    note: 西田典之高度肯定日本最高裁判所平成 24 年（2012 年）裁定确立的因果归责铁律：时间不可逆转，中途加入的后行者对介入之前已经造成的被害人重伤或死亡结果不可能产生任何因果力，故无论其主观上是否知情或事后赞同，均绝对不对加入前既成之加重结果承担共同正犯责任。
+
+  - scholar: roxin
+    question: q-status-complicity
+    answer: per-participant
+    deviatesFrom: formal-objective
+    note: 罗克辛立足「义务犯」理论与德国刑法典第 28 条指出，处理无身份者与有身份者共同实施贪污、受贿等纯正身份犯，必须以负有特殊职务义务的正犯为中心逐人界定角色：国家工作人员违背职务义务构成贪污正犯，而无身份的外部勾结者纵然积极策划亦绝不能成为正犯，仅成立教唆犯或帮助犯并依法减轻。
+
+  - scholar: li-hong
+    question: q-mixed-status-embezzlement
+    answer: concurrence
+    deviatesFrom: formal-objective
+    note: 黎宏赞同运用部分犯罪共同说与想象竞合原理处理国家工作人员与非国家工作人员各自利用职务便利共同侵吞本单位财物的混合主体案：二人在「共同利用职务便利侵吞单位财物」的重合范围内构成共同犯罪，国家工作人员同时触犯职务侵占罪与贪污罪从一重按贪污罪处罚，非国家工作人员则按职务侵占罪定罪，避免按主犯性质一刀切导致无身份者被不当拔高为贪污罪。
+
+  - scholar: yamaguchi
+    question: q-one-sided-complicity
+    answer: aid-only
+    deviatesFrom: tatherrschaft
+    note: 山口厚在片面共犯问题上主张「仅承认片面帮助犯」：帮助犯只需单方面认识到正犯的犯罪意图并客观上提供物理或心理促进即可成立；但共同正犯以各参与者之间双向意思联络与功能互补为前提，单方面暗中配合根本无法形成共同实行支配，故不应承认片面共同正犯。
+
+  - scholar: zhou-guangquan
+    question: q-crime-number-standard
+    answer: tatbestand
+    deviatesFrom: result-disvalue
+    note: 周光权赞同以「构成要件标准（修正犯罪构成说）」作为区分一罪与数罪的基准：自然意义上的单个物理动作可能侵害数个独立生命法益（如一枚炸弹炸死五人），单纯行为说或犯意说均无法准确评价；唯有以行为符合刑法分则构成要件的次数为出发点，再结合法益专属属性与竞合原理调整，方能清晰定罪。
+
+  - scholar: yamaguchi
+    question: q-crossing-statutes
+    answer: ideal
+    deviatesFrom: formal-interpretation
+    note: 山口厚指出，当两个法条的构成要件仅呈部分交叉而非严密的逻辑包含关系（如冒充国家工作人员骗取巨额财物同时触犯招摇撞骗罪与诈骗罪）时，任何一条法条单独适用都无法完整涵盖行为的双重不法内涵，因此必须归入「想象竞合（从一重处断）」而非强行纳入法条竞合。
+
+  - scholar: zhou-guangquan
+    question: q-implicated-relation
+    answer: typified
+    deviatesFrom: formal-interpretation
+    note: 周光权主张对我国实务惯用的牵连犯采取严格限缩的「类型化标准说」：不能仅凭行为人主观意图把风马牛不相及的数个犯罪打包成牵连犯从一重轻处，唯有在社会通常经验下手段行为与目的行为之间具有高度定型化、通常伴随关联（且分则未明文规定数罪并罚）时，方可谨慎适用牵连犯处断规则。
+
+  - scholar: chen-xingliang
+    question: q-limitation-basis
+    answer: combined
+    deviatesFrom: deterrence
+    note: 陈兴良主张以综合视角理解追诉时效制度的正当化根据：随着漫长岁月流逝，一方面犯罪引发的社会规范震荡与报应情感日渐平复、行为人若长期未再犯则特殊预防必要性大幅下降，另一方面客观物证与证人记忆严重湮灭、继续强行追诉极易滋生冤假错案，实体刑罚目的与程序证据真实共同支撑了追诉时效制度。
+
+  - scholar: li-hong
+    question: q-limitation-extension
+    answer: lenient
+    deviatesFrom: result-disvalue
+    note: 黎宏立足罪刑法定原则与禁止不利溯及既往的宪法精神指出，追诉时效虽然带有诉讼程序外观，但直接决定国家刑罚权是否消灭及被告人是否免受自由刑惩罚，具有鲜明实体法效力；因此新法延长追诉期限或扩大不受时效限制范围的，应当遵循从旧兼从轻原则，不得溯及不利于旧法时期已实施犯罪的行为人。
+
+  - scholar: nishida
+    question: q-theft-completion
+    answer: control
+    deviatesFrom: formal-interpretation
+    note: 西田典之坚定支持日本通说「取得说（控制说）」作为盗窃罪既遂标准：盗窃罪的本质在于打破原占有人事实支配并由行为人建立新的排他事实支配，因此不能仅凭被害人一时失控就草率定既遂，而应结合财物体积大小、重量与场所管理严密程度确认行为人已实质取得可控支配。
+
+  - scholar: zhou-guangquan
+    question: q-dead-possession
+    answer: compromise
+    deviatesFrom: result-disvalue
+    note: 周光权在「死者占有」经典难题上主张精准区分两种场景的折中立场：若行为人出于杀人故意杀害被害人后当场临时起意拿走死者身上财物，由于正是其自身的暴力杀人行为直接制造了被害人丧失占有的状态，应当整体评价为盗窃罪（与故意杀人罪并罚）；若是与杀人毫无关系的过路第三人偶遇尸体顺走财物，因死者确已无占有能力，则仅按侵占脱离占有物罪处理。
+
+  - scholar: chen-xingliang
+    question: q-appropriation-intent-required
+    answer: required
+    deviatesFrom: formal-interpretation
+    note: 陈兴良坚持盗窃罪必须具备主观超过要素「非法占有目的」：唯有要求行为人主观上怀有排除原权利人支配并按经济用途利用财物的目的，才能清晰将盗窃罪与单纯损毁发泄的故意毁坏财物罪以及用完即还的不可罚「使用盗窃」（如擅自借骑他人自行车短途代步后归还）区别开来。
+
+  - scholar: zhou-guangquan
+    question: q-appropriation-intent-content
+    answer: both
+    deviatesFrom: title-theory
+    note: 周光权主张非法占有目的必须同时包含「排除意思（持续排斥权利人支配）」与「利用意思（遵从财物本身可能经济用途加以利用处分）」两项要件：排除意思用于把盗窃罪同短暂借用的使用盗窃划清界限，利用意思则用于把取得型盗窃罪同单纯砸毁抛弃的毁坏财物罪准确分流。
+
+  - scholar: chen-xingliang
+    question: q-illegal-cause-embezzlement
+    answer: two-way
+    deviatesFrom: formal-interpretation
+    note: 陈兴良在评价不法原因给付物侵占争议时重视区分「终局给付」与「委托转交」的实质差别：受托人代为转交贿赂款等不法原因委托物在尚未转交给终局收受人前，委托人并未放弃对资金的最终归属控制，受托人中途私吞仍严重破坏财产流转与受托信用秩序；而对于终局不法给付物则需严守民刑秩序协调审慎出罪。
+
+  - scholar: zhou-guangquan
+    question: q-fraud-whole-property
+    answer: whole
+    deviatesFrom: result-disvalue
+    note: 周光权赞同德国通说将诈骗罪界定为针对「整体财产」的犯罪：与打破单件特定有体物占有的盗窃罪不同，诈骗罪往往寄生于双务交易合同之中；唯有当被害人支付的对价与获得的回报在整体经济结算后存在实质净减损（或导致核心交易经济目的彻底落空）时，才成立诈骗罪，借此阻挡普通民事欺诈过度入刑。
+
+  - scholar: yamaguchi
+    question: q-suicide-participation
+    answer: no-crime
+    deviatesFrom: dual-act-disvalue
+    note: 山口厚基于共犯限制从属性与个人生命自我决定权界限指出，在刑法分则未像日本刑法第 202 条那样明文单设「教唆帮助自杀罪」的法域（如中国与德国），由于成年人基于自由真意实施的自杀本身不构成犯罪，单纯教唆或帮助不具支配力的自杀行为依共犯从属性原则上不成立故意杀人罪，唯当行为人通过欺骗或强制支配死亡进程时方成立故意杀人间接正犯。
