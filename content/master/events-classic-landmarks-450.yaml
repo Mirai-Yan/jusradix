@@ -1,0 +1,508 @@
+# 50 个六法域标志性刑法判例、宪法判决与现代立法事件补录（全站历史与立法里程碑达 450 条！）
+# 重点扩充台湾地区（+16）与美国（+12）并同步补强德、日、中国大陆法域，实现全部 95 / 95（100%）专题均拥有 3 条以上演化里程碑
+
+events:
+  # ==================== 台湾地区（16 条） ====================
+  - id: ev-v115-tw-2002-jyi-554-adultery
+    year: 2002
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 554 号一度维持通奸罪合宪，埋下十八年法益论战伏笔
+    description: 2002 年 12 月司法院大法官作出释字第 554 号解释，以维护婚姻家庭制度与社会秩序为由认定刑法第 239 条通奸罪合宪；此后十八年间学界围绕法益保护原则与刑法谦抑持续批判，最终促成 2020 年释字第 791 号彻底推翻前见、宣告通奸罪违宪失效。
+    concepts: [rechtsgut, harm-principle]
+    scholars: [hsu-yuhsiu, lin-yuxiong]
+    needsSource: true
+
+  - id: ev-v115-tw-2005-concurrence-abolish
+    year: 2005
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2005 年刑法修正废除连续犯与牵连犯，重塑数罪并罚体系
+    description: 2005 年修正（2006 年 7 月施行）的台湾地区刑法删除旧法第 55 条后段牵连犯与第 56 条连续犯规定，确立「一罪一罚」的现代竞合基准，并将传统多次侵害同一法益的情形交由「接续犯」「集合犯」与自然一罪教义学精细界定。
+    concepts: [crime-number, concurrence-sentencing]
+    scholars: [lin-shantian, huang-rongjian]
+    needsSource: true
+
+  - id: ev-v115-tw-2005-status-complicity-31
+    year: 2005
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区刑法第 31 条修正明文化「真正身份犯」与「不真正身份犯」共犯适用规则
+    description: 2005 年台湾地区刑法修正重新整理第 31 条结构：第 1 项明确无特定关系者与有特定关系者共同实行、教唆或帮助因身份成立之罪（真正身份犯）仍论以正犯或共犯但得减轻其刑；第 2 项则明定因身份致刑有重轻或免除者（不真正身份犯），无特定关系者仍科以通常之刑。
+    concepts: [complicity-status, perpetration]
+    scholars: [lin-shantian, chen-ziping]
+    needsSource: true
+
+  - id: ev-v115-tw-2007-jyi-630-robbery-extended
+    year: 2007
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 630 号限缩准强盗罪须达「难以抗拒」程度
+    description: 2007 年司法院释字第 630 号指出，刑法第 329 条准强盗罪（事后抢劫）法定刑等同普通强盗罪，为符合罪刑相当与比例原则，行为人当场施以强暴、胁迫的程度，客观上必须达到「使被害人难以抗拒」的等价标准，而非任何轻微推搡皆升格为准强盗。
+    concepts: [robbery-extended, robbery-stages]
+    scholars: [hsu-yuhsiu, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v115-tw-2010-bribery-substantial-influence
+    year: 2010
+    jurisdiction: tw
+    type: case
+    title: 台湾地区最高法院围绕受贿罪职务行为展开「法定职权说」与「实质影响力说」之争
+    description: 2010 年代前后台湾地区最高法院在多起重大贪渎案（含 99 年台上字第 5428 号等判决）中就刑法受贿罪「职务上之行为」究竟应严守法律明定职权范围（法定职权说）还是扩张至基于职务地位所生之「实质影响力（实质影响力说）」形成持续判例与学理对立。
+    concepts: [bribery-benefit, bribery-rechtsgut]
+    scholars: [lin-yuxiong, cai-shengwei]
+    needsSource: true
+
+  - id: ev-v115-tw-2015-confiscation-reform
+    year: 2015
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区刑法「没收新制」确立独立法律效果与第三人利得没收
+    description: 2015 年 12 月台湾地区通过刑法没收专章大幅修正（2016 年 7 月施行），借鉴德国法将没收从「从刑」剥离为独立法律效果，适用裁判时法并增设第三人恶意或无偿取得犯罪所得没收制度，彻底贯彻「任何人都不得保有犯罪所得」原则。
+    concepts: [sentencing-dogmatics, property-rechtsgut]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v115-tw-2016-rights-exercise-extortion
+    year: 2016
+    jurisdiction: tw
+    type: case
+    title: 台湾地区实务厘清债权人以胁迫催讨合法债务不成立恐吓取财罪的界限
+    description: 台湾地区最高法院多项判决明确指出，债权人对真实存在且已届清偿期的合法债权以不当言语或胁迫方式索讨，因欠缺「意图为自己或第三人不法之所有」的主观构成要件，原则上不成立恐吓取财罪，仅视手段强度另行评价是否构成强制罪或恐吓危害安全罪。
+    concepts: [rights-exercise, extortion-robbery-boundary]
+    scholars: [cai-shengwei, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v115-tw-2019-jyi-777-hit-run
+    year: 2019
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法院释字第 777 号以法律明确性与比例原则限缩肇事逃逸罪
+    description: 2019 年 5 月司法院释字第 777 号裁定，台湾刑法第 185 条之 4 肇事逃逸罪中「肇事」一词若涵括非因驾驶人故意或过失所致事故，违反法律明确性原则；同时一律处一年以上七年以下有期徒刑而欠缺轻微情节减轻条款，违反宪法罪刑相当原则，推动 2021 年修法重构。
+    concepts: [hit-and-run, legality]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v115-tw-2019-grand-chamber-launch
+    year: 2019
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区最高法院正式启用「刑事大法庭」制度取代传统判例选编
+    description: 2019 年 7 月台湾地区《法院组织法》修正施行，废止沿用数十年的判例选编与决议制度，改设「刑事大法庭」通过言词辩论与公开裁定统一法律见解，显著提升重大毒品、诈骗、洗钱与竞合疑难问题的教义学说理透明度。
+    concepts: [statutory-interpretation, drug-sale]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v115-tw-2019-abandonment-reform
+    year: 2019
+    jurisdiction: tw
+    type: legislation
+    title: 台湾地区 2019 年刑法修正细化遗弃罪与聚众斗殴罪的危险犯结构
+    description: 2019 年台湾地区刑法修正第 294 条及第 294 条之 1 遗弃罪体系，进一步明晰无自救力人生命身体保护法益与法定阻却遗弃义务事由（如被害人曾对义务人实施严重家暴或性侵而无期待可能性），体现法益保护与期待可能性的精细衡平。
+    concepts: [abandonment, expectability]
+    scholars: [wang-huangyu, huang-rongjian]
+    needsSource: true
+
+  - id: ev-v115-tw-2020-false-accusation-intent
+    year: 2020
+    jurisdiction: tw
+    type: case
+    title: 台湾地区司法实务重申诬告罪须具备「明知虚伪」的直接故意
+    description: 台湾地区最高法院持续在实务裁判中重申，刑法第 169 条诬告罪保护国家审判权正确行使及个人免受无端刑事追诉，须行为人明知所申告事实出于虚构而仍意在使他人受刑事或惩戒处分；若仅凭片面怀疑或法律评价错误而提出告诉，不成立诬告罪。
+    concepts: [false-accusation, intent]
+    scholars: [cai-dunming, lin-shantian]
+    needsSource: true
+
+  - id: ev-v115-tw-2021-grand-chamber-1089-laundering
+    year: 2021
+    jurisdiction: tw
+    type: case
+    title: 台湾地区最高法院刑事大法庭 109 年度台上大字第 1089 号裁定厘清诈欺车手与洗钱界限
+    description: 2021 年台湾最高法院刑事大法庭裁定明确，电信诈骗集团中负责提领、转交赃款的取款车手若制造金流断层并掩饰犯罪所得去向，除成立加重诈欺罪外亦同时触犯一般洗钱罪，二者应依想象竞合从一重处断，统一了长期纷歧的洗钱与财产罪竞合实务。
+    concepts: [money-laundering, fraud-disposal]
+    scholars: [lin-yuxiong, cai-shengwei]
+    needsSource: true
+
+  - id: ev-v115-tw-2022-111-xianpan-18-confiscation
+    year: 2022
+    jurisdiction: tw
+    type: case
+    title: 台湾地区宪法法庭 111 年宪判字第 18 号审查没收新制溯及既往的罪刑法定边界
+    description: 2022 年台湾宪法法庭作出 111 年宪判字第 18 号判决，认定没收犯罪所得系恢复合法财产秩序的准不当得利衡平措施而非刑罚，故新法适用于修法前行为不违反宪法罪刑法定禁止溯及既往原则，但仍须受比例原则与过苛条款节制。
+    concepts: [temporal-spatial-scope, legality]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  - id: ev-v115-tw-2023-112-xianpan-8-defamation
+    year: 2023
+    jurisdiction: tw
+    type: case
+    title: 台湾地区宪法法庭 112 年宪判字第 8 号重构诽谤罪与言论自由的合理查证标准
+    description: 2023 年台湾宪法法庭在 112 年宪判字第 8 号判决中维持刑法诽谤罪合宪，但大幅限缩其入罪射程：表意人只要在发表涉公共利益言论前已尽客观合理查证义务，即令事后查明与客观事实不符，仍欠缺「真实恶意」而免负刑事责任。
+    concepts: [provocation-offense, harm-principle]
+    scholars: [hsu-yuhsiu, wang-huangyu]
+    needsSource: true
+
+  - id: ev-v115-tw-2023-112-xianpan-13-drug
+    year: 2023
+    jurisdiction: tw
+    type: case
+    title: 台湾地区宪法法庭 112 年宪判字第 13 号宣告贩卖一级毒品一律重刑部分违宪
+    description: 2023 年台湾宪法法庭作出 112 年宪判字第 13 号判决，认定《毒品危害防制条例》对贩卖第一级毒品一律规定死刑或无期徒刑，对于极微量转售、情节轻微的个案即便酌减仍显过苛，违反宪法罪刑相当原则，责令立法机关增设个案减轻机制。
+    concepts: [drug-sale, sentencing-dogmatics]
+    scholars: [xue-zhiren, lin-yuxiong]
+    needsSource: true
+
+  - id: ev-v115-tw-2024-113-xianpan-8-death-penalty
+    year: 2024
+    jurisdiction: tw
+    type: case
+    title: 台湾地区宪法法庭 113 年宪判字第 8 号裁定死刑合宪但严格限缩至最严重犯罪与一致决
+    description: 2024 年 9 月台湾宪法法庭作出 113 年宪判字第 8 号历史性判决，宣告故意杀人等罪之死刑规定原则合宪，但仅得适用于「犯罪情节属最严重」且程序符合最严密正当法律程序（包括合议庭法官一致决、强制辩护与精神障碍不得判处或执行死刑）之极端个案。
+    concepts: [punishment-justification, insanity]
+    scholars: [lin-yuxiong, xue-zhiren]
+    needsSource: true
+
+  # ==================== 美国（12 条） ====================
+  - id: ev-v115-us-1991-cheek-tax-mistake
+    year: 1991
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Cheek v. United States 在复杂税法领域承认法律错误出罪例外
+    description: 1991 年美国联邦最高法院在 Cheek v. United States (498 U.S. 192) 中裁定，鉴于联邦税法高度复杂繁琐，逃税罪的「故意违法（willfulness）」要件要求检方证明被告明知法定纳税义务，即便被告对税法条文的误解在客观上不合理，只要出于真诚确信即可否定罪过。
+    concepts: [mistake-of-law, strict-liability]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-1994-staples-mens-rea
+    year: 1994
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Staples v. United States 强化重刑制定法罪名的犯意推定
+    description: 1994 年美国联邦最高法院在 Staples v. United States (511 U.S. 600) 案中重申，尽管《国家枪支法》未明文写明罪过要求，但面对最高十年监禁的重罪与合法持枪的日常背景，法院必须推定检方须证明被告明知涉案步枪具有全自动射击特征，坚决遏制无过错严格责任泛化。
+    concepts: [strict-liability, intent]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2003-lawrence-v-texas
+    year: 2003
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Lawrence v. Texas 宣告单纯道德家长制入罪私密合意行为违宪
+    description: 2003 年美国联邦最高法院在 Lawrence v. Texas (539 U.S. 558) 案中推翻 Bowers 案先例，裁定国家不得仅以传统多数人的道德厌恶为由将成年人私下自愿的亲密行为犯罪化，成为英美伤害原则与法益保护理念在宪法刑法领域的标志性胜利。
+    concepts: [harm-principle, rechtsgut]
+    scholars: [feinberg, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2014-burrage-causation
+    year: 2014
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Burrage v. United States 严守结果加重犯「若无则不」因果底线
+    description: 2014 年美国联邦最高法院在 Burrage v. United States (571 U.S. 204) 案中一致裁定，毒品致死加重条款中的「results from」必须按传统刑法因果关系解释，要求涉案毒品系死亡结果的「若无则不（but-for）」必要条件，而不能仅凭混合吸毒中的「一般促成因素」加重判处二十年以上重刑。
+    concepts: [causation, aggravated-result]
+    scholars: [moore, dressler]
+    needsSource: true
+
+  - id: ev-v115-us-2014-rosemond-aiding
+    year: 2014
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Rosemond v. United States 确立复合罪帮助犯「事前明知」规则
+    description: 2014 年美国联邦最高法院在 Rosemond v. United States (572 U.S. 65) 案中判决，要追究毒品交易同伙对正犯持枪行为的帮助犯责任，检方必须证明帮助者在仍可选择退出的时间点前即「事前明知（advance knowledge）」同伙将携带枪支，严守共犯过限的责任主义边界。
+    concepts: [complicity-basis, negligent-complicity-excess]
+    scholars: [dressler, kadish]
+    needsSource: true
+
+  - id: ev-v115-us-2015-elonis-threats
+    year: 2015
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Elonis v. United States 否定以客观过失标准入罪网络威胁言论
+    description: 2015 年美国联邦最高法院在 Elonis v. United States (575 U.S. 723) 案中撤销下级法院对社交媒体说唱歌词的定罪，强调联邦跨州威胁罪不得仅仅以「理性第三人会感到受威胁」的客观过失标准定罪，而须查明行为人自身的主观犯意。
+    concepts: [strict-liability, provocation-offense]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2016-mcdonnell-bribery
+    year: 2016
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 McDonnell v. United States 严格限缩受贿罪「官方行为」边界
+    description: 2016 年美国联邦最高法院一致撤销前弗吉尼亚州长受贿定罪（579 U.S. 550），明确联邦受贿罪中的「官方行为（official act）」必须指向具体、正式的政府决定或公权力行使，单纯安排会见、打招呼或举办活动不足以入罪，以免模糊合法政治游说与刑事受贿的界限。
+    concepts: [bribery-benefit, bribery-rechtsgut]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  - id: ev-v115-us-2019-rehaif-mens-rea
+    year: 2019
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Rehaif v. United States 要求犯意覆盖规范性身份要素
+    description: 2019 年美国联邦最高法院在 Rehaif v. United States (588 U.S. 225) 案中以 7 比 2 裁定，联邦非法持有枪支罪中的「明知（knowingly）」不仅涵盖持枪事实，还必须覆盖行为人知晓自身属于被禁止持枪的法定身份，显著强化了法定犯领域的主观责任保障。
+    concepts: [mistake-of-law, strict-liability]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2020-kahler-insanity
+    year: 2020
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Kahler v. Kansas 审视精神失常抗辩的宪法正当程序底线
+    description: 2020 年美国联邦最高法院在 Kahler v. Kansas (589 U.S. 271) 案中裁定，宪法正当程序条款允许堪萨斯州以「仅保留能否形成犯罪犯意（mens rea approach）」替代传统 M'Naghten 道德是非认知测试，引发美国刑法学界对责任主义宪法底线的广泛争论。
+    concepts: [insanity, culpability-essence]
+    scholars: [dressler, robinson]
+    needsSource: true
+
+  - id: ev-v115-us-2020-kelly-bridgegate
+    year: 2020
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Kelly v. United States「桥门案」限缩欺诈罪保护法益回归财产本质
+    description: 2020 年美国联邦最高法院在「桥门案」（590 U.S. 391）中一致裁定，公职人员出于政治报复擅自关闭大桥车道虽属滥权，但联邦欺诈罪仅保护传统金钱或财产权益，不得将国家纯粹的行政监管权泛化为「财产」而以财产欺诈罪扩张处罚。
+    concepts: [property-rechtsgut, property-loss]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2022-ruan-controlled-substances
+    year: 2022
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Ruan v. United States 确立管制药品处方罪主观明知越权标准
+    description: 2022 年美国联邦最高法院在 Ruan v. United States (597 U.S. 450) 案中一致裁定，起诉执业医师非法开具管制药品时，检方必须排除合理怀疑地证明医生主观上明知或故意在「未经授权」情况下开方，而不能仅凭客观医疗标准偏离径行定罪。
+    concepts: [drug-sale, mistake-of-law]
+    scholars: [dressler, husak]
+    needsSource: true
+
+  - id: ev-v115-us-2023-counterman-speech
+    year: 2023
+    jurisdiction: us
+    type: case
+    title: 美国联邦最高法院 Counterman v. Colorado 确立威胁言论入罪的最低「鲁莽」犯意门槛
+    description: 2023 年美国联邦最高法院在 Counterman v. Colorado (600 U.S. 66) 案中裁定，为防止对宪法第一修正案言论自由产生寒蝉效应，国家对「真实威胁（true threats）」言论定罪时至少须证明行为人主观上意识到其言论具有威胁性质并轻率漠视（鲁莽标准）。
+    concepts: [intent, provocation-offense]
+    scholars: [dressler, feinberg]
+    needsSource: true
+
+  # ==================== 德国（8 条） ====================
+  - id: ev-v115-de-1952-bghst-2-344-successive
+    year: 1952
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院（BGHSt 2, 344）确立承继共同正犯在实质终了前可归责判例线
+    description: 1952 年德国联邦最高法院裁定，中途加入者在知晓前行为人既已实施的犯罪情状并继续推进至实质终了时，得对先前环节一并承担承继共同正犯责任；此后罗克辛、雅科布斯等学者从因果关联与个人罪责出发长期批判该宽泛路线，推动后期判例逐步限缩。
+    concepts: [successive-complicity, perpetration]
+    scholars: [roxin, jakobs]
+    needsSource: true
+
+  - id: ev-v115-de-1952-bghst-3-105-putative
+    year: 1952
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院（BGHSt 3, 105）确立容许构成要件错误适用限制责任说
+    description: 1952 年德国联邦最高法院继确立禁止错误责任说后，旋即明确行为人误以为存在正当防卫等容许事由客观前提（假想防卫）时，并不适用严格责任说论以故意犯，而是通过限制责任说（类推构成要件错误规则）排除故意责任，仅在存在过失且法有明文时追究过失责任。
+    concepts: [putative-justification-system, putative-defense]
+    scholars: [welzel, roxin]
+    needsSource: true
+
+  - id: ev-v115-de-1955-bghst-7-325-jauchegrube
+    year: 1955
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院「粪坑案（BGHSt 7, 325）」以非本质因果偏离裁决事前故意
+    description: 1955 年德国联邦最高法院在经典的「粪坑案（Jauchegrubenfall）」中裁定，行为人扼颈误以为被害人已死而将其投入粪坑掩埋、实则被害人因溺毙身亡的，因果流程偏离尚在一般生活经验可预见范围内，直接认定单一故意杀人既遂，引发学界对韦伯概括故意的旷日持久论战。
+    concepts: [causal-deviation-dolus, mistake-of-fact]
+    scholars: [roxin, puppe]
+    needsSource: true
+
+  - id: ev-v115-de-1955-hausrecht-trespass
+    year: 1955
+    jurisdiction: de
+    type: development
+    title: 德国战后教义学确立刑法第 123 条非法侵入住宅罪的「家宅权（Hausrecht）」核心法益
+    description: 德国战后判例与通说将《刑法典》第 123 条非法侵入住宅罪的保护法益明确界定为受宪法第 13 条保障的个人住宅自主决定权（Hausrecht），即居住者或合法管理人自由决定谁得进入及停留的个人自由法益，并由此发展出营业场所「一般性附条件同意」的细致边界。
+    concepts: [residential-trespass, victim-consent-risk]
+    scholars: [roxin, jescheck]
+    needsSource: true
+
+  - id: ev-v115-de-1959-self-harboring-258
+    year: 1959
+    jurisdiction: de
+    type: development
+    title: 德国刑法确立妨害刑事追诉罪「本犯自我庇护特权（StGB §258 Abs. 5）」
+    description: 德国刑法立法与判例系统确立了妨害追诉罪中的本犯特权（Selbstbegünstigungsprivileg）：犯罪人不仅自行逃匿、毁灭自己罪证不构成本罪，而且为避免自身受刑罚处罚而教唆他人窝藏、包庇自己的，同样因缺乏规范期待可能性而依法免予处罚。
+    concepts: [self-harboring, expectability]
+    scholars: [roxin, schuenemann]
+    needsSource: true
+
+  - id: ev-v115-de-1961-bghst-16-271-enclave
+    year: 1961
+    jurisdiction: de
+    type: case
+    title: 德国联邦最高法院「超市藏物案（BGHSt 16, 271）」确立盗窃既遂「占有禁忌领域」标准
+    description: 1961 年德国联邦最高法院在自助商店窃取小件商品藏入贴身口袋案中确立「占有禁忌领域（Gewahrsamsenklave）」理论：即便尚未走出收银台或店门，只要行为人将小件财物藏匿于他人基于礼仪与人身边界无法随意触碰的贴身衣物内，即已建立新占有而达盗窃既遂。
+    concepts: [theft-completion, possession]
+    scholars: [jescheck, roxin]
+    needsSource: true
+
+  - id: ev-v115-de-1971-stgb-252-robbery-extended
+    year: 1971
+    jurisdiction: de
+    type: legislation
+    title: 德国刑法第 252 条「准强盗罪」与联邦最高法院严格限定现行盗窃保赃要件
+    description: 德国刑法典第 252 条（Räuberischer Diebstahl）与联邦最高法院判例长期坚持严格限定：准强盗罪须以先前盗窃已经既遂（取得占有）且当场被发觉为前提，行为人必须出于「维持所窃财物占有」之保赃目的施暴，单纯为逃避逮捕而拒捕不适用该重罪条款。
+    concepts: [robbery-extended, robbery-stages]
+    scholars: [roxin, kindhaeuser]
+    needsSource: true
+
+  - id: ev-v115-de-1974-stgb-239a-kidnapping
+    year: 1974
+    jurisdiction: de
+    type: legislation
+    title: 德国刑法重构勒索性绑架罪（§239a）与劫持人质罪（§239b）之保护法益与既遂时点
+    description: 1971–1974 年及 1989 年德国刑法多次修订第 239a 条与第 239b 条，为应对有组织绑架勒索将两罪塑造成以「劫持并利用人质担忧处境进行勒索」为核心的提前既遂构造；同时德国联邦最高法院在判例中通过「稳定支配状态（stabilisierte Bemächtigungslage）」限缩两点合体案件中的过度升格。
+    concepts: [kidnapping, unlawful-detention]
+    scholars: [roxin, kindhaeuser]
+    needsSource: true
+
+  # ==================== 日本（7 条） ====================
+  - id: ev-v115-jp-1950-sc-illegal-cause
+    year: 1950
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所昭和 25 年判决确立「不法原因委托物」构成侵占罪实务立场
+    description: 1950 年日本最高裁判所裁定，即便受托保管的财物系委托人为实施行贿等违法目的而交付的不法原因委托物，民法拒绝返还请求权并不等同于受托人取得所有权；受托人擅自私吞该财物仍成立侵占罪，奠定日本实务对不法原因委托物的肯定说基准。
+    concepts: [illegal-cause-delivery, property-rechtsgut]
+    scholars: [hirano, maeda]
+    needsSource: true
+
+  - id: ev-v115-jp-1955-sc-rights-exercise-extortion
+    year: 1955
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所昭和 30 年大法庭判决界定「权利行使与恐吓罪」社会相当性红线
+    description: 1955 年日本最高裁判所大法庭裁定，债权人向债务人催讨正当到期债权时，若采取明显超出社会通念所能容忍限度的胁迫手段迫使交付财物，即便在债权数额范围内，整体行为仍不阻却违法并直接成立恐吓罪，引发学界围绕「权利行使无罪说 vs 恐吓罪说 vs 胁迫罪说」的持久争论。
+    concepts: [rights-exercise, extortion-robbery-boundary]
+    scholars: [hirano, yamaguchi]
+    needsSource: true
+
+  - id: ev-v115-jp-1967-sc-status-complicity-65
+    year: 1967
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所确立刑法第 65 条真正与不真正身份犯共犯二分裁判框架
+    description: 日本最高裁判所在围绕刑法第 65 条第 1 款与第 2 款的系列经典判决中明确区分「构成身份」（无身份者与有身份者成立共同犯罪，依第 1 款成立共犯）与「加减身份」（先依第 1 款成立共犯、再依第 2 款科以各自通常之刑），为东亚共犯与身份教义学提供核心范本。
+    concepts: [complicity-status, perpetration]
+    scholars: [dando, otsuka]
+    needsSource: true
+
+  - id: ev-v115-jp-1983-sc-residential-trespass
+    year: 1983
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所昭和 58 年判决改采「新住宅权说」界定侵入住宅罪
+    description: 1983 年日本最高裁判所小法庭在银行门口张贴政治标语案判决中明确指出，刑法第 130 条的「侵入」是指违背居住者或管理权人的意思进入住宅或建筑物，正式从旧判例的「居住平稳安宁说」转向以准入许诺权为核心的「新住宅权说」。
+    concepts: [residential-trespass, victim-consent-risk]
+    scholars: [nishida, yamaguchi]
+    needsSource: true
+
+  - id: ev-v115-jp-2002-sc-post-theft-robbery
+    year: 2002
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所平成 14 年裁定严格限定事后强盗罪「盗窃机会延续」要件
+    description: 2002 年日本最高裁判所裁定，盗窃完成后行为人已彻底脱离现场并一度摆脱追踪，其后另因偶遇失主而为逃避抓捕施暴的，不再处于「盗窃机会之延续中」，不成立日本刑法第 238 条事后强盗罪，只能分别评价盗窃罪与暴行、伤害罪。
+    concepts: [robbery-extended, robbery-stages]
+    scholars: [yamaguchi, nishida]
+    needsSource: true
+
+  - id: ev-v115-jp-2004-sc-golf-ball-possession
+    year: 2004
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所细化「脱离占有物」与盗窃罪占有边界的场所支配标准
+    description: 日本最高裁判所在高尔夫球场水池失球案与公车站遗忘皮包案等系列判例中，系统提炼出综合「场所封闭性、管理者支配意愿、时间经过长短与距离远近」判断财物是否仍归原主或管理者占有的客观规则，精准划定盗窃罪与侵占脱离占有物罪的界限。
+    concepts: [embezzlement-object, possession]
+    scholars: [yamaguchi, nishida]
+    needsSource: true
+
+  - id: ev-v115-jp-2012-sc-successive-complicity
+    year: 2012
+    jurisdiction: jp
+    type: case
+    title: 日本最高裁判所平成 24 年裁定否定承继共同正犯对加入前既生伤害结果担责
+    description: 2012 年 11 月日本最高裁判所第一小法庭作出里程碑式裁定，明确指出在先行为人已对被害人施暴致伤后才中途参与继续施暴的共谋者，即便知悉并利用了被害人此前已被打伤萎靡的状态，因对先前伤害结果不具有因果关联，不得对该先前伤害承担承继共同正犯责任。
+    concepts: [successive-complicity, causation]
+    scholars: [yamaguchi, saeki-hitoshi]
+    needsSource: true
+
+  # ==================== 中国大陆（7 条） ====================
+  - id: ev-v115-cn-1998-spc-misappropriation
+    year: 1998
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院发布《审理挪用公款案件解释》确立「归个人使用」数额与转化贪污标准
+    description: 1998 年 4 月最高人民法院出台《关于审理挪用公款案件具体应用法律若干问题的解释》（法释〔1998〕9 号），系统规定挪用公款进行非法活动、营利活动与超期未还的定罪量刑标准，并明确携带挪用公款潜逃等情形以贪污罪定罪处罚的转化界限。
+    concepts: [misappropriation, bribery-rechtsgut]
+    scholars: [gao-mingxuan, wang-zuofu]
+    needsSource: true
+
+  - id: ev-v115-cn-2000-spc-traffic-hit-run
+    year: 2000
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院《交通肇事刑事案件解释》界定「逃逸」与「因逃逸致人死亡」
+    description: 2000 年 11 月最高人民法院发布法释〔2000〕33 号司法解释，将交通肇事「逃逸」界定为「为逃避法律追究而逃跑的行为」，将「因逃逸致人死亡」界定为行为人逃跑致使被害人因得不到救助而死亡，并规定单位主管或乘车人指使逃逸致死以交通肇事罪共犯论处的争议规则。
+    concepts: [hit-and-run, negligent-complicity-excess]
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - id: ev-v115-cn-2002-npc-misappropriation
+    year: 2002
+    jurisdiction: cn
+    type: legislation
+    title: 全国人大常委会发布《刑法第 384 条第 1 款立法解释》明定挪用公款「归个人使用」三种情形
+    description: 2002 年 4 月全国人大常委会针对实务中「公款私挪给单位使用」的激烈争议作出立法解释，明确将公款供本人、亲友或其他自然人使用，以个人名义供其他单位使用，以及个人决定以单位名义供其他单位使用谋取个人利益三种情形界定为「归个人使用」。
+    concepts: [misappropriation, legality]
+    scholars: [chen-xingliang, zhang-mingkai]
+    needsSource: true
+
+  - id: ev-v115-cn-2005-spc-robbery-kidnapping
+    year: 2005
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院《审理抢劫、抢夺刑事案件意见》统一入户抢劫、事后转化与既遂标准
+    description: 2005 年 6 月最高人民法院印发法发〔2005〕8 号《两抢意见》，确立「入户抢劫」须以实施抢劫等非法目的入户、事后转化抢劫以数额与暴力程度综合裁量、以及普通抢劫劫取财物或致轻伤以上二者之一即既遂的实务核心口径，并与绑架罪作出系统界分。
+    concepts: [robbery-extended, robbery-stages, kidnapping]
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-v115-cn-2015-spc-wuhan-drug-minutes
+    year: 2015
+    jurisdiction: cn
+    type: legislation
+    title: 最高人民法院《武汉会议纪要》细化贩卖毒品既遂、代购与特情引诱量刑规范
+    description: 2015 年 5 月最高人民法院印发《全国法院毒品犯罪审判工作座谈会纪要》（法〔2015〕129 号），明确贩卖毒品交易实际交付与购入未售形态的区分、为吸毒者代购仅在牟利或达非法持有标准时入罪，以及针对犯意引诱与数量引诱的严格限制量刑规则。
+    concepts: [drug-sale, sentencing-dogmatics]
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - id: ev-v115-cn-2015-four-ministry-abandonment
+    year: 2015
+    jurisdiction: cn
+    type: legislation
+    title: 四部门联合印发侵害未成年人权益意见，厘清遗弃罪与不作为故意杀人罪界限
+    description: 2014–2015 年最高法、最高检、公安部、民政部联合印发《关于依法处理监护人侵害未成年人权益行为若干问题的意见》并配合《刑法修正案（九）》增设虐待被监护、看护人罪，明确将婴儿遗弃于人迹罕至荒野等致死高度危险环境构成不作为故意杀人罪而非普通遗弃罪。
+    concepts: [abandonment, omission]
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - id: ev-v115-cn-2016-two-high-bribery
+    year: 2016
+    jurisdiction: cn
+    type: legislation
+    title: 两高《贪污贿赂刑事案件解释》第 13 条正式确立「许诺型」与「感情投资型」受贿规则
+    description: 2016 年 4 月最高法、最高检联合发布法释〔2016〕9 号司法解释，第 13 条明确实际或承诺为他人谋取利益、明知他人有具体请托事项，以及履职时未被请托但事后基于该履职事由收受财物（含特定感情投资）均认定为「为他人谋取利益」，深刻塑造当代职务犯罪实务。
+    concepts: [bribery-benefit, bribery-rechtsgut]
+    scholars: [zhang-mingkai, zhou-guangquan]
+    needsSource: true
