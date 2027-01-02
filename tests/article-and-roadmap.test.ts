@@ -103,12 +103,12 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (60+ classic cases = 20+20+20) all reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (66+ classic cases = 22+22+22) all reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(60);
+    expect(classicCases.length).toBeGreaterThanOrEqual(66);
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
       expect(Boolean(cs.result?.summary && cs.result.summary.trim().length > 0)).toBe(true);
@@ -136,7 +136,7 @@ describe("knowledge-base completeness invariants", () => {
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 4)).toBe(true);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(600);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(650);
     const spCountByQ = new Map<string, number>();
     for (const sp of db.scholarPositions) spCountByQ.set(sp.question, (spCountByQ.get(sp.question) ?? 0) + 1);
     expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 2)).toBe(true);
