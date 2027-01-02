@@ -49,7 +49,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     subtitle: "第二部分",
     goal: "学习因果关系与客观归责、不作为保证人义务、被害人同意、危险犯、结果加重犯、正当防卫与容许构成要件错误。",
     areas: ["tatbestand", "mens", "unrecht"],
-    spectra: ["sp-imputation", "sp-causation-imputation-limits", "sp-omission", "sp-dolus-eventualis-risk", "sp-negligence-risk", "sp-aggravated-endangerment", "sp-victim-consent-autonomy", "sp-mistake", "sp-mistake-justifications", "sp-unrecht", "sp-self-defense"],
+    spectra: ["sp-imputation", "sp-causation-imputation-limits", "sp-omission", "sp-dolus-eventualis-risk", "sp-negligence-risk", "sp-ai-autonomous-risk", "sp-aggravated-endangerment", "sp-victim-consent-autonomy", "sp-mistake", "sp-mistake-justifications", "sp-unrecht", "sp-self-defense", "sp-self-defense-necessity-ethics"],
     dialogues: [
       "dlg-de-imputation",
       "dlg-imputation-critique",
@@ -108,7 +108,7 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
     subtitle: "第三部分",
     goal: "理解责任主义、违法性认识可能性、期待可能性、原因自由行为，以及实行着手、未遂、不能犯与犯罪中止。",
     areas: ["schuld", "stages"],
-    spectra: ["sp-culpability", "sp-necessity-expectability", "sp-mistake-law-alic", "sp-mens-rea-statutory-offenses", "sp-attempt", "sp-attempt-withdrawal-cl", "sp-cl"],
+    spectra: ["sp-culpability", "sp-insanity-culpability-control", "sp-necessity-expectability", "sp-mistake-law-alic", "sp-mens-rea-statutory-offenses", "sp-attempt", "sp-attempt-withdrawal-cl", "sp-cl"],
     dialogues: [
       "dlg-culpability-essence-debate",
       "dlg-culpability-roxin-verantwortlichkeit",
@@ -196,8 +196,10 @@ export const ROADMAP_STAGES: RoadmapStageDef[] = [
       "sp-cybercrime",
       "sp-bribery-duty",
       "sp-corporate-liability",
+      "sp-corporate-compliance-governance",
       "sp-speech-public-order-limits",
       "sp-economic-tax-compliance",
+      "sp-money-laundering-asset-order",
       "sp-sexual-life-autonomy",
       "sp-digital-property-payment",
     ],

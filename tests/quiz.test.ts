@@ -8,14 +8,14 @@ const ix = buildIndex(loadContent(path.resolve(__dirname, "../content")).db);
 const items = allQuizItems(ix);
 
 describe("练习题生成", () => {
-  it("八种题型都能出题（含罗克辛阶层定位 95 专题、1000 条多步学派立场 × 1050 条大师立场、全法典 448 罪法益与 675 条核心术语，总题库突破 4175 题）", () => {
+  it("八种题型都能出题（含罗克辛阶层定位 95 专题、1000 条多步学派立场 × 1050 条大师立场、全法典 448 罪法益与 700 条核心术语，总题库突破 4200 题）", () => {
     for (const k of ["theory-conclusion", "conclusion-theory", "prereq", "scholar-theory", "system-tier", "scholar-stance", "crime-interest", "term-def"] as const)
       expect(items.filter((i) => i.kind === k).length).toBeGreaterThan(5);
     expect(items.filter((i) => i.kind === "system-tier").length).toBe(ix.db.concepts.length);
     expect(items.filter((i) => i.kind === "scholar-stance").length).toBeGreaterThanOrEqual(1050);
     expect(items.filter((i) => i.kind === "crime-interest").length).toBe(ix.db.crimes.length);
-    expect(items.filter((i) => i.kind === "term-def").length).toBeGreaterThanOrEqual(675);
-    expect(items.length).toBeGreaterThanOrEqual(4175);
+    expect(items.filter((i) => i.kind === "term-def").length).toBeGreaterThanOrEqual(700);
+    expect(items.length).toBeGreaterThanOrEqual(4200);
   });
 
   it("每道题的选项唯一、至少两个、正确答案在选项中", () => {

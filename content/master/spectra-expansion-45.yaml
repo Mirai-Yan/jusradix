@@ -1,0 +1,273 @@
+# 第 41–45 张交互式二维比较法学术光谱扩充（总计达 45 张交互式学术光谱里程碑！）
+# 覆盖「自动驾驶与算法黑箱归责」「正当防卫限度与紧急避险尊严」「责任能力与精神障碍免责」「自洗钱入罪与虚拟资产追缴」「企业刑事合规与单位组织责任」五大前沿与基石专题
+
+spectra:
+  # ==================== 41. 自动驾驶与算法黑箱刑事归责光谱 ====================
+  - id: sp-ai-autonomous-risk
+    title: 自动驾驶与算法黑箱刑事归责光谱
+    concept: ai-autonomous-liability
+    description: 横轴对比高阶自动驾驶与深度神经网络事故的归责模型，偏向「传统自然因果预见与驾驶人兜底义务」还是「允许风险、分级角色分工与双向信赖原则」，纵轴刻画对人工智能研发者及平台架构者的刑事保证人义务期待，由工具论克制出罪走向积极安全护栏义务。
+    axes:
+      - id: x
+        label: 算法事故的过失与信赖归责路径
+        left: 传统具体因果预见与驾驶人兜底责任
+        right: 允许风险标准与分级角色双向信赖
+      - id: y
+        label: 研发者与大模型平台的刑事义务强度
+        left: 中立技术工具论与严格限缩平台入罪
+        right: 高风险架构控制与积极保证人义务
+    placements:
+      - entity: scholar:hilgendorf
+        x: 0.86
+        y: 0.34
+        year: 2018
+        rationale: 德国人工智能刑法与数字法先驱，主张通过分级允许风险与人类最终可控制性清晰切割自动驾驶车企、算法开发者与接管驾驶人责任，警惕刑法窒息技术创新。
+      - entity: scholar:roxin
+        x: 0.82
+        y: 0.38
+        year: 1970
+        rationale: 客观归责论的「允许风险」框架天然适配算法黑箱：只要研发者遵守行业安全评估与测试规范，超出容许边界外的偶发不可预测异常不构成刑法过失归责。
+      - entity: scholar:simester
+        x: 0.78
+        y: 0.42
+        year: 2000
+        rationale: 强调英美刑法归责须锚定行为人对风险的实际掌控能力与合理可预见性，反对把无法控制的算法偶发故障倒推为严格责任或驾驶人兜底过失。
+      - entity: scholar:zhou-guangquan
+        x: 0.68
+        y: 0.56
+        year: 2012
+        rationale: 主张在 L3 级以上自动驾驶中适用分层角色信赖原则，同时在算法研发端引入类型化危惧风险预见基准，平衡科技创新与道路生命安全。
+      - entity: scholar:lao-dongyan
+        x: 0.74
+        y: 0.78
+        year: 2020
+        rationale: 在风险刑法与功能主义视野下强调大型 AI 平台对深度伪造与诈骗工具的架构支配力，主张在法定安全护栏失守时明确平台不作为保证人边界。
+      - entity: scholar:che-hao
+        x: 0.80
+        y: 0.28
+        year: 2017
+        rationale: 坚持将大语言模型定位为行为人支配的犯罪工具（直接正犯），坚决防止以平台监管便利为由将开源技术提供者与普通研发人员泛化入罪。
+      - entity: scholar:zhang-mingkai
+        x: 0.64
+        y: 0.46
+        year: 2002
+        rationale: 立足法益保护与信赖原则划分车企与驾驶人注意义务：合法智驾区间内驾驶人可合理信赖系统，但面对明确接管警报或显见异常仍负及时接管义务。
+      - entity: scholar:chen-xingliang
+        x: 0.52
+        y: 0.30
+        year: 2010
+        rationale: 坚持罪刑法定与传统归责教义学的稳定性，反对脱离自然人主体虚构「AI 刑事主体资格」，主张通过既有直接正犯与产品过失框架稳妥消化技术挑战。
+
+  # ==================== 42. 正当防卫限度与紧急避险人性尊严光谱 ====================
+  - id: sp-self-defense-necessity-ethics
+    title: 正当防卫限度与紧急避险人性尊严光谱
+    concept: necessity
+    description: 横轴对比正当化事由对法益权衡与尊严红线的约束力度，从「严格法确证优先（正不向不正让步）或纯结果功利计算」走向「社会伦理限制、相当性条款与绝对人性尊严红线」，纵轴刻画正当化成立对行为人主观防卫／避险意思的要求程度。
+    axes:
+      - id: x
+        label: 法确证、功利权衡与尊严伦理限制
+        left: 刚性法确证原则或纯功利法益算术
+        right: 社会伦理限制与不可触碰人性尊严红线
+      - id: y
+        label: 主观正当化意思的必要程度
+        left: 客观情状决定正当化（结果无价值 / 行为说）
+        right: 主观防卫与避险意思必备（理由说 / 行为无价值）
+    placements:
+      - entity: scholar:roxin
+        x: 0.88
+        y: 0.72
+        year: 1970
+        rationale: 在正当防卫中系统确立微末法益与挑拨等社会伦理限制，在紧急避险中坚守德刑第 34 条相当性条款，坚决禁止强行抽血或击落客机将无辜者工具化。
+      - entity: scholar:jescheck
+        x: 0.84
+        y: 0.78
+        year: 1969
+        rationale: 以社会连带义务奠基紧急避险，同时以人格核心领域与人性尊严划定不可逾越的外部红线，且要求行为人具备主观正当化认识。
+      - entity: scholar:huang-rongjian
+        x: 0.80
+        y: 0.32
+        year: 2003
+        rationale: 强调紧急避险必须纳入制度性法益与整体人格自主权考量，反对冷冰冰的功利算术；同时倾向结果无价值立场，淡化主观防卫意思决定力。
+      - entity: scholar:zhang-mingkai
+        x: 0.66
+        y: 0.14
+        year: 2002
+        rationale: 秉持彻底结果无价值论，主张正当化核心在于客观法益衡量与紧迫侵害制止，偶然防卫因客观挽救优越法益而阻却违法，反对过分苛求防卫意思。
+      - entity: scholar:robinson
+        x: 0.58
+        y: 0.12
+        year: 1975
+        rationale: 英美「行为说（Deeds theory）」代表，主张正当化仅取决于客观净收益或客观防卫情状，主观不良意图最多另按不能未遂评价。
+      - entity: scholar:fletcher
+        x: 0.76
+        y: 0.86
+        year: 1978
+        rationale: 英美「理由说（Reasons theory）」奠基人，坚持行为人必须出于正当化理由行动方得免于谴责，并深刻揭示防卫权蕴含的共同体自治与边界张力。
+      - entity: scholar:ashworth
+        x: 0.82
+        y: 0.64
+        year: 1993
+        rationale: 立足《欧洲人权公约》生命权保障与英国「合理武力」原则，坚决反对为保护微末财产使用致命武力，强调正当防卫的比例约束。
+      - entity: scholar:zhou-guangquan
+        x: 0.78
+        y: 0.74
+        year: 2012
+        rationale: 主张既要激活特殊防卫纠正「唯结果论」苛责防卫人，也要在微末侵害与防卫挑拨中严守实质限度，并要求具备基本防卫认识。
+
+  # ==================== 43. 责任能力与精神障碍免责光谱 ====================
+  - id: sp-insanity-culpability-control
+    title: 责任能力与精神障碍免责光谱
+    concept: insanity
+    description: 横轴对比精神障碍免责标准的宽严尺度，从「严格认知单轨标准（仅问是否知晓是非对错的 M'Naghten 路径）」走向「辨认能力＋意志控制能力双轨标准（MPC 实质能力与大陆法系通说）」，纵轴刻画责任能力制度的底层哲学重心，由古典道义责任非难转向预防性答责与社会防卫保安处分。
+    axes:
+      - id: x
+        label: 精神障碍免责的心理检验标准
+        left: 严格认知单轨标准（M'Naghten 路径）
+        right: 认知＋意志控制双轨标准（实质能力路径）
+      - id: y
+        label: 责任能力制度的规范重心
+        left: 古典道义责任与自由意志谴责优先
+        right: 预防答责与双轨强制医疗社会防卫导向
+    placements:
+      - entity: scholar:dressler
+        x: 0.82
+        y: 0.28
+        year: 1987
+        rationale: 猛烈批评辛克利案后美国联邦废除意志控制要件的倒退，强调丧失现实自控能力的重度精神病患欠缺道德可非难性，必须保留控制能力检验。
+      - entity: scholar:wechsler
+        x: 0.88
+        y: 0.46
+        year: 1962
+        rationale: 主持起草《美国模范刑法典》第 4.01 条「实质能力标准」，以现代精神医学重构认识与控制双轨检验，摆脱古老 M'Naghten 绝对全有全无僵化框架。
+      - entity: scholar:roxin
+        x: 0.84
+        y: 0.72
+        year: 1970
+        rationale: 在「答责性」架构下将规范可触及性（Normansprechbarkeit）作为责任能力核心，对缺乏规范沟通能力的精神病患免除刑罚并转由强制医疗保安处分处理。
+      - entity: scholar:jakobs
+        x: 0.74
+        y: 0.90
+        year: 1983
+        rationale: 将无责任能力解释为社会以医学归因消化规范失望的功能机制：既然公众不将其视为对规范效力的挑战，便无需借刑罚确认规范，交由医疗隔离即可。
+      - entity: scholar:ashworth
+        x: 0.62
+        y: 0.50
+        year: 1993
+        rationale: 批判英格兰古老 M'Naghten 规则忽视意志障碍的局限，主张借助「减轻责任（diminished responsibility）」抗辩与理性医疗处分弥补制度刚性。
+      - entity: scholar:fletcher
+        x: 0.76
+        y: 0.34
+        year: 1978
+        rationale: 倡导借鉴大陆法系「无责任—限制责任」精细梯度与双轨强制医疗制度，化解英美陪审团在绝对无罪与完全有罪之间的二元撕裂。
+      - entity: scholar:stephen
+        x: 0.24
+        y: 0.38
+        year: 1883
+        rationale: 十九世纪英国刑法典范学者，深入梳理 M'Naghten 认知测试的普通法根基，在审慎看待不可抗拒冲动抗辩的同时高度重视司法可验证性。
+      - entity: scholar:chen-xingliang
+        x: 0.80
+        y: 0.54
+        year: 2010
+        rationale: 系统阐释我国刑法第十八条辨认与控制双重能力标准及刑事诉讼法强制医疗程序，强调责任主义底线与社会安全防卫的制度衔接。
+
+  # ==================== 44. 自洗钱入罪与虚拟资产追缴边界光谱 ====================
+  - id: sp-money-laundering-asset-order
+    title: 自洗钱入罪与虚拟资产追缴边界光谱
+    concept: money-laundering
+    description: 横轴对比「自洗钱」与上游犯罪关系的处理立场，偏向「严守不可罚的事后行为与禁止重复评价」还是「肯定洗钱独立侵害金融监管秩序并数罪并罚」，纵轴刻画对虚拟货币跨境转换、混币等新型洗钱手段的实质穿透力度。
+    axes:
+      - id: x
+        label: 自洗钱与上游犯罪的罪数关系立场
+        left: 严守不可罚事后行为与谦抑限缩
+        right: 独立侵害金融监管秩序与数罪并罚
+      - id: y
+        label: 对虚拟资产与数字金融手段的穿透范围
+        left: 严格限定传统金融机构渠道文义
+        right: 实质穿透 USDT 跨境兑换与链上混币
+    placements:
+      - entity: scholar:lao-dongyan
+        x: 0.78
+        y: 0.84
+        year: 2020
+        rationale: 论证刑法修正案（十一）增设自洗钱保护独立金融监管透明度法益的正当性，同时主张以严格构成要件边界切割帮信罪、掩隐罪与洗钱罪。
+      - entity: scholar:zhang-mingkai
+        x: 0.62
+        y: 0.78
+        year: 2002
+        rationale: 承认自洗钱独立成罪与虚拟资产洗钱入罪，但力主划清「单纯保管花销赃款」与「切断溯源漂白资金」的界线，严防上游犯罪自然延伸被重复评价。
+      - entity: scholar:zhou-guangquan
+        x: 0.72
+        y: 0.80
+        year: 2012
+        rationale: 肯定 2024 年两高洗钱司法解释将虚拟资产兑换纳入洗钱行为，并强调在自洗钱与上游重罪数罪并罚时须注重整体宣告刑的罪责均衡。
+      - entity: scholar:chen-xingliang
+        x: 0.48
+        y: 0.62
+        year: 2010
+        rationale: 站在传统罪数论与形式罪刑法定立场提醒警惕自洗钱过度稀释不可罚事后行为原则，主张在实质漂白特征确凿时方可并罚。
+      - entity: scholar:liu-mingxiang
+        x: 0.34
+        y: 0.46
+        year: 2001
+        rationale: 对洗钱罪外延扩张保持审慎克制，强调洗钱罪必须与掩饰隐瞒犯罪所得罪保持清晰法益与上游犯罪边界，防止罪名竞合混乱。
+      - entity: scholar:ashworth
+        x: 0.68
+        y: 0.74
+        year: 1993
+        rationale: 指出英国《2002 年犯罪收益法（POCA）》广泛涵盖自我洗钱与加密资产追缴虽符合 FATF 国际反洗钱标准，但须以严格主观明知防止过度牵连普通金融从业者。
+      - entity: scholar:roxin
+        x: 0.42
+        y: 0.56
+        year: 1970
+        rationale: 德国刑法典第 261 条经历多次扩张后，德国教义学普遍警惕过度泛化的「全犯罪上游（All-Crimes-Approach）」冲击刑法最后手段原则与律师辩护费正当收受。
+
+  # ==================== 45. 企业刑事合规与单位组织责任光谱 ====================
+  - id: sp-corporate-compliance-governance
+    title: 企业刑事合规与单位组织责任光谱
+    concept: corporate-compliance
+    description: 横轴对比企业犯罪归责的实体法构造，偏向「传统自然人行为替代归责＋程序不起诉或量刑宽宥」还是「独立组织体责任＋事前有效合规实体出罪防火墙」，纵轴刻画合规激励的制度重心，从侧重事后整改修复转向事前风控体系建设。
+    axes:
+      - id: x
+        label: 单位犯罪归责模式与合规实体效力
+        left: 自然人替代归责＋程序量刑从宽为主
+        right: 独立组织体责任＋事前合规实体出罪
+      - id: y
+        label: 合规治理激励的时间重心
+        left: 案发后合规整改修复与认罪认罚从宽
+        right: 事前常态化内控与防火墙切割优先
+    placements:
+      - entity: scholar:schuenemann
+        x: 0.88
+        y: 0.84
+        year: 1971
+        rationale: 德国企业刑法「组织体责任」代表人物，主张企业自身的可非难性源于组织管理缺陷；若事前建立独立有效的合规体系，即便个别员工越轨亦应实体阻却单位责任。
+      - entity: scholar:li-hong
+        x: 0.84
+        y: 0.76
+        year: 2012
+        rationale: 在中国刑法学界系统推进单位自身组织责任论，论证事前有效合规计划阻却单位罪责、事后合规整改消解特殊预防必要性的完整实体法路径。
+      - entity: scholar:chen-xingliang
+        x: 0.76
+        y: 0.62
+        year: 2010
+        rationale: 主张将刑事合规稳妥纳入教义学框架：事前合规作为切割单位意志与员工个人犯罪的实质防火墙，事后合规整改依托恢复性司法与法益修复实现程序与量刑宽宥。
+      - entity: scholar:zhou-guangquan
+        x: 0.80
+        y: 0.78
+        year: 2012
+        rationale: 将有效合规计划精准定位于客观归责与允许风险层面：企业恪守行业合规审查义务即不制造不被允许的组织风险，得以在构成要件阶段排除单位归责。
+      - entity: scholar:lao-dongyan
+        x: 0.74
+        y: 0.72
+        year: 2020
+        rationale: 强调以有效合规防火墙破除「利益归属即推定单位犯罪」的实务惯性，同时警惕形式化「纸面合规」沦为大型企业规避实质追责的免死金牌。
+      - entity: scholar:zhang-mingkai
+        x: 0.36
+        y: 0.32
+        year: 2002
+        rationale: 在现行法框架下保持审慎务实立场，主张在缺乏明确实体免责条文前，涉案企业事后合规整改主要在认罪认罚从宽、法定酌定量刑情节与不起诉制度内运行。
+      - entity: scholar:ashworth
+        x: 0.82
+        y: 0.86
+        year: 1993
+        rationale: 高度肯定英国《2010 年反贿赂法》第 7 条「充分程序（adequate procedures）」法定抗辩模式，为企业事前投入真实合规治理树立了清晰可预期的免责标杆。

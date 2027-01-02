@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十五批：25 条，核心法学术语辞典突破 700 条大关，总题库突破 4,200 题！）
+# 全部词条经全站非分则正文核心语料实测验证、无别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-wording-boundary-700
+    term: 文义边界
+    original: { de: "Wortlautgrenze", ja: "文言の限界" }
+    short: 罪刑法定原则为刑法解释划定的外部红线，超出可能语义即构成禁止类推
+    definition: 区分合法扩张解释与违法不利类推的核心标尺。无论目的解释与实质法益考量多么具有政策吸引力，只要解释结论越过了刑法条文语词在国民日常语言习惯下所能承载的最大文义射程，即触碰罪刑法定禁区而无效。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-reasons-theory-700
+    term: 理由说
+    original: { en: "reasons theory of justification" }
+    short: 英美法正当化理论，主张行为人必须认识并基于正当化理由行动方能阻却违法
+    definition: 与罗宾逊倡导的客观「行为说（Deeds theory）」相对，由弗莱彻、达夫等学者力主。依理由说，在英国 R v Dadson 案等不知情正当化情形中，因行为人并非出于合法理由行使防卫或逮捕权，欠缺主观正当化要素，故不成立正当化。
+    concept: unknowingly-justified-actor
+    needsSource: true
+
+  - id: term-diminished-responsibility-700
+    term: 减轻责任
+    original: { en: "diminished responsibility", de: "verminderte Schuldfähigkeit" }
+    short: 行为人因严重精神障碍致辨认控制能力显著减弱但未完全丧失时的减责制度
+    definition: 在英格兰《1957 年杀人罪法》与《2009 年验尸官与司法法》中作为谋杀罪的部分抗辩，可将谋杀降格为非预谋过失杀人；在德、日、中大陆法系中则普遍作为总则性的限制责任能力，依法可以从轻或减轻处罚。
+    concept: insanity
+    needsSource: true
+
+  - id: term-legitimate-aim-700
+    term: 正当目的
+    original: { de: "legitimer Zweck", en: "legitimate aim" }
+    short: 宪法比例原则审查刑法立法合宪性的首道关口，对应实质法益保护要求
+    definition: 在德国联邦宪法法院违宪审查架构中，任何限制公民基本权的刑法规范首先必须追求宪法许可的「正当目的」。罗克辛与哈塞默均指出，纯道德禁忌或抽象情绪厌恶不构成动用自由刑的正当目的，使法益批判功能在宪法层面得以落地。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-possession-transfer-700
+    term: 占有转移
+    original: { de: "Gewahrsamswechsel", ja: "占有の移転" }
+    short: 打破原占有人对财物的事实支配并由行为人或第三人建立新排他控制的过程
+    definition: 盗窃、抢夺、抢劫、诈骗等取得型财产犯罪的共同客观枢纽。盗窃罪以违背被害人意志的平和方式实现占有转移，诈骗罪以被害人受骗后的自愿处分实现占有转移，而侵占罪则因财物事先已由行为人占有而不发生占有转移。
+    concept: possession
+    needsSource: true
+
+  - id: term-unrecht-status-700
+    term: 违法身份
+    original: { de: "Unrechtsmerkmal", ja: "違法身分" }
+    short: 决定构成要件不法成立与否或实质影响行为违法重量的特殊主体身份要素
+    definition: 日本与东亚共犯与身份理论中与「责任身份」相对的核心划分。如贪污罪、受贿罪中的国家工作人员身份属于典型违法身份（构成身份），依日本刑法第 65 条第 1 款与限制从属性原则，无身份者加功于有身份正犯时可连带成立共犯。
+    concept: complicity-status
+    needsSource: true
+
+  - id: term-konsumtion-700
+    term: 吸收关系
+    original: { de: "Konsumtion", ja: "吸収関係" }
+    short: 法条竞合类型之一，指一罪的不法评价已高度盖然地涵盖另一典型伴随轻罪
+    definition: 当某重罪在通常实行过程中几乎必然伴随另一轻罪（例如入室盗窃时撬坏门锁构成轻微毁坏财物，或盗窃财物后事后毁弃赃物），立法者在设定重罪法定刑时已将伴随行为的不法纳入考量，故仅适用重罪条文而不另行并罚。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-verbotsirrtum-700
+    term: 违法性错误
+    original: { de: "Verbotsirrtum", ja: "違法性の錯誤" }
+    short: 行为人清楚认识客观事实却误以为其行为被法律允许、不构成违法的认识错误
+    definition: 又称禁止错误，与事实认识错误（构成要件错误）相对。依现代德国刑法典第 17 条及责任说通说，违法性错误并不排除构成要件故意，仅在有责性阶层审查该错误是否「不可避免」：不可避免时阻却责任无罪，可避免时仍成立故意犯但可依法减轻刑罚。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-solidarity-duty-700
+    term: 社会连带义务
+    original: { de: "Solidaritätspflicht", ja: "社会的連帯義務" }
+    short: 社会共同体成员在紧迫危难时容忍较小财产受损以保全他人重大法益的义务
+    definition: 德国与台湾刑法学说明正当化紧急避险（德国刑法典第 34 条）为何得以强制牺牲无辜第三人合法权益的核心法理依据。不过社会连带义务存在严格尊严边界，绝不能扩展至强行抽取无辜者血液、摘取器官或剥夺生命。
+    concept: necessity
+    needsSource: true
+
+  - id: term-disposal-awareness-req-700
+    term: 处分意识必要说
+    original: { de: "Lehre vom erforderlichen Verfügungsbewusstsein" }
+    short: 主张诈骗罪的成立要求受骗人对其处分财物的核心存在、种类或数量具备认识
+    definition: 德国、日本与中国刑法通说立场，用于维持诈骗罪（自我损害）与盗窃罪（外部夺取）的清晰界线。依该说，若收银员浑然不知廉价饼干盒内藏有十万元名表而扫码放行，因缺乏对名表的处分意识，行为人构成盗窃罪而非诈骗罪。
+    concept: fraud-disposal
+    needsSource: true
+
+  - id: term-bodily-rechtsgut-700
+    term: 身体法益
+    original: { de: "körperliche Unversehrtheit", ja: "身体法益" }
+    short: 自然人生理机能健全与身体完整性受刑法保护、禁止不法侵害的核心个人法益
+    definition: 故意伤害罪、过失致人重伤罪与遗弃罪等侵犯人身权利犯罪的直接保护对象。与生命法益绝对不可处分不同，成年人对轻微身体伤害原则上享有自我决定权（如合法体育竞技、纹身或医学美容），但在涉及重伤及生命危险时受社会伦理与法律严格限定。
+    concept: consented-injury
+    needsSource: true
+
+  - id: term-subjective-tatbestand-700
+    term: 主观构成要件
+    original: { de: "subjektiver Tatbestand", ja: "主観的構成要件" }
+    short: 位于构成要件阶层内的故意、目的与倾向等标示行为不法方向的主观要素总称
+    definition: 经目的行为论与现代三阶层体系定型后的核心概念。将犯罪故意、非法占有目的、骗抵税款目的等主观要素前置至构成要件阶段，使未遂犯的着手识别与行为规范指引得以在违法性评价之前即清晰展开。
+    concept: subjective-unrecht
+    needsSource: true
+
+  - id: term-gross-negligence-700
+    term: 重大过失
+    original: { de: "grobe Fahrlässigkeit", en: "gross negligence" }
+    short: 极度严重偏离一般人应有注意义务、表现出高度漠视他人安全底线的严重过失
+    definition: 在英美刑法中是构成过失杀人罪（gross negligence manslaughter）与严重监管过失犯罪的关键门槛，以避免把普通民事疏忽轻易刑事化；在大陆法系中则构成区分一般过失与加重过失量刑的重要规范基准。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-causation-error-700
+    term: 因果关系错误
+    original: { de: "Irrtum über den Kausalverlauf", ja: "因果関係の錯誤" }
+    short: 行为人主观预想的因果发展流程与客观实际发生路径出现偏离时的故意归责难题
+    definition: 构成要件事实认识错误的重要类型，涵盖狭义因果流程偏离、事前故意（韦伯概括故意案）与结果提前实现三大子型。现代通说结合客观归责论指出，只要实际偏离仍在一般生活经验可预见与相当因果范围之内，即不阻却故意既遂。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-fehlschlag-700
+    term: 未遂失败
+    original: { de: "Fehlschlag", ja: "未遂の失敗" }
+    short: 行为人认识到按原定现场条件已无法实现犯罪结果，从而丧失自动中止空间
+    definition: 德国与东亚中止犯教义学的前置筛选门槛。若枪中唯一子弹已打偏且无其他手段，即属未遂失败，此后离开现场仅构成障碍未遂而非自动中止；但在可重复侵害案中，现代通说采整体考察说，只要尚余子弹或即时手段而主动停手，仍可成立中止。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-disposal-awareness-unreq-700
+    term: 处分意识不要说
+    original: { de: "Lehre vom entbehrlichen Verfügungsbewusstsein" }
+    short: 主张只要受骗人因错误在客观上促成财物转移即成立诈骗、不要求具体处分意识
+    definition: 诈骗罪处分行为理论中的少数派或缓和派立场。该说认为只要被害人出于欺骗而放行或签署文件，即便未精确知晓夹藏物或文件全部条款，只要客观上属于受骗交付即构成诈骗；通说批评该说将模糊盗窃罪与诈骗罪的排他界限。
+    concept: fraud-disposal
+    needsSource: true
+
+  - id: term-secret-taking-theory-700
+    term: 秘密窃取说
+    original: { ja: "密行窃取説" }
+    short: 传统中国刑法学主张盗窃罪必须以自认为不被被害人发觉的秘密方式取财的学说
+    definition: 与现代「平和取财说（承认公开盗窃）」相对。该说强调中国刑法在盗窃与抢劫之间专设抢夺罪，因此应以秘密与公然划分盗窃与抢夺；反对者则指出无暴力危险的公然平和拿走无法归入抢夺罪，强守秘密窃取将制造处罚漏洞。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-self-favoring-privilege-700
+    term: 自我庇护特权
+    original: { de: "Selbstbegünstigungsprivileg" }
+    short: 犯罪人自己隐匿罪证、毁灭证据或逃避追诉原则上不另行构罪的责任豁免原则
+    definition: 源于期待可能性与不自证己罪法理，德国刑法典第 258 条第 5 款对此予以明文确认。然而该项特权严格限于本犯自身，一旦本犯积极教唆、贿买或威胁第三人作伪证或窝藏包庇，因诱使他人陷入新的不法，原则上不再享有免责庇护。
+    concept: self-harboring
+    needsSource: true
+
+  - id: term-imminence-700
+    term: 紧迫性
+    original: { de: "Gegenwärtigkeit", en: "imminence" }
+    short: 正当防卫与紧急避险的时间前提，指不法侵害或危难已经开始或迫在眉睫
+    definition: 划定防卫权启动与终结窗口的核心要件。不法侵害尚未到达紧迫临近阶段的「事前防卫」与侵害已经彻底结束的「事后报复」均不成立正当防卫；但在持续性家庭暴力（受虐妇女综合症）等极端场景中，各法域对紧迫性边界展开了激烈反思。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-iterative-offense-700
+    term: 接续犯
+    original: { de: "natürliche Handlungseinheit", ja: "接続犯" }
+    short: 基于单一犯意在密接时间空间内连续实施数个同种侵害动作，整体评价为一罪
+    definition: 在德国与台湾地区先后废除传统习惯法「连续犯」之后，接续犯与「自然意义上一行为」承担起合理整合密接动作的关键功能——如数分钟内连续搬运同一仓库三箱货物或连续殴打同一被害人五拳，在规范评价上直接合并为单纯一罪。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-real-concurrence-700
+    term: 实质竞合
+    original: { de: "Tatmehrheit / Realkonkurrenz", ja: "併合罪" }
+    short: 行为人实施数个独立犯罪行为触犯数个罪名，原则上须实行数罪并罚的竞合形态
+    definition: 与一行为触犯数罪名的「想象竞合（Idealkonkurrenz）」相对。在确定构成实质竞合（实质数罪）后，各国刑法普遍拒绝机械相加并科，而采用限制加重原则或总和刑期折算机制，防止出现脱离罪责比例的天文数字刑期。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-hausrecht-theory-700
+    term: 管理权说
+    original: { de: "Hausrechtstheorie", ja: "管理権説" }
+    short: 主张住居侵入罪保护居住者或场所管理者决定是否允许他人进入的排他许可权
+    definition: 与强调事实居住安宁的「平稳侵害说」相对，曾为日本最高裁判所长期采用。依管理权说，即便在营业时间步入开放银行或超市，只要行为人暗怀安装偷拍器或行窃等明显违背管理者通常许可的目的，即可能构成违背意思的非法侵入。
+    concept: residential-trespass
+    needsSource: true
+
+  - id: term-overall-assessment-700
+    term: 整体考察说
+    original: { de: "Gesamtbetrachtungslehre", ja: "全体考察説" }
+    short: 判断可重复侵害行为能否中止时，立足现场整体时空延续而非孤立单次动作的学说
+    definition: 德国联邦最高法院大刑事庭与当代中、日通说处理「第一枪打偏后弹匣仍有子弹却主动放弃续射」案的核心基准。该说取代僵化的个别行为说，认为只要手边尚有即时手段可继续完成犯罪却主动收手，便尚未陷入未遂失败，应当鼓励成立犯罪中止。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-aiding-as-principal-700
+    term: 帮助行为的正犯化
+    original: { de: "Verselbständigung der Beihilfe", ja: "幇助行為の正犯化" }
+    short: 立法者将网络支付、技术支持等典型外围帮助行为独立设立分则轻罪正犯的立法技术
+    definition: 我国刑法第二百八十七条之二帮助信息网络犯罪活动罪（帮信罪）与德国部分网络犯罪独立条文的典型结构。其意在解决上游正犯隐匿境外导致共犯从属性难以证明的实务难题，同时通过配置三年以下独立轻刑防止将边际帮手一律按重罪共犯重判。
+    concept: aiding-cybercrime
+    needsSource: true
+
+  - id: term-compulsory-treatment-700
+    term: 强制医疗
+    original: { de: "Unterbringung in einem psychiatrischen Krankenhaus", ja: "医療観察" }
+    short: 对实施严重暴力行为且依法不负刑事责任的精神病人实施的非刑罚保安处分措施
+    definition: 我国刑事诉讼法第五编第四章与德国刑法典第 63 条确立的双轨制社会防卫核心制度。无责任能力精神病人虽因缺乏罪责不得科处刑罚，但若经专业鉴定仍具有继续危害社会的现实危险性，法院可依法决定予以强制医疗，兼顾责任主义与公共安全。
+    concept: insanity
+    needsSource: true
