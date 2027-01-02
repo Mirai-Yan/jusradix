@@ -26,7 +26,7 @@ export default function CrimeIndex({ rows }: { rows: CrimeRow[] }) {
   const [mode, setMode] = useState<CrimeFilter>("all");
   const [activeChapter, setActiveChapter] = useState<string>("all");
 
-  const isCore = (r: CrimeRow) => (r.disputeCount ?? 0) >= 2 || (r.issueCount ?? 0) >= 3;
+  const isCore = (r: CrimeRow) => (r.issueCount ?? 0) >= 3 || (r.interpCount ?? 0) >= 3;
   const multiInterpTotal = useMemo(() => rows.filter((r) => (r.interpCount ?? 0) >= 2).length, [rows]);
   const coreTotal = useMemo(() => rows.filter(isCore).length, [rows]);
 

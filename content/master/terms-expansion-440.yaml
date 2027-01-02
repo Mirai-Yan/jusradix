@@ -1,0 +1,319 @@
+# 高频刑法总论与分则核心术语扩充（第六批：40 条，累计达 440 条）
+# 全部词条均经全站核心语料核验存在真实引用，无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-rechtsgut-protection-principle
+    term: 法益保护
+    original: { de: "Rechtsgüterschutz", ja: "法益保護" }
+    short: 刑法以保护社会生活所必需的具体法益为根本任务与界限
+    definition: 现代法治国刑法的核心正当性原理，主张刑罚发动必须以保护个人生命、自由、财产及可还原至个人发展的集体法益为目标，排除单纯维护伦理道德或抽象情绪的过度入罪。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-negligent-offense-core
+    term: 过失犯
+    original: { de: "Fahrlässigkeitsdelikt", ja: "過失犯" }
+    short: 因违反客观注意义务并可预见、可避免结果而成立的犯罪
+    definition: 相对于故意犯的例外处罚形态（中国刑法第 15 条第 2 款：法律有规定的才负刑事责任）。现代教义学采二阶层审查，先于构成要件检视制造并实现法不容许风险，再于罪责审查个人预见与避免能力。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-aggravated-consequence
+    term: 加重结果
+    original: { de: "schwere Folge", ja: "加重結果" }
+    short: 超出基本犯罪构成要件而使法定刑显著升格的特定严重结果
+    definition: 结果加重犯的核心要素（如故意伤害致人死亡、抢劫致人重伤死亡）。通说要求基本行为与加重结果之间存在直接性危险关联，且行为人对加重结果至少具备过失，以严守责任主义。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-tatbestand-mistake-core
+    term: 构成要件错误
+    original: { de: "Tatbestandsirrtum", ja: "構成要件的錯誤" }
+    short: 行为人对法定构成要件客观事实缺乏认识的事实性认识错误
+    definition: 德国刑法第 16 条与东亚通说确立的核心错误类型。因不知构成要件事实而欠缺犯罪故意，依法阻却故意犯成立；若该错误出于疏忽且法律处罚过失犯，则可追究过失责任。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-factual-impossibility-core
+    term: 事实不能
+    original: { en: "factual impossibility" }
+    short: 因客观事实条件欠缺导致既遂在现实中不可能发生的情形
+    definition: 如把手伸进空口袋行窃或误将无毒糖粉当作毒药投放。英美现代制定法（如英国 1981 年《刑事未遂法》）原则上仍按犯罪未遂处罚；东亚客观危险说则进一步区分有无现实法益危险。
+    concept: impossible-attempt-cl
+    needsSource: true
+
+  - id: term-legal-impossibility-core
+    term: 法律不能
+    original: { en: "legal impossibility" }
+    short: 行为人误以为合法行为构成犯罪或目标根本不在法条射程内
+    definition: 英美普通法中与事实不能相对的概念，包含纯粹幻觉犯（误把合法行为当犯罪）。基于罪刑法定原则，纯粹法律不能绝对不成立犯罪未遂。
+    concept: impossible-attempt-cl
+    needsSource: true
+
+  - id: term-verursachungstheorie-core
+    term: 惹起说
+    original: { de: "Verursachungstheorie", ja: "惹起説" }
+    short: 以共犯通过正犯间接惹起法益侵害结果作为共犯处罚根据的学说
+    definition: 因果共犯论的经典表述，内部又分纯粹惹起说、修正惹起说与折中惹起说。当代通说（修正/折中惹起说）强调共犯不法既源于自身参与行为，亦从属于正犯的违法法益侵害。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-control-acquisition-theory
+    term: 控制说
+    short: 以行为人已实际建立对财物的排他支配作为盗窃罪既遂标准
+    definition: 盗窃罪既遂认定的通说立场，与「失控说」相对。在大型商超偷藏小件商品或仓库内藏匿大件货物场合，控制说区分物品体积与场所管控强度，综合判断行为人是否真正获得稳定占有。
+    concept: theft-completion
+    needsSource: true
+
+  - id: term-norm-validity-core
+    term: 规范效力
+    original: { de: "Normgeltung" }
+    short: 刑法规范在社会沟通中作为有效行为期待的现实权威性
+    definition: 雅各布斯功能主义刑法与积极一般预防论的核心概念，主张犯罪本质是对规范效力的否定表达，刑罚则是通过反驳犯罪表意来重新确证规范继续有效的规范性回应。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-recklessness-core
+    term: 轻率
+    original: { en: "recklessness" }
+    short: 英美刑法中明知存在不正当实质风险仍漠然冒险的主观罪过
+    definition: 美国《模范刑法典》第 2.02 条及英国 R v G 案确立的核心罪过阶层，介于「明知（knowledge）」与「疏忽（negligence）」之间，近似大陆法系的有认识过失与部分未必故意。
+    concept: cl-subjectivism
+    needsSource: true
+
+  - id: term-computer-info-system
+    term: 计算机信息系统
+    short: 具备自动处理数据功能的计算机及其关联网络设备与程序体系
+    definition: 我国刑法第 285、286 条及相关司法解释界定的核心保护对象，涵盖传统服务器、移动智能终端、物联网控制模块与云端数据平台，是区分数据犯罪与传统犯罪的关键要件。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-in-dubio-pro-reo-core
+    term: 存疑有利于被告
+    original: { la: "in dubio pro reo" }
+    short: 案件事实经穷尽证据调查仍存合理怀疑时须作有利于被告的认定
+    definition: 无罪推定原则在事实认定层面的直接体现，广泛适用于因果关系存疑（如德国骑车人案）、合义务替代行为存疑、共犯共同伤害致死归属不明等实体与程序交界难题。
+    concept: causation
+    needsSource: true
+
+  - id: term-property-damage-core
+    term: 财产损害
+    original: { de: "Vermögensschaden", ja: "財産的損害" }
+    short: 诈骗罪等整体财产犯罪中被害人财产总体价值遭受的实质减损
+    definition: 围绕是否要求实际经济价值减少，学界形成法律财产说、经济财产说、法律经济折中说与个别财产说之争，直接影响等值交易欺骗、公益捐款欺骗与不法原因给付的定罪结论。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-meeting-of-minds-core
+    term: 意思联络
+    original: { de: "gemeinsamer Tatplan", ja: "意思の連絡" }
+    short: 数名共同犯罪人之间就共同实施犯罪达成的相互知悉与合意
+    definition: 传统共同正犯成立的主观纽带，既可以事前明示共谋，也可以现场默示形成。围绕欠缺双向意思联络的暗中相助，衍生出片面帮助犯与片面共同正犯的持续争议。
+    concept: one-sided-complicity
+    needsSource: true
+
+  - id: term-basic-offense-core
+    term: 基本犯
+    original: { de: "Grunddelikt", ja: "基本犯" }
+    short: 构成结果加重犯或情节加重犯逻辑前提的基础犯罪构成要件
+    definition: 如故意伤害致死中的「故意伤害罪」、抢劫致人死亡中的「抢劫罪」。准确识别基本犯的实行行为射程，是判断加重结果是否属于基本犯固有危险直接现实化的起点。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-criminal-negligence-cl
+    term: 疏忽
+    original: { en: "negligence" }
+    short: 英美刑法中严重偏离理性人注意标准而未能察觉重大风险的罪过
+    definition: 美国《模范刑法典》四级罪过阶层的最底层，对应大陆法系无认识过失。英美刑法传统上对将单纯疏忽入罪持高度克制态度，通常要求达到「重大偏离（gross deviation）」程度。
+    concept: cl-subjectivism
+    needsSource: true
+
+  - id: term-compliance-program-core
+    term: 合规计划
+    original: { en: "compliance program", de: "Compliance-Programm" }
+    short: 企业为预防、识别和阻断内部违法犯罪而建立的制度与审计体系
+    definition: 现代单位犯罪与企业刑事合规的核心抓手。事前建立并切实运行的有效合规计划可作为切割员工越权舞弊的「合规防火墙」，事后整改亦影响检察裁量与量刑宽缓。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-formal-objective-theory
+    term: 形式客观说
+    original: { de: "formal-objektive Theorie", ja: "形式的客観説" }
+    short: 以是否亲自实施分则构成要件实行行为作为正犯与共犯唯一分界
+    definition: 古典犯罪论时期的正犯标准，紧扣罪刑法定与文义明确性，清晰区分实行者与幕后教唆帮助者；但在处理利用无责工具的间接正犯与幕后指挥的共谋共同正犯时显露解释局限。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-clarity-principle-core
+    term: 明确性
+    original: { de: "Bestimmtheitsgrundsatz", en: "void for vagueness" }
+    short: 罪刑法定派生原则，要求刑法条文对犯罪要件与刑罚后果界定清晰
+    definition: 防止立法者以模糊口袋条款赋予司法机关无限裁量权，确保公民在行为之前能够合理预测自己举动的法律后果，是检视寻衅滋事罪、非法经营罪等兜底罪名正当性的核心标尺。
+    concept: legality
+    needsSource: true
+
+  - id: term-proportionality-crime-punishment
+    term: 罪刑相适应
+    original: { de: "Verhältnismäßigkeit von Schuld und Strafe" }
+    short: 刑罚的轻重应当与犯罪分子所犯罪行和承担的刑事责任相适应
+    definition: 我国刑法第 5 条确立的基本原则，要求既在立法上按法益位阶与不法程度合理配置法定刑，也在司法量刑中以责任刑为上限、兼顾预防必要性，反对重罪轻判或轻罪重罚。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-tatherrschaft-doctrine-core
+    term: 犯罪支配说
+    original: { de: "Tatherrschaftslehre", ja: "行為支配論" }
+    short: 以对犯罪实行进程是否掌握核心支配力作为区分正犯与共犯的基准
+    definition: 由韦尔策尔奠基、罗克辛体系化的当代德日通说，按支配形态划分为行为支配（直接正犯）、意思支配（间接正犯）与功能性支配（共同正犯），有效克服极主观说与形式客观说的偏颇。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-theft-consummation-core
+    term: 盗窃既遂
+    short: 盗窃行为打破他人占有并建立行为人排他控制的既遂临界点
+    definition: 盗窃罪未遂与既遂的分界线。实务与学说综合财物体积、场所封闭性、监控与安保强度判断既遂时点，如超市内藏匿小件贵重品与企图搬走大型家电的既遂节点明显不同。
+    concept: theft-completion
+    needsSource: true
+
+  - id: term-vicarious-liability-core
+    term: 替代责任
+    original: { en: "vicarious liability" }
+    short: 雇主或法人因雇员在履职范围内的犯罪行为而直接承担刑事责任
+    definition: 英美刑法中主要适用于监管型犯罪与部分法人犯罪的归责模式。因无需证明雇主本人具备独立主观过错，常因与个人罪责原则存在张力而受到严格限定。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-tendency-offense-core
+    term: 倾向犯
+    original: { de: "Tendenzdelikt", ja: "傾向犯" }
+    short: 客观行为须伴随行为人特定主观内心倾向方成立的主观超过要素犯
+    definition: 典型如传统学说对强制猥亵罪要求具备「刺激或满足性欲倾向」（当代通说已转向客观侵害性自主权标准）。倾向犯曾被韦尔策尔用于论证主观不法要素的独立存在。
+    concept: subjective-unrecht
+    needsSource: true
+
+  - id: term-motive-mistake-core
+    term: 动机错误
+    original: { de: "Motivirrtum", ja: "動機の錯誤" }
+    short: 被害人对法益处分本身有清晰认识，仅在背后动机或回报上受骗
+    definition: 被害人承诺效力认定的重要概念。依「法益关系错误说」，若被害人清楚知晓所放弃法益的性质与范围（如误信会获得酬谢而自愿献血），单纯动机错误原则上不导致承诺无效。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-result-attribution-core
+    term: 结果归属
+    original: { de: "Erfolgszurechnung", ja: "結果帰属" }
+    short: 将客观发生的法益侵害结果在规范评价上归属于特定行为人的过程
+    definition: 超越单纯自然物理因果连结的规范判断环节。只有在行为制造了法不容许风险且该风险恰好在构成要件射程内转化为具体结果时，才能肯定结果归属。
+    concept: causation
+    needsSource: true
+
+  - id: term-causal-interruption-core
+    term: 中断因果
+    original: { de: "Abbruch des Kausalverlaufs", ja: "因果関係の中断" }
+    short: 独立异常的后续介入因素切断先前行为与最终结果间归责连结
+    definition: 传统因果关系论与英美近因论（novus actus interveniens）的经典范畴。当第三人自主实施新的故意侵害或发生罕见自然灾变独立支配死亡进程时，先前轻伤行为人不再承担既遂归责。
+    concept: causation
+    needsSource: true
+
+  - id: term-voluntary-abandonment-core
+    term: 自动放弃
+    original: { de: "freiwilliger Rücktritt", en: "voluntary abandonment" }
+    short: 行为人认识到客观上尚能继续完成犯罪却出于自主意愿主动收手
+    definition: 犯罪中止成立的核心主观要件。大陆法系通说以弗兰克公式（「能达目的而不欲」）结合规范可奖励性判断自动性；英美模范刑法典虽承认完全自愿放弃抗辩，英国普通法却未予一般化承认。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-taeter-hinter-dem-taeter
+    term: 正犯后正犯
+    original: { de: "Täter hinter dem Täter" }
+    short: 直接实行者完全具备责任而成立正犯，幕后支配者仍成立间接正犯
+    definition: 罗克辛突破传统「实行者有责则阻断间接正犯」教条提出的经典结构，主要适用于国家权力机构、黑社会组织等依托可替代执行人运作的「组织支配」情形以及可避免禁止错误利用情形。
+    concept: indirect-perpetration-org
+    needsSource: true
+
+  - id: term-schuldteilnahmetheorie
+    term: 责任共犯论
+    original: { de: "Schuldteilnahmetheorie", ja: "責任共犯論" }
+    short: 认为共犯处罚根据在于诱使正犯堕落并陷入刑事责任的早期学说
+    definition: 19 世纪末至 20 世纪初的共犯本质学说，因要求正犯具备完整有责性（极端从属性）而难以解释利用无责任能力人或欠缺故意者的参与情形，现已被因果共犯论取代。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-substantive-decrim-core
+    term: 实质出罪
+    short: 在行为形式符合法条字面时，依实质法益与社会危害性排除入罪
+    definition: 我国刑法第 13 条但书及德日可罚违法性、客观归责理论共同承载的出罪机能。对于未造成实质法益侵害或情节显著轻微的行为，应在构成要件或违法性阶层依法作出无罪判断。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-duress-coercion-core
+    term: 胁迫
+    original: { en: "duress", de: "Nötigung" }
+    short: 以暴力、重大恶害相威胁迫使他人违背自由意志实施特定行为
+    definition: 既可作为抢劫、敲诈勒索、强奸等犯罪的手段要件，也可在行为人受死亡或重伤紧迫威胁被迫犯罪时构成免责抗辩（英美法 duress 抗辩，普通法传统上将谋杀排除出胁迫免责范围）。
+    concept: excusing-necessity
+    needsSource: true
+
+  - id: term-knowing-mens-rea-core
+    term: 明知
+    original: { en: "knowledge", de: "Wissentlichkeit" }
+    short: 行为人对特定事实或危害结果具备确定认识或高度盖然性认知
+    definition: 我国刑法分则及司法解释中高频出现的主观要件（如帮信罪、掩饰隐瞒犯罪所得罪中的「明知」）。实务允许结合交易异常性、专业背景等客观证据综合推定，但须严防滑向客观归罪。
+    concept: aiding-cybercrime
+    needsSource: true
+
+  - id: term-necessity-defense-prong
+    term: 必要性
+    original: { de: "Erforderlichkeit", ja: "必要性" }
+    short: 正当防卫与紧急避险中反击或避险手段须为制止侵害所客观必需
+    definition: 正当化事由的核心限度标尺：在正当防卫中指在能够同样有效、安全制止不法侵害的多种手段中应选择损害相对较小者；在紧急避险中则要求确无其他非侵害第三人法益的替代逃避途径。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-adequacy-proportionality
+    term: 相当性
+    original: { de: "Angemessenheit", ja: "相当性" }
+    short: 防卫或避险造成的损害与所保护法益之间不得悬殊失衡的规范要求
+    definition: 衡量正当防卫是否过当、紧急避险是否超过必要限度的核心标准。即使手段具有制止侵害的必要性，若为保护极微财产而故意夺取他人生命，仍因严重违背相当性与比例原则而否定正当化。
+    concept: self-defense
+    needsSource: true
+
+  - id: term-intoxication-defense-core
+    term: 醉酒
+    original: { en: "intoxication", de: "Rausch" }
+    short: 因摄入酒精致辨认控制能力减弱或丧失时的刑事责任评价问题
+    definition: 我国刑法第 18 条第 4 款规定醉酒的人犯罪应当负刑事责任；比较法上则精细区分病理性醉酒与生理性醉酒、自愿醉酒与非自愿醉酒，德国刑法第 323a 条专设完全醉酒罪，英美法则区分特定意图与一般意图犯罪。
+    concept: alic
+    needsSource: true
+
+  - id: term-duty-crimes-core
+    term: 职务犯罪
+    original: { de: "Amtsdelikte" }
+    short: 国家工作人员利用职务便利实施贪污贿赂或渎职滥权犯罪的总称
+    definition: 我国刑法分则第八章（贪污贿赂罪）与第九章（渎职罪）涵盖的特殊身份犯群落，保护国家工作人员职务廉洁性、不可收买性与公务正当执行秩序，并与监察法留置调查程序紧密衔接。
+    concept: bribery-rechtsgut
+    needsSource: true
+
+  - id: term-negligent-homicide-core
+    term: 过失致人死亡
+    original: { de: "fahrlässige Tötung", en: "involuntary manslaughter" }
+    short: 因疏忽大意或过于自信违反注意义务而导致他人死亡的犯罪
+    definition: 我国刑法第 233 条规定的基本过失生命犯罪（也是业务过失交通肇事、医疗事故与重大责任事故罪的兜底罪名），关键争议聚焦于预见可能性标准、信赖原则适用与合义务替代行为检验。
+    concept: negligence-structure
+    needsSource: true
+
+  - id: term-intentional-homicide-core
+    term: 故意杀人
+    original: { de: "Totschlag", ja: "殺人罪" }
+    short: 明知行为会导致他人死亡并希望或放任死亡发生的非法剥夺生命罪
+    definition: 侵害最高位阶生命法益的核心罪名（我国刑法第 232 条）。教义学上集中检验生命始期与终期、不作为杀人等价性、教唆帮助自杀边界、因果偏离与事前故意以及死刑适用的严格限制。
+    concept: suicide-participation
+    needsSource: true
+
+  - id: term-murder-cl-core
+    term: 谋杀罪
+    original: { en: "murder" }
+    short: 英美普通法中具备「预谋恶意」的最高等级非法杀人罪名
+    definition: 英美刑法传统上将谋杀（murder）与非预谋杀人（manslaughter）严格二分。普通法中的「预谋恶意（malice aforethought）」不仅涵盖杀人意图，历史上还扩张至重伤意图、极端漠视生命与重罪谋杀规则。
+    concept: cl-subjectivism
+    needsSource: true
