@@ -95,8 +95,8 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.events.length).toBeGreaterThanOrEqual(450);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 3)).toBe(true);
-    expect(db.relations.length).toBeGreaterThanOrEqual(220);
-    expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 3)).toBe(true);
+    expect(db.relations.length).toBeGreaterThanOrEqual(240);
+    expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 4)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
       db.questions.every((q) => q.answers.every((a) => Boolean(a.summary && a.summary.trim().length > 0))),
@@ -131,7 +131,7 @@ describe("knowledge-base completeness invariants", () => {
           scholarsWithSp.has(s.id),
       ),
     ).toBe(true);
-    expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
+    expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(150);
     expect(db.positions.length).toBeGreaterThanOrEqual(1000);
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);

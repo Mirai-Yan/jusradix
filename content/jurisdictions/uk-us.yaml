@@ -209,6 +209,7 @@ works:
     jurisdiction: uk-ew
     needsSource: true
   - id: w-ashworth-1993
+    url: https://doi.org/10.1093/acprof:oso/9780198258063.003.0005
     title: Taking the Consequences
     authors: [ashworth]
     year: 1993
@@ -223,6 +224,7 @@ works:
     type: monograph
     jurisdiction: uk-ew
   - id: w-gardner-1996
+    url: https://doi.org/10.1093/acprof:oso/9780199239351.001.0001
     title: Justifications and Reasons
     authors: [gardner]
     year: 1996
@@ -275,6 +277,7 @@ works:
     type: monograph
     jurisdiction: us
   - id: w-feinberg-1984
+    url: https://doi.org/10.1093/0195046641.001.0001
     title: Harm to Others (The Moral Limits of the Criminal Law, Vol. 1)
     titleZh: 对他人的伤害（刑法的道德界限 第一卷）
     authors: [feinberg]
@@ -282,6 +285,7 @@ works:
     type: monograph
     jurisdiction: us
   - id: w-kadish-1985
+    url: https://doi.org/10.2307/3480313
     title: "Complicity, Cause and Blame: A Study in the Interpretation of Doctrine"
     authors: [kadish]
     year: 1985
@@ -289,12 +293,14 @@ works:
     jurisdiction: us
     venue: 73 California Law Review 323
   - id: w-moore-1997
+    url: https://doi.org/10.1093/acprof:oso/9780199599493.001.0001
     title: "Placing Blame: A General Theory of the Criminal Law"
     authors: [moore]
     year: 1997
     type: monograph
     jurisdiction: us
   - id: w-alexander-ferzan-2009
+    url: https://doi.org/10.1017/CBO9780511804595
     title: "Crime and Culpability: A Theory of Criminal Law"
     titleZh: 犯罪与可责性
     authors: [alexander, ferzan]

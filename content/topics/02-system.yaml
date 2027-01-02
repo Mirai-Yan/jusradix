@@ -210,6 +210,7 @@ relations:
 
 works:
   - id: w-mezger-1931
+    url: https://doi.org/10.3790/978-3-428-43564-7
     title: Strafrecht. Ein Lehrbuch
     titleZh: 刑法教科书
     authors: [mezger]
@@ -226,6 +227,7 @@ works:
     needsSource: true
     editorNote: 题目与期号待核。
   - id: w-woolmington-1935
+    url: https://www.bailii.org/uk/cases/UKHL/1935/1.html
     title: Woolmington v DPP [1935] AC 462
     authorText: House of Lords
     year: 1935

@@ -523,6 +523,7 @@ works:
     type: case
     jurisdiction: de
   - id: w-frank-1907
+    url: https://doi.org/10.1515/9783111717654
     title: Über den Aufbau des Schuldbegriffs
     titleZh: 论责任概念的构造
     authors: [frank]
@@ -538,6 +539,7 @@ works:
     jurisdiction: de
     needsSource: true
   - id: w-roxin-1973
+    url: https://doi.org/10.1515/mks-1973-567-805
     title: Kriminalpolitische Überlegungen zum Schuldprinzip
     titleZh: 关于责任原则的刑事政策思考
     authors: [roxin]
@@ -547,6 +549,7 @@ works:
     venue: MschrKrim
     needsSource: true
   - id: w-jakobs-1976
+    url: https://doi.org/10.1628/978-3-16-170020-0
     title: Schuld und Prävention
     titleZh: 责任与预防
     authors: [jakobs]

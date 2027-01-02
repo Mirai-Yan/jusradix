@@ -216,6 +216,7 @@ works:
     type: monograph
     jurisdiction: de
   - id: w-liszt-1881
+    url: https://doi.org/10.1515/9783111541327
     title: Das deutsche Reichsstrafrecht
     titleZh: 德意志帝国刑法（后改名为《德国刑法教科书》）
     authors: [liszt]
@@ -230,6 +231,7 @@ works:
     type: monograph
     jurisdiction: de
   - id: w-hegler-1915
+    url: https://doi.org/10.1515/zstw.1915.36.1.19
     title: Die Merkmale des Verbrechens
     titleZh: 犯罪的要素
     authors: [hegler]
@@ -269,6 +271,7 @@ works:
     type: monograph
     jurisdiction: de
   - id: w-welzel-1939
+    url: https://doi.org/10.1515/zstw.1939.58.1.491
     title: Studien zum System des Strafrechts
     titleZh: 刑法体系研究
     authors: [welzel]
@@ -306,6 +309,7 @@ works:
     type: monograph
     jurisdiction: de
   - id: w-jescheck-1969
+    url: https://doi.org/10.3790/978-3-428-48348-8
     title: Lehrbuch des Strafrechts, Allgemeiner Teil
     titleZh: 德国刑法教科书（总论）
     authors: [jescheck]

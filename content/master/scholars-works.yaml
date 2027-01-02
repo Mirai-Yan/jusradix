@@ -504,6 +504,7 @@ works:
     needsSource: true
 
   - id: puppe-kausalitaet
+    url: https://doi.org/10.1515/zstw.1980.92.4.863
     title: Der Erfolg und seine kausale Erklärung im Strafrecht
     titleZh: 刑法中的结果及其因果说明
     authors: [puppe]
@@ -522,6 +523,7 @@ works:
     needsSource: true
 
   - id: kindhaeuser-gefaehrdung
+    url: https://doi.org/10.3196/9783465018629
     title: Gefährdung als Straftat
     titleZh: 作为犯罪的危险化
     authors: [kindhaeuser]
@@ -549,6 +551,7 @@ works:
     needsSource: true
 
   - id: pawlik-unrecht
+    url: https://doi.org/10.1628/978-3-16-167536-2
     title: Das Unrecht des Bürgers
     titleZh: 公民的不法
     authors: [pawlik]
@@ -604,6 +607,7 @@ works:
     needsSource: true
 
   - id: bghst-40-218
+    url: https://www.servat.unibe.ch/dfr/bs040218.html
     title: BGHSt 40, 218 (Mauerschützen / DDR-Nationaler Verteidigungsrat)
     titleZh: 德国联邦最高法院「柏林墙射手案」（组织支配间接正犯判决）
     authorText: 德国联邦最高法院（BGH）
@@ -613,6 +617,7 @@ works:
     needsSource: true
 
   - id: bverfge-115-118
+    url: https://www.servat.unibe.ch/dfr/bv115118.html
     title: BVerfGE 115, 118 (Luftsicherheitsgesetz)
     titleZh: 德国联邦宪法法院「航空安全法击落劫机案」违宪判决
     authorText: 德国联邦宪法法院（BVerfG）

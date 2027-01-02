@@ -405,6 +405,7 @@ works:
     type: statute
     jurisdiction: de
   - id: w-radbruch-1946
+    url: https://doi.org/10.1093/ojls/gqi041
     title: Gesetzliches Unrecht und übergesetzliches Recht
     titleZh: 法律的不法与超法律的法
     authors: [radbruch]
@@ -413,6 +414,7 @@ works:
     jurisdiction: de
     venue: Süddeutsche Juristen-Zeitung
   - id: w-bghst-39-1
+    url: https://www.servat.unibe.ch/dfr/bs039001.html
     title: BGHSt 39, 1
     titleZh: 联邦最高法院柏林墙射杀案判决
     authorText: 联邦最高法院
@@ -450,6 +452,7 @@ works:
     needsSource: true
     editorNote: 期号待核。
   - id: w-liszt-1882
+    url: https://doi.org/10.1515/zstw.1883.3.1.1
     title: Der Zweckgedanke im Strafrecht（Marburger Programm）
     titleZh: 刑法中的目的思想（马堡计划）
     authors: [liszt]
@@ -493,6 +496,7 @@ works:
     type: monograph
     jurisdiction: de
   - id: w-hart-1959
+    url: https://doi.org/10.1093/acprof:oso/9780199534777.001.0001
     title: Prolegomenon to the Principles of Punishment
     titleZh: 刑罚原则绪论
     authors: [hart]
@@ -511,6 +515,7 @@ works:
     jurisdiction: de
     venue: JuS
   - id: w-bghst-7-28
+    url: https://www.servat.unibe.ch/dfr/bs007028.html
     title: BGHSt 7, 28
     titleZh: 联邦最高法院关于量刑的判决（幅的理论）
     authorText: 联邦最高法院

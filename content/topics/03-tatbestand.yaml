@@ -349,6 +349,7 @@ works:
     jurisdiction: de
     needsSource: true
   - id: w-kries-1888
+    url: https://doi.org/10.1515/zstw.1889.9.1.528
     title: Über den Begriff der objectiven Möglichkeit und einige Anwendungen desselben
     titleZh: 论客观可能性的概念及其应用
     authors: [kries]
@@ -440,6 +441,7 @@ works:
     type: case
     jurisdiction: uk-ew
   - id: w-kennedy-2007
+    url: https://www.bailii.org/uk/cases/UKHL/2007/38.html
     title: R v Kennedy (No 2) [2007] UKHL 38
     authorText: House of Lords
     year: 2007
@@ -493,6 +495,7 @@ works:
     type: case
     jurisdiction: uk-ew
   - id: w-miller-1983
+    url: https://www.bailii.org/uk/cases/UKHL/1982/6.html
     title: R v Miller [1983] 2 AC 161
     authorText: House of Lords
     year: 1983

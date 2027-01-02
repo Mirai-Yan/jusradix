@@ -1,0 +1,123 @@
+# 繁星图谱概念关系第十二批补录（+20 条高价值跨总分论与跨法系语义脉络，全站达 240 条直接关系！）
+# 精准补强全部 22 个原 3 度专题，历史性实现 95 / 95（100%）核心专题在繁星图谱中均具备 >= 4 条直接语义连接
+
+relations:
+  - from: putative-justification-system
+    to: mistake-of-fact
+    type: derived_from
+    description: 容许构成要件错误（假想防卫）之所以阻却故意罪责，正是因为限制责任说将其法效果类推于事实认识错误。
+    needsSource: true
+
+  - from: negligent-complicity-excess
+    to: negligence-structure
+    type: derived_from
+    description: 共同过失事故中「过失共同正犯」能否成立，取决于过失犯构造是否承认数人共同承担且互为前提的共同注意义务。
+    needsSource: true
+
+  - from: necessity
+    to: excusing-necessity
+    type: symmetric
+    description: 正当化紧急避险（阻却违法）与免责紧急避险（阻却责任）共同构成大陆法系紧急避险的二元阶层分化。
+    needsSource: true
+
+  - from: crime-number
+    to: sentencing-dogmatics
+    type: derived_from
+    description: 罪数论区分一罪（法条竞合、想象竞合）与数罪（实质竞合）的结论，直接决定量刑教义学中是否启动限制加重数罪并罚。
+    needsSource: true
+
+  - from: theft-completion
+    to: robbery-stages
+    type: symmetric
+    description: 盗窃罪「控制说／占有禁忌领域」与普通抢劫罪「取得财物或致轻伤既遂」在财产法益侵害时点上形成精密对照。
+    needsSource: true
+
+  - from: illegal-cause-delivery
+    to: embezzlement-object
+    type: symmetric
+    description: 不法原因委托物与民法遗失物／刑法遗忘物共同考验侵占罪在民刑财产秩序衔接处的保护射程。
+    needsSource: true
+
+  - from: bribery-benefit
+    to: misappropriation
+    type: symmetric
+    description: 受贿罪「为他人谋取利益」与挪用公款罪「归个人使用」同为我国职务犯罪分则中限缩职务行为不法边界的核心构成要件。
+    needsSource: true
+
+  - from: kidnapping
+    to: unlawful-detention
+    type: symmetric
+    description: 绑架罪与非法拘禁罪（尤其是为索取债务非法扣押人质）的界分，核心在于是否具有向第三人勒索的复合不法构造。
+    needsSource: true
+
+  - from: rights-exercise
+    to: extortion-robbery-boundary
+    type: symmetric
+    description: 债权人以胁迫手段催讨到期合法债务，集中检验敲诈勒索罪非法占有目的与财产损失要件的实质限缩功能。
+    needsSource: true
+
+  - from: false-accusation
+    to: perjury
+    type: symmetric
+    description: 诬告陷害罪「虚假事实的确定认识」与伪证罪「违反记忆的主观虚假 vs 违背事实的客观虚假」同属妨害司法犯罪主观真实性难题。
+    needsSource: true
+
+  - from: occupational-embezzlement
+    to: corporate-compliance
+    type: symmetric
+    description: 职务侵占罪的行为类型（广义窃骗侵占 vs 狭义侵占）与企业内部反舞弊合规审计、员工越权边界高度交织。
+    needsSource: true
+
+  - from: consented-injury
+    to: victim-consent-risk
+    type: is_a
+    description: 被害人承诺下的身体伤害是总论被害人同意理论在人身犯罪分则中最具代表性的具体检验场域。
+    needsSource: true
+
+  - from: residential-trespass
+    to: robbery-extended
+    type: symmetric
+    description: 非法侵入住宅罪保护的居住安宁与新住宅权法益，直接决定「入户抢劫」加重构成中「户」的范围与非法目的入户认定。
+    needsSource: true
+
+  - from: forcible-indecency
+    to: marital-rape
+    type: symmetric
+    description: 强制猥亵罪废除主观性欲倾向要件与婚内强奸入罪，共同标志现代刑法向纯粹「性的自主决定权」人格法益转型。
+    needsSource: true
+
+  - from: arson
+    to: endangerment-offenses
+    type: is_a
+    description: 放火罪的「独立燃烧说」与德国混凝土建筑失能修法，是公共安全领域具体危险犯与抽象危险犯既遂标准的典范样本。
+    needsSource: true
+
+  - from: drug-sale
+    to: commencement
+    type: symmetric
+    description: 为贩卖而购买毒品属于贩卖毒品罪预备、未遂还是既遂，本质上是对实行着手与交易流通法益危险时点的检验。
+    needsSource: true
+
+  - from: mistake-of-fact
+    to: causal-deviation-dolus
+    type: derived_from
+    description: 因果流程偏离与韦伯事前故意是构成要件事实认识错误在时间展开维度上的深化形态。
+    needsSource: true
+
+  - from: necessity
+    to: self-defense
+    type: symmetric
+    description: 正当防卫（正对不正、原则不求法益均衡）与正当化紧急避险（正对正、严守优越法益衡量）构成违法阻却事由双柱。
+    needsSource: true
+
+  - from: occupational-embezzlement
+    to: property-rechtsgut
+    type: derived_from
+    description: 职务侵占罪将公司企业财物置于独立保护地位，映射出财产犯罪中所有权与业务占有支配权的双层结构。
+    needsSource: true
+
+  - from: drug-sale
+    to: money-laundering
+    type: symmetric
+    description: 毒品犯罪是我国刑法第 191 条洗钱罪最核心的上游犯罪之一，贩毒后转移漂白毒资直接触发自洗钱数罪并罚边界。
+    needsSource: true

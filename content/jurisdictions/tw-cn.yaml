@@ -101,6 +101,7 @@ works:
     type: statute
     jurisdiction: cn
   - id: w-cn-1997
+    url: https://flk.npc.gov.cn/
     title: 中华人民共和国刑法（1997 年修订）
     titleZh: 中华人民共和国刑法（1997 年修订）
     authorText: 全国人民代表大会
