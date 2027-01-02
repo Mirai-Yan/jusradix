@@ -4,6 +4,7 @@ import Genealogy from "@/components/Genealogy";
 import PrintButton from "@/components/PrintButton";
 import ReportLink from "@/components/ReportLink";
 import { RichText } from "@/components/RichText";
+import ScholarStanceList, { type ScholarStanceItem } from "@/components/ScholarStanceList";
 import ScholarWikiCard from "@/components/ScholarWikiCard";
 import TocLayout from "@/components/TocLayout";
 import { JurChip, PageHeader, SectionTitle, StatusBadge } from "@/components/ui";
@@ -35,6 +36,19 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
   const events = db.events.filter((e) => e.scholars.includes(id)).sort((a, b) => a.year - b.year);
   const theories = db.theories.filter((t) => t.proponents.includes(id));
   const deviations = db.scholarPositions.filter((sp) => sp.scholar === id);
+  const stanceItems: ScholarStanceItem[] = deviations.map((d) => {
+    const q = ix.question.get(d.question);
+    const concept = q ? ix.concept.get(q.concept) : undefined;
+    return {
+      questionId: d.question,
+      questionText: q?.text ?? d.question,
+      conceptId: concept?.id ?? "",
+      conceptName: concept?.name ?? "相关专题",
+      answerLabel: answerLabel(ix, d.question, d.answer),
+      deviatesFromName: ix.theory.get(d.deviatesFrom)?.name ?? d.deviatesFrom,
+      note: d.note,
+    };
+  });
   const turns = db.dialogues.flatMap((d) => d.turns.filter((t) => t.scholar === id).map((t) => ({ d, t })));
   const placements = db.spectra.flatMap((sp) => sp.placements.filter((p) => p.entity === `scholar:${id}`).map((p) => ({ sp, p })));
 
@@ -71,22 +85,30 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
     );
 
   const toc = [
-    { id: "lineage", label: "谱系" },
-    { id: "stance", label: "立场" },
+    { id: "lineage", label: "谱系与学说" },
+    ...(stanceItems.length ? [{ id: "stance", label: `争点立场（${stanceItems.length}）` }] : []),
     { id: "works", label: "著作" },
-    ...(events.length ? [{ id: "events", label: "参与的演化事件" }] : []),
-    ...(turns.length ? [{ id: "dialogue", label: "在学者对话中" }] : []),
+    ...(events.length ? [{ id: "events", label: "演化事件" }] : []),
+    ...(turns.length ? [{ id: "dialogue", label: "学者对话" }] : []),
   ];
 
   return (
     <TocLayout items={toc}>
       <PageHeader eyebrow="学者" title={s.name}>
         <div className="flex flex-wrap items-center gap-2 text-sm text-ink-2">
-          {s.nameOriginal && s.nameOriginal !== s.name && <span>{s.nameOriginal}</span>}
+          {s.nameOriginal && s.nameOriginal !== s.name && (
+            <>
+              <span>{s.nameOriginal}</span>
+              <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+            </>
+          )}
           {s.born && (
-            <span className="text-ink-3">
-              {s.born}–{s.died ?? ""}
-            </span>
+            <>
+              <span className="font-mono text-xs text-ink-3">
+                {s.born}–{s.died ?? ""}
+              </span>
+              <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+            </>
           )}
           <JurChip id={s.jurisdiction} label={ix.jurisdiction.get(s.jurisdiction)?.name ?? s.jurisdiction} />
           {s.affiliations.map((a) => (
@@ -143,45 +165,60 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
           </dl>
         </section>
 
-        <section id="stance">
-          <SectionTitle>立场</SectionTitle>
-          {theories.length === 0 && deviations.length === 0 ? (
-            <p className="text-sm text-ink-3">尚未归入任何学说。</p>
+        <section>
+          <SectionTitle sub="所属主要学派与二维学术光谱中的定位">学说与光谱定位</SectionTitle>
+          {theories.length === 0 && placements.length === 0 ? (
+            <p className="text-sm text-ink-3">尚未归入特定学派或二维光谱。</p>
           ) : (
-            <ul className="space-y-2 text-sm">
-              {theories.map((t) => (
-                <li key={t.id}>
-                  代表 <Link href={`/lens/?theory=${t.id}`} className="link">{t.name}</Link>
-                  <span className="text-ink-3">（{ix.question.get(t.question)?.text} → {answerLabel(ix, t.question, t.answer)}）</span>
-                </li>
-              ))}
-              {deviations.map((d) => (
-                <li key={d.question}>
-                  <span aria-hidden>⚑ </span>在
-                  <Link href={`/question/${d.question}/`} className="link">{ix.question.get(d.question)?.text}</Link>
-                  上不同于{ix.theory.get(d.deviatesFrom)?.name}，主张「{answerLabel(ix, d.question, d.answer)}」
-                  {d.note && <p className="mt-0.5 text-ink-3">{d.note}</p>}
-                </li>
-              ))}
-            </ul>
-          )}
-          {placements.length > 0 && (
-            <div className="mt-4">
-              <h3 className="mb-1 text-sm font-semibold">光谱上的位置（编者定位）</h3>
-              <ul className="space-y-1 text-sm">
-                {placements.map(({ sp, p }, i) => (
-                  <li key={i}>
-                    <Link href={`/spectrum/${sp.id}/`} className="link">{sp.title}</Link>
-                    <span className="text-ink-3">
-                      ：{p.year ? `${p.year} 年，` : ""}位置 {Math.round(p.x * 100)}/100，{p.rationale}
-                    </span>
-                  </li>
-                ))}
-              </ul>
+            <div className="space-y-4">
+              {theories.length > 0 && (
+                <ul className="space-y-2 text-sm">
+                  {theories.map((t) => (
+                    <li key={t.id} className="leading-relaxed">
+                      <span className="text-xs text-ink-3">代表学说</span>
+                      <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+                      <Link href={`/lens/?theory=${t.id}`} className="link font-serif font-medium">{t.name}</Link>
+                      <span className="ml-1.5 text-xs text-ink-3">
+                        （{ix.question.get(t.question)?.text} → {answerLabel(ix, t.question, t.answer)}）
+                      </span>
+                    </li>
+                  ))}
+                </ul>
+              )}
+              {placements.length > 0 && (
+                <div>
+                  <h3 className="mb-2 text-xs font-medium text-ink-3">二维学术光谱定位（{placements.length} 处）</h3>
+                  <ul className="space-y-2 text-sm">
+                    {placements.map(({ sp, p }, i) => (
+                      <li key={i} className="leading-relaxed">
+                        <Link href={`/spectrum/${sp.id}/`} className="link font-serif">{sp.title}</Link>
+                        <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+                        <span className="inline-flex items-center gap-1.5 font-mono text-xs text-ink-3">
+                          {p.year && (
+                            <>
+                              <span>{p.year} 年</span>
+                              <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                            </>
+                          )}
+                          <span>{Math.round(p.x * 100)}/100</span>
+                        </span>
+                        <p className="mt-0.5 text-xs leading-relaxed text-ink-2">{p.rationale}</p>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              )}
             </div>
           )}
         </section>
       </div>
+
+      {stanceItems.length > 0 && (
+        <section id="stance" className="mt-10">
+          <SectionTitle sub="该学者在各刑法具体争议问题上的明确观点与学派差异">具名争点立场</SectionTitle>
+          <ScholarStanceList items={stanceItems} />
+        </section>
+      )}
 
       {showLocalGen && (
         <section className="mt-10">
@@ -224,10 +261,11 @@ export default async function ScholarPage({ params }: { params: Promise<{ id: st
       {events.length > 0 && (
         <section id="events" className="mt-10">
           <SectionTitle>参与的演化事件</SectionTitle>
-          <ul className="space-y-1 text-sm">
+          <ul className="space-y-1.5 text-sm">
             {events.map((e) => (
-              <li key={e.id}>
-                <span className="tabular-nums text-ink-3">{e.year}</span>{" "}
+              <li key={e.id} className="flex flex-wrap items-center gap-y-0.5">
+                <span className="font-mono text-xs tabular-nums text-ink-3">{e.year}</span>
+                <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
                 <Link href={`/jurisdiction/${e.jurisdiction}/#${e.id}`} className="link">{e.title}</Link>
               </li>
             ))}

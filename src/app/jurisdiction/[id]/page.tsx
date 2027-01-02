@@ -195,14 +195,15 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
           <ol className="space-y-3">
             {own.map((e) => (
               <li key={e.id} id={e.id} data-toc-target className="card p-4">
-                <div className="flex flex-wrap items-center gap-2 text-sm text-ink-3">
-                  <span className="tabular-nums">
+                <div className="flex flex-wrap items-center gap-y-1 text-xs text-ink-3">
+                  <span className="font-mono tabular-nums text-ink-2">
                     {e.year}
                     {e.circa ? "（约）" : ""}
                   </span>
+                  <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
                   <span>
                     {e.originOf ? (
-                      <span className="inline-flex items-center gap-1">
+                      <span className="inline-flex items-center gap-1 text-accent-ink">
                         <IconStar size={12} filled />
                         起点
                       </span>
@@ -210,12 +211,19 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
                       EVENT_TYPE_LABEL[e.type]
                     )}
                   </span>
-                  {e.concepts.map((c) => (
-                    <Link key={c} href={`/concept/${c}/?tab=trace`} className="chip hover:bg-surface-2">
-                      {ix.concept.get(c)?.name}
-                    </Link>
-                  ))}
-                  <StatusBadge item={e} />
+                  {e.concepts.length > 0 && (
+                    <span aria-hidden className="mx-2 inline-block h-3 w-px bg-border-2" />
+                  )}
+                  <div className="flex flex-wrap items-center gap-1.5">
+                    {e.concepts.map((c) => (
+                      <Link key={c} href={`/concept/${c}/?tab=trace`} className="chip hover:bg-surface-2">
+                        {ix.concept.get(c)?.name}
+                      </Link>
+                    ))}
+                  </div>
+                  <span className="ml-2">
+                    <StatusBadge item={e} compact />
+                  </span>
                 </div>
                 <div className="mt-1 font-serif font-bold">{e.title}</div>
                 {e.description && (
@@ -236,16 +244,27 @@ export default async function JurisdictionPage({ params }: { params: Promise<{ i
               {scholars.map((s) => {
                 const teacherNames = s.teachers.map((tid) => ix.scholar.get(tid)?.name).filter(Boolean);
                 return (
-                  <li key={s.id} className="flex flex-wrap items-baseline gap-x-2">
-                    <Link href={`/scholar/${s.id}/`} className="link font-serif">
+                  <li key={s.id} className="flex flex-wrap items-center gap-y-0.5">
+                    <Link href={`/scholar/${s.id}/`} className="link font-serif font-medium">
                       {s.name}
                     </Link>
-                    <span className="text-ink-3">
-                      {s.nameOriginal && s.nameOriginal !== s.name ? s.nameOriginal : ""}
-                      {s.born ? `（${s.born}–${s.died ?? ""}）` : ""}
-                    </span>
+                    {s.nameOriginal && s.nameOriginal !== s.name && (
+                      <>
+                        <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+                        <span className="text-xs text-ink-3">{s.nameOriginal}</span>
+                      </>
+                    )}
+                    {s.born && (
+                      <>
+                        <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+                        <span className="font-mono text-xs tabular-nums text-ink-3">{s.born}–{s.died ?? ""}</span>
+                      </>
+                    )}
                     {teacherNames.length > 0 && (
-                      <span className="text-xs text-ink-3">师从 {teacherNames.join("、")}</span>
+                      <>
+                        <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
+                        <span className="text-xs text-ink-3">师从 {teacherNames.join("、")}</span>
+                      </>
                     )}
                   </li>
                 );

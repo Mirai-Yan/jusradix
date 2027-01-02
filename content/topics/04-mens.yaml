@@ -262,9 +262,9 @@ works:
     year: 1890
     type: article
     jurisdiction: de
-    venue: ZStW 10
-    needsSource: true
-    editorNote: 题目待核。
+    venue: ZStW 10, S. 169–228
+    url: https://doi.org/10.1515/zstw.1890.10.1.169
+    urlLabel: De Gruyter ZStW DOI
   - id: w-bghst-7-363
     title: BGHSt 7, 363（Lederriemen-Fall）
     titleZh: 联邦最高法院皮带案

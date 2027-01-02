@@ -314,6 +314,8 @@ works:
     year: 1991
     type: report
     jurisdiction: us
+    url: https://www.ussc.gov/guidelines/2023-guidelines-manual/annotated-2023-chapter-8
+    urlLabel: U.S. Sentencing Commission 原文
   - id: w-uk-cmcha-2007
     title: Corporate Manslaughter and Corporate Homicide Act 2007
     authorText: Parliament
