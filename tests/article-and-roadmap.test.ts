@@ -92,7 +92,7 @@ describe("knowledge-base completeness invariants", () => {
       relationDegree.set(r.to, (relationDegree.get(r.to) ?? 0) + 1);
     }
     expect(db.concepts.every((c) => (ix.questionsOfConcept.get(c.id)?.length ?? 0) >= 2)).toBe(true);
-    expect(db.events.length).toBeGreaterThanOrEqual(360);
+    expect(db.events.length).toBeGreaterThanOrEqual(400);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
     expect(db.relations.length).toBeGreaterThanOrEqual(185);
@@ -136,7 +136,7 @@ describe("knowledge-base completeness invariants", () => {
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 3)).toBe(true);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(400);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(470);
     const spQuestions = new Set(db.scholarPositions.map((sp) => sp.question));
     expect(db.questions.every((q) => spQuestions.has(q.id))).toBe(true);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
