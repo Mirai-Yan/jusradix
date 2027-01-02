@@ -158,7 +158,7 @@ describe("knowledge-base completeness invariants", () => {
     const compareConcepts = new Set(COMPARE_MATRIX.map((r) => r.conceptId));
     expect(db.concepts.every((c) => compareConcepts.has(c.id))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(40);
-    expect(db.dialogues.length).toBeGreaterThanOrEqual(180);
+    expect(db.dialogues.length).toBeGreaterThanOrEqual(196);
     const dialogueConcepts = new Set(db.dialogues.map((d) => d.concept));
     expect(db.concepts.every((c) => dialogueConcepts.has(c.id))).toBe(true);
 
