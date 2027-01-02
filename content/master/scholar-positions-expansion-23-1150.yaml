@@ -1,0 +1,303 @@
+# 刑法总论根基争点五大师对照扩充（第二十三批：+50 条，具名大师立场突破 1,150 条大关，练习题库突破 4,300+ 题！）
+# 覆盖未遂故意、过失构造、共犯处罚根据与从属性、客观违法论、道德运气、正当化原理、刑罚目的与量刑基准、犯罪论体系、不作为保证人、故意与错误、紧急避险、责任本质、违法性认识与严格责任等 50 道刑法总论经典母题。
+
+scholarPositions:
+  - scholar: zhou-guangquan
+    question: q-attempt-intent
+    answer: yes
+    deviatesFrom: result-disvalue
+    note: 周光权赞同现代行为无价值论与德国通说，指出未遂犯在客观上尚未造成既遂实害结果，区分「向空地试枪」与「故意杀人未遂」的唯一决定性标识就是行为人主观上的犯罪故意；若不承认未遂犯中的故意属于违法要素，甚至无法在构成要件阶层识别未遂行为究竟违背了哪一条禁令。
+
+  - scholar: roxin
+    question: q-neg-structure
+    answer: new
+    deviatesFrom: result-disvalue
+    note: 罗克辛通过客观归责理论将新过失论进一步精密化：过失犯的不法核心绝非单纯引发危害结果的自然因果，而是行为人违反客观注意义务「制造了不被允许的风险」，并且该不被允许的风险在构成要件结果中得以现实化，从而使过失不法与允许风险彻底贯通。
+
+  - scholar: zhou-guangquan
+    question: q-neg-standard
+    answer: two-step
+    deviatesFrom: result-disvalue
+    note: 周光权支持「不法阶层客观一般人标准、责任阶层行为人个别能力标准」的二阶段区分方案：在构成要件与违法性阶段，必须以社会一般理性人标准确立清晰统一的客观行为规范；进入有责性阶段后，再考察行为人本人是否因生理局限、经验欠缺等个体条件而无法履行该注意义务。
+
+  - scholar: simester
+    question: q-cl-impossible
+    answer: distinguish
+    deviatesFrom: cl-subjectivism
+    note: 西梅斯特在系统评析英国《1981 年刑事未遂法》与普通法判例时强调，必须严格区分「事实不能未遂」（如误将无害粉末当作海洛因走私，依主观犯意具备可罚性）与「纯法律不能」（行为人误以为合法行为构成犯罪，受罪刑法定原则绝对豁免不可罚）。
+
+  - scholar: roxin
+    question: q-comp-basis
+    answer: causation
+    deviatesFrom: psychological-culp
+    note: 罗克辛明确支持并精细发展因果共犯论（惹起说），将其阐释为「对构成要件法益侵害的从属性攻击」：共犯之所以受罚，既非因为引诱正犯堕落（责任共犯论），亦非脱离正犯的纯独立侵害，而是通过教唆或帮助正犯实施不法行为而间接地攻击受保护法益。
+
+  - scholar: yamaguchi
+    question: q-comp-accessory
+    answer: limited
+    deviatesFrom: modern-school
+    note: 山口厚坚守限制从属性说：成立教唆犯或帮助犯，只要求正犯实施了符合构成要件且违法的实行行为即可，不要求正犯同时具备有责性；因此教唆十四岁以下未成年人或精神障碍者实施侵害的，既不致因正犯无责而使教唆者脱罪，又防止滑向无视正犯违法性的最小从属性。
+
+  - scholar: zhang-mingkai
+    question: q-comp-variant
+    answer: mixed
+    deviatesFrom: dual-act-disvalue
+    note: 张明楷在因果共犯论内部采纳「混合惹起说」：共犯的违法性既不能完全脱离正犯违法性（反对纯粹惹起说导致教唆自杀或教唆毁损自己财物入罪），也不能盲目机械依附正犯的个人专属不法，而须同时具备「正犯的不法惹起」与「共犯自身独立的法益侵害连带」。
+
+  - scholar: yamaguchi
+    question: q-comp-provocateur
+    answer: not-liable
+    deviatesFrom: modern-school
+    note: 山口厚立足因果共犯论与法益保护原则否定陷害教唆（诱捕者仅意图让正犯停留在未遂阶段便及时截获）的可罚性：教唆犯的故意不仅要求认识并促使正犯着手实行，更必须包含对法益侵害既遂结果的希望或放任；既然诱捕者自始周密掌控局面、意图彻底阻断既遂侵害，即欠缺教唆故意而不构成教唆犯。
+
+  - scholar: roxin
+    question: q-objective-wrong
+    answer: objective
+    deviatesFrom: psychological-culp
+    note: 罗克辛坚定捍卫客观违法论：违法性是对行为是否违反法秩序整体规范、是否侵犯受保护法益的客观评价，独立于行为人是否年满刑事责任年龄或是否患有精神障碍；正因精神病患的持刀砍杀在客观上同样属于「不法侵害」，无辜被害人才得以依法行使正当防卫权。
+
+  - scholar: duff
+    question: q-cl-result-relevance
+    answer: relevant
+    deviatesFrom: cl-subjectivism
+    note: 达夫在道德运气与未遂既遂刑罚梯度论战中主张「结果应当影响刑事责任」：刑法谴责的不是抽象的内心恶念，而是行为人在公共世界中实际造成的规范攻击；既遂与未遂在客观世界上改写了截然不同的道德事实（一条真实生命是否逝去），因而理应承载不同分量的刑罚谴责。
+
+  - scholar: welzel
+    question: q-ad-intent-content
+    answer: purpose
+    deviatesFrom: dual-act-disvalue
+    note: 韦尔策尔立足目的行为论坚持「防卫目的说」：正当防卫作为人的有目的正当化行为，不能仅仅满足于行为人消极意识到客观上存在不法侵害，还必须要求行为人出于防卫国家、公共利益或本人与他人合法权益的防卫目的而实施反击，方能抵消构成要件故意所蕴含的行为无价值。
+
+  - scholar: yamaguchi
+    question: q-ad-intent-required
+    answer: not-required
+    deviatesFrom: dual-act-disvalue
+    note: 山口厚秉持彻底结果无价值论立场，主张正当防卫的成立原则上「不要防卫意思」：违法的实质在于客观法益侵害，在偶然防卫中行为人客观上制止了致命不法侵害、保全了无辜者生命，整体法益衡量上根本不存在结果无价值，故不具备刑法违法性。
+
+  - scholar: yamaguchi
+    question: q-ad-attempt-or-complete
+    answer: attempt
+    deviatesFrom: result-disvalue
+    note: 山口厚在检视反对结果无价值论的折中路径时指出，即便站在需要防卫意思的立场，偶然防卫因客观上确实拯救了被害人、欠缺实质结果无价值，充其量只能类推不能犯未遂框架探讨未遂罪责，而绝不能将其与杀害无辜者的故意杀人既遂等量齐观。
+
+  - scholar: zhou-guangquan
+    question: q-pd-treatment
+    answer: negate-intent
+    deviatesFrom: monist-act-disvalue
+    note: 周光权坚决反对韦尔策尔的严格责任说，主张假想防卫（容许构成要件错误）应当在结果层面彻底排除故意犯罪的成立：误将深夜走错门的醉酒邻居当作持刀劫匪反击者，内心并无敌对法规范的故意，仅存在认识核查疏忽，有过失且刑法处罚过失的按过失犯处理，无过失则无罪。
+
+  - scholar: zhou-guangquan
+    question: q-just-principle
+    answer: social-adequacy
+    deviatesFrom: result-disvalue
+    note: 周光权主张从行为规范与「社会相当性」视角综合统摄违法阻却原理：单纯机械的法益数量算术无法圆满解释紧急避险尊严红线、体育竞技伤害与推定的被害人承诺，必须结合该行为在特定历史社会伦理秩序中是否具备正当性与社会相当性加以整体判断。
+
+  - scholar: che-hao
+    question: q-consent
+    answer: autonomy
+    deviatesFrom: result-disvalue
+    note: 车浩在系统重构被害人同意教义学时强调，被害人承诺阻却违法的真正哲学根基不是消极的「法益价值消失」，而是现代宪政秩序下公民对个人法益享有的积极「自我决定权（自主处分权）」：尊重成年人自由审慎的处分决定，本身就是尊重人性尊严的体现。
+
+  - scholar: simester
+    question: q-cl-justification-nature
+    answer: reasons
+    deviatesFrom: cl-objectivism
+    note: 西梅斯特赞同「理由说（Reasons theory）」立场：在英美刑法中，正当化抗辩授予行为人的是「基于合法理由采取行动的规范许可」；像英国 R v Dadson 案中毫不知情却开枪射击逃犯的警员，并非出于执行合法逮捕理由开枪，不能事后借碰巧存在的未知事实洗白违法行为。
+
+  - scholar: dressler
+    question: q-ujs-treatment
+    answer: full
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒在剖析英美普通法不知情正当化行为人案（如 R v Dadson 案）时指出，普通法主流与多数美国判例采取「理由说」从而按完成犯追责，强调法律奖励的是受正当理由引导的守法行动，而非侥幸撞上隐藏事实的恶意攻击。
+
+  - scholar: zhang-mingkai
+    question: q-positive-gp
+    answer: positive
+    deviatesFrom: deterrence
+    note: 张明楷在评析刑罚预防目的时高度肯定「积极一般预防」的规范价值：单纯依赖严刑峻法制造心理恐吓的消极威慑不仅缺乏实证效能且极易滑向酷刑，唯有公正、克制且可预期的定罪量刑才能持续培育和巩固普通国民对刑法规范的真诚信赖与守法意识。
+
+  - scholar: zhou-guangquan
+    question: q-desert-limit
+    answer: upper-limit
+    deviatesFrom: retributivism
+    note: 周光权赞同罗克辛的「罪责作为刑罚上限」原则：在现代法治国中，任何预防目的（无论是严打威慑还是改造矫治）都绝对不能突破行为人客观不法与有责性所锁定的「责任刑上限」；但在责任刑上限以内，完全可以根据行为人悔罪表现与再犯风险向下适度减轻以实现特殊预防。
+
+  - scholar: zhang-mingkai
+    question: q-sentencing-structure
+    answer: point
+    deviatesFrom: union-theory
+    note: 张明楷在量刑基准论战中主张「点的理论（责任刑基准点＋预防向下调节）」：把责任刑理解为一个宽泛模糊的区间（幅的理论）容易为法官借预防之名突破罪责暗度陈仓，唯有先紧扣客观不法与责任精确锚定责任刑基准点，再仅允许基于特殊预防必要性降低而向下从宽，才能最严密守住罪责主义底线。
+
+  - scholar: roxin
+    question: q-tatbestand-function
+    answer: unrecht-type
+    deviatesFrom: formal-interpretation
+    note: 罗克辛扬弃贝林纯价值无涉的描述性构成要件观，将构成要件明确界定为「由罪刑法定与法益保护塑造的违法类型（Unrechtstypus）」：凡符合构成要件的行为在规范上即已征表其具备实质违法性，除非存在正当防卫、紧急避险等例外正当化事由将其阻却。
+
+  - scholar: zhang-mingkai
+    question: q-negative-elements
+    answer: yes
+    deviatesFrom: dual-act-disvalue
+    note: 张明楷力主「违法（客观不法）—责任（主观有责）」二阶层犯罪论体系，吸收了消极构成要件要素论的精髓：构成要件该当性与违法阻却事由不存在共同决定行为的整体不法，将二者整合于统一的不法阶层审查，能够更直观地处理假想防卫等容许构成要件错误。
+
+  - scholar: fletcher
+    question: q-cl-voluntary-act
+    answer: no-liability
+    deviatesFrom: cl-subjectivism
+    note: 弗莱彻在比较法视野下强调「自愿行为（voluntary act）」是英美与大陆法系共同的第一道法治防线：人在深度睡眠梦游、剧烈癫痫痉挛或纯生理条件反射下的身体抽搐根本欠缺主体意志控制，不属于刑法归责意义上的行为，原则上绝对不能科处刑事惩罚。
+
+  - scholar: yamaguchi
+    question: q-omission-equivalence
+    answer: equivalence
+    deviatesFrom: substantive-interpretation
+    note: 山口厚主张在不真正不作为犯中通过「保证人地位＋作为等价性」双重要件维护罪刑法定底线：即便刑法分则条文以作为形态描述构成要件（如杀人、放火），只要行为人居于对法益脆弱性具有排他支配的保证人地位，且其不作为在社会规范评价上与积极作为完全等价，即可在文义射程内依法追责。
+
+  - scholar: zhang-mingkai
+    question: q-duty-source
+    answer: exclusive-control
+    deviatesFrom: formal-interpretation
+    note: 张明楷批判传统形式四来源说（法律、契约、先行行为、条理）过于僵化且易生疏漏，积极倡导并深化「实质排他支配说（危险源支配＋法益脆弱性排他依赖）」：真正决定保证人地位的不是一纸民法合同是否有效，而是行为人事实上是否排他地掌控了导致法益受损的因果流向。
+
+  - scholar: yamaguchi
+    question: q-prior-conduct
+    answer: unlawful-only
+    deviatesFrom: formal-interpretation
+    note: 山口厚对先行行为产生作为义务的范围采取严格限缩立场：如果行为人实施的是完全合法的正当防卫或遵守交通法规的正常行驶，其先前行为并未制造法所不允许的危险，原则上不应仅因客观因果链条就课予其刑法意义上重罪不作为保证人义务，以免变相削弱合法防卫权。
+
+  - scholar: simester
+    question: q-cl-omission
+    answer: no-general
+    deviatesFrom: norm-violation
+    note: 西梅斯特系统阐释并辩护英美普通法拒绝设立一般「见危不救罪」的自由主义传统：强行以国家刑罚要求素不相识的路人承担积极救助陌生人的义务，不仅严重挤压个人行动自由与私人空间界限，而且在多人围观场景下极易引发义务主体模糊与选择性追诉。
+
+  - scholar: roxin
+    question: q-intent-essence
+    answer: volition
+    deviatesFrom: result-disvalue
+    note: 罗克辛在故意本质论战中坚持融合意志要素的「意欲说（决意侵害法益）」：单凭头脑中闪过「可能发生危险」的纯粹认知不足以把行为人推入法定刑悬殊的故意重罪，唯有行为人在认识高度风险后仍「认真对待该风险并决意甘冒法益受损（决意反抗法益）」，才具备故意不法的本质重量。
+
+  - scholar: zhou-guangquan
+    question: q-dolus-eventualis
+    answer: acceptance
+    deviatesFrom: result-disvalue
+    note: 周光权赞同以「容认说」作为区分未必故意（间接故意）与过于自信过失的核心判准：关键在于行为人是否为了实现自身目的而对法益侵害结果抱持「即便发生也无所谓、勉强接受」的放任态度；若行为人凭借客观依据认真信赖能够避免结果、绝不愿其发生，则仅成立有认识过失。
+
+  - scholar: dressler
+    question: q-cl-intention
+    answer: virtual-certainty
+    deviatesFrom: formal-interpretation
+    note: 德雷斯勒指出，现代英美刑法（包括美国《模范刑法典》明知 knowingly 与英国 R v Woollin 确立的「实质确定性 virtual certainty」规则）已普遍承认，当行为人明知自己的炸机骗保行为几乎确定无疑会夺走机上乘客生命时，即便其内心并不渴望乘客死亡，依然构成谋杀意图或等同可责性。
+
+  - scholar: simester
+    question: q-cl-recklessness
+    answer: subjective
+    deviatesFrom: cl-objectivism
+    note: 西梅斯特坚决捍卫英国上议院 R v G [2003] 案恢复的「坎宁安主观鲁莽标准」：在刑法谴责意义上，一个压根没有意识到眼前风险（例如年幼儿童或智力局限者）的被告，与明知高度危险却悍然冒险的被告在道德可非难性上存在天壤之别，鲁莽必须以行为人实际预见到风险为前提。
+
+  - scholar: zhou-guangquan
+    question: q-mistake-standard
+    answer: concrete
+    deviatesFrom: dual-act-disvalue
+    note: 周光权在构成要件事实错误（尤其是打击错误）问题上力倡德国通说「具体符合说」：人的生命法益具有高度专属的不可替代性，甲瞄准乙开枪却因枪法失误击中旁边的丙，甲对乙仅有杀人故意而未果（未遂）、对丙仅有过失而致死（过失致人死亡），按具体符合说评价想象竞合远比法定符合说忠实于责任主义。
+
+  - scholar: yamaguchi
+    question: q-aberratio
+    answer: intentional
+    deviatesFrom: objective-imputation
+    note: 山口厚立足日本判例与通说「法定符合说（一故意说）」处理打击错误：刑法故意杀人罪的构成要件只抽象要求「杀害他人」，不区分被害人究竟姓张还是姓李；甲怀着杀人之故意开枪并客观上导致一名活人丙死亡，主客观在「杀害自然人」这一法定构成要件层面完全重合，直接成立故意杀人既遂。
+
+  - scholar: zhou-guangquan
+    question: q-error-in-persona-instigator
+    answer: aberratio-for-instigator
+    deviatesFrom: causal-complicity
+    note: 周光权在德国经典「罗泽—罗萨尔案（被教唆人发生客体错误杀错人）」中支持「对教唆人构成打击错误说」：尽管直接实行人在现场看错脸属于等价客体错误而成立既遂，但对于幕后教唆人而言，实行人犹如射偏的子弹击中了教唆人从未指定杀害的无辜第三人，故对教唆人应按教唆杀人未遂与过失致死想象竞合处理。
+
+  - scholar: yamaguchi
+    question: q-excessive-defense
+    answer: ex-ante
+    deviatesFrom: result-disvalue
+    note: 山口厚强调审查正当防卫是否过当必须严守「行为当时事前综合立场」：不能在案后安全安静的法庭里拿着死伤结果倒推苛责防卫人「本可以精准控制力道打偏两寸」，而应还原袭击发生刹那的昏暗环境、力量对比与生死紧迫感，判断反击手段在当时是否具有必要性与相当性。
+
+  - scholar: simester
+    question: q-cl-belief
+    answer: honest
+    deviatesFrom: cl-objectivism
+    note: 西梅斯特在评析英国《2008 年刑事司法与移民法》第 76 条与 R v Gladstone Williams 案时指出，英格兰法坚持「诚实信念即足以排除故意暴力罪责（honest belief）」，因为刑法不应把一个因诚实惊恐误判情势而自卫的守法公民定性为故意行凶者，尽管其信念的荒谬程度可作为陪审团审查是否真正诚实的证据线索。
+
+  - scholar: jescheck
+    question: q-necessity-nature
+    answer: differentiated
+    deviatesFrom: result-disvalue
+    note: 耶塞克系统阐释德国刑法典第 34 条与第 35 条确立的「二元区分说」：当所保全法益在本质上明显优越于所牺牲法益且手段相当时，紧急避险直接阻却违法（被害人负有容忍义务）；而当两项生命法益同等冲突（如救生艇绝境）时，行为依然违法但因心理压迫剧减罪责而于第 35 条阻却责任。
+
+  - scholar: zhang-mingkai
+    question: q-life-vs-life
+    answer: excused
+    deviatesFrom: retributivism
+    note: 张明楷在生命冲突紧急避险问题上坚守「不阻却违法、仅在极端绝境下考虑阻却责任」的二分红线：生命法益无高下贵贱之分，不能以功利算术宣布杀死无辜同伴合法正当（从而保留无辜被害人及第三人的反抗权）；但在海难绝境等丧失期待可能性的极端压迫下，可通过免责紧急避险阻却或大幅减轻行为人责任。
+
+  - scholar: chen-xingliang
+    question: q-culp-ground
+    answer: moral
+    deviatesFrom: modern-school
+    note: 陈兴良坚持以相对意思自由为基础的道义／规范责任论作为刑事归责基石：刑罚的本质是对有能力遵守规范却选择违法的理性公民发出的严肃规范非难，绝不能被近代学派彻底替换为仅以行为人未来「人身危险性」为尺度的纯粹社会防卫保安处分。
+
+  - scholar: roxin
+    question: q-culp-essence
+    answer: functional
+    deviatesFrom: dual-act-disvalue
+    note: 罗克辛开创性地将传统三阶层中的「有责性」拓展为目的理性的「答责性（Verantwortlichkeit）」：罪责是刑罚不可逾越的上限，但仅有传统罪责尚不足以启动国家刑罚，必须叠加一般预防与特殊预防的现实必要性方构成完整的刑事答责，否则（如第 35 条免责避险）即应于责任阶层直接免罚。
+
+  - scholar: chen-xingliang
+    question: q-expectability
+    answer: yes
+    deviatesFrom: functional-culp
+    note: 陈兴良赞同在严格限定条件下承认期待可能性作为超法规责任阻却事由的制度价值：我国刑法总则虽未像德国刑法第 35 条那样详列免责条款，但在极端家暴走投无路或生存绝境案件中，允许司法机关审慎援引缺乏期待可能性出罪或大幅减轻责任，正是规范责任论人文关怀的集中体现。
+
+  - scholar: roxin
+    question: q-mistake-of-law
+    answer: culpability
+    deviatesFrom: psychological-culp
+    note: 罗克辛全面论证并维护德国刑法第 17 条确立的「责任说」：违法性认识并非故意构成要件的组成部分（故意只需认识客观事实），而「违法性认识的可能性」才是独立的有责性要素——若行为人已尽合理查询义务仍不可避免地误信行为合法，即阻却责任无罪；若本可避免，则仍论故意犯但得依法减轻。
+
+  - scholar: lin-yuxiong
+    question: q-reliance-on-advice
+    answer: excused
+    deviatesFrom: deterrence
+    note: 林钰雄结合台湾刑法第 16 条与德国刑法第 17 条指出，公民在面对高度复杂的专业行政刑法规范时，若如实披露全部事实并审慎查询有权主管机关的正式书面函释或独立专业法律意见后仍误认行为合法，属于「有正当理由无法避免之禁止错误」，应当依法阻却责任免除刑罚。
+
+  - scholar: chen-xingliang
+    question: q-alic-model
+    answer: exception
+    deviatesFrom: result-disvalue
+    note: 陈兴良在评析原因自由行为的可罚性根据时指出，构成要件模式将事前饮酒等日常合法准备动作强行拔高为杀人、放火的「实行行为」有违生活常识与着手定型，因此承认原因自由行为属于责任主义下「行为与责任同时存在原则」经由法理证立的严格限定例外（例外模式）更为坦诚清晰。
+
+  - scholar: dressler
+    question: q-intoxication
+    answer: basic-intent
+    deviatesFrom: modern-school
+    note: 德雷斯勒深入剖析英美普通法（英国 DPP v Majewski 与美国各州普遍实践）对自愿醉酒采取的「特定意图犯（specific intent） vs 基本意图犯（general/basic intent）」折中区分：极度自愿醉酒可排除一级预谋谋杀等特定意图，但出于公共安全考量不得用来为普通殴击或过失杀人彻底脱罪。
+
+  - scholar: chen-xingliang
+    question: q-insanity-method
+    answer: mixed
+    deviatesFrom: modern-school
+    note: 陈兴良系统阐释我国刑法第十八条确立的「医学（生物学）＋心理学混合判断标准」：判定无责任能力既不能单看医院开具的精神疾病诊断书（纯生物学标准），也不能脱离医学病理基础空谈意志薄弱（纯心理学标准），必须两步结合——因精神病病理原因导致行为时实质丧失辨认或控制能力。
+
+  - scholar: fletcher
+    question: q-insanity-test
+    answer: mpc
+    deviatesFrom: cl-objectivism
+    note: 弗莱彻在比较美德两法域精神障碍免责制度后坚定支持《美国模范刑法典》§4.01 实质能力双轨标准（涵盖认知与控制双重维度）：强行砍掉意志控制要件退回 1843 年 M'Naghten 认知测试，违背现代精神医学常识与责任主义底线，并使真正丧失自控的重度病患遭受不公正的道德谴责。
+
+  - scholar: simester
+    question: q-strict-liability
+    answer: never
+    deviatesFrom: deterrence
+    note: 西梅斯特在英国刑法教义学中坚决批判无罪过严格责任（strict liability）的滥用：即便在食品安全、环境监管等公共福利轻罪领域，一旦动用带有社会道德污名与自由刑威胁的刑事定罪，就绝不能彻底剥离过错要求——至少应允许被告证明自己已尽合理注意义务（due diligence）而免责。
+
+  - scholar: glanville-williams
+    question: q-statutory-mens-rea
+    answer: presume
+    deviatesFrom: deterrence
+    note: 格兰维尔·威廉姆斯毕生捍卫英国普通法的「犯意推定原则（presumption of mens rea）」（Sweet v Parsley [1970] AC 132 里程碑先例）：只要议会制定法条文未用毫无歧义的明文排斥主观罪过要求，法院就必须推定该罪要求控方证明被告具备故意或主观鲁莽，严防行政监管条款悄然演变为严格责任陷阱。

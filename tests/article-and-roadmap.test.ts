@@ -143,7 +143,7 @@ describe("knowledge-base completeness invariants", () => {
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 4)).toBe(true);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(1100);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(1150);
     const spCountByQ = new Map<string, number>();
     for (const sp of db.scholarPositions) spCountByQ.set(sp.question, (spCountByQ.get(sp.question) ?? 0) + 1);
     expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 4)).toBe(true);
