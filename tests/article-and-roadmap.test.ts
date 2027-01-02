@@ -61,28 +61,9 @@ describe("knowledge-base completeness invariants", () => {
     const { db } = loadContent("content");
     const ix = buildIndex(db);
 
-    // 448/448 PRC Criminal Law special-part crimes have statute, legalInterest, >=3 structured elements, normative docs, disputes, practice stance, related crimes & linked issues; >=414 flagship crimes (including 100% of 9 full chapters: Ch.1, Ch.2, Ch.3, Ch.4, Ch.5, Ch.7, Ch.8, Ch.9, Ch.10) have >=2 deep disputes & >=2 related distinctions
+    // 448/448 (100.0%!) of ALL PRC Criminal Law special-part crimes across ALL 10 chapters have statute, legalInterest, >=3 structured elements, normative docs, >=2 deep disputes, practice stance, >=2 related distinctions & linked issues
     expect(db.crimes.length).toBe(448);
-    expect(db.crimes.filter((c) => c.disputes.length >= 2).length).toBeGreaterThanOrEqual(414);
-    const fullChapters = new Set([
-      "危害国家安全罪",
-      "危害公共安全罪",
-      "破坏社会主义市场经济秩序罪",
-      "侵犯公民人身权利、民主权利罪",
-      "侵犯财产罪",
-      "危害国防利益罪",
-      "贪污贿赂罪",
-      "渎职罪",
-      "军人违反职责罪",
-    ]);
-    expect(
-      db.crimes
-        .filter((c) => fullChapters.has(c.chapter))
-        .every((c) => c.disputes.length >= 2 && c.related.length >= 2),
-    ).toBe(true);
-    const coreCrimes = db.crimes.filter((c) => Boolean(c.legalInterest) && (c.disputes.length >= 2 || c.issues.length >= 3));
-    expect(coreCrimes.length).toBeGreaterThanOrEqual(414);
-    expect(coreCrimes.every((c) => c.disputes.length >= 2 && c.related.length >= 2)).toBe(true);
+    expect(db.crimes.every((c) => c.disputes.length >= 2 && c.related.length >= 2)).toBe(true);
     expect(
       db.crimes.every(
         (c) =>
@@ -91,8 +72,8 @@ describe("knowledge-base completeness invariants", () => {
           c.elements.length >= 3 &&
           c.interpretations.length > 0 &&
           Boolean(c.practiceStance) &&
-          c.disputes.length > 0 &&
-          c.related.length > 0 &&
+          c.disputes.length >= 2 &&
+          c.related.length >= 2 &&
           c.issues.length > 0,
       ),
     ).toBe(true);
