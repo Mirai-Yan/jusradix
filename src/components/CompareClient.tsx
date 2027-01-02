@@ -35,6 +35,32 @@ export default function CompareClient() {
     });
   };
 
+  const catCounts = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    const counts = new Map<CompareCategory | "全部", number>();
+    counts.set("全部", 0);
+    for (const c of COMPARE_CATEGORIES) counts.set(c, 0);
+    for (const r of COMPARE_MATRIX) {
+      if (q) {
+        const hit =
+          r.title.toLowerCase().includes(q) ||
+          r.coreDivergence.toLowerCase().includes(q) ||
+          selectedJurs.some((j) => {
+            const cell = r.cells[j];
+            return (
+              cell.statute.toLowerCase().includes(q) ||
+              cell.stance.toLowerCase().includes(q) ||
+              cell.detail.toLowerCase().includes(q)
+            );
+          });
+        if (!hit) continue;
+      }
+      counts.set("全部", (counts.get("全部") ?? 0) + 1);
+      counts.set(r.category, (counts.get(r.category) ?? 0) + 1);
+    }
+    return counts;
+  }, [query, selectedJurs]);
+
   const rows = useMemo(() => {
     const q = query.trim().toLowerCase();
     return COMPARE_MATRIX.filter((r) => {
@@ -106,6 +132,9 @@ export default function CompareClient() {
               </button>
             )}
           </div>
+          <span className="shrink-0 font-mono text-xs tabular-nums text-ink-3">
+            {rows.length} / {COMPARE_MATRIX.length} 项
+          </span>
           <button
             type="button"
             onClick={copyMarkdown}
@@ -119,16 +148,19 @@ export default function CompareClient() {
         <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto text-xs">
           {(["全部", ...COMPARE_CATEGORIES] as const).map((c) => {
             const on = cat === c;
+            const n = catCounts.get(c) ?? 0;
             return (
               <button
                 key={c}
                 type="button"
                 onClick={() => setCat(c)}
-                className={`shrink-0 rounded-full px-3 py-1 transition-colors ${
-                  on ? "bg-accent font-medium text-[var(--primary-ink)]" : "text-ink-2 hover:bg-accent-soft hover:text-ink"
+                className={`inline-flex shrink-0 items-center rounded-full px-3 py-1 transition-colors ${
+                  on ? "bg-accent font-medium text-[var(--primary-ink)]" : "glass-pill text-ink-2 hover:text-ink"
                 }`}
               >
-                {c}
+                <span>{c}</span>
+                <span aria-hidden className={`mx-1.5 inline-block h-2.5 w-px ${on ? "bg-current opacity-35" : "bg-border-2"}`} />
+                <span className="font-mono text-[11px] tabular-nums opacity-75">{n}</span>
               </button>
             );
           })}
@@ -199,10 +231,11 @@ export default function CompareClient() {
                 </div>
                 <p className="mt-1.5 text-xs leading-relaxed text-ink-2">{r.coreDivergence}</p>
               </div>
-              <div className="flex shrink-0 items-center gap-3 text-xs">
+              <div className="flex shrink-0 items-center gap-2.5 text-xs">
                 <Link href={`/concept/${r.conceptId}/`} className="text-ink-3 hover:text-ink hover:underline">
                   查看专题
                 </Link>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
                 <Link href={`/question/${r.questionId}/`} className="link">
                   追问先决链 →
                 </Link>
