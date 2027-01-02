@@ -136,19 +136,20 @@ describe("knowledge-base completeness invariants", () => {
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 3)).toBe(true);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(470);
-    const spQuestions = new Set(db.scholarPositions.map((sp) => sp.question));
-    expect(db.questions.every((q) => spQuestions.has(q.id))).toBe(true);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(525);
+    const spCountByQ = new Map<string, number>();
+    for (const sp of db.scholarPositions) spCountByQ.set(sp.question, (spCountByQ.get(sp.question) ?? 0) + 1);
+    expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 2)).toBe(true);
     const spConcepts = new Set(db.scholarPositions.map((sp) => ix.question.get(sp.question)?.concept));
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(440);
 
-    // All 70 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=28 spectra & 95/95 concepts have dialogues (>=126)
+    // All 70 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=30 spectra & 95/95 concepts have dialogues (>=132)
     expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(70);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
-    expect(db.spectra.length).toBeGreaterThanOrEqual(28);
-    expect(db.dialogues.length).toBeGreaterThanOrEqual(126);
+    expect(db.spectra.length).toBeGreaterThanOrEqual(30);
+    expect(db.dialogues.length).toBeGreaterThanOrEqual(132);
     const dialogueConcepts = new Set(db.dialogues.map((d) => d.concept));
     expect(db.concepts.every((c) => dialogueConcepts.has(c.id))).toBe(true);
 
