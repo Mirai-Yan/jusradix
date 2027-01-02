@@ -1,0 +1,153 @@
+# 繁星图谱概念关系第十四批收官扩充（+25 条跨总分论与跨法系语义脉络，全站达 285 条直接关系！）
+# 历史性达成第十二重 100.0% 完备性不变量：全站全部 95 个刑法专题在繁星图谱中的直接脉络度数均 >= 5！
+
+relations:
+  - from: putative-justification-system
+    to: accidental-defense
+    type: opposes
+    description: 假想防卫（仅具主观防卫意思而无客观防卫情状）与偶然防卫（仅具客观防卫情状而无主观防卫意思）构成主观与客观正当化要素错位的完美镜像对照。
+    needsSource: true
+
+  - from: data-cybercrime-rechtsgut
+    to: card-fraud-misuse
+    type: part_of
+    description: 窃取手机通过绑卡快捷支付盗刷资金横跨计算机信息系统数据安全与银行卡金融秩序，是数字支付时代数据法益与财产犯罪的交叉地带。
+    needsSource: true
+
+  - from: criminal-law-schools
+    to: limitation
+    type: derived_from
+    description: 古典报应派与近代预防派对追诉时效根据给出截然不同阐释：前者侧重时间流逝导致证据湮灭与报应需求消退，后者侧重行为人长期遵纪守法后特殊预防必要性归零。
+    needsSource: true
+
+  - from: crime-number
+    to: robbery-stages
+    type: derived_from
+    description: 抢劫罪八种法定加重情形的既未遂判断与转化型抢劫的罪名升格规则，直接决定相关暴力取财案件应按单一加重罪评价抑或数罪并罚。
+    needsSource: true
+
+  - from: theft-completion
+    to: card-fraud-misuse
+    type: opposes
+    description: 传统有体物盗窃以物理转移建立排他控制为既遂标志，而手机绑卡快捷支付盗刷则考验数字资金划转瞬间究竟成立盗窃既遂抑或冒用信用卡诈骗。
+    needsSource: true
+
+  - from: suicide-participation
+    to: consented-injury
+    type: derived_from
+    description: 被害人生命处分界限与重伤承诺的社会伦理红线共同勾勒刑法家长主义的终极边界，检验成年人自我决定权在生命与健康法益上的不同射程。
+    needsSource: true
+
+  - from: bribery-benefit
+    to: false-vat-invoice
+    type: symmetric
+    description: 受贿罪「为他人谋取利益」要件与虚开增值税专用发票罪「骗抵税款目的」要件，同为中国刑法分则以实质法益限缩重罪处罚范围的教义学标杆。
+    needsSource: true
+
+  - from: drunk-driving
+    to: arson
+    type: symmetric
+    description: 醉酒型危险驾驶罪与放火罪同属危害公共安全领域的危险犯罪，前者直观检验抽象危险犯的反证出罪，后者经典诠释具体公共危险与独立燃烧说。
+    needsSource: true
+
+  - from: rights-exercise
+    to: unlawful-detention
+    type: derived_from
+    description: 债权人催讨真实合法到期债务时，手段温和仅涉财产胁迫进入权利行使敲诈界分，而扣押拘禁债务人人身则触发刑法第二百三十八条第三款索债型非法拘禁规则。
+    needsSource: true
+
+  - from: provocation-offense
+    to: data-cybercrime-rechtsgut
+    type: derived_from
+    description: 2013 年网络诽谤解释将信息网络空间纳入寻衅滋事罪「公共场所秩序」射程，凸显虚拟网络法益与实体社会管理秩序边界张力。
+    needsSource: true
+
+  - from: embezzlement-object
+    to: theft-completion
+    type: opposes
+    description: 封闭空间（如出租车厢、宾馆客房）内遗忘物是否已自动转归管理者事实占有，直接决定第三人拿走构成盗窃罪既遂抑或侵占遗忘物罪。
+    needsSource: true
+
+  - from: residential-trespass
+    to: robbery-stages
+    type: derived_from
+    description: 非法侵入住宅罪对私密起居空间（「住宅」）与非法进入意思的界定，直接映射抢劫罪法定加重情节「入户抢劫」的认定红线。
+    needsSource: true
+
+  - from: forcible-indecency
+    to: consented-injury
+    type: opposes
+    description: 网络「隔空猥亵」与经承诺的身体伤害分别从性自主权保护与身体处分限度两极，划定侵犯公民人身与人格法益的有效同意边界。
+    needsSource: true
+
+  - from: false-vat-invoice
+    to: rights-exercise
+    type: symmetric
+    description: 无骗抵税款目的的融资型虚开出罪与合法债权维权索赔出罪，同为区分民商事违法纠纷与重刑介入的当代刑法谦抑枢纽。
+    needsSource: true
+
+  - from: unknowingly-justified-actor
+    to: impossible-attempt-cl
+    type: derived_from
+    description: 英美「行为说」主张不知情正当化行为人因客观上产生合法净收益而不成立完成罪，仅能按事实不能未遂论处，使其与英美不能未遂规则紧密耦合。
+    needsSource: true
+
+  - from: neutral-aiding
+    to: complicity-withdrawal
+    type: symmetric
+    description: 中立帮助行为理论旨在入罪起点排除日常职业服务的初始共犯归责，而共犯脱离理论则旨在犯罪中途通过切断物理与心理因果链免除后续既遂责任。
+    needsSource: true
+
+  - from: kidnapping
+    to: forcible-indecency
+    type: symmetric
+    description: 绑架罪与强制猥亵罪同属侵犯公民人身自由与性尊严的重罪，二者在「单一实力控制即告既遂」及无身体接触新型手段扩张上均面临严格文义检验。
+    needsSource: true
+
+  - from: impossible-attempt
+    to: withdrawal
+    type: opposes
+    description: 不能犯未遂因客观手段或对象缺失而不具备既遂可能，而中止犯以行为人仍能继续实现犯罪却主动放弃（「未遂失败」之前）为前提，构成未完成形态的双向边界。
+    needsSource: true
+
+  - from: temporal-spatial-scope
+    to: aiding-cybercrime
+    type: derived_from
+    description: 跨境电信网络诈骗与境内「两卡」帮信犯罪上下游分离，迫使刑法在属地管辖实质关联与共犯正犯化之间重构跨国网络犯罪管辖路径。
+    needsSource: true
+
+  - from: false-accusation
+    to: unlawful-detention
+    type: symmetric
+    description: 诬告陷害罪与非法拘禁罪均以保护公民人身自由免受非法剥夺为核心法益，前者借由欺骗国家司法机器实现间接羁押危害，后者则通过私力直接剥夺行动自由。
+    needsSource: true
+
+  - from: perjury
+    to: bribery-benefit
+    type: symmetric
+    description: 伪证罪与受贿罪均严格限定特殊构成身份主体（证人等 vs 国家工作人员），且在无身份者收买教唆（妨害作证罪 vs 行贿／共犯）构造上形成清晰对位。
+    needsSource: true
+
+  - from: self-harboring
+    to: crime-number
+    type: derived_from
+    description: 犯罪人自己隐匿罪证、销毁赃物原则上不另行构罪，与罪数论中「不可罚的事后行为（共罚的事后行为）」在禁止重复评价和期待可能性层面深度互证。
+    needsSource: true
+
+  - from: impossible-attempt
+    to: endangerment-offenses
+    type: derived_from
+    description: 不能犯未遂的「具体危险说」与「抽象危险说」之争，直接共享危险犯教义学中事前一般人判断抑或事后客观危险判断的核心方法论。
+    needsSource: true
+
+  - from: temporal-spatial-scope
+    to: data-cybercrime-rechtsgut
+    type: derived_from
+    description: 云端数据跨境流转、境外服务器定向抓取境内数据等新型网络犯罪，倒逼传统物理领土「犯罪地」概念向数据法益受损实质关联标准演进。
+    needsSource: true
+
+  - from: withdrawal
+    to: robbery-stages
+    type: derived_from
+    description: 在入户抢劫、持枪抢劫等法定加重情形中，行为人使用暴力压制被害人后自动放弃取财，其犯罪中止的认定直接牵动基本犯与加重抢劫的既未遂判断。
+    needsSource: true
