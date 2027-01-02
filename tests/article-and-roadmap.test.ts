@@ -103,12 +103,12 @@ describe("knowledge-base completeness invariants", () => {
     ).toBe(true);
     expect(db.questions.filter((q) => q.level !== "foundation").every((q) => reachesFoundation(ix, q.id))).toBe(true);
 
-    // Built-in 0ms classic seminar cases (66+ classic cases = 22+22+22) all reference valid questionIds & have clean non-empty titles
+    // Built-in 0ms classic seminar cases (72+ classic cases = 24+24+24) all reference valid questionIds & have clean non-empty titles
     const rawCases = JSON.parse(
       fs.readFileSync(path.resolve(__dirname, "../content/_demo/cases.json"), "utf8"),
     ) as { cases: { id: string; title?: string; sample?: boolean; result?: { summary?: string; issues?: { questionIds?: string[] }[] } | null }[] };
     const classicCases = rawCases.cases.filter((c) => !c.sample && Boolean(c.result));
-    expect(classicCases.length).toBeGreaterThanOrEqual(66);
+    expect(classicCases.length).toBeGreaterThanOrEqual(72);
     for (const cs of classicCases) {
       expect(Boolean(cs.title && cs.title.trim().length > 0)).toBe(true);
       expect(Boolean(cs.result?.summary && cs.result.summary.trim().length > 0)).toBe(true);
@@ -144,8 +144,8 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(500);
 
-    // All 80 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=35 spectra & 95/95 concepts have dialogues (>=150)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(80);
+    // All 85 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=35 spectra & 95/95 concepts have dialogues (>=150)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(85);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(35);
