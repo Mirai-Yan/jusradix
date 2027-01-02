@@ -98,7 +98,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.jurisdictions.every((j) => (evByJur.get(j.id) ?? 0) >= 50)).toBe(true);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 3)).toBe(true);
-    expect(db.relations.length).toBeGreaterThanOrEqual(240);
+    expect(db.relations.length).toBeGreaterThanOrEqual(260);
     expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 4)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
@@ -151,8 +151,8 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(650);
 
-    // All 112 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=40 spectra & 95/95 concepts have dialogues (>=168)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(112);
+    // All 120 comparative matrix rows have strictly unique IDs, point to valid concept & question IDs, and cover 100% of all 95 concepts; >=40 spectra & 95/95 concepts have dialogues (>=168)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(120);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     const compareConcepts = new Set(COMPARE_MATRIX.map((r) => r.conceptId));

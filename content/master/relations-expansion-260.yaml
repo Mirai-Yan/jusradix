@@ -1,0 +1,123 @@
+# 繁星图谱概念关系第十三批补录（+20 条高价值跨总分论与跨法系语义脉络，全站达 260 条直接关系！）
+# 精准贯通行为论、因果归责、主观不法、严格责任、承继／片面共犯、身份犯、财物与财产损失、洗钱与公共危险的深层教义学联结
+
+relations:
+  - from: subjective-unrecht
+    to: intent
+    type: derived_from
+    description: 故意究竟位于不法阶层（构成要件主观要素）还是责任阶层，直接决定主观的违法要素在犯罪论中的承认范围。
+    needsSource: true
+
+  - from: strict-liability
+    to: mistake-of-law
+    type: opposes
+    description: 英美公共福利犯罪中的严格责任与大陆法「不知法不免责」均对责任主义底线构成紧张，促使当代判例强化犯意推定与不可避免错误免责。
+    needsSource: true
+
+  - from: putative-defense
+    to: mistake-of-fact
+    type: derived_from
+    description: 假想防卫（误认存在正在进行的不法侵害）在限制责任说与二阶层体系下直接类推或适用事实认识错误规则阻却故意。
+    needsSource: true
+
+  - from: aggravated-result
+    to: endangerment-offenses
+    type: symmetric
+    description: 结果加重犯要求基本行为蕴含导致加重结果的固有直接危险，与具体危险犯共享高度同源的危险现实化判断结构。
+    needsSource: true
+
+  - from: concurrence-sentencing
+    to: punishment-justification
+    type: derived_from
+    description: 竞合论的禁止重复评价与数罪并罚限制加重规则，本质上是报应均衡与责任刑上限原则在多罪量刑阶段的落地展开。
+    needsSource: true
+
+  - from: ai-autonomous-liability
+    to: strict-liability
+    type: opposes
+    description: 面对自动驾驶与算法黑箱导致的过失证明难题，严禁以结果导向的严格责任替代过失注意义务与可预见性检验。
+    needsSource: true
+
+  - from: objective-punishment-conditions
+    to: strict-liability
+    type: opposes
+    description: 客观处罚条件因不要求行为人具备故意或过失，一旦被滥用于实质决定不法重度的要素，即沦为大陆法系隐蔽的严格责任。
+    needsSource: true
+
+  - from: corporate-liability
+    to: punishment-justification
+    type: derived_from
+    description: 法人（单位）能否成为刑罚主体，取决于刑罚正当化根据是否从纯自然人道义报应拓展至组织预防与合规激励功能。
+    needsSource: true
+
+  - from: negligent-complicity-excess
+    to: causation
+    type: derived_from
+    description: 在数人共同疏忽导致死伤且无法查明具体原因的案件中，是否承认过失共同正犯直接回应了因果关系存疑时的归责困境。
+    needsSource: true
+
+  - from: action-theory
+    to: causation
+    type: derived_from
+    description: 因果行为论把行为化约为肌肉动静与物理因果流程，而目的行为论与人格行为论则推动因果归因向规范客观归责跃迁。
+    needsSource: true
+
+  - from: action-theory
+    to: culpability-essence
+    type: derived_from
+    description: 刑法对无意识自动症或不可抗力排除「自愿行为」的前置审查，与责任能力阶层的控制能力判断共同划定个人可责性边界。
+    needsSource: true
+
+  - from: successive-complicity
+    to: causation
+    type: derived_from
+    description: 承继共犯否定说（部分负责说）的核心理据在于「因果关系不可溯及既往」，后行为人对加入前业已发生的暴行与伤亡欠缺因果贡献。
+    needsSource: true
+
+  - from: one-sided-complicity
+    to: causation
+    type: derived_from
+    description: 片面帮助犯之所以在因果共犯论下获得广泛承认，是因为即便正犯毫不知情，暗中协助仍在物理上实质促进了法益侵害结果发生。
+    needsSource: true
+
+  - from: complicity-status
+    to: misappropriation
+    type: derived_from
+    description: 非国家工作人员伙同国家工作人员共谋挪用公款，集中体现了真正身份犯中无身份者能否成立共犯及按主犯／正犯定罪的经典分歧。
+    needsSource: true
+
+  - from: machine-fraud-qr
+    to: property-loss
+    type: derived_from
+    description: 在偷换商家收款二维码案中，究竟是商家丧失预期债权还是扫码顾客遭受直接资金损失，直接决定该案属于盗窃罪还是三角诈骗罪。
+    needsSource: true
+
+  - from: illegal-cause-delivery
+    to: property-loss
+    type: symmetric
+    description: 不法原因给付物能否成为侵占罪与诈骗罪的保护对象，共同拷问财产犯罪对「法律的财产」还是「经济的财产」的价值取舍。
+    needsSource: true
+
+  - from: insanity
+    to: punishment-justification
+    type: derived_from
+    description: 精神障碍与未成年人责任能力限制直接制约刑罚的报应与威慑正当性，构成了对无责主体排除刑罚、改采医疗与教育处分的根基。
+    needsSource: true
+
+  - from: extortion-robbery-boundary
+    to: robbery-extended
+    type: symmetric
+    description: 抢劫罪与敲诈勒索罪以暴力胁迫是否足以压制反抗为界，同一「压制反抗／难以抗拒」实质标尺同样主导着事后转化抢劫的限缩适用。
+    needsSource: true
+
+  - from: money-laundering
+    to: property-rechtsgut
+    type: symmetric
+    description: 洗钱罪对上游财产犯罪赃款的金融清洗规制，与传统财产犯罪保护原始财物占有及本权形成前后衔接的法益链条。
+    needsSource: true
+
+  - from: hit-and-run
+    to: abandonment
+    type: symmetric
+    description: 交通肇事逃逸致死与寒夜遗弃无自救能力者，共享「基于先行危险或保护地位负有紧迫救助义务却置生命于绝境」的不作为归责内核。
+    needsSource: true
