@@ -1,0 +1,476 @@
+# 高频刑法总论与分则核心教义学术语扩充（第七批：60 条，历史性达成 500 条核心辞典里程碑！）
+# 全部词条均经全站核心语料核验存在真实引用、无别名冲突，严格依据德日英美与中国刑法教义学通说撰写
+
+terms:
+  - id: term-schuldtheorie-500
+    term: 责任说
+    original: { de: "Schuldtheorie", ja: "責任説" }
+    short: 将违法性认识可能性独立置于罪责阶层的禁止错误通说理论
+    definition: 1952 年德国联邦最高法院大刑事庭 BGHSt 2, 194 确立并法典化于 StGB §17 的主流学说。认为欠缺违法性认识不阻却构成要件故意，而在罪责阶层审查错误是否可避免：不可避免者无罪责，可避免者仍成立故意犯但可减轻刑罚。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-unbuyability-500
+    term: 不可收买性
+    original: { de: "Unkäuflichkeit der Amtsführung", ja: "職務行為の不可買収性" }
+    short: 受贿罪核心法益，禁止国家公权力职务行为与私人财物挂钩交易
+    definition: 当代德日与中国前沿通说对受贿罪保护法益的精准界定。无论公职人员收钱后办理的是违法徇私事项还是本就应办的合法审批，只要职务行为被明码标价沦为财物交易对价，即侵害不可收买性而构成受贿罪。
+    concept: bribery-rechtsgut
+    needsSource: true
+
+  - id: term-forgotten-item-500
+    term: 遗忘物
+    short: 权利人因疏忽暂时遗落于特定场所但仍知大致去向的财物
+    definition: 我国刑法第 270 条侵占罪的法定对象之一。学理与实务须精细区分处于酒店房间、出租车内等封闭空间（已转入场所管理者占有，取走定盗窃）与彻底脱离任何人占有的遗忘／遗失物（拒还定侵占）。
+    concept: embezzlement-object
+    needsSource: true
+
+  - id: term-control-capacity-500
+    term: 控制能力
+    original: { de: "Steuerungsfähigkeit", ja: "行動制御能力" }
+    short: 行为人依据对违法性的认识自主决定并克制自身举动的能力
+    definition: 刑事责任能力的双支柱之一（与辨认能力并列）。即使精神障碍患者在理智上明白行为违法，若因病态妄想、强迫症或非自愿强效药物彻底丧失控制自己行为的意志能力，仍依法阻却或减轻罪责。
+    concept: insanity
+    needsSource: true
+
+  - id: term-sexual-autonomy-500
+    term: 性自主权
+    original: { de: "sexuelle Selbstbestimmung", ja: "性的自己決定権" }
+    short: 个人独立自主决定是否、与何人及以何种方式发生性行为的自由
+    definition: 现代六大法域强奸罪与强制猥亵罪的唯一核心个人法益。确立性自主权标志着性犯罪彻底告别传统「风化秩序」与「贞操名节」观念，直接推动婚内强奸豁免废除与非接触隔空猥亵入罪。
+    concept: marital-rape
+    needsSource: true
+
+  - id: term-harm-principle-500
+    term: 伤害原则
+    original: { en: "harm principle" }
+    short: 国家唯为防止对他人的实质伤害方可动用刑罚限制公民自由
+    definition: 由约翰·密尔奠基、乔尔·范伯格体系化的英美自由主义刑事立法底线原则，与大陆法系「批判性法益保护原则」遥相呼应，用以严格抵制法律道德主义、硬家长主义与过度犯罪化。
+    concept: harm-principle
+    needsSource: true
+
+  - id: term-no-criminal-capacity-500
+    term: 无责任能力
+    original: { de: "Schuldunfähigkeit", ja: "責任無能力" }
+    short: 因未达法定年龄或重度精神障碍丧失辨认或控制能力而不负刑责
+    definition: 罪责阻却的核心事由之一（我国刑法第 17、18 条；德国刑法第 20 条）。无责任能力人的侵害行为虽阻却罪责而不科处刑罚，但在客观上仍可构成不法侵害（允许被害人正当防卫）并可由幕后利用者成立间接正犯。
+    concept: insanity
+    needsSource: true
+
+  - id: term-unity-of-legal-order-500
+    term: 法秩序统一
+    original: { de: "Einheit der Rechtsordnung", ja: "法秩序の統一性" }
+    short: 宪法、民法、行政法与刑法作为整体规范体系不得作出根本矛盾评价
+    definition: 刑法违法性判断与行刑衔接的核心原理。通说（缓和违法一元论）强调前置民行政法明文允许的合法行为绝不能被刑法评为犯罪，但民行政法上的违法行为须经刑法可罚违法性二次过滤方能入罪。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-one-sided-coprincipal-500
+    term: 片面共同正犯
+    original: { ja: "片面的共同正犯" }
+    short: 实行人不知情时他人暗中同步实行并合力造成同一结果的形态
+    definition: 与普遍获承认的「片面帮助犯」相对。德日通说及犯罪支配论因欠缺双方共同犯罪决意与功能互补而否定片面共同正犯（按同时犯分别评价），部分因果共犯论与结果无价值学者则探讨其有限承认空间。
+    concept: one-sided-complicity
+    needsSource: true
+
+  - id: term-dishonesty-cl-500
+    term: 不诚实
+    original: { en: "dishonesty" }
+    short: 英国盗窃与欺诈罪核心主观要件，现采 Ivey 客观诚实公众标准
+    definition: 英国 1968 年《盗窃罪法》与 2006 年《欺诈罪法》的统领性归责标准。2017 年最高法院 Ivey v Genting 案（经 R v Barton 确认）推翻 Ghosh 主观自认环节，确立先查明被告事实认知、再依普通诚实公众标准客观裁断的两步法。
+    concept: appropriation-intent
+    needsSource: true
+
+  - id: term-lost-property-500
+    term: 遗失物
+    short: 权利人非基于本意意外丢失且已彻底脱离任何人占有的财物
+    definition: 与特定场所内仍受管理者支配的遗忘物相对。捡拾空旷道路上的他人遗失物拒不交还，因未打破他人现实占有而不构成盗窃罪，达到数额较大标准且经催告拒不返还时依我国刑法第 270 条论侵占罪。
+    concept: embezzlement-object
+    needsSource: true
+
+  - id: term-marital-rape-500
+    term: 婚内强奸
+    original: { en: "marital rape" }
+    short: 婚姻关系存续期间丈夫违背妻子意志以暴力胁迫强行实施性交
+    definition: 德、日、英、美、台湾地区均已全面废除普通法或旧法时代的婚姻豁免；中国司法实务自上海王卫明案以来确立「非正常婚姻关系（离婚诉讼/分居期）成立强奸罪」，学界普遍呼吁全面回归个人性自主权。
+    concept: marital-rape
+    needsSource: true
+
+  - id: term-virtual-currency-500
+    term: 虚拟货币
+    original: { en: "cryptocurrency / virtual currency" }
+    short: 依托区块链与私钥排他控制、具有客观交换价值的加密数字资产
+    definition: 比特币、USDT 等虚拟货币虽不具法定货币地位且受金融监管限制，但因其具备稀缺性、排他控制性与客观市场变现价值，当代刑法前沿通说多肯定其财产性利益属性，秘密窃取私钥转币倾向按盗窃罪从一重处。
+    concept: data-cybercrime-rechtsgut
+    needsSource: true
+
+  - id: term-versari-result-liability-500
+    term: 结果责任
+    original: { de: "Erfolgshaftung", la: "versari in re illicita" }
+    short: 不问行为人有无故意或过失，仅凭客观造成严重结果即施加刑罚
+    definition: 古代与中世纪刑法残留的归责方式，直接违背现代「无责任即无刑罚」的责任主义宪法底线。当代结果加重犯要求对加重结果至少具过失（如 StGB §18），正是为了彻底肃清结果责任遗毒。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-due-process-500
+    term: 正当程序
+    original: { en: "due process of law" }
+    short: 宪法保障公民免受模糊刑法突袭与不公正刑事追诉的程序与实体底线
+    definition: 美国宪法第五与第十四修正案核心条款，在实体刑法中衍生出「模糊即无效（void for vagueness）」明确性审查与 Lambert 案被动不作为公平告知例外，直接制约口袋罪与无警示法定犯扩张。
+    concept: legality
+    needsSource: true
+
+  - id: term-possession-doctrine-500
+    term: 占有说
+    original: { ja: "占有説" }
+    short: 主张盗窃罪等财产犯罪直接保护财物现实事实占有状态的学说
+    definition: 与「本权说」相对的经典财产法益理论。认为无论占有人是否享有民法合法所有权，只要财物处于稳定事实支配之下，他人擅自打破该占有即扰乱社会财产平和秩序而成立盗窃罪（当代主流多修正为平稳／合理占有说）。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-effective-compliance-500
+    term: 有效合规
+    original: { en: "effective compliance" }
+    short: 企业实质运行且具独立风控审计效能、非流于纸面的犯罪预防体系
+    definition: 现代单位犯罪归责切割与企业刑事合规整改的核心标尺。事前有效合规可作为切割员工越权舞弊的合规防火墙（如英国 2010 年贿赂法充分程序抗辩），事后有效整改则作为不起诉或大幅减轻罚金的实质依据。
+    concept: corporate-compliance
+    needsSource: true
+
+  - id: term-joyriding-use-theft-500
+    term: 使用盗窃
+    original: { de: "Gebrauchsanmaßung", ja: "使用窃盗" }
+    short: 仅意图短暂借用他人财物且用毕即归还、无永久排除原主之意思
+    definition: 如未经同意短暂骑走邻居自行车买菜随即原样停回。因欠缺「非法占有目的（不法领得意思）」中的排除权利人意思，大陆法系原则上不以盗窃罪论处（对机动车兜风，德国 §248b 与英国法另设独立轻罪）。
+    concept: appropriation-intent
+    needsSource: true
+
+  - id: term-statutory-offense-500
+    term: 法定犯
+    original: { de: "Verwaltungsdelikt / Nebenstrafrecht", la: "mala prohibita" }
+    short: 依托前置行政经济监管法规设立、本身缺乏天然道德恶性的犯罪
+    definition: 与杀人放火等「自然犯」相对，涵盖税收、证券、环保、数据与枪支行政鉴定类犯罪。因法定犯规范变动频繁且专业门槛高，当代刑法特别强调行刑独立判断与禁止错误可避免性出罪保护。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-remote-indecency-500
+    term: 隔空猥亵
+    short: 行为人通过网络胁迫诱骗被害人实时裸聊或自拍隐私画面的非接触猥亵
+    definition: 信息网络时代新型性侵害形态。最高法、最高检 2023 年司法解释及前沿学说明确指出，非物理接触的线上实时胁迫诱骗同样严重侵害未成年人与被害人的性自主权与身心健康，直接成立强制猥亵或猥亵儿童罪。
+    concept: forcible-indecency
+    needsSource: true
+
+  - id: term-vorsatztheorie-500
+    term: 故意说
+    original: { de: "Vorsatztheorie", ja: "故意説" }
+    short: 认为违法性认识属于故意必备要素、欠缺即阻却故意的早期学说
+    definition: 19 世纪末至 1952 年德国大刑事庭 BGHSt 2, 194 判决前长期占统治地位的禁止错误学说（分严格故意说与限制故意说）。因导致漠视法律的法盲轻易逃脱故意犯罪处罚而被当代「责任说」取代。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-unjust-enrichment-500
+    term: 不当得利
+    original: { de: "ungerechtfertigte Bereicherung" }
+    short: 没有合法根据取得他人利益致他人受损而产生民事返还义务的制度
+    definition: 民刑交叉领域划定刑法谦抑边界的核心民法概念。如银行系统故障或汇款人填错账号导致的巨额误汇案件中，德国判例坚持存款债权非有体动产而将其归入纯粹民事不当得利，与中日英美刑事入罪形成鲜明对比。
+    concept: embezzlement-object
+    needsSource: true
+
+  - id: term-citizens-predictability-500
+    term: 国民预测可能性
+    original: { ja: "国民の予測可能性" }
+    short: 公民在行为前能够依据刑法条文文义合理预见是否触犯刑律的保障
+    definition: 罪刑法定原则与形式解释论的检验底线。任何刑法解释无论法益保护目的多么迫切，一旦超出一般理性国民通过正常阅读法条所能合理预见的可能文义范围，即滑向禁止的不利类推。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-permitted-risk-500
+    term: 容许风险
+    original: { de: "erlaubtes Risiko", ja: "許された危険" }
+    short: 现代交通、医疗与科技活动中为社会发展所允许的合规范基准风险
+    definition: 客观归责理论的第一层核心过滤网。即使某活动客观上潜藏伤亡概率（如合法限速驾驶、符合安全认证的 L3 自动驾驶或常规外科手术），只要严格遵守行业安全注意规范即属容许风险，阻却构成要件不法。
+    concept: causation
+    needsSource: true
+
+  - id: term-treatment-withdrawal-500
+    term: 治疗中止
+    original: { de: "Behandlungsabbruch", ja: "治療行為の中止" }
+    short: 依据终末期患者真实或推定意愿终止无望维生医疗措施的合法行为
+    definition: 德国联邦最高法院 2010 年 Putz 案确立的统一医事刑法概念，打破了「拔管是积极作为、关机是消极不作为」的形式纠结：凡符合患者生前预嘱或确切推定意愿终止无益维生治疗者阻却违法，严格区别于违背意愿或积极注射致死。
+    concept: suicide-participation
+    needsSource: true
+
+  - id: term-independent-combustion-500
+    term: 独立燃烧说
+    original: { de: "selbständiges Weiterbrennen", ja: "独立燃焼説" }
+    short: 以标的物脱离引火媒介能够自行持续燃烧作为放火罪既遂标准
+    definition: 德、日判例与中国主流实务采纳的放火罪既遂通说，与强调建筑物丧失主要使用机能的「效用丧失说」（台湾实务、日本平野与山口）相对。当代通说通常辅以公共具体危险检验以防轻微熏黑即重判。
+    concept: arson
+    needsSource: true
+
+  - id: term-official-integrity-500
+    term: 职务廉洁性
+    short: 国家工作人员依法公正履职、不以公权力谋取私利的廉洁规范法益
+    definition: 我国刑法学界关于贪污贿赂犯罪保护法益的传统主流表述之一，与「职务行为不可收买性说」共同构成解释期权受贿、感情投资型受贿与利用影响力受贿的核心法益坐标。
+    concept: bribery-rechtsgut
+    needsSource: true
+
+  - id: term-more-than-preparatory-500
+    term: 超出单纯预备
+    original: { en: "more than merely preparatory" }
+    short: 英国 1981 年《刑事未遂法》确立的未遂实行着手成文临界标准
+    definition: 经 R v Gullefer 与 R v Geddes 等标志判例精确解释，要求行为人已真正迈入实施犯罪行为本身，而非仅仅备齐作案工具潜伏现场等待机会；相较于美国模范刑法典「实质步骤」更为克制。
+    concept: commencement
+    needsSource: true
+
+  - id: term-paternalism-500
+    term: 家长主义
+    original: { en: "paternalism", de: "Paternalismus" }
+    short: 国家以保护行为人自身利益免受自我损害为由限制其自主自由的立场
+    definition: 分为「硬家长主义」（干涉完全清醒成年人的真实自愿自损，如强制禁止高风险极限运动，自由主义刑法坚决反对）与「软家长主义」（仅临时介入核查未成年人或受骗者是否具备真实自主同意能力）。
+    concept: harm-principle
+    needsSource: true
+
+  - id: term-hooliganism-motive-500
+    term: 流氓动机
+    short: 为寻求精神刺激、发泄情绪或逞强耍横而无端破坏公共秩序的主观动机
+    definition: 寻衅滋事罪教义学限缩的核心争点之一。曲新久等学者主张以不成文「流氓动机」排除因正当维权、婚恋邻里纠纷引发的冲突；张明楷等则主张主要依托客观「无事生非」与公共秩序严重混乱要件实现实质限缩。
+    concept: provocation-offense
+    needsSource: true
+
+  - id: term-financial-mgmt-order-500
+    term: 金融管理秩序
+    short: 国家对资金清算、反洗钱监测与金融市场稳健运行的法定监管秩序
+    definition: 我国刑法破坏金融管理秩序罪（尤其是洗钱罪与非法吸收公众存款罪）的核心集体法益。2021 年《刑修十一》将「自洗钱」独立入罪，其教义正当性核心正系于自洗钱独立侵害了上游犯罪未涵摄的金融管理秩序。
+    concept: money-laundering
+    needsSource: true
+
+  - id: term-oblique-intention-500
+    term: 间接意图
+    original: { en: "oblique intention" }
+    short: 行为人非以某结果为直接目的，但明知该结果系行为的实质必然产物
+    definition: 英美刑法中与「直接意图（direct intention）」相对的故意形态，典型如为骗取航空保费炸毁客机致乘客必死。英国上议院 R v Woollin 案确立必须满足客观与主观「实质确定性（virtual certainty）」门槛。
+    concept: intent
+    needsSource: true
+
+  - id: term-voluntary-act-500
+    term: 自愿行为
+    original: { en: "voluntary act" }
+    short: 英美刑法要求犯罪客观要件须出自行为人受意识支配的自主躯体举动
+    definition: 构成英美刑法 actus reus 的第一道宪法性门槛（如 Robinson v. California 与 MPC §2.01）。梦游、癫痫发作、昏厥或纯外力推搡下的身体动作欠缺自愿性，原则上自始不成立犯罪（除非存在事前过错）。
+    concept: action-theory
+    needsSource: true
+
+  - id: term-peaceful-possession-500
+    term: 平稳占有
+    original: { ja: "平穏な占有" }
+    short: 具有合理根据或需借法定程序恢复原状、值得刑法保护的事实占有状态
+    definition: 当代东亚刑法调和「本权说」与「纯粹占有说」的经典中间立场。既保护合法留置权人或租赁人对物主自有物的平稳占有，又排除盗贼刚窃得财物后对抗失主当场夺回的不合理占有保护。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-honken-title-theory-500
+    term: 本权说
+    original: { ja: "本権説" }
+    short: 主张财产犯罪保护法益核心在于所有权等民法合法财产权益的学说
+    definition: 德国刑法第 242 条（「他人动产」）与台湾刑法第 320 条的立法基调。严格本权说认为物主私力取回自己所有物绝对不成立盗窃罪（若侵害质权留置权则另论妨害担保物权罪），严密维护民刑财产概念一致。
+    concept: property-rechtsgut
+    needsSource: true
+
+  - id: term-identification-doctrine-500
+    term: 同一视原则
+    original: { en: "identification doctrine" }
+    short: 将公司董事会等核心高管视为法人「大脑」以归责法人犯罪的英国原则
+    definition: 英国上议院 Tesco v Nattrass [1972] 确立的传统法人犯罪归责模式。因在大型跨国公司中极难证明董事会核心亲身知情而长期造成追责失灵，最终促使英国在 2010 年贿赂法与 2023 年经济犯罪法创设「未能预防」新模式。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-organizational-liability-500
+    term: 组织体责任
+    original: { ja: "組織体責任論" }
+    short: 以企业管理架构与合规风控缺陷本身作为法人独立刑事责任根据的理论
+    definition: 超越传统自然人替代责任与高管同一视原则的现代单位犯罪通说（黎宏、劳东燕等力倡）。将法人视为具有独立决策流程与治理文化的组织体，当组织防控制度失灵酿成犯罪时由企业承担独立组织罪责。
+    concept: corporate-liability
+    needsSource: true
+
+  - id: term-advance-directive-500
+    term: 生前预嘱
+    original: { de: "Patientenverfügung", en: "advance directive" }
+    short: 公民在意识清醒时预先立下临终拒绝无效维生治疗的书面医疗意愿
+    definition: 现代医事刑法划定合法治疗中止与故意杀人界线的核心制度凭证（如德国 BGB §1827、台湾《病人自主权利法》预立医疗决定及深圳 2022 年地方立法），有效化解终末期拔管的刑事追责不确定性。
+    concept: suicide-participation
+    needsSource: true
+
+  - id: term-deeds-theory-500
+    term: 行为说
+    original: { en: "deeds theory of justification" }
+    short: 主张正当化事由取决于外部行为客观上是否促成法秩序容许之结果
+    definition: 由保罗·罗宾逊在英美法系力倡的正当化理论，与加德纳捍卫的「理由说（reasons theory）」针锋相对。依行为说，不知情正当化行为人（偶然防卫）客观上挽救了无辜者，绝不应定既遂谋杀，至多按未遂论处。
+    concept: unknowingly-justified-actor
+    needsSource: true
+
+  - id: term-complaint-offense-500
+    term: 告诉乃论
+    original: { de: "Antragsdelikt", ja: "親告罪" }
+    short: 依法须由被害人主动提出控告或自诉、司法机关方予追诉的犯罪类型
+    definition: 我国刑法称「告诉才处理」（如侵占罪、侮辱罪、诽谤罪、暴力干涉婚姻自由罪），台湾刑法第 229 条之 1 亦将配偶间强制性交列为告诉乃论，旨在私密家庭与轻度人格财产领域尊重被害人自主处分意愿。
+    concept: marital-rape
+    needsSource: true
+
+  - id: term-objective-imputation-strict-500
+    term: 客观归罪
+    short: 仅凭客观发生危害结果而不审查行为人主观故意过失即强加刑事责任
+    definition: 违背现代刑法主客观相统一与责任主义基本原则的错误司法倾向，常见于在帮信罪「明知」、行政法定犯违法性认识或突发意外事件中仅看后果严重就草率定罪。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-gesinnungsstrafrecht-500
+    term: 心情刑法
+    original: { de: "Gesinnungsstrafrecht", ja: "心情刑法" }
+    short: 脱离客观法益侵害与外部行为、单纯惩罚内心恶意或反规范态度的倾向
+    definition: 现代法治国「行为刑法」极力警惕的反面极端。结果无价值论与批判性法益论常以「防止滑向心情刑法」为由，反对把缺乏客观危险的绝对不能犯或纯思想表达纳入刑罚处罚范围。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-simultaneity-principle-500
+    term: 行为与责任同时存在
+    original: { de: "Koinzidenzprinzip", en: "concurrence principle" }
+    short: 犯罪故意、过失与刑事责任能力必须在实施实行行为的当下同时具备
+    definition: 现代罪责刑法的铁律之一，直接规制事前故意、事后故意与原因自由行为三大经典教义难题：不得把预备阶段杀意或事后冷漠强行拼凑到无故意举动上，亦迫使原因自由行为通过构成要件模型自圆其说。
+    concept: causal-deviation-dolus
+    needsSource: true
+
+  - id: term-attempted-instigation-500
+    term: 未遂教唆
+    original: { de: "versuchte Anstiftung", ja: "未遂の教唆" }
+    short: 教唆失败（被教唆者未实行）或故意令被教唆者止步未遂的教唆形态
+    definition: 区分「失败的教唆（被教唆者拒绝或未着手，德国 §30 仅罚重罪、中国刑法第 29 条第 2 款可从轻减轻）」与「陷害教唆（教唆者本意即不欲既遂，依因果共犯论与罗克辛立场原则不成立教唆犯）」。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-unitary-perpetrator-500
+    term: 单一正犯
+    original: { de: "Einheitstäter", ja: "単一正犯" }
+    short: 不在构成要件层面区分正犯与狭义共犯、凡具因果贡献皆为正犯的体系
+    definition: 以奥地利、意大利及丹麦刑法为代表（并与德日中台区分制相对）。单一正犯体系把共同犯罪中的所有参与者统一评价为正犯，再于量刑阶段按各自不法与罪责贡献度精细裁量轻重。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-culpability-penalty-500
+    term: 责任刑
+    original: { de: "Schuldstrafe" }
+    short: 与行为人不法总量及罪责可非难程度相称的量刑基准上限
+    definition: 现代并合主义量刑理论的核心支柱。主张罪责不仅证立刑罚，更构成不可突破的刑罚天花板（消极责任主义）：法官可在责任刑上限之下因预防需要降低宣告刑，但绝不得为一般威慑或特殊隔离而突破责任刑重判。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-free-will-500
+    term: 意志自由
+    original: { de: "Willensfreiheit", en: "free will" }
+    short: 理性人具备在遵守法规范与实施违法之间作出自主抉择的能力前提
+    definition: 古典学派道义责任论的哲学基石，与近代学派（李斯特、龙勃罗梭）倡导的科学决定论形成刑法学派之争原点；当代规范责任论普遍采纳相容论（软决定论），以通常理性人的规范响应能力重构责任前提。
+    concept: criminal-law-schools
+    needsSource: true
+
+  - id: term-determinism-500
+    term: 决定论
+    original: { de: "Determinismus", en: "determinism" }
+    short: 认为人类犯罪行为由先天生理素性与后天社会环境因果决定的学说
+    definition: 19 世纪末近代学派（新派）对抗古典自由意志论的科学哲学基础。既然犯罪是自然与社会原因的产物，刑罚重心便从单纯道义报应转向以矫正、教育与防卫社会为目标的目的刑与保安处分。
+    concept: criminal-law-schools
+    needsSource: true
+
+  - id: term-objective-recklessness-500
+    term: 客观轻率
+    original: { en: "Caldwell / objective recklessness" }
+    short: 英国旧先例曾以「一般理性人显而易见的风险」直接推定行为人轻率
+    definition: 源自英国上议院 R v Caldwell [1982] 案，导致心智未熟儿童或未曾察觉风险者仍被判纵火重罪；2003 年上议院在 R v G [2003] UKHL 50 正式推翻该规则，全面回归要求行为人本人实际意识到风险的主观轻率标准。
+    concept: intent
+    needsSource: true
+
+  - id: term-virtual-certainty-500
+    term: 实质确定性
+    original: { en: "virtual certainty" }
+    short: 英国刑法认定谋杀间接意图时要求结果客观几乎必然且被告确知
+    definition: 经 R v Nedrick 与 R v Woollin [1999] 案确立的英格兰普通法标准：当死亡或重伤并非被告直接追求的目的时，唯当该结果在客观上是行为的实质必然产物且被告明确认识到这一必然性，陪审团方有权认定成立谋杀意图。
+    concept: intent
+    needsSource: true
+
+  - id: term-detached-possession-500
+    term: 脱离占有物
+    original: { ja: "占有離脱物" }
+    short: 非基于占有人意志且当前未处于任何他人事实支配之下的财物
+    definition: 如遗失在荒野的钱包、飘落院外的衣物或被水流冲走的财物。拾得脱离占有物据为己有不构成打破他人占有的盗窃罪，而构成侵占脱离占有物罪（我国刑法第 270 条侵占罪遗忘物／埋藏物范畴）。
+    concept: embezzlement-object
+    needsSource: true
+
+  - id: term-natural-offense-500
+    term: 自然犯
+    original: { la: "mala in se", ja: "自然犯" }
+    short: 本身即严重违背人类普遍伦理底线与明显侵害核心法益的传统犯罪
+    definition: 典型如故意杀人、强奸、抢劫、放火、盗窃。与依托前置行政法规确立的「法定犯」相对，自然犯自带强烈违法警示信号，行为人原则上难以主张欠缺违法性认识而免责。
+    concept: mistake-of-law
+    needsSource: true
+
+  - id: term-involuntary-intoxication-500
+    term: 非自愿致醉
+    original: { en: "involuntary intoxication" }
+    short: 行为人遭他人暗中下药或遵医嘱服药意外陷入醉酒或精神紊乱状态
+    definition: 英美刑法辩护事由之一。若非自愿致醉彻底剥夺了形成犯意的能力则宣告无罪；但在著名 R v Kingston [1994] 案中，英国上议院裁定若药物仅削弱道德自制力而行为人仍具主观犯意，仍构成犯罪（仅大幅减轻量刑）。
+    concept: alic
+    needsSource: true
+
+  - id: term-ability-to-act-otherwise-500
+    term: 他行为可能性
+    original: { de: "Andershandelnkönnen", ja: "他行為可能性" }
+    short: 行为人在当时具体处境下客观与主观上能够选择实施合法行为的余地
+    definition: 规范责任论的灵魂标准。法律之所以能够对违法行为人施加罪责非难，正在于其当时完全能够守法却偏偏选择了违法；在缺乏期待可能的绝境中，因欠缺他行为可能性而阻却责任。
+    concept: expectability
+    needsSource: true
+
+  - id: term-justifying-necessity-500
+    term: 正当化紧急避险
+    original: { de: "rechtfertigender Notstand" }
+    short: 为保全明显优越法益而在无他法时损害较小法益从而阻却违法的避险
+    definition: 德国刑法第 34 条与紧急避险二分说的违法阻却类型（如破拆邻屋防火带阻止整片街区焚毁）。因行为本身被法秩序评价为合法正确，受损害一方负忍受义务，不得对正当化避险实施正当防卫。
+    concept: necessity
+    needsSource: true
+
+  - id: term-imperfect-self-defense-500
+    term: 不完全防卫
+    original: { en: "imperfect self-defense" }
+    short: 美国多数州对诚实相信面临致命威胁但客观缺乏合理根据者的降格抗辩
+    definition: 介于英国「诚实信念即全盘无罪」与严苛「不合理即定谋杀」之间的精巧折中机制：若被告真诚却不合理地误以为对方要杀自己而开枪反杀，排除谋杀罪恶意，降格按非预谋杀人（manslaughter）定罪。
+    concept: putative-defense
+    needsSource: true
+
+  - id: term-gross-ignorance-500
+    term: 重大无知
+    original: { de: "grober Unverstand", ja: "重大な無知" }
+    short: 行为人对基本自然因果法则极度无知以致手段或对象荒唐绝无危险
+    definition: 德国刑法第 23 条第 3 款及台湾刑法第 26 条立法理由采纳的不能犯出罪／免刑基准，典型如企图用红糖水堕胎或用儿童玩具水枪击落高空客机，因完全违背常理不震撼法和平而免刑或不罚。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-partial-crime-joint-500
+    term: 部分犯罪共同说
+    original: { ja: "部分的犯罪共同説" }
+    short: 数人故意内容轻重不同但在构成要件存在实质重合时于重合内成立共犯
+    definition: 日本与当代中国通说对传统「完全犯罪共同说」的重要修正。例如甲以杀人故意、乙以伤害故意共同殴打丙致死，二人在重合的故意伤害罪（致死）范围内成立共同正犯，甲另单独就故意杀人罪承担重责。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-presumption-of-mens-rea-500
+    term: 犯意推定
+    original: { en: "presumption of mens rea" }
+    short: 制定法条文对主观要件保持沉默时法院强烈推定须证明主观犯意
+    definition: 英国上议院 Sweet v Parsley [1970]、B v DPP [2000] 与美国联邦最高法院 Morissette [1952] 确立的普通法宪法级解释规则，用以强力阻挡严格责任在重罪与污名化罪名中的蔓延。
+    concept: strict-liability
+    needsSource: true
+
+  - id: term-honest-belief-500
+    term: 诚实信念
+    original: { en: "honest belief" }
+    short: 英国普通法允许被告仅凭真诚的事实误判（即便不合理）排除故意罪责
+    definition: 经 R v Morgan（强奸同意误判旧规则）与 R v Williams (Gladstone)（假想防卫，现法典化于 2008 年法第 76 条）确立的英格兰主观主义规则，但在自愿醉酒引发的误判以及 2003 年《性犯罪法》同意误判上已被立法收紧。
+    concept: putative-defense
+    needsSource: true
