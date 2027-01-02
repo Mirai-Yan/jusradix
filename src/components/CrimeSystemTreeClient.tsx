@@ -284,11 +284,15 @@ export default function CrimeSystemTreeClient({
               <div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="font-mono text-xs text-ink-3">阶段 {activeEra.order}</span>
+                  <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
                   <span className="font-mono text-xs text-ink-3">{activeEra.period}</span>
                   {activeEra.isMainstream && (
-                    <span className="rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-medium text-[var(--primary-ink)]">
-                      现今德日与我国阶层论通说
-                    </span>
+                    <>
+                      <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                      <span className="rounded-full bg-accent px-2.5 py-0.5 text-[11px] font-medium text-[var(--primary-ink)]">
+                        现今德日与我国阶层论通说
+                      </span>
+                    </>
                   )}
                 </div>
                 <h3 className="mt-1 font-serif text-2xl font-normal text-ink">
@@ -455,22 +459,45 @@ export default function CrimeSystemTreeClient({
               </button>
             ))}
           </div>
+
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 text-xs" aria-label="按阶层直达">
+            <span className="shrink-0 text-ink-3">直达阶层：</span>
+            {tree.map((tier) => (
+              <button
+                key={`jump-${tier.id}`}
+                type="button"
+                onClick={() => {
+                  setExpandedTiers((prev) => new Set([...prev, tier.id]));
+                  window.setTimeout(() => {
+                    const el = document.getElementById(tier.id);
+                    if (el) el.scrollIntoView({ behavior: "smooth", block: "start" });
+                  }, 40);
+                }}
+                className="glass-pill inline-flex shrink-0 items-center rounded-full px-2.5 py-1 text-ink-2 transition-colors hover:text-ink"
+              >
+                <span className="font-serif text-ink">{tier.numeral}</span>
+                <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                <span>{tier.title.replace(/^第.+?阶层：/, "").replace(/（.+?）$/, "")}</span>
+              </button>
+            ))}
+          </div>
         </div>
 
         {/* 若有 ?focus= 或点选快速定位，顶部显示精确阶层路径条 */}
         {focusInfo && (
           <div className="glass-card flex flex-wrap items-center justify-between gap-3 rounded-2xl border-ink/30 px-4 py-3 text-xs">
             <div className="space-y-0.5">
-              <div className="text-ink-3">
-                当前定位路径：
+              <div className="flex flex-wrap items-center gap-y-1 text-ink-3">
+                <span>当前定位</span>
+                <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
                 <span className="font-medium text-ink">
                   {focusInfo.tier.numeral} {focusInfo.tier.title}
                 </span>
-                <span className="mx-1.5 opacity-60">›</span>
+                <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
                 <span className="text-ink">
                   {focusInfo.branch.code} {focusInfo.branch.title}
                 </span>
-                <span className="mx-1.5 opacity-60">›</span>
+                <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2" />
                 <span className="font-serif text-sm font-medium text-ink">{focusInfo.meta?.name}</span>
               </div>
               {focusInfo.item.disputeNote && (

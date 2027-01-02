@@ -150,18 +150,31 @@ export default function ScholarDirectory({
                   </Link>
                   <span className="font-mono text-xs font-normal text-ink-3">{list.length}</span>
                 </h2>
-                <ul className="space-y-1.5 text-sm">
+                <ul className="space-y-2 text-sm">
                   {list.map((s) => (
-                    <li key={s.id} className="leading-snug">
+                    <li key={s.id} className="flex flex-wrap items-baseline gap-y-0.5 leading-snug">
                       <Link href={`/scholar/${s.id}/`} prefetch={false} className="link font-medium">
                         {s.name}
                       </Link>
-                      <span className="text-ink-3">
-                        {s.nameOriginal && s.nameOriginal !== s.name ? ` ${s.nameOriginal}` : ""}
-                        {s.born ? ` ${s.born}–${s.died ?? ""}` : ""}
-                      </span>
+                      {s.nameOriginal && s.nameOriginal !== s.name && (
+                        <>
+                          <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px self-center bg-border-2" />
+                          <span className="text-xs text-ink-3">{s.nameOriginal}</span>
+                        </>
+                      )}
+                      {s.born && (
+                        <>
+                          <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px self-center bg-border-2" />
+                          <span className="font-mono text-xs tabular-nums text-ink-3">
+                            {s.born}–{s.died ?? ""}
+                          </span>
+                        </>
+                      )}
                       {s.teacherNames.length > 0 && (
-                        <span className="ml-1.5 text-xs text-ink-3">师从 {s.teacherNames.join("、")}</span>
+                        <>
+                          <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px self-center bg-border-2" />
+                          <span className="text-xs text-ink-3">师从 {s.teacherNames.join("、")}</span>
+                        </>
                       )}
                     </li>
                   ))}

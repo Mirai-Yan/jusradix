@@ -49,6 +49,7 @@ export default function RoadmapClient({
   const [hydrated, setHydrated] = useState(false);
   const [activeStage, setActiveStage] = useState<string>("all");
   const [onlyTodo, setOnlyTodo] = useState(false);
+  const [query, setQuery] = useState("");
   const [expandedDialogues, setExpandedDialogues] = useState<Set<string>>(new Set());
   const [srsDue, setSrsDue] = useState(0);
 
@@ -119,7 +120,22 @@ export default function RoadmapClient({
     return null;
   }, [stages, done]);
 
-  const visibleStages = activeStage === "all" ? stages : stages.filter((s) => s.id === activeStage);
+  const normQuery = query.trim().toLowerCase();
+  const visibleStages = useMemo(() => {
+    const base = activeStage === "all" ? stages : stages.filter((s) => s.id === activeStage);
+    if (!normQuery) return base;
+    return base
+      .map((s) => ({
+        ...s,
+        concepts: s.concepts.filter(
+          (c) =>
+            c.name.toLowerCase().includes(normQuery) ||
+            c.summary.toLowerCase().includes(normQuery) ||
+            s.title.toLowerCase().includes(normQuery),
+        ),
+      }))
+      .filter((s) => s.concepts.length > 0);
+  }, [stages, activeStage, normQuery]);
 
   return (
     <div className="space-y-10">
@@ -193,8 +209,10 @@ export default function RoadmapClient({
         {hydrated && nextRecommended ? (
           <div className="mt-5 flex flex-wrap items-center justify-between gap-4 border-t border-border pt-4">
             <div className="min-w-0">
-              <div className="text-xs text-ink-3">
-                下一站推荐 &nbsp; {nextRecommended.stage.subtitle} {nextRecommended.stage.title}
+              <div className="flex flex-wrap items-center gap-2 text-xs text-ink-3">
+                <span>下一站推荐</span>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <span>{nextRecommended.stage.subtitle} {nextRecommended.stage.title}</span>
               </div>
               <Link
                 href={`/concept/${nextRecommended.concept.id}/`}
@@ -271,18 +289,60 @@ export default function RoadmapClient({
           })}
         </div>
 
-        <label className="inline-flex cursor-pointer items-center gap-2 text-xs text-ink-2 select-none">
-          <input
-            type="checkbox"
-            checked={onlyTodo}
-            onChange={(e) => setOnlyTodo(e.target.checked)}
-            className="h-3.5 w-3.5 rounded border-border accent-[var(--accent)]"
-          />
-          仅看未学专题
-        </label>
+        <div className="flex flex-wrap items-center gap-3">
+          <div className="glass-search flex w-56 items-center gap-2 rounded-2xl px-3 py-1.5 sm:w-64">
+            <svg width="13" height="13" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+              <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+              <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+            </svg>
+            <input
+              type="text"
+              autoComplete="off"
+              value={query}
+              onChange={(e) => setQuery(e.target.value)}
+              placeholder="筛选专题，如 正当防卫、共犯"
+              aria-label="在学习路线中筛选专题"
+              className="bare-input min-w-0 flex-1 text-xs text-ink placeholder:text-ink-3"
+            />
+            {query && (
+              <button
+                type="button"
+                onClick={() => setQuery("")}
+                className="rounded px-1 text-[11px] text-ink-3 hover:text-ink"
+              >
+                清空
+              </button>
+            )}
+          </div>
+          <label className="inline-flex cursor-pointer items-center gap-2 text-xs text-ink-2 select-none">
+            <input
+              type="checkbox"
+              checked={onlyTodo}
+              onChange={(e) => setOnlyTodo(e.target.checked)}
+              className="h-3.5 w-3.5 rounded border-border accent-[var(--accent)]"
+            />
+            仅看未学专题
+          </label>
+        </div>
       </div>
 
       {/* 各阶段详细卡片 */}
+      {visibleStages.length === 0 ? (
+        <div className="glass-card rounded-2xl p-8 text-center text-sm text-ink-3">
+          没有匹配「{query}」的路线专题。
+          <button
+            type="button"
+            onClick={() => {
+              setQuery("");
+              setActiveStage("all");
+              setOnlyTodo(false);
+            }}
+            className="link ml-2"
+          >
+            重置筛选
+          </button>
+        </div>
+      ) : (
       <div className="space-y-14">
         {visibleStages.map((s, stageIdx) => {
           const sDone = s.concepts.filter((c) => done.has(c.id)).length;
@@ -456,6 +516,7 @@ export default function RoadmapClient({
           );
         })}
       </div>
+      )}
     </div>
   );
 }

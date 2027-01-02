@@ -1,0 +1,303 @@
+# 旗舰核心问题第三位跨法域大师精细立场补录（第十四批：+50 条，迈入 700 条大师立场里程碑！）
+# 全面补强总论基础、因果归责、故意错误、正当化、责任与未遂共犯等 50 道核心问题的「三大师立体对照」
+
+scholarPositions:
+  - scholar: roxin
+    question: q-ad-attempt-or-complete
+    answer: attempt
+    deviatesFrom: result-disvalue
+    note: 罗克辛在偶然防卫问题上坚持「未遂说」：客观上制止了正在发生的不法侵害，结果无价值已因法益保全而抵消，但行为人欠缺防卫意思仍残留指向法益侵害的行为无价值，应类推未遂犯（不能未遂）予以处罚，而不可论以既遂。
+
+  - scholar: robinson
+    question: q-cl-justification-nature
+    answer: deeds
+    deviatesFrom: cl-subjectivism
+    note: 保罗·罗宾逊（Paul Robinson）是英美刑法「行为说（deeds theory）」的领军人物：正当化规则属于指向全社会公众的行为规范（rules of conduct），只要客观上发生了法益保全的优越结果，行为本身即为法律所容许，不知情行为人仅构成未遂而非既遂。
+
+  - scholar: ashworth
+    question: q-ujs-treatment
+    answer: attempt
+    deviatesFrom: result-disvalue
+    note: 阿什沃斯在不知情的正当化行为人（Dadson 案难题）上主张按未遂犯论处：客观上不存在本应防止的法益实害，将其等同于完成犯会忽视结果要素的规范意义，按未遂追究方能精准匹配其主观恶念与实际危害。
+
+  - scholar: feuerbach
+    question: q-legality-basis
+    answer: liberal
+    deviatesFrom: substantive-interpretation
+    note: 费尔巴哈最早以心理强制说论证罪刑法定原则（nulla poena sine lege）：刑法只有事先以清晰成文法向国民预告犯罪与刑罚，公民才能预测行为后果并自由安排生活，这是自由主义法治国的根本保障。
+
+  - scholar: roxin
+    question: q-analogy
+    answer: allow-favorable
+    deviatesFrom: classical-school
+    note: 罗克辛指出德国基本法第 103 条第 2 款的禁止类推仅约束不利于被告人的入罪或加重情形；对于减轻处罚、免除责任或阻却违法的有利类推，不仅不侵犯公民自由，反而有助于实现实质正义，应明确允许。
+
+  - scholar: binding
+    question: q-interp-goal
+    answer: objective
+    deviatesFrom: formal-interpretation
+    note: 宾丁系客观解释论的早期奠基人之一，提出「法律一经公布便脱离立法者而独立存在，法律可能比立法者更聪明」，主张刑法解释应探求法条在当下规范体系中的客观意旨，而非固守起草者的主观心理原意。
+
+  - scholar: zhang-mingkai
+    question: q-formal-material
+    answer: material
+    deviatesFrom: formal-interpretation
+    note: 张明楷系统提倡实质解释论：在遵循罪刑法定原则的可能文义边界内，构成要件的解释必须以刑法保护法益与实质值得科处刑罚的程度为导向，既避免机械字面主义放纵严重危害行为，也通过实质标准将缺乏法益侵害的形式行为排除出罪。
+
+  - scholar: welzel
+    question: q-free-will
+    answer: soft
+    deviatesFrom: modern-school
+    note: 韦尔策尔既反对机械因果决定论取消人的规范责任，也不采脱离现实的绝对非决定论，而是主张人具有按照规范意义自我决定（Sinnsteuerung）的相对自由能力，构成罪责非难的人类学基础。
+
+  - scholar: zhou-guangquan
+    question: q-positive-gp
+    answer: positive
+    deviatesFrom: deterrence
+    note: 周光权认同并发展了积极一般预防论：刑罚的核心社会功能并非通过重刑恐吓潜在犯罪人，而是通过稳定适用规范、确认法秩序不可动摇，持续培育与强化公众对法律规范的忠诚与信赖。
+
+  - scholar: hirsch
+    question: q-sentencing-structure
+    answer: spielraum
+    deviatesFrom: retributivism
+    note: 希尔施支持德国联邦最高法院长期确立的「幅的理论（Spielraumtheorie）」：与罪责相当的刑罚并非精确到日月的数学单点，而是由下限与上限界定的合理幅度，法官在此罪责幅度内综合一般预防与特别预防需要裁量宣告刑。
+
+  - scholar: beling
+    question: q-tatbestand-function
+    answer: neutral
+    deviatesFrom: substantive-interpretation
+    note: 贝林在 1906 年《犯罪论》中创立构成要件理论时，将其界定为纯粹描述性的、价值中立的客观行为类型（wertfreier Tatbestand），刻意将规范价值评判留待第二阶层的违法性审查。
+
+  - scholar: schuenemann
+    question: q-negative-elements
+    answer: yes
+    deviatesFrom: dual-act-disvalue
+    note: 许迺曼（Bernd Schünemann）赞同消极构成要件要素理论，认为构成要件与正当化事由共同塑造「整体不法构成要件」，从而能顺理成章地将假想防卫（容许构成要件错误）纳入构成要件事实错误予以处理，避免三阶层在限制责任说上的体系曲折。
+
+  - scholar: ashworth
+    question: q-cl-voluntary-act
+    answer: no-liability
+    deviatesFrom: cl-subjectivism
+    note: 阿什沃斯严厉批评英格兰判例将糖尿病低血糖与癫痫发作强行切割为「非精神病自动症」与「精神病自动症」的僵化做法，强调行为人处于无意识自动症状态且无事前过错时，根本缺乏刑法意义上的自愿行为，原则上应无罪释放。
+
+  - scholar: roxin
+    question: q-adequacy-basis
+    answer: eclectic
+    deviatesFrom: result-disvalue
+    note: 罗克辛在分析相当因果关系说向客观归责论演进时指出，规范意义上的危险判断须采事前一般人视角结合行为人特别认知（折中判断基准），既能捕捉行为人利用特殊专业知识制造的风险，又避免事后诸葛亮式的无限追溯。
+
+  - scholar: jakobs
+    question: q-intervening-act
+    answer: free-act
+    deviatesFrom: adequate-causation
+    note: 雅科布斯系统重塑「溯及禁止（Regressverbot）」与「被害人自我答责」理论：一旦具有完全答责能力的第三人或被害人基于自由决定介入并主导后续侵害进程，除非前行为人负有特别保证人义务，否则后续结果应独立归属于介入者。
+
+  - scholar: yamaguchi
+    question: q-epidemiological
+    answer: limited
+    deviatesFrom: adequate-causation
+    note: 山口厚主张对疫学（流行病学）因果关系采取谨慎的限定承认立场：单纯的统计学高相关性不足以直接定案，须结合病理学机制佐证并合理排除其他替代致病因素，方能满足刑事证明的「排除合理怀疑」标准。
+
+  - scholar: roxin
+    question: q-omission-equivalence
+    answer: needs-statute
+    deviatesFrom: substantive-interpretation
+    note: 罗克辛高度重视德国刑法第 13 条等总则明文规定对于不真正不作为犯的法治意义：不作为并非自然意义上「引起」结果，若缺乏总则关于保证人义务与等价性的明确法定依据，径行套用作为犯条文将面临罪刑法定明确性危机。
+
+  - scholar: nishida
+    question: q-duty-source
+    answer: exclusive-control
+    deviatesFrom: formal-interpretation
+    note: 西田典之（与山口厚等）在日本刑法学界大力倡导「排他性支配说」：作为义务的实质根据并非机械罗列法律或契约等形式渊源，而是行为人是否事实上对向法益侵害发展的因果流程形成了排他性的支配与设定。
+
+  - scholar: jakobs
+    question: q-prior-conduct
+    answer: unlawful-only
+    deviatesFrom: modern-school
+    note: 雅科布斯认为先行行为（Ingerenz）产生救助保证人义务的规范根基在于行为人违反组织管辖界限、制造了不被容许的特殊危险；若是正当防卫等合法行使权利的行为，其风险应由不法侵害人自担，不产生保证人义务。
+
+  - scholar: robinson
+    question: q-cl-omission
+    answer: no-general
+    deviatesFrom: norm-violation
+    note: 保罗·罗宾逊指出英美刑法传统坚持有限干预原则，除法定特殊关系、契约承担、先行致险或排他接管外，原则上不设立普遍的「见危不救罪」，以免将道德美德强行转化为广泛的刑事强制义务。
+
+  - scholar: zhang-mingkai
+    question: q-intent-essence
+    answer: volition
+    deviatesFrom: result-disvalue
+    note: 张明楷结合我国刑法第 14 条「明知并且希望或者放任」的明文规定，坚持意欲说（意思说）：仅认识到危害结果可能发生但轻信能够避免属于过于自信的过失，只有具备希望或放任的意志因素才成立刑法上的故意。
+
+  - scholar: glanville-williams
+    question: q-cl-intention
+    answer: virtual-certainty
+    deviatesFrom: formal-interpretation
+    note: 格兰维尔·威廉姆斯有力推动了英格兰刑法将「间接意图（oblique intention）」确立为对几乎必然发生后果（virtual certainty）的明知，既防止单纯预见低概率风险被不当拔高为谋杀意图，也涵盖明知必炸死机上人员而诈保等典型情形。
+
+  - scholar: glanville-williams
+    question: q-cl-recklessness
+    answer: subjective
+    deviatesFrom: cl-objectivism
+    note: 格兰维尔·威廉姆斯长期猛烈抨击 Caldwell 案确立的客观鲁莽标准，主张现代刑法（特别是 R v G 案最终回归的 Cunningham 标准）必须以行为人实际意识到不合理风险的主观心态为要件，否则将混淆鲁莽与过失。
+
+  - scholar: roxin
+    question: q-mistake-standard
+    answer: concrete
+    deviatesFrom: formal-interpretation
+    note: 罗克辛在构成要件事实错误（尤其是打击错误）上坚定维护具体符合说：故意必须指向具体的现实客体与因果流程，行为人意欲射杀甲却因枪法失准击中丙时，对丙欠缺现实的杀人故意，不得借抽象的「法定生命等价」强行拼凑故意既遂。
+
+  - scholar: hirano
+    question: q-aberratio
+    answer: intentional
+    deviatesFrom: result-disvalue
+    note: 平野龙一采法定符合说（一故意说）处理打击错误：只要行为人主观上意欲侵害「人」的生命且客观上造成了「人」的死亡，构成要件层面的主客观要素即在法定范围内完全一致，对误中者直接成立故意杀人既遂，而无需拆分未遂与过失。
+
+  - scholar: puppe
+    question: q-error-in-persona-instigator
+    answer: instigation-completed
+    deviatesFrom: formal-objective
+    note: 普珀（Ingeborg Puppe）支持德国联邦最高法院在罗泽—罗萨尔案中的经典结论：教唆者既然将识别目标的风险交由被教唆人自行承担，被教唆人在现场认错人并未超出教唆行为创设的规范风险射程，教唆者仍成立故意既遂犯的教唆。
+
+  - scholar: roxin
+    question: q-unity
+    answer: moderate
+    deviatesFrom: result-disvalue
+    note: 罗克辛主张「缓和的违法一元论（法秩序统一性原则）」：在其他法域明确合法、被允许的行为绝不可能构成刑法上的违法，但因刑法具有最后手段性，民事或行政违法行为未必全部达到刑事违法的可罚程度。
+
+  - scholar: roxin
+    question: q-defense-proportionality
+    answer: necessity-plus
+    deviatesFrom: result-disvalue
+    note: 罗克辛在德国刑法第 32 条「法确证原则」基础上提出正当防卫的社会伦理限制：正当防卫原则上不要求法益严格均衡，但针对无责任能力人、极其微小的财物侵害（如偷摘几颗樱桃）或自行挑拨的侵害，须施加社会伦理限制，禁止极端失衡的致命反击。
+
+  - scholar: zhang-mingkai
+    question: q-excessive-defense
+    answer: ex-ante
+    deviatesFrom: result-disvalue
+    note: 张明楷强调防卫过当的判断必须坚持行为时的事前综合立场，设身处地体察防卫人在仓促、紧张与力量悬殊状态下所面对的现实危险，绝不可陷入「唯结果论」事后苛求防卫人精准拿捏反击力度。
+
+  - scholar: ashworth
+    question: q-cl-belief
+    answer: honest
+    deviatesFrom: cl-objectivism
+    note: 阿什沃斯赞同英格兰 Williams (Gladstone) 案及 2008 年刑事司法与移民法第 76 条确立的「诚实相信」原则：若行为人真诚地误信自己正遭致命攻击，即便该误信在客观上不够合理，也不应因其认知迟钝而将其当作蓄意杀人犯定罪，合理性仅作为检验信念是否真实的证据因素。
+
+  - scholar: kant
+    question: q-life-vs-life
+    answer: liable
+    deviatesFrom: normative-culp
+    note: 康德在著名的「卡涅阿德斯木板」例证中指出，为求生而将无辜他人推离木板的行为在法权上绝不可能正当化（不阻却违法），但因任何死刑威胁都无法超过当场淹死的紧迫恐惧，国家在实践中难以凭借威慑阻止该行为而免予刑罚执行。
+
+  - scholar: roxin
+    question: q-culp-ground
+    answer: moral
+    deviatesFrom: modern-school
+    note: 罗克辛将罪责界定为行为人具备「规范可交谈性（normative Ansprechbarkeit）」却仍违背法规范的可非难性，同时在第三阶层「答责性」中以预防必要性作为补充限制，既继承古典规范责任论对人的尊严尊重，又拒绝脱离罪责的纯社会责任论。
+
+  - scholar: roxin
+    question: q-expectability
+    answer: statutory-only
+    deviatesFrom: normative-culp
+    note: 罗克辛认为德国刑法第 35 条（免责紧急避险）已对无期待可能性作出明文列举，在故意作为犯领域原则上不宜承认无边界的「超法规期待可能性」免责事由，以免动摇法秩序的一般预防效力与安定性，仅在过失犯与不作为犯中保留更宽泛的适用空间。
+
+  - scholar: roxin
+    question: q-reliance-on-advice
+    answer: excused
+    deviatesFrom: deterrence
+    note: 罗克辛在德国刑法第 17 条禁止错误可避免性审查中指出，若公民审慎向主管机关或具备资质的专业法律顾问咨询并获得明确无罪意见，且不存在明显可疑迹象，其违法性认识错误应认定为不可避免，依法阻却罪责。
+
+  - scholar: yamaguchi
+    question: q-alic-model
+    answer: tatbestand
+    deviatesFrom: functional-culp
+    note: 山口厚坚持「构成要件模式（原因行为实行行为说）」解释原因自由行为：唯有将陷入无责任能力状态并导致法益侵害现实危险的原因设定行为本身评价为构成要件实行行为的开端，方能在不突破罪刑法定与同时存在原则的前提下确立可罚性。
+
+  - scholar: ashworth
+    question: q-intoxication
+    answer: basic-intent
+    deviatesFrom: classical-school
+    note: 阿什沃斯详细剖析了英格兰 DPP v Majewski 案确立的「特定意图犯与基本意图犯二分规则」：自愿醉酒可用来否定谋杀、盗窃等特定意图犯的主观要件，但对伤害、强奸等基本意图犯则以自愿陷入醉酒本身视为鲁莽，不过他也批评该区分在教义学上缺乏严密一致性。
+
+  - scholar: zhang-mingkai
+    question: q-insanity-method
+    answer: mixed
+    deviatesFrom: psychological-culp
+    note: 张明楷阐明我国刑法第 18 条采用「医学标准（精神病）＋心理学标准（不能辨认或者不能控制自己行为）」相结合的混合判断方法：必须先由司法精神病鉴定查明存在精神障碍，再由司法机关规范判断行为时是否实际丧失辨认或控制能力。
+
+  - scholar: dressler
+    question: q-insanity-test
+    answer: mpc
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒（Joshua Dressler）高度评价美国《模范刑法典》（MPC § 4.01）的精神失常标准：相较于仅关注认知缺陷的 M'Naghten 规则，MPC 标准既容纳「缺乏实质辨认能力」又纳入「缺乏控制行为合乎法律的实质能力」，更符合现代精神医学与规范责任原理。
+
+  - scholar: feinberg
+    question: q-strict-liability
+    answer: never
+    deviatesFrom: deterrence
+    note: 范伯格（Joel Feinberg）从刑罚的道德谴责表达功能出发，强烈反对刑事严格责任：刑罚之所以区别于行政罚款，正在于其内含社会道义非难；对毫无故意与过失的无辜者施加刑事定罪与监禁，本质上违背了刑法正义的底线。
+
+  - scholar: dressler
+    question: q-statutory-mens-rea
+    answer: presume
+    deviatesFrom: deterrence
+    note: 德雷斯勒依据美国联邦最高法院 Morissette v. United States 与 Staples v. United States 案确立的宪法与普通法传统强调，凡源自普通法的传统犯罪或伴随重刑的制定法罪名，即便法条未明写罪过词，法院也应强烈推定立法者要求主观犯意（mens rea）。
+
+  - scholar: zhang-mingkai
+    question: q-premature-realization
+    answer: attempt-plus-negligence
+    deviatesFrom: adequate-causation
+    note: 张明楷在「构成要件提前实现」案（欲先麻醉再杀害，不料注射麻醉剂即致被害人死亡）中指出，判断关键在于第一行为本身是否已达致杀人「着手」的紧迫危险程度；若仅属预备性的昏迷手段却意外致死，对第一行为仅能认定故意杀人预备（或未遂）与过失致人死亡罪的想象竞合，不可径论故意既遂。
+
+  - scholar: dressler
+    question: q-cl-attempt-actus
+    answer: substantial-step
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒在比较普通法多种未遂着手标准后肯定《模范刑法典》（MPC § 5.01）的「实质步骤标准（substantial step）」：相较于僵化严苛的物理接近标准，聚焦行为人已经完成的、足以强力印证其犯罪决意的实质步骤，能更合理地平衡早期防卫社会与保障公民思想自由。
+
+  - scholar: hirano
+    question: q-withdrawal-basis
+    answer: unrecht-decrease
+    deviatesFrom: union-theory
+    note: 平野龙一从结果无价值论出发，反对将中止犯减免处罚纯粹归结为「黄金桥」刑事政策恩惠，认为行为人自动放弃犯行并防止结果发生，实质上降低了行为本身的法益侵害危险与违法性程度，同时亦减少了非难可能性。
+
+  - scholar: dressler
+    question: q-cl-abandonment
+    answer: recognized
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒赞同《模范刑法典》（MPC § 5.01(4)）承认「完全且自愿的放弃（renunciation）」作为未遂犯的积极抗辩：这既鼓励行为人在造成实害前悬崖勒马，也表明主动回头的行为人欠缺继续危害社会的主观危险性。
+
+  - scholar: liu-mingxiang
+    question: q-perpetrator-concept
+    answer: unitary
+    deviatesFrom: formal-objective
+    note: 刘明祥（以及中国刑法学界部分单一正犯论者）认为我国刑法第 26 条至第 29 条系按「在共同犯罪中所起作用」划分主犯、从犯与胁从犯，本质上更接近功能性单一正犯体系，而不必生搬德日区分正犯与狭义共犯的复杂概念体系。
+
+  - scholar: yamaguchi
+    question: q-conspiracy-coprincipal
+    answer: yes-if-dominant
+    deviatesFrom: formal-objective
+    note: 山口厚在总结日本练马事件以来判例的基础上指出，仅参与共谋而未亲手实施实行行为者，唯有在其对整个犯罪计划的形成与推进发挥了实质的、支配性重要作用，并将他人实行行为作为「自己的犯罪」加以利用时，方能肯定共谋共同正犯。
+
+  - scholar: otsuka
+    question: q-joint-nature
+    answer: crime-joint
+    deviatesFrom: modern-school
+    note: 大塚仁坚持「部分犯罪共同说」：共同正犯的成立必须在构成要件重合的限度内具有共同犯罪故意与共同实行行为，例如一人以杀人故意、另一人以伤害故意共同加害时，仅在重合的故意伤害罪范围内成立共同正犯，以维护构成要件的定型机能。
+
+  - scholar: dressler
+    question: q-cl-joint-enterprise
+    answer: intention
+    deviatesFrom: cl-objectivism
+    note: 德雷斯勒长期批评英美法将共犯过限责任扩张至单纯「可预见性」（如美国 Pinkerton 规则与英国旧 Chan Wing-Siu 规则）的做法，高度肯定英国最高法院在 R v Jogee (2016) 案中纠偏回归「须有帮助或鼓励实行罪行之意图」的责任主义立场。
+
+  - scholar: yamaguchi
+    question: q-instigation-attempt
+    answer: not-punishable
+    deviatesFrom: modern-school
+    note: 山口厚立足因果共犯论（惹起说）指出，共犯之所以可罚，在于其通过正犯的实行行为间接惹起了法益侵害危险；若被教唆者根本未着手实施犯罪，法益尚未面临现实紧迫危险，原则上应依实行从属性不处罚教唆未遂（除非法律设有特别独立罪名）。
+
+  - scholar: zhang-mingkai
+    question: q-self-help-recovery
+    answer: not-theft
+    deviatesFrom: possession-theory
+    note: 张明楷在财产罪保护法益上坚持本权说（修正本权说），指出所有人从非法占有的窃贼处取回属于自己所有的财物，并未侵害值得刑法保护的合法财产所有权或合法占有，因而不构成盗窃罪（若手段违背社会秩序可另行评价，但不论以盗窃）。
