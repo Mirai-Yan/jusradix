@@ -1,0 +1,141 @@
+# 旗舰核心问题第三位跨法域大师精细立场补录（第十一批：+23 条，历史性达 550 条！）
+# 为 23 道刑法学最高频核心问题构建「三大师跨学派／跨法域立体对照」，推动确定性测验题库突破 3,500 题大关
+
+scholarPositions:
+  - scholar: zhang-mingkai
+    question: q-dolus-eventualis
+    answer: acceptance
+    deviatesFrom: monist-act-disvalue
+    note: 张明楷在未必故意（间接故意）与过于自信过失界分上支持「容认说／放任说」：不能仅以盖然性高低取代意志因素，唯有行为人明知危害结果发生的现实可能，却既不采取有效避免措施亦不寄望避免、而是听任其发生时，方成立间接故意。
+
+  - scholar: zhang-mingkai
+    question: q-mistake-of-law
+    answer: culpability
+    deviatesFrom: psychological-culp
+    note: 张明楷在中国刑法解释论上系统倡导「责任说」：违法性认识可能性不是构成要件故意的内容，而是独立的责任要素；在行政法定犯领域，若行为人经合理查证仍不可避免地缺乏违法性认识，应当果断阻却责任宣告无罪。
+
+  - scholar: zhang-mingkai
+    question: q-necessity-nature
+    answer: differentiated
+    deviatesFrom: result-disvalue
+    note: 张明楷立足现代阶层体系采纳「紧急避险二分说」：保全明显优越法益的紧急避险阻却违法性（被害人不得正当防卫）；而为了保全自己生命被迫损害同等生命法益的极端避险虽仍属违法，但在罪责阶层因欠缺期待可能性而阻却责任。
+
+  - scholar: chen-xingliang
+    question: q-pd-treatment
+    answer: negate-intent
+    deviatesFrom: monist-act-disvalue
+    note: 陈兴良在假想防卫（容许构成要件错误）上坚定主张排除故意罪责：误以为面临暴力侵害而反击者在主观上追求守法自卫而非蓄意侵害，绝不具备故意犯罪的非难根据，应依过失犯罪或意外事件妥当处断。
+
+  - scholar: zhou-guangquan
+    question: q-empty-bed
+    answer: attempt
+    deviatesFrom: result-disvalue
+    note: 周光权立足新行为无价值论与修正印象说分析空床开枪案指出：行为人潜入卧室向被害人平日熟睡之床连开数枪，仅因被害人临时外出才碰巧落空，在行为当时一般人视角下具有高度现实生命威胁并严重动摇法和平，应成立故意杀人未遂。
+
+  - scholar: roxin
+    question: q-commencement
+    answer: individual
+    deviatesFrom: classical-school
+    note: 罗克辛阐释德国刑法第 22 条「依行为人对行为之想象直接开始实现构成要件」指出，实行着手判断既须以行为人具体犯罪计划为起点（个别化基准），又须在客观上检验该动作与构成要件结果之间是否已无实质中间环节且法益进入紧迫危险。
+
+  - scholar: yamaguchi
+    question: q-voluntariness
+    answer: frank
+    deviatesFrom: functional-culp
+    note: 山口厚主张在犯罪中止自动性认定上坚守修正弗兰克公式（「能达目的而不欲」）：只要行为人主观上认识到客观尚有继续实行至既遂之可能，却基于自主意愿放弃或防止结果发生，即应肯定自动性，不必在内心动机上苛求高尚道德悔悟。
+
+  - scholar: zhang-mingkai
+    question: q-perpetrator-criterion
+    answer: important-role
+    deviatesFrom: dual-act-disvalue
+    note: 张明楷在正犯与共犯区分上倡导实质客观说（重要作用说），强调将犯罪支配思想与中国刑法主犯从犯规范有机衔接：凡在共同犯罪实行中对法益侵害结果发挥核心支配或不可或缺实质作用者，即可认定为正犯。
+
+  - scholar: zhang-mingkai
+    question: q-comp-accessory
+    answer: limited
+    deviatesFrom: modern-school
+    note: 张明楷力推中国共同犯罪理论全面转向「限制从属性说」：只要正犯实施了符合构成要件且违法的行为（即便正犯系未满刑责年龄少年或精神病人），幕后教唆帮助者亦可成立共犯（或视支配强度成立间接正犯），彻底克服四要件共同犯罪僵局。
+
+  - scholar: jakobs
+    question: q-neutral-aiding-subjective-tier
+    answer: exclude-eventualis
+    deviatesFrom: result-disvalue
+    note: 雅各布斯基于「溯及禁止（Regressverbot）」与社会角色分工理论强力主张：面包师卖面包、出租车司机载客或技术人员提供标准化合法服务，其社会意义完全中立；即便服务者模糊猜测对方可能去犯罪（未必故意），只要未主动把业务改造为犯罪计划一部分，即彻底排除帮助归责。
+
+  - scholar: zhang-mingkai
+    question: q-complicity-withdrawal-stage
+    answer: stricter-after-commencement
+    deviatesFrom: result-disvalue
+    note: 张明楷主张共犯脱离须严密区分着手前后：预备阶段撤回工具并明确脱离足以切断因果；但一旦共同实行业已着手，脱离者不仅须撤回物理助力，更须采取有效措施消除先前心理支撑或防止正犯既遂，否则仍应对既遂结果负责。
+
+  - scholar: yamaguchi
+    question: q-theft-rechtsgut
+    answer: intermediate
+    deviatesFrom: dual-act-disvalue
+    note: 山口厚在盗窃罪保护法益上摒弃极端本权说与纯粹事实占有说，确立「合理依据占有说（平稳占有说）」：刑法保护所有权及对抗所有权人的合法或合理占有，故物主平和取回盗贼刚窃走之物不构窃盗，但偷回被修理厂合法留置之车仍成立窃盗罪。
+
+  - scholar: yamaguchi
+    question: q-fraud-disposal-awareness
+    answer: differentiated
+    deviatesFrom: formal-interpretation
+    note: 山口厚在诈骗罪处分意识上采「缓和的处分意识不要／区分说」：不要求受骗被害人对移转财物的全部精确价值或隐蔽夹带细节逐一清点认知，只要被害人基于受骗作出具有转移占有外观的交付行为即足；但在完全不知情的秘密偷换收款码场合仍应划归盗窃罪。
+
+  - scholar: roxin
+    question: q-triangle-fraud
+    answer: camp
+    deviatesFrom: title-theory
+    note: 罗克辛支持德国通说「阵营说（Lagertheorie）」界定三角诈骗：受骗第三人必须在受骗之前即已站在被害人财产保护阵营之中（如家庭成员、受托保管人或店员），其受骗交付方能规范归责为被害人的财产处分；欺骗素不相识的路人抱走他人包裹则成立盗窃间接正犯。
+
+  - scholar: zhou-guangquan
+    question: q-bribery-rechtsgut
+    answer: integrity
+    deviatesFrom: rechtsgut-protection
+    note: 周光权结合我国刑法分则第八章立法结构指出，受贿罪保护法益以国家工作人员「职务廉洁性」及公众对廉洁公务的规范信赖为核心，由此既能严密惩治感情投资与期权式腐败，又须借「为他人谋利」要件守住违规收礼与犯罪界线。
+
+  - scholar: zhou-guangquan
+    question: q-false-vat-invoice
+    answer: purpose
+    deviatesFrom: formal-interpretation
+    note: 周光权高度肯定 2024 年两高危害税收征管司法解释对虚开增值税专用发票罪的实质限缩：坚持本罪须以骗抵国家税款目的及税款流失危险为核心，对为虚增营业额融资而「对开」「环开」且全额纳税的行为坚决出罪，防止重刑误伤民营企业。
+
+  - scholar: zhang-mingkai
+    question: q-self-laundering
+    answer: cumulative
+    deviatesFrom: formal-interpretation
+    note: 张明楷结合《刑修十一》修订后的刑法第 191 条指出，上游犯罪本犯在取得赃款之外独立实施跨境转移、多层空壳账户走账或转换虚拟货币等实质漂白交易的，已侵害独立的金融管理秩序法益，理应与上游犯罪数罪并罚（唯单纯持有消费仍属不罚事后行为）。
+
+  - scholar: lin-yuxiong
+    question: q-marital-rape
+    answer: principle-limit
+    deviatesFrom: formal-interpretation
+    note: 林钰雄评价台湾地区 1999 年刑法修法指出，在实体法上彻底废除配偶豁免、全面保护婚内性自主权，同时在程序法上以第 229 条之 1 将配偶间强制性交设为告诉乃论，是在捍卫个人身体自主与尊重家庭自主修复空间之间最为务实的平衡方案。
+
+  - scholar: zhang-mingkai
+    question: q-virtual-property-theft
+    answer: theft-property-interest
+    deviatesFrom: formal-interpretation
+    note: 张明楷认为比特币等加密数字资产可通过私钥排他控制、自由转移且具有客观市场交换价值，完全符合刑法财产性利益的核心属性；秘密窃取冷钱包助记词转走巨额虚拟货币直接侵犯被害人财产权，应按盗窃罪（并与数据犯罪想象竞合从一重处断）论处。
+
+  - scholar: zhou-guangquan
+    question: q-autonomous-driving-fault
+    answer: layered-role-trust
+    deviatesFrom: dual-act-disvalue
+    note: 周光权主张在 L3/L4 自动驾驶事故刑事追责中坚持信赖原则与分层归责：汽车制造商须对符合国家准入标准的算法核心安全负产品研发注意义务，而合规范脱手的车内接管人在未收到系统接管警示前有权信赖自动驾驶系统，不得将软件黑箱失误一律转嫁给驾驶人。
+
+  - scholar: zhang-mingkai
+    question: q-provocation-online-speech-limit
+    answer: strict-real-world-disorder
+    deviatesFrom: formal-interpretation
+    note: 张明楷强调适用刑法第 293 条处理网络言论案件必须严守法益侵害实质门槛：网络空间「起哄闹事」绝不能泛化为惩治一般负面吐槽、网络骂战或实名举报，唯有编造重大虚假信息引发现实社会公共秩序严重混乱或机构运行瘫痪时，方具刑事可罚性。
+
+  - scholar: zhang-mingkai
+    question: q-causation-test
+    answer: realization
+    deviatesFrom: formal-interpretation
+    note: 张明楷系统采纳并发展了修正条件说与「危险现实化说」：在确认行为与结果存在合法则条件关联之后，重点检验行为所创设的法不容许危险是否在具体结果进程中直接现实化，以此替代宽泛模糊的传统相当因果关系说。
+
+  - scholar: zhou-guangquan
+    question: q-ad-treatment
+    answer: attempt
+    deviatesFrom: result-disvalue
+    note: 周光权在偶然防卫问题上坚定代表中国二元行为无价值阵营采「未遂犯说」：行为人蓄意开枪杀人具备完整反规范行为无价值，但客观上正巧击毙正在行凶的歹徒而未产生法益净损害，故按故意杀人未遂处断最契合规范维护与法益衡量双重立场。

@@ -95,7 +95,7 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.events.length).toBeGreaterThanOrEqual(400);
     expect(db.concepts.every((c) => originSet.has(c.id))).toBe(true);
     expect(db.concepts.every((c) => (eventCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
-    expect(db.relations.length).toBeGreaterThanOrEqual(185);
+    expect(db.relations.length).toBeGreaterThanOrEqual(220);
     expect(db.concepts.every((c) => (relationDegree.get(c.id) ?? 0) >= 3)).toBe(true);
     expect(db.questions.every((q) => Boolean(q.summary && q.summary.trim().length > 0))).toBe(true);
     expect(
@@ -136,7 +136,7 @@ describe("knowledge-base completeness invariants", () => {
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 4)).toBe(true);
-    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(525);
+    expect(db.scholarPositions.length).toBeGreaterThanOrEqual(550);
     const spCountByQ = new Map<string, number>();
     for (const sp of db.scholarPositions) spCountByQ.set(sp.question, (spCountByQ.get(sp.question) ?? 0) + 1);
     expect(db.questions.every((q) => (spCountByQ.get(q.id) ?? 0) >= 2)).toBe(true);
@@ -144,8 +144,8 @@ describe("knowledge-base completeness invariants", () => {
     expect(db.concepts.every((c) => spConcepts.has(c.id))).toBe(true);
     expect(db.terms.length).toBeGreaterThanOrEqual(500);
 
-    // All 76 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=30 spectra & 95/95 concepts have dialogues (>=138)
-    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(76);
+    // All 80 comparative matrix rows have strictly unique IDs and point to valid concept & question IDs; >=30 spectra & 95/95 concepts have dialogues (>=138)
+    expect(COMPARE_MATRIX.length).toBeGreaterThanOrEqual(80);
     expect(new Set(COMPARE_MATRIX.map((r) => r.id)).size).toBe(COMPARE_MATRIX.length);
     expect(COMPARE_MATRIX.every((r) => ix.concept.has(r.conceptId) && ix.question.has(r.questionId))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(30);

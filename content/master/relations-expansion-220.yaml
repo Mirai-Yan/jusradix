@@ -1,0 +1,183 @@
+# 跨总分论与跨法系概念关系星图再稠密化补录（+30 条高价值语义脉络，全站达 220 条！）
+# 精准贯通总论核心引擎与分论高频实务专题、大陆法系与英美法系对位议题，进一步提升 /graph/ 2D/3D 繁星图连通密度
+
+relations:
+  - from: cl-subjectivism
+    to: intent
+    type: functional_equivalent
+    description: 英美刑法主观主义（意图与主观轻率）与大陆法系未必故意／有认识过失在主观归责底线上形成跨法系镜像对照。
+    needsSource: true
+
+  - from: accidental-defense
+    to: impossible-attempt
+    type: symmetric
+    description: 二元行为无价值论对偶然防卫类推不能犯未遂处断，二者共享「有反规范行为无价值、无客观结果无价值」的对称结构。
+    needsSource: true
+
+  - from: putative-defense
+    to: mistake-of-law
+    type: symmetric
+    description: 容许构成要件错误（假想防卫）游走于事实错误与禁止错误之间，严格责任说将其归入禁止错误，限制责任说则类推事实错误阻却故意。
+    needsSource: true
+
+  - from: unknowingly-justified-actor
+    to: cl-subjectivism
+    type: derived_from
+    description: 英美普通法 Dadson 案「理由说」与罗宾逊「行为说」的对立，直接是英美主观主义与客观主义在正当化领域的延伸。
+    needsSource: true
+
+  - from: impossible-attempt-cl
+    to: legality
+    type: symmetric
+    description: 英国 R v Shivpuri 虽全面处罚事实不能犯，却严守罪刑法定将纯粹法律不能（幻觉犯）划出未遂犯处罚射程。
+    needsSource: true
+
+  - from: subjective-unrecht
+    to: appropriation-intent
+    type: derived_from
+    description: 盗窃罪与诈骗罪中的「非法占有目的」是分则中最典型的主观超过要素与主观不法要素范本。
+    needsSource: true
+
+  - from: negligence-structure
+    to: ai-autonomous-liability
+    type: derived_from
+    description: 自动驾驶事故中的分层信赖原则、客观注意义务与容许风险界定，直接源自现代过失犯二阶层构造。
+    needsSource: true
+
+  - from: temporal-spatial-scope
+    to: limitation
+    type: symmetric
+    description: 追诉时效延长是否适用于旧法尚未届满之犯罪，是从旧兼从轻溯及力原则在时间效力边界上的经典考验。
+    needsSource: true
+
+  - from: objective-punishment-conditions
+    to: culpability-essence
+    type: symmetric
+    description: 客观处罚条件不要求行为人主观认识即可触发刑罚，与现代罪责主义「无责任即无刑罚」底线存在深层张力。
+    needsSource: true
+
+  - from: sentencing-dogmatics
+    to: punishment-justification
+    type: derived_from
+    description: 责任刑上限、幅的理论与预防刑调节机制，是报应刑与预防刑并合主义在具体量刑教义学中的落脚点。
+    needsSource: true
+
+  - from: corporate-compliance
+    to: false-vat-invoice
+    type: symmetric
+    description: 涉案企业税务合规整改与事前发票内控机制，已成为虚开增值税专用发票案切割单位犯罪与不起诉评估的核心抓手。
+    needsSource: true
+
+  - from: causal-deviation-dolus
+    to: commencement
+    type: symmetric
+    description: 日本氯仿案等「构成要件提前实现」难题同时涉及实行着手时点判定与因果流程偏离的故意归责界限。
+    needsSource: true
+
+  - from: excusing-necessity
+    to: expectability
+    type: derived_from
+    description: 德国刑法第 35 条免责紧急避险是规范责任论下「欠缺期待可能性」最核心的成文法典体现。
+    needsSource: true
+
+  - from: neutral-aiding
+    to: aiding-cybercrime
+    type: symmetric
+    description: 我国刑法第 287 条之二帮信罪的「明知」限缩与日本 Winny 案中立技术免责，共同面对数字经济中立帮助犯边界。
+    needsSource: true
+
+  - from: complicity-withdrawal
+    to: withdrawal
+    type: part_of
+    description: 共犯脱离与共同犯罪中止同属未完成形态与共犯论交叉地带，二者在着手后防果义务与因果切断标准上紧密呼应。
+    needsSource: true
+
+  - from: concurrence-sentencing
+    to: money-laundering
+    type: symmetric
+    description: 《刑修十一》确立自洗钱入罪后，洗钱行为与上游贪腐、诈骗罪究竟按不罚事后行为吸收还是数罪并罚，直接检验禁止重复评价底线。
+    needsSource: true
+
+  - from: machine-fraud-qr
+    to: card-fraud-misuse
+    type: symmetric
+    description: 窃取手机微信绑卡快捷转账与拾得信用卡 ATM 取现均直面「机器不能被骗」与盗窃罪、信用卡诈骗罪的界分难题。
+    needsSource: true
+
+  - from: data-cybercrime-rechtsgut
+    to: property-rechtsgut
+    type: symmetric
+    description: 虚拟货币冷钱包助记词窃取与高价值虚拟财产归属，正推动传统有体物财产法益向数字时代财产性利益演进。
+    needsSource: true
+
+  - from: action-theory
+    to: alic
+    type: symmetric
+    description: 醉酒昏迷、梦游与自动症状态下的无意识举动缺乏刑法行为性，迫使刑法依托原因自由行为向前追溯原因设定阶段的归责。
+    needsSource: true
+
+  - from: insanity
+    to: alic
+    type: symmetric
+    description: 病理性醉酒归入无责任能力精神障碍出罪，而生理性自愿醉酒则由原因自由行为或完全醉酒罪承接，二者构成醉酒归责双翼。
+    needsSource: true
+
+  - from: strict-liability
+    to: drunk-driving
+    type: functional_equivalent
+    description: 英美交通与酒驾 per se 严格责任与中国醉驾型危险驾驶罪的抽象危险推定，在轻罪治理与出罪但书上呈现跨法系对照。
+    needsSource: true
+
+  - from: corporate-liability
+    to: omission
+    type: symmetric
+    description: 德国皮革喷雾剂案确立的产品召回不作为保证人义务与董事会集体决议归责，连接了不作为犯理论与企业刑事责任。
+    needsSource: true
+
+  - from: successive-complicity
+    to: robbery-extended
+    type: symmetric
+    description: 先行为人暴力压制被害人后中途加入取财，以及盗窃后当场施暴转化抢劫中的中途参与者，均是承继共犯归责限度的典型考场。
+    needsSource: true
+
+  - from: one-sided-complicity
+    to: perpetration
+    type: symmetric
+    description: 片面帮助犯获通说承认而片面共同正犯遭主流否定，精准凸显了帮助犯单向因果促进与共同正犯双向功能支配的结构分水岭。
+    needsSource: true
+
+  - from: criminal-law-schools
+    to: sentencing-dogmatics
+    type: derived_from
+    description: 古典学派行为报应与近代学派行为人特殊预防之争，直接塑造了现代累犯从重、自首减免与量刑幅度的制度分歧。
+    needsSource: true
+
+  - from: marital-rape
+    to: victim-consent-risk
+    type: derived_from
+    description: 废除婚内强奸豁免的法理核心在于确认个人性自主决定权不容婚姻概括推定放弃，必须以当下真实有效同意为界。
+    needsSource: true
+
+  - from: provocation-offense
+    to: harm-principle
+    type: symmetric
+    description: 寻衅滋事罪等公共秩序兜底罪名的明确性审查与言论自由限缩，是自由主义伤害原则与批判性法益论在分则中的前沿战场。
+    needsSource: true
+
+  - from: abandonment
+    to: omission
+    type: derived_from
+    description: 遗弃罪与不作为故意杀人罪均依托扶养或保护保证人地位，二者以被害人获救可能与生命危险紧迫程度划出罪名界线。
+    needsSource: true
+
+  - from: hit-and-run
+    to: omission
+    type: derived_from
+    description: 交通肇事后因逃逸致人死亡以及将伤者移至隐蔽处致死，集中考验先行行为产生的救助保证人义务与不作为杀人边界。
+    needsSource: true
+
+  - from: suicide-participation
+    to: indirect-perpetration-org
+    type: symmetric
+    description: 德国天狼星案与日本伪装心中案表明，当欺骗使被害人对放弃生命本身陷入法益关系错误时，自杀参与即升格为故意杀人间接正犯。
+    needsSource: true
