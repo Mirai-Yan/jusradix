@@ -109,6 +109,7 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
   const ix = useBundleIndex(bundle);
   const [stage, setStage] = useState<Stage>("input");
   const [presetCat, setPresetCat] = useState<CasePresetCat>("all");
+  const [presetQuery, setPresetQuery] = useState("");
   const [text, setText] = useState("");
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
@@ -280,31 +281,86 @@ function CaseClientInner({ bundle, demos, sample }: { bundle: Bundle; demos: Dem
               )}
             </div>
 
-            <div className="flex flex-wrap items-center gap-1.5 text-xs text-ink-3">
-              {demos
-                .filter((d) => presetCat === "all" || classifyDemoId(d.id) === presetCat)
-                .map((d) => (
+            <div className="flex flex-wrap items-center gap-2 text-xs">
+              <div className="glass-search flex w-full max-w-xs items-center gap-2 rounded-full px-3 py-1.5">
+                <svg width="13" height="13" viewBox="0 0 16 16" fill="none" className="shrink-0 text-ink-3" aria-hidden>
+                  <circle cx="7" cy="7" r="4.8" stroke="currentColor" strokeWidth="1.45" />
+                  <path d="M10.8 10.8L14 14" stroke="currentColor" strokeWidth="1.45" strokeLinecap="round" />
+                </svg>
+                <input
+                  type="text"
+                  autoComplete="off"
+                  value={presetQuery}
+                  onChange={(e) => setPresetQuery(e.target.value)}
+                  placeholder="搜经典案名或争点，如 天狼星、Ivey、防卫"
+                  aria-label="筛选经典研习案"
+                  className="bare-input min-w-0 flex-1 text-xs text-ink placeholder:text-ink-3"
+                />
+                {presetQuery && (
                   <button
-                    key={d.id}
                     type="button"
-                    className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
-                    onClick={() => {
-                      setText(d.text);
-                      setBrief(null);
-                      setTurns([]);
-                      if (d.result) {
-                        setConfirmed(null);
-                        setError(null);
-                        setOut({ source: "demo", result: d.result });
-                        go("result");
-                      } else {
-                        analyze({ text: d.text });
-                      }
-                    }}
+                    onClick={() => setPresetQuery("")}
+                    className="rounded px-1 text-[11px] text-ink-3 hover:bg-accent-soft hover:text-ink"
                   >
-                    {d.title}
+                    清空
                   </button>
-                ))}
+                )}
+              </div>
+              {(() => {
+                const q = presetQuery.trim().toLowerCase();
+                const visibleDemos = demos.filter((d) => {
+                  if (presetCat !== "all" && classifyDemoId(d.id) !== presetCat) return false;
+                  if (!q) return true;
+                  return (
+                    d.title.toLowerCase().includes(q) ||
+                    d.text.toLowerCase().includes(q) ||
+                    (d.result?.summary ?? "").toLowerCase().includes(q)
+                  );
+                });
+                if (visibleDemos.length === 0) {
+                  return (
+                    <span className="text-ink-3">
+                      没有匹配的经典研习案。
+                      <button
+                        type="button"
+                        onClick={() => {
+                          setPresetQuery("");
+                          setPresetCat("all");
+                        }}
+                        className="link ml-1.5"
+                      >
+                        重置筛选
+                      </button>
+                    </span>
+                  );
+                }
+                return (
+                  <div className="flex w-full flex-wrap items-center gap-1.5 text-xs text-ink-3">
+                    {visibleDemos.map((d) => (
+                      <button
+                        key={d.id}
+                        type="button"
+                        className="glass-pill rounded-full px-3 py-1 text-ink-2 hover:text-ink"
+                        onClick={() => {
+                          setText(d.text);
+                          setBrief(null);
+                          setTurns([]);
+                          if (d.result) {
+                            setConfirmed(null);
+                            setError(null);
+                            setOut({ source: "demo", result: d.result });
+                            go("result");
+                          } else {
+                            analyze({ text: d.text });
+                          }
+                        }}
+                      >
+                        {d.title}
+                      </button>
+                    ))}
+                  </div>
+                );
+              })()}
             </div>
           </div>
 

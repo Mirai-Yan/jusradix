@@ -132,7 +132,7 @@ describe("knowledge-base completeness invariants", () => {
       ),
     ).toBe(true);
     expect(db.works.filter((w) => Boolean(w.url)).length).toBeGreaterThanOrEqual(123);
-    expect(db.positions.length).toBeGreaterThanOrEqual(845);
+    expect(db.positions.length).toBeGreaterThanOrEqual(900);
     const posCountByQ = new Map<string, number>();
     for (const p of db.positions) posCountByQ.set(p.question, (posCountByQ.get(p.question) ?? 0) + 1);
     expect(db.questions.every((q) => (posCountByQ.get(q.id) ?? 0) >= 3)).toBe(true);
