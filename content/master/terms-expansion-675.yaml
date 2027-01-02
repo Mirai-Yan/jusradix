@@ -1,0 +1,203 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十四批：25 条，核心法学术语辞典达 675 条，总题库突破 4,175 题！）
+# 全部词条经全站语料高频核验、无别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-einverstaendnis-675
+    term: 合意
+    original: { de: "Einverständnis" }
+    short: 针对以违背被害人意志为要件的犯罪，经同意即直接排除构成要件的行为
+    definition: 德国与东亚刑法二元区分论中的核心概念，与违法性阶层的「被害人承诺」相对。在盗窃、非法侵入住宅、强奸等以违背被害人意志为构成要件要素的犯罪中，只要被害人现实上表示同意，构成要件该当性即直接欠缺，无需再审查违法性阻却条件。
+    concept: victim-consent-risk
+    needsSource: true
+
+  - id: term-life-rechtsgut-675
+    term: 生命法益
+    original: { de: "Rechtsgut Leben", ja: "生命法益" }
+    short: 刑法保护体系中位阶最高、原则上绝对不可权衡与处分的自然人生命权
+    definition: 个人法益中的至高法益。现代法治国刑法普遍坚持生命的绝对价值，原则上不允许在紧急避险中以牺牲无辜第三人生命去挽救他人生命（如德国航空安全法违宪案），亦严格限制经被害人承诺杀人的免责效力。
+    concept: rechtsgut
+    needsSource: true
+
+  - id: term-factual-possession-675
+    term: 事实占有
+    original: { de: "faktischer Gewahrsam", ja: "事実上の占有" }
+    short: 基于社会一般观念认定的对财物具有现实物理支配与排他控制的状态
+    definition: 刑法占有论的基础层面，区分于民法上的观念占有与间接占有。判断行为人是否打破他人占有、建立新占有，首先考察物理空间距离、排他控制力及社会一般观念上的支配事实，而非单纯依赖民法所有权登记。
+    concept: possession
+    needsSource: true
+
+  - id: term-property-rechtsgut-675
+    term: 财产法益
+    original: { de: "Vermögensrechtsgut", ja: "財産法益" }
+    short: 刑法财产犯罪所保护的所有权、他物权、合法占有及整体经济利益总称
+    definition: 盗窃、抢劫、诈骗、敲诈勒索、侵占、毁坏财物等分则财产犯罪的核心保护对象。围绕财产法益的保护范围，学界衍生出本权说与占有说、法律财产说与经济财产说、个别财产说与整体财产说等经典教义分歧。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-psychological-causality-675
+    term: 心理因果性
+    original: { de: "psychische Kausalität", ja: "心理的因果性" }
+    short: 共犯的教唆或帮助在精神上强化正犯犯意并促进结果实现的因果关联
+    definition: 因果共犯论（惹起说）中的关键归责桥梁。即使帮助犯仅在望风、助威或提供精神鼓励层面未直接提供物理工具，只要其言行客观上强化了正犯的犯罪决意、降低了正犯的心理阻力并推动法益侵害实现，即肯定心理因果性而成立帮助犯。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-substantive-wrongfulness-675
+    term: 实质违法性
+    original: { de: "materielle Rechtswidrigkeit", ja: "実質的違法性" }
+    short: 超越形式违反法条之外，从法益侵害或规范秩序受损实质评价行为违法的标准
+    definition: 与仅考察行为是否形式违背成文禁令的「形式违法性」相对，由李斯特引入德国刑法体系。实质违法性理论为超法规违法阻却事由（如可罚的违法性、正当业务行为、社会相当性）提供了教义学根据，是现代违法性论的核心支柱。
+    concept: wrongfulness-essence
+    needsSource: true
+
+  - id: term-office-convenience-675
+    term: 利用职务上的便利
+    original: { de: "Ausnutzung der Amtsstellung" }
+    short: 利用本人主管、管理、经手公共或单位财物的职权支配条件而非工作环境便利
+    definition: 我国刑法贪污罪、挪用公款罪与职务侵占罪的核心构成要件要素。司法实务与通说均将其严格限定为职权范围内的主管、管理、经手权能，以区别于仅因熟悉工作场所或容易接触财物而乘隙窃取的「利用工作便利」（应定盗窃罪）。
+    concept: occupational-embezzlement
+    needsSource: true
+
+  - id: term-joint-execution-675
+    term: 共同实行
+    original: { de: "gemeinschaftliche Ausführung", ja: "共同実行" }
+    short: 数人基于共同犯意分工协作完成构成要件实行行为的共同正犯核心形态
+    definition: 共同正犯的典型样态，指二人以上基于共同犯罪故意，分别承担构成要件全部或部分实行行为，通过相互补充、彼此利用形成整体犯罪支配，由此适用「部分实行、全部责任」的归责原则。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-drug-agency-675
+    term: 代购毒品
+    original: { en: "agency purchase of narcotics" }
+    short: 吸毒者受托为他人购买自吸毒品而未加价牟利，原则上不构成贩卖毒品罪
+    definition: 我国毒品犯罪司法实务中的高频界分难题。依《全国法院毒品犯罪审判工作座谈会纪要》（武汉会议纪要），代购者未从中牟利且毒品仅用于共同或托购者自吸的，不构成贩卖毒品罪，仅在达到数量标准时以非法持有毒品罪论处；若变相加价截留牟利则论贩卖毒品罪。
+    concept: drug-sale
+    needsSource: true
+
+  - id: term-frank-formula-675
+    term: 弗兰克公式
+    original: { de: "Franksche Formel", ja: "フランクの公式" }
+    short: 区分犯罪中止「能达目的而不欲」与未遂「欲达目的而不能」的经典标准
+    definition: 德国刑法学家赖因哈德·弗兰克提出的判断犯罪中止自动性的经典判准：「即使我能继续，我也不愿继续」为自动中止；「即使我愿继续，我也不能继续」为意志以外原因导致的障碍未遂。现代学说常结合规范悔悟或客观外部障碍再加细化。
+    concept: withdrawal
+    needsSource: true
+
+  - id: term-non-retroactivity-675
+    term: 禁止溯及既往
+    original: { de: "Rückwirkungsverbot", en: "prohibition of ex post facto laws" }
+    short: 罪刑法定核心派生原则，严禁将不利于被告人的新刑法适用于施行前行为
+    definition: 又称禁止事后法原则（nulla poena sine lege praevia）。该原则禁止立法与司法将事后新设罪名、加重法定刑或扩张入罪范围的法律及司法解释溯及适用于生效前实施的行为，但允许有利于被告人的新法溯及适用（从旧兼从轻）。
+    concept: temporal-spatial-scope
+    needsSource: true
+
+  - id: term-speciality-concurrence-675
+    term: 特别关系
+    original: { de: "Spezialität", ja: "特別関係" }
+    short: 法条竞合基本类型，指一法条全部要件包含于另一法条且附加特别限定要素
+    definition: 法条竞合中最典型的逻辑从属关系，例如诈骗罪与合同诈骗罪、保险诈骗罪、金融凭证诈骗罪之间的关系。处理特别关系原则上适用「特别法优于普通法」，但在我国重法显著高于特别法且条文有「本法另有规定」例外时，亦存在重法优于轻法之争议。
+    concept: crime-number
+    needsSource: true
+
+  - id: term-economic-property-675
+    term: 经济财产说
+    original: { de: "wirtschaftlicher Vermögensbegriff" }
+    short: 以经济价值整体减损为核心界定财产损害、原则上保护事实经济利益的学说
+    definition: 德国与东亚诈骗罪财产损失界定中的重要学说，与法律财产说相对。该说认为凡具有金钱评估价值且处于事实支配下的经济利益均属刑法保护的财产，故黑吃黑骗取赌资、赃物等不法财产亦可能构成诈骗罪；当代通说多在此基础上结合法律排除绝对违禁品，形成法律经济折中说。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-force-against-object-675
+    term: 对物暴力
+    original: { de: "Gewalt gegen Sachen" }
+    short: 我国通说用于界定抢夺罪的核心特征，指对被害人紧密占有之物施加致伤强力
+    definition: 我国刑法区分盗窃罪、抢夺罪与抢劫罪的关键枢纽。针对财物本身施加的直接夺取强力若具有致被害人摔倒、受伤的现实人身危险性，构成抢夺罪；若暴力直接指向并压制被害人人身反抗，则升格为抢劫罪；若未施加致伤强力而平和拿走财物，则仍属盗窃罪。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-unzumutbarkeit-675
+    term: 期待不可能
+    original: { de: "Unzumutbarkeit", ja: "期待不可能性" }
+    short: 在极端异常情境下法律无法期待一般人实施合法行为从而阻却责任的事由
+    definition: 规范责任论的核心出罪机制，发源于德国帝国法院 1897 年「癖马案」判决与弗洛伊登塔尔的学理提炼。当行为人虽具责任能力且明知行为违法，但在生命危难或极端心理压迫下无法期待其选择合法行为时，责任得以阻却或大幅减轻。
+    concept: expectability
+    needsSource: true
+
+  - id: term-hoechstpersoenlich-675
+    term: 一身专属
+    original: { de: "höchstpersönlich", ja: "一身専属" }
+    short: 仅依附于特定行为人自身政策或身份条件而不及于其他共犯的免罚减免事由
+    definition: 又称个人刑罚阻却事由或个人刑罚解除事由（如亲属相盗免刑、中止犯免罚、自首立功减免）。此类事由既不消除构成要件该当性亦不阻却共同行为的违法性，仅基于个别行为人的刑事政策考量而单独生效，不连带惠及其他共犯人。
+    concept: objective-punishment-conditions
+    needsSource: true
+
+  - id: term-peaceful-taking-675
+    term: 平和取财
+    original: { de: "gewaltlose Wegnahme" }
+    short: 不伴随针对人身暴力胁迫或致人伤亡对物强力的盗窃罪实行行为核心特征
+    definition: 现代盗窃罪教义学用以取代传统「秘密窃取说」的核心界定。无论行为是否当着被害人或监控镜头公然实施，只要行为人以非暴力、不危及被害人人身安全的平和手段打破他人占有并建立自己占有（如趁人不备顺手拿走手机或调包财物），即构成盗窃罪。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-extensive-interpretation-675
+    term: 扩张解释
+    original: { de: "extensive Auslegung", ja: "拡張解釈" }
+    short: 在刑法条文可能文义最大射程之内作出比日常通常理解更广范围的合法解释
+    definition: 罪刑法定原则所允许的刑法解释方法，与被严厉禁止的「不利类推适用」相邻却有本质界分。扩张解释仍停留在语词可能的语义边界之内（如将电信号传输中的财产性利益或特定新型武器纳入相应文义），未超出国民一般预测可能性。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-mistaken-transfer-675
+    term: 错汇款
+    original: { de: "Fehlüberweisung", ja: "誤振込み" }
+    short: 因他人误操作汇入自己账户的资金，收款人明知却拒退挥霍引发侵占盗窃之争
+    definition: 比较刑法中跨越民刑交叉的经典试金案例（日本平成 15 年最高裁判所裁定及中国多地实务判例）。围绕账户持有人隐瞒错汇事实取款挥霍究竟构成侵占罪、对银行的诈骗罪、盗窃罪还是仅负民事不当得利返还义务，德、日、中三法域呈现鲜明教义分化。
+    concept: embezzlement-object
+    needsSource: true
+
+  - id: term-penalty-modifying-status-675
+    term: 加减身份
+    original: { de: "strafmodifizierendes Merkmal", ja: "加減的身分" }
+    short: 又称量刑身份，指不影响犯罪成立与否但使法定刑加重、减轻或免除的特定身份
+    definition: 对应日本刑法第 65 条第 2 款与德国刑法典第 28 条第 2 款的不真正身份犯概念，与决定成罪与否的「构成身份（定罪身份）」相对。典型如国家机关工作人员利用职权非法拘禁从重处罚，或常习犯身份导致的刑罚升格，通说认为加减身份原则上仅对具有该身份者个别生效。
+    concept: complicity-status
+    needsSource: true
+
+  - id: term-juridical-property-675
+    term: 法律财产说
+    original: { de: "juristischer Vermögensbegriff" }
+    short: 仅将民法秩序承认并赋予请求权保护的合法财产权益纳入刑法财产范围的学说
+    definition: 财产犯法益论中的严格法秩序统一立场。依该说，民法不予保护的不法原因给付物（如赌债、行贿款、违禁品）不属于刑法意义上的合法财产权利，从而在黑吃黑诈骗案中倾向于否定诈骗罪成立，以避免刑法与民法评价相互冲突。
+    concept: property-loss
+    needsSource: true
+
+  - id: term-conscious-negligence-675
+    term: 过于自信过失
+    original: { de: "bewusste Fahrlässigkeit", ja: "認識ある過失" }
+    short: 行为人已预见危害结果发生可能但轻信凭借客观条件或技能能够避免的心理状态
+    definition: 又称有认识过失，位于间接故意（未必故意）与疏忽大意过失（无认识过失）的交界处。行为人虽已认识到危险存在，但并非对危害结果听之任之、抱持容认态度，而是认真信赖能够避免结果发生，仅因过高估计自身能力或客观有利因素而致结果现实化。
+    concept: intent
+    needsSource: true
+
+  - id: term-unrecht-complicity-675
+    term: 违法共犯论
+    original: { de: "Unrechtsteilnahmetheorie", ja: "違法共犯論" }
+    short: 认为共犯处罚根据在于教唆或帮助行为诱使正犯实施了不法行为的共犯理论
+    definition: 介于古典责任共犯论与当代因果共犯论（惹起说）之间的共犯处罚根据学说。该说摆脱了要求正犯必须具备有责性的极端从属性，主张共犯的本质是促使正犯陷入构成要件该当且违法的犯罪状态，与限制从属性说高度契合。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-functional-tatherrschaft-675
+    term: 功能性犯罪支配
+    original: { de: "funktionelle Tatherrschaft", ja: "機能的行為支配" }
+    short: 罗克辛提出用于界定共同正犯的核心标准，指各人分担不可或缺的关键角色
+    definition: 克劳斯·罗克辛在《正犯与犯罪支配》中为共同正犯确立的教义支柱。即便某参与者并未亲手实施全部实行行为，只要其在共同犯罪计划中承担着「一旦撤出即致整个计划落空」的实质性功能分工，便与其他共犯共同支配犯罪进程，成立共同正犯而非从犯。
+    concept: perpetration
+    needsSource: true
+
+  - id: term-permitted-risk-675
+    term: 被允许的风险
+    original: { de: "erlaubtes Risiko", ja: "許された危険" }
+    short: 社会正常运转所必需且已恪守行业安全规范、从而排除客观归责的容许危险
+    definition: 现代风险社会中客观归责理论与新过失论的第一道出罪闸门。道路交通、外科手术、高空施工与自动驾驶研发等活动均天然伴随一定危险，但只要行为人严格遵守交通法规、医疗规范与行业安全标准，其所制造的风险即为法秩序容许，即便不幸发生实害亦不构成刑法上的不法。
+    concept: causation
+    needsSource: true

@@ -374,11 +374,14 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
         {/* 精简状态栏 + 折叠式 16 卷热力图 */}
         <section className="border-t border-border pt-6">
           <div className="flex flex-wrap items-center justify-between gap-3 text-xs">
-            <div className="font-mono tabular-nums text-ink-3">
+            <div className="flex flex-wrap items-center font-mono tabular-nums text-ink-3">
               {stats && stats.answered > 0 ? (
                 <>
-                  累计检验 {stats.answered} 题 &nbsp; 正确率 {Math.round((stats.correct / stats.answered) * 100)}%
-                  &nbsp; 已入库 {Object.keys(srs).length} 张记忆卡
+                  <span>累计检验 {stats.answered} 题</span>
+                  <span aria-hidden className="mx-2.5 inline-block h-2.5 w-px bg-border-2" />
+                  <span>正确率 {Math.round((stats.correct / stats.answered) * 100)}%</span>
+                  <span aria-hidden className="mx-2.5 inline-block h-2.5 w-px bg-border-2" />
+                  <span>已入库 {Object.keys(srs).length} 张记忆卡</span>
                 </>
               ) : (
                 "尚未开始检验，记录自动保存在本地浏览器"
@@ -513,10 +516,11 @@ function PracticeClientInner({ bundle }: { bundle: Bundle }) {
   return (
     <div className="space-y-4">
       <div className="flex flex-wrap items-center justify-between gap-2 text-sm text-ink-3">
-        <div className="flex flex-wrap items-center gap-2">
-          <span className="font-mono tabular-nums">
+        <div className="flex flex-wrap items-center text-xs">
+          <span className="font-mono tabular-nums text-ink-2">
             第 {i + 1} / {round.length} 题
           </span>
+          <span aria-hidden className="mx-2.5 inline-block h-3 w-px bg-border-2" />
           <span className="chip">{QUIZ_KIND_LABEL[it.kind]}</span>
         </div>
         <span className="hidden font-mono text-[11px] text-ink-3 sm:inline">
