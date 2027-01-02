@@ -1,0 +1,199 @@
+# 高频刑法总论与分则核心教义学术语扩充（第十批：25 条，核心法学术语辞典达 575 条！）
+# 全部词条经全站语料高频核验、无重复别名冲突，短释严格控制在 40 字以内
+
+terms:
+  - id: term-completion-standard-575
+    term: 既遂标准
+    original: { de: "Vollendungszeitpunkt", ja: "既遂時期" }
+    short: 判定犯罪行为是否全部齐备刑法分则基本构成要件的界标
+    definition: 区分犯罪既遂与未遂的教义学标尺。实害犯通常以法定法益侵害结果发生为既遂标准（如杀人罪以死亡为既遂、盗窃罪采失控加控制说），危险犯以法定危险状态出现为既遂，行为犯则以法定实行行为达到规定程度为既遂。
+    concept: commencement
+    needsSource: true
+
+  - id: term-free-will-575
+    term: 自由意志
+    original: { de: "Willensfreiheit", en: "free will", ja: "自由意思" }
+    short: 行为人能够自主决定合法或违法行为的责任论前提命题
+    definition: 刑法古典学派（旧派）与近代学派（新派）论战的核心哲学分歧。旧派以非决定论的自由意志作为道义非难的前提；新派主张由素质与环境支配的决定论；现代通说则采相对意志自由论或罗克辛的「规范响应能力」，摆脱形而上学证明困境。
+    concept: criminal-law-schools
+    needsSource: true
+
+  - id: term-compound-mens-rea-575
+    term: 复合罪过
+    original: { de: "Vorsatz-Fahrlässigkeits-Kombination" }
+    short: 同一犯罪构成中对基本行为与加重结果并存故意与过失的双层罪过
+    definition: 典型见于结果加重犯（如故意伤害致人死亡、强奸致人重伤死亡），行为人对基本犯罪持故意，对加重结果至少具有过失。我国学界亦就滥用职权罪等渎职犯罪是否承认「对行为故意、对结果过失」的复合罪过形式展开长期争鸣。
+    concept: aggravated-result
+    needsSource: true
+
+  - id: term-criminal-intent-575
+    term: 犯罪故意
+    original: { de: "Vorsatz", en: "criminal intent", ja: "故意" }
+    short: 明知行为会发生危害社会的结果并希望或放任该结果发生的心理态度
+    definition: 我国刑法第 14 条规定的最基本罪过形式，分为直接故意与间接故意，包含认识因素与意志因素。在犯罪论体系演进中，故意经历了从古典体系「纯粹责任要素」到目的行为论「构成要件主观要素」再到现代通说「构成要件与责任双重地位」的演变。
+    concept: intent
+    needsSource: true
+
+  - id: term-lex-specialis-575
+    term: 特别法优于普通法
+    original: { de: "Spezialität", en: "lex specialis derogat legi generali" }
+    short: 两法条呈逻辑包含关系时优先适用要素更具体之特别法条的规则
+    definition: 法条竞合（法规竞合）的首要处理原则，例如合同诈骗罪与普通诈骗罪、金融凭证诈骗罪与诈骗罪之间。由于特别法条已完整包含普通法条的全部构成要素并附加特定要素，适用特别法即足以充分评价不法，并产生排斥普通法的封锁效应。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-heavy-law-over-light-575
+    term: 重法优于轻法
+    short: 在法条竞合出现量刑失衡或刑法明文规定时例外适用较重法条的规则
+    definition: 我国刑法竞合论中的重大争议规则。当特别法条的法定刑明显低于普通法条（如刑法第 149 条第 2 款生产销售伪劣产品罪与特殊伪劣商品犯罪）时，刑法明文或司法实践例外允许重法优于轻法；但学者警惕随意以重法架空特别法封锁效应。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-age-of-responsibility-575
+    term: 刑事责任年龄
+    original: { de: "Strafmündigkeitsalter", en: "age of criminal responsibility" }
+    short: 刑法规定自然人对其危害行为承担刑事责任所须达到的最低年龄门槛
+    definition: 我国刑法第 17 条确立了四档责任年龄结构：年满 16 周岁负完全刑事责任；14 至 16 周岁对故意杀人等八类重罪负刑责；《刑法修正案（十一）》增设 12 至 14 周岁犯故意杀人、故意伤害致死或极残忍手段致重伤严重残疾经最高检核准追诉的核准机制。
+    concept: insanity
+    needsSource: true
+
+  - id: term-personal-responsibility-575
+    term: 个人责任
+    original: { de: "persönliche Verantwortlichkeit", en: "personal liability" }
+    short: 罪责自负、禁止株连无辜第三人承担他人犯罪后果的现代法治底线
+    definition: 责任主义的核心推论之一，彻底否定古代连坐与集体惩罚，要求刑事归责必须严格限于实施不法行为且具备个人非难可能性的主体本人，并在共犯过限、结果加重与单位犯罪责任划分中起到划清归责边界的关键作用。
+    concept: culpability-essence
+    needsSource: true
+
+  - id: term-absolute-impossibility-575
+    term: 绝对不能
+    original: { de: "absolut untauglicher Versuch", ja: "絶対不能" }
+    short: 行为所选手段或对象在性质上自始绝无可能引发危害结果的不能犯类型
+    definition: 传统客观不能犯论用以区分不可罚的不能犯与可罚的未遂犯的概念（与「相对不能」相对），典型如误以白糖作砒霜投毒或用空枪射击。现代修正客观危险说与具体危险说则不再机械依赖绝对/相对标签，转而精确检验行为时的客观危险概率。
+    concept: impossible-attempt
+    needsSource: true
+
+  - id: term-objective-interp-theory-575
+    term: 客观解释论
+    original: { de: "objektive Auslegungstheorie", ja: "客観的解釈論" }
+    short: 主张以法条文本在当下社会语境中的客观规范意义为解释目标的学说
+    definition: 与探求历史立法者原意的「主观解释论」相对。拉德布鲁赫、罗克辛与张明楷等指出，刑法一经公布便成为独立于起草者个人想法的客观规范，只有坚持客观解释论，才能在文义射程内回应时代变迁与新型犯罪（如网络与电子支付犯罪）。
+    concept: legality
+    needsSource: true
+
+  - id: term-co-punished-prior-act-575
+    term: 不可罚的事前行为
+    original: { de: "mitbestrafte Vortat", ja: "不可罰的事前行為" }
+    short: 作为后续重罪必经准备阶段而被主行为不法涵摄、不再单独并罚的先行为
+    definition: 竞合论中的典型吸收情形（与「不可罚的事后行为」相对应），例如为实施杀人而预先购买枪支或非法侵入住宅、为实施既遂盗窃而先行踩点预备。因事前行为指向同一法益且其不法已为后续主罪完整评价，依禁止重复评价原则不再数罪并罚。
+    concept: concurrence-sentencing
+    needsSource: true
+
+  - id: term-historical-interpretation-575
+    term: 历史解释
+    original: { de: "historische Auslegung", ja: "歴史的解釈" }
+    short: 借助立法草案、修法说明与法条沿革资料阐明刑法规范意旨的方法
+    definition: 萨维尼确立的四大经典法律解释方法之一（与文义、体系、目的解释并列）。在刑法适用中，历史解释有助于查明增设新罪的立法背景与保护法益，但其结论仅具参考与补强功能，不能凌驾于当前法条可能文义及客观规范目的之上。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-catch-all-clause-575
+    term: 兜底条款
+    original: { de: "Auffangtatbestand", en: "catch-all clause" }
+    short: 分则条文末尾以「其他方法」「其他情形」收束列举项的开放性规定
+    definition: 我国刑法分则非法经营罪、寻衅滋事罪等条文中常见的立法技术。为避免兜底条款架空罪刑法定明确性原则，学界与实务公认必须对其适用「同类解释规则（ejusdem generis）」，要求兜底情形在行为性质与法益侵害程度上与前面明文列举项高度相当。
+    concept: legality
+    needsSource: true
+
+  - id: term-pickpocketing-575
+    term: 扒窃
+    original: { en: "pickpocketing", ja: "すり" }
+    short: 在公共场所或公共交通工具上窃取他人随身携带财物的特殊盗窃类型
+    definition: 《刑法修正案（八）》增设于刑法第 264 条的行为犯型盗窃（不以数额较大为前提）。两高 2013 年盗窃罪司法解释将其界定为「在公共场所或者公共交通工具上盗窃他人随身携带的财物」，学界围绕「随身携带」是否须紧密贴身以及微罪但书出罪展开持续讨论。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-repeated-theft-575
+    term: 多次盗窃
+    short: 二年内实施盗窃三次以上、不以累计达到数额较大为前提的入罪类型
+    definition: 刑法第 264 条与 2013 年两高盗窃罪司法解释第 3 条确立的常习性轻罪入罪标准。即便单次窃得财物微薄，二年内实施三次以上即符合构罪门槛；但对于每次数额极其微小、社会危害显著轻微的案件，仍可适用刑法第 13 条但书出罪。
+    concept: theft-act
+    needsSource: true
+
+  - id: term-malicious-overdraft-575
+    term: 恶意透支
+    short: 持卡人以非法占有为目的超额或超期透支经发卡行两次有效催收拒还
+    definition: 我国刑法第 196 条信用卡诈骗罪的第四种行为类型。2018 年两高修正司法解释将数额较大标准提高至 5 万元，并严格界定「两次有效催收」与「超过三个月仍不归还」的客观条件，防止将普通民事信用卡违约过度刑事化。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-unauthorized-card-use-575
+    term: 冒用他人信用卡
+    short: 非持卡人未经授权冒充合法持卡人使用他人信用卡或卡号信息取财
+    definition: 刑法第 196 条信用卡诈骗罪的核心争议焦点。两高司法解释将「拾得他人信用卡并使用」「窃取信用卡信息资料并通过网络、通讯终端使用」均纳入冒用范畴；但在「盗窃他人信用卡并使用」时，刑法第 196 条第 3 款明文规定按盗窃罪定罪处罚。
+    concept: machine-fraud-qr
+    needsSource: true
+
+  - id: term-judicial-interpretation-575
+    term: 司法解释
+    original: { en: "judicial interpretation" }
+    short: 最高人民法院与最高人民检察院就具体应用法律问题发布的规范文件
+    definition: 我国刑事司法运作中极具约束力的次级法源。最高法、最高检通过发布「法释」文号司法解释细化数额标准、情节认定与罪名界限；学界普遍强调司法解释不得创设新罪名或突破刑法条文可能文义，且不利新解释的溯及力应受严格限制。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-legislative-interpretation-575
+    term: 立法解释
+    original: { de: "authentische Interpretation", en: "legislative interpretation" }
+    short: 全国人大常委会依法对刑法条文本身界限与含义作出的有权解释
+    definition: 依据《立法法》由全国人民代表大会常务委员会作出的具有与刑法同等法律效力的解释（如关于刑法第 294 条黑社会性质组织特征、第 384 条挪用公款归个人使用含义的系列解释），在效力层级上高于两高司法解释。
+    concept: statutory-interpretation
+    needsSource: true
+
+  - id: term-negate-intent-575
+    term: 阻却故意
+    original: { de: "Vorsatzausschluss", ja: "故意の阻却" }
+    short: 因行为人对构成要件事实欠缺认识而排除故意犯罪成立的法律效果
+    definition: 事实认识错误（德国刑法第 16 条第 1 款）及限制责任说下容许构成要件错误（如假想防卫）的核心法律后果。阻却故意并不必然免除全部刑事责任：若行为人对错误发生存在过失，且分则对该罪处罚过失犯，则转而成立过失犯罪。
+    concept: mistake-of-fact
+    needsSource: true
+
+  - id: term-predictability-575
+    term: 预测可能性
+    original: { de: "Vorhersehbarkeit", ja: "予測可能性" }
+    short: 公民在实施行为前能够依据刑法条文合理预见行为是否构罪的保障标准
+    definition: 罪刑法定原则自由主义根基的核心度量尺，同时是区分扩大解释与禁止类推的关键分界线。凡是一般理智国民结合法条日常语义无法预见会被科处刑罚的解释结论，即超出了预测可能性而构成被禁止的类推适用。
+    concept: legality
+    needsSource: true
+
+  - id: term-pronounced-sentence-575
+    term: 宣告刑
+    original: { de: "verhängte Strafe", ja: "宣告刑" }
+    short: 法院在综合全部量刑情节后于刑事判决主文中最终宣判的具体刑罚
+    definition: 位于「法定刑」与「执行刑」之间的量刑终端节点。法官先依罪名确定法定刑幅度，再依基准刑和法定、酌定量刑情节（自首、立功、退赃、累犯等）进行调节，最终确定对被告人宣告的具体刑种与刑期。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-executed-sentence-575
+    term: 执行刑
+    original: { de: "zu vollstreckende Strafe", ja: "執行刑" }
+    short: 判决生效后在监禁或社区矫正阶段实际付诸执行的具体刑罚期限
+    definition: 刑罚运行的最后环节。受减刑、假释、暂予监外执行、折抵羁押期限以及数罪并罚后限制加重实际执行上限等因素影响，罪犯最终实际服满的执行刑往往低于原判决确定的宣告刑。
+    concept: sentencing-dogmatics
+    needsSource: true
+
+  - id: term-concurrent-perpetrators-575
+    term: 同时犯
+    original: { de: "Nebentäterschaft", ja: "同時犯" }
+    short: 数人无意思联络而在同一时间地点巧合针对同一对象各自实施侵害
+    definition: 与共同正犯相对的概念（典型如甲乙互不知情同时向丙开枪，仅一弹命中却无法查明出处）。因缺乏共同犯罪的意思联络，同时犯不能适用「部分实行全部责任」原则；结果归属不明时依存疑有利于被告原则，原则上仅各自成立未遂犯（日本刑法第 207 条同时伤害特例除外）。
+    concept: complicity-basis
+    needsSource: true
+
+  - id: term-moral-luck-575
+    term: 道德运气
+    original: { en: "moral luck" }
+    short: 超出行为人控制范围的偶然结果因素是否应当影响道义与刑事责难
+    definition: 源于哲学家伯纳德·威廉姆斯与托马斯·内格尔的伦理学命题，在英美刑法学中成为主观主义与客观主义论战的核心战场。主观主义者（亚历山大、费尔赞、阿什沃斯）主张排除结果运气，认为未遂与既遂应等罚；客观主义者（摩尔、弗莱彻）则主张真实结果改变不法重度。
+    concept: cl-subjectivism
+    needsSource: true
