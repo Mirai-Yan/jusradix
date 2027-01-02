@@ -174,14 +174,30 @@ function Derivation({ ix, steps }: { ix: Index; steps: string[] }) {
 /* ---------------- 单一学说 ---------------- */
 
 function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
+  const [query, setQuery] = useState("");
   const t = ix.theory.get(theoryId);
   const rows = useMemo(() => lensRows(ix, theoryId), [ix, theoryId]);
+  const filteredRows = useMemo(() => {
+    const q = query.trim().toLowerCase();
+    if (!q) return rows;
+    return rows.filter((r) => {
+      const cname = ix.concept.get(r.question.concept)?.name.toLowerCase() ?? "";
+      const ans = answerLabel(ix, r.question.id, r.answer).toLowerCase();
+      const deriv = r.position?.derivation.join(" ").toLowerCase() ?? "";
+      return (
+        cname.includes(q) ||
+        r.question.text.toLowerCase().includes(q) ||
+        ans.includes(q) ||
+        deriv.includes(q)
+      );
+    });
+  }, [ix, rows, query]);
   if (!t) return null;
   const noStance = rows.filter((r) => r.answer === null).length;
   const alts = rows.filter((r) => r.position?.alternatives.length).length;
   const devs = rows.flatMap((r) => r.deviations);
   const byConcept = new Map<string, typeof rows>();
-  for (const r of rows) {
+  for (const r of filteredRows) {
     const g = byConcept.get(r.question.concept) ?? [];
     g.push(r);
     byConcept.set(r.question.concept, g);
@@ -190,11 +206,23 @@ function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
   return (
     <div className="space-y-6">
       <div className="card p-4 sm:p-5">
-        <div className="flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-y-1">
           <h2 className="font-serif text-xl font-bold">{t.name}</h2>
-          {t.original.de && <span className="text-sm text-ink-3">{t.original.de}</span>}
-          {t.original.ja && <span className="text-sm text-ink-3">{t.original.ja}</span>}
-          <StatusBadge item={t} />
+          {t.original.de && (
+            <>
+              <span aria-hidden className="mx-2 inline-block h-3.5 w-px bg-border-2" />
+              <span className="text-sm text-ink-3">{t.original.de}</span>
+            </>
+          )}
+          {t.original.ja && (
+            <>
+              <span aria-hidden className="mx-2 inline-block h-3.5 w-px bg-border-2" />
+              <span className="text-sm text-ink-3">{t.original.ja}</span>
+            </>
+          )}
+          <span className="ml-2">
+            <StatusBadge item={t} />
+          </span>
         </div>
         <p className="mt-1 text-sm text-ink-3">
           回答的根据论问题：
@@ -226,6 +254,42 @@ function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
           <Stat label="持异见的代表学者" value={devs.length} />
         </div>
       </div>
+
+      {rows.length > 8 && (
+        <div className="flex flex-wrap items-center justify-between gap-3">
+          <input
+            type="search"
+            value={query}
+            onChange={(e) => setQuery(e.target.value)}
+            placeholder={`在 ${rows.length} 个问题中筛选专题、争点或推演结论`}
+            aria-label="筛选学说立场问题"
+            className="glass-input w-full max-w-md rounded-full px-4 py-1.5 text-sm text-ink placeholder:text-ink-3"
+          />
+          <div className="flex items-center gap-2 text-xs text-ink-3">
+            <span className="font-mono tabular-nums">
+              {query.trim() ? `命中 ${filteredRows.length} / ${rows.length} 个问题` : `覆盖 ${byConcept.size} 个专题`}
+            </span>
+            {query.trim() && (
+              <>
+                <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+                <button
+                  type="button"
+                  onClick={() => setQuery("")}
+                  className="text-ink underline underline-offset-4 hover:opacity-80"
+                >
+                  清除筛选
+                </button>
+              </>
+            )}
+          </div>
+        </div>
+      )}
+
+      {byConcept.size === 0 ? (
+        <p className="rounded-xl border border-border bg-surface-2/50 px-4 py-6 text-center text-sm text-ink-3">
+          未找到包含「{query.trim()}」的推演问题。
+        </p>
+      ) : null}
 
       {[...byConcept].map(([cid, list]) => (
         <section key={cid}>
@@ -265,13 +329,15 @@ function Single({ ix, theoryId }: { ix: Index; theoryId: string }) {
                   </p>
                 ))}
                 {r.deviations.map((d) => (
-                  <p key={d.scholar} className="mt-1 text-sm">
-                    <span aria-hidden>⚑ </span>
-                    <Link href={`/scholar/${d.scholar}/`} className="link">
+                  <p key={d.scholar} className="mt-1.5 flex flex-wrap items-center gap-y-0.5 text-xs text-ink-2">
+                    <Link href={`/scholar/${d.scholar}/`} className="link font-serif font-medium text-ink">
                       {ix.scholar.get(d.scholar)?.name}
                     </Link>
-                    不同于该说，主张「{answerLabel(ix, r.question.id, d.answer)}」
-                    {d.note && <span className="text-ink-3">：{d.note}</span>}
+                    <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                    <span className="text-ink-3">不同于该说</span>
+                    <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                    <span className="font-serif text-accent-ink">主张「{answerLabel(ix, r.question.id, d.answer)}」</span>
+                    {d.note && <span className="ml-1.5 text-ink-3">{d.note}</span>}
                   </p>
                 ))}
               </li>
@@ -296,6 +362,7 @@ function Stat({ label, value }: { label: string; value: number }) {
 
 function Compare({ ix, a, b }: { ix: Index; a: string; b: string }) {
   const [onlyDiff, setOnlyDiff] = useState(false);
+  const [query, setQuery] = useState("");
   const ta = ix.theory.get(a);
   const tb = ix.theory.get(b);
   if (!ta || !tb) return null;
@@ -303,18 +370,39 @@ function Compare({ ix, a, b }: { ix: Index; a: string; b: string }) {
     .map((q) => ({ q, A: theoryAnswer(ix, a, q.id), B: theoryAnswer(ix, b, q.id) }))
     .filter((r) => r.A || r.B);
   const diff = (r: (typeof rows)[number]) => !!r.A?.answer && !!r.B?.answer && r.A.answer !== r.B.answer;
-  const shown = onlyDiff ? rows.filter(diff) : rows;
+  const baseShown = onlyDiff ? rows.filter(diff) : rows;
+  const qLower = query.trim().toLowerCase();
+  const shown = qLower
+    ? baseShown.filter(
+        (r) =>
+          r.q.text.toLowerCase().includes(qLower) ||
+          (ix.concept.get(r.q.concept)?.name.toLowerCase().includes(qLower) ?? false),
+      )
+    : baseShown;
 
   return (
     <div className="space-y-3">
-      <div className="flex flex-wrap items-center gap-3 text-sm">
-        <label className="flex items-center gap-1.5">
-          <input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff(e.target.checked)} />
-          只看结论不同的问题
-        </label>
-        <span className="text-ink-3">
-          共 {rows.length} 个问题，结论不同 {rows.filter(diff).length} 个
-        </span>
+      <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
+        <div className="flex flex-wrap items-center gap-3">
+          <label className="flex items-center gap-1.5">
+            <input type="checkbox" checked={onlyDiff} onChange={(e) => setOnlyDiff(e.target.checked)} />
+            只看结论不同的问题
+          </label>
+          <span aria-hidden className="inline-block h-3 w-px bg-border-2" />
+          <span className="inline-flex items-center gap-2 font-mono text-xs tabular-nums text-ink-3">
+            <span>共 {rows.length} 问</span>
+            <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
+            <span>分歧 {rows.filter(diff).length} 问</span>
+          </span>
+        </div>
+        <input
+          type="search"
+          value={query}
+          onChange={(e) => setQuery(e.target.value)}
+          placeholder="筛选对照争点或专题"
+          aria-label="筛选两说对照争点"
+          className="glass-input w-full max-w-xs rounded-full px-3.5 py-1 text-xs text-ink placeholder:text-ink-3"
+        />
       </div>
       <ul className="space-y-2">
         {shown.map((r) => (
