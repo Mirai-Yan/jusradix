@@ -559,7 +559,8 @@ export default function CrimeSystemTreeClient({
                           )}
                         </div>
                         <p className="mt-1 text-xs leading-relaxed text-ink-2">
-                          <span className="font-medium text-ink">本层核心问题：</span>
+                          <span className="font-medium text-ink">本层核心问题</span>
+                          <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
                           {tier.question}
                         </p>
                       </div>
@@ -576,7 +577,8 @@ export default function CrimeSystemTreeClient({
                   {isOpen && (
                     <div className="border-t border-border/70 px-5 pb-6 pt-4">
                       <p className="mb-5 rounded-xl bg-surface-2/70 px-3.5 py-2 text-xs leading-relaxed text-ink-2">
-                        <span className="font-medium text-ink">罗克辛体系定位：</span>
+                        <span className="font-medium text-ink">罗克辛体系定位</span>
+                        <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
                         {tier.policyBasis}
                       </p>
 
@@ -603,7 +605,8 @@ export default function CrimeSystemTreeClient({
                               <p className="mt-1 text-xs leading-relaxed text-ink-2">{branch.summary}</p>
                               {branch.crossTierTip && (
                                 <div className="mt-2 rounded-lg border border-border/80 bg-accent-soft/60 px-3 py-2 text-xs leading-relaxed text-ink-2">
-                                  <span className="font-medium text-ink">阶层落位提示：</span>
+                                  <span className="font-medium text-ink">阶层落位提示</span>
+                                  <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
                                   {branch.crossTierTip}
                                 </div>
                               )}
@@ -641,6 +644,14 @@ export default function CrimeSystemTreeClient({
                                         )}
                                       </div>
                                       <div className="flex items-center gap-1.5 text-[11px] text-ink-3">
+                                        <Link
+                                          href={`/compare/?concept=${item.conceptId}`}
+                                          prefetch={false}
+                                          className="rounded px-1.5 py-0.5 text-ink-3 transition-colors hover:bg-surface-2 hover:text-ink"
+                                        >
+                                          六法域
+                                        </Link>
+                                        <span aria-hidden className="inline-block h-2.5 w-px bg-border-2" />
                                         <span className="font-mono tabular-nums">{meta.questionCount} 问</span>
                                         {meta.questions.length > 0 && (
                                           <button
@@ -660,7 +671,8 @@ export default function CrimeSystemTreeClient({
 
                                     {item.disputeNote && (
                                       <p className="mt-1.5 rounded-md bg-surface-2/80 px-2.5 py-1.5 text-[11px] leading-relaxed text-ink-2">
-                                        <span className="font-medium text-ink">他派定位：</span>
+                                        <span className="font-medium text-ink">他派定位</span>
+                                        <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2 align-middle" />
                                         {item.disputeNote}
                                       </p>
                                     )}

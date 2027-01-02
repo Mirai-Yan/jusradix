@@ -45,6 +45,13 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
     ...c.disputes.map((d) => d.questionId).filter((qid): qid is string => Boolean(qid)),
   ];
   const linkedCases = casesForConcept(crimeQuestionIds);
+  const linkedConceptIds = [
+    ...new Set(
+      crimeQuestionIds
+        .map((qid) => ix.question.get(qid)?.concept)
+        .filter((cid): cid is string => Boolean(cid)),
+    ),
+  ];
 
   const mdLines: string[] = [
     `# ${c.name}${c.article ? `（刑法${c.article}）` : ""}`,
@@ -251,7 +258,8 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
                     ))}
                   </div>
                   <div className="rounded-lg bg-accent-soft px-3.5 py-2.5 text-sm">
-                    <span className="font-medium text-ink">实务立场：</span>
+                    <span className="font-medium text-ink">实务立场</span>
+                    <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
                     <span className="leading-relaxed text-ink-2">
                       <InlineRich text={d.practice} ix={ix} terms={terms} />
                     </span>
@@ -271,7 +279,8 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
                     <Link href={`/crime/${r.crime}/`} className="link font-medium">
                       {ix.crime.get(r.crime)?.name}
                     </Link>
-                    ：<InlineRich text={r.note} ix={ix} />
+                    <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
+                    <InlineRich text={r.note} ix={ix} />
                   </li>
                 ))}
                 {reverseRelated.map((r) => (
@@ -279,7 +288,8 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
                     <Link href={`/crime/${r.crime}/`} className="link font-medium">
                       {ix.crime.get(r.crime)?.name}
                     </Link>
-                    <span className="ml-1.5 text-[11px] text-ink-3">（互见）</span>：
+                    <span className="ml-1.5 text-[11px] text-ink-3">互见</span>
+                    <span aria-hidden className="mx-2 inline-block h-2.5 w-px bg-border-2 align-middle" />
                     <InlineRich text={r.note} ix={ix} />
                   </li>
                 ))}
@@ -346,6 +356,21 @@ export default async function CrimePage({ params }: { params: Promise<{ id: stri
                 {workCitation(ix, s.work)}，第 {s.pages} 页
               </p>
             ))}
+          </div>
+          <div className="card space-y-2 p-4 text-xs">
+            <div className="text-ink-3">延伸学习</div>
+            <div className="flex flex-col gap-2">
+              <Link href="/practice/?kind=crime-interest" className="link">
+                检验 448 罪保护法益 →
+              </Link>
+              {linkedConceptIds.slice(0, 2).map((cid) => (
+                <Link key={cid} href={`/compare/?concept=${cid}`} className="inline-flex items-center text-ink-2 hover:text-ink hover:underline">
+                  <span className="shrink-0 text-ink-3">六法域</span>
+                  <span aria-hidden className="mx-1.5 inline-block h-2.5 w-px bg-border-2" />
+                  <span>{ix.concept.get(cid)?.name} →</span>
+                </Link>
+              ))}
+            </div>
           </div>
           <nav className="space-y-2" aria-label="相邻罪名">
             {prev && (
