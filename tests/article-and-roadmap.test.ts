@@ -158,9 +158,10 @@ describe("knowledge-base completeness invariants", () => {
     const compareConcepts = new Set(COMPARE_MATRIX.map((r) => r.conceptId));
     expect(db.concepts.every((c) => compareConcepts.has(c.id))).toBe(true);
     expect(db.spectra.length).toBeGreaterThanOrEqual(40);
-    expect(db.dialogues.length).toBeGreaterThanOrEqual(196);
-    const dialogueConcepts = new Set(db.dialogues.map((d) => d.concept));
-    expect(db.concepts.every((c) => dialogueConcepts.has(c.id))).toBe(true);
+    expect(db.dialogues.length).toBeGreaterThanOrEqual(211);
+    const dlgCountByConcept = new Map<string, number>();
+    for (const d of db.dialogues) dlgCountByConcept.set(d.concept, (dlgCountByConcept.get(d.concept) ?? 0) + 1);
+    expect(db.concepts.every((c) => (dlgCountByConcept.get(c.id) ?? 0) >= 2)).toBe(true);
 
     // Roxin hierarchy knowledge tree maps 100% of all 95 concepts & evolution timeline points to valid scholars
     const treeIds = new Set(allTreeConceptIds());
