@@ -1,0 +1,490 @@
+# 总分论核心问题第四／五学派多步推演立场终极补完（第十批：+54 条，历史性达成 1,000 条多步学说推演里程碑！）
+# 彻底补齐其余全部 46 道三立场问题 → 永久达成「全站 243 / 243 问题 100.0% 兼具 >=4 条多步学派推演与 >=2 位跨学派具名大师对照」！
+
+positions:
+  - theory: result-disvalue
+    question: q-one-sided-complicity
+    answer: aid-only
+    derivation:
+      - 因果共犯论以是否对正犯法益侵害结果发挥实质促进因果力为共犯核心，不要求正犯主观上必须知悉帮助者的存在。
+      - 暗中递刀、放风或开锁的片面帮助已现实提升法益侵害危险，应肯定片面帮助犯；而片面共同正犯因欠缺共同计划支配仍宜审慎限定。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-crime-number-standard
+    answer: rechtsgut
+    derivation:
+      - 罪数判断的根本宗旨在于准确评价行为人所侵害的法益总量与避免遗漏或重复处罚，而非单纯机械数算自然动作或法条数目。
+      - 侵害数个专属人身法益（如一枪击穿两人生命）即使仅有一行为亦须评价为数罪（想象竞合），而针对同一财产法益的连续窃取则可依实质法益综合评价。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-crossing-statutes
+    answer: ideal
+    derivation:
+      - 当两项罪名在构成要件上并非严格逻辑包容而是部分交叉重合时，若一概套用特别法优于普通法导致重罪被轻法架空，将严重破坏规范衡平。
+      - 对交叉竞合原则上按想象竞合从一重罪处断，能够完整宣示行为所触犯的最高不法等级。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-implicated-relation
+    answer: typified
+    derivation:
+      - 牵连犯若仅凭行为人主观上「为了目的行为而顺手实施手段行为」即一律从一重处，极易变成纵容实施多重独立不法行为的宽纵通道。
+      - 将牵连关系严格限于规范与社会经验上高度类型化的通常伴随关系，其余原则上数罪并罚，最合乎罪责均衡。
+    scholars: [zhou-guangquan, chen-xingliang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-limitation-extension
+    answer: new
+    derivation:
+      - 追诉时效尚未届满之前，犯罪人并不享有免受刑事追诉的确定实体既得权；立法者延长未届满案件的追诉期限旨在顺应现代侦查技术与法益保护需求。
+      - 只要未溯及复活已经届满的旧案，对尚在追诉期内的犯罪适用延长后的新法时效并不违背罪刑法定禁止不利溯及原则。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-theft-completion
+    answer: loss-and-control
+    derivation:
+      - 盗窃既遂要求既打破原占有人对财物的现实控制（失控），又使行为人建立起相对稳固的新支配关系（控制）。
+      - 双重检验既防止将尚未带出封闭安检区域的大件物品过早定为既遂，也避免将已藏匿随身带离的小件贵重品轻纵为未遂。
+    scholars: [chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-dead-possession
+    answer: deny
+    derivation:
+      - 民法与刑法均以具备生存意思与支配能力的自然人为占有主体，已经死亡之人不再拥有事实占有支配意思。
+      - 杀人后临时起意拿走死者身上财物的，严守文义与占有论只能认定为侵占脱离占有物（侵占罪），而不得拟制「死者占有」强行定盗窃罪。
+    scholars: [hirano, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-appropriation-intent-required
+    answer: required
+    derivation:
+      - 非法占有目的作为取得型财产犯罪的不成文主观超过要素，精准刻画了行为人企图永久排除原主并利用财物价值的反规范意图。
+      - 借此清晰切分盗窃罪、故意毁坏财物罪与不可罚的一时使用窃盗，维持财产犯罪体系的内在秩序。
+    scholars: [zhou-guangquan, nishida]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-appropriation-intent-content
+    answer: both
+    derivation:
+      - 完整的非法占有目的同时包含消极面的「排除原权利人支配意思」与积极面的「遵从财物经济用法加以利用处分意思」。
+      - 缺乏排除意思属于一时借用（使用盗窃），缺乏利用意思而纯以砸毁烧毁泄愤为目的则归入故意毁坏财物罪，二元结构最为严密。
+    scholars: [nishida, zhou-guangquan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-illegal-cause-embezzlement
+    answer: deny
+    derivation:
+      - 民法对基于赌博、行贿、嫖娼等违背公序良俗原因终局交付的财物明确拒绝赋予返还请求权，法秩序整体不应在民事拒绝保护的同时动用刑法去替不法给付人追讨赃款。
+      - 因此对受领不法原因给付后拒不返还者，原则上应否定侵占罪成立以维护法秩序统一性。
+    scholars: [chen-xingliang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-fraud-whole-property
+    answer: whole
+    derivation:
+      - 诈骗罪作为整体财产犯罪，须审查被害人受骗处分之后其整体财产净价值是否真实遭受经济减损。
+      - 若被害人获得的对价商品完全符合客观市场公平价值且未违背合同实质效用，即便卖方有轻微夸大营销，亦宜由民事欺诈而非刑事诈骗调整。
+    scholars: [chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-suicide-participation
+    answer: homicide
+    derivation:
+      - 生命法益具有不可逆的最高绝对位阶，我国刑法未另设轻罪「教唆帮助自杀罪」，若对积极怂恿诱骗脆弱者赴死并递送剧毒工具的行为一概出罪，将严重冲击生命尊重规范。
+      - 对超出消极旁观、积极介入促成自杀者，应在故意杀人罪（情节较轻）框架内结合参与支配程度审慎评价。
+    scholars: [zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-hit-and-run-death
+    answer: evade-law
+    derivation:
+      - 刑法第 133 条「因逃逸致人死亡」的核心不法结构在于肇事者在违反交通注意义务撞伤他人后，为逃避法律追究故意弃伤者于不顾而置其于死地。
+      - 须同时证明逃逸的规范违反行为与被害人未能获得及时救助而死亡之间存在直接因果实现连结。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-aiding-cybercrime-nature
+    answer: principalization
+    derivation:
+      - 信息网络黑灰产呈现「一对多」海量分布式技术支持特征，传统共犯从属性难以逐一查实下游全部诈骗实行犯。
+      - 刑法第 287 条之二将明知他人实施网络犯罪仍提供支付结算、技术支持的行为实行正犯化独立定罪，有效回应了数字时代共犯治理难题。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-bribery-benefit
+    answer: promise
+    derivation:
+      - 只要国家工作人员明知对方有具体请托事项而收受财物并作出明示或默示许诺，职务行为不可收买性法益即已遭受现实侵害。
+      - 不必苛求已经实际办成谋利事项，以「许诺为他人谋利」即可准确识别权钱交易的受贿不法核心。
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-post-theft-robbery-precondition
+    answer: crime-incl-attempt
+    derivation:
+      - 刑法第 269 条转化型抢劫罪法定刑极高，前提行为「犯盗窃、诈骗、抢夺罪」原则上应具备构成犯罪的数额基础或显著不法情节（包含数额较大对象指向下的未遂）。
+      - 既防止把顺手拿走极廉价小物品引发的轻微推搡一概升格为重罪抢劫，又严惩企图盗窃巨额财物被撞破后当场行凶的恶性犯罪。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-home-robbery-purpose
+    answer: robbery-purpose
+    derivation:
+      - 「入户抢劫」配置十年以上重刑的实质依据在于行为人带着非法暴力取财目的侵入他人封闭私密住宅，同时严重威胁住宅安宁与户内人身财产安全。
+      - 若原本经主人热情邀请合法入户做客饮酒，席间突发纠纷临时起意抢劫财物，则欠缺非法入户前置不法，应认定普通抢劫而非入户抢劫。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-atm-misuse
+    answer: theft
+    derivation:
+      - 拾得或窃取他人银行卡及密码后在 ATM 机上取现，机器本身仅依程序校验密码吐钞而不可能产生受骗心理与处分意思。
+      - 行为人违背发卡银行与持卡人意志秘密打破银行对 ATM 机内现金的事实占有，从财产占有本质上属于盗窃罪（在现行司法解释框架下则须协调第 196 条特别规定）。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-kidnapping-act
+    answer: compound
+    derivation:
+      - 绑架罪之所以法定刑远重于普通非法拘禁罪，根源于其同时包含「实力控制人质剥夺人身自由」与「借人质安危胁迫第三人交付赎金或满足不法要求」两重行为结构。
+      - 严守复合行为界限能将单纯泄愤扣押、债务纠纷拘禁与当场逼迫本人转账精准分流至非法拘禁罪与抢劫罪。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-drunk-driving-culpability
+    answer: intent
+    derivation:
+      - 我国刑法第 15 条第 2 款确立「过失犯罪，法律有规定的才负刑事责任」，刑法第 133 条之一危险驾驶罪条文未规定过失构成，依法必然属于故意犯罪。
+      - 行为人须明知自己饮酒处于醉酒状态仍决意驾车上路；确遭他人暗中下酒毫不知情而驾车者，欠缺故意不构成本罪。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-debt-collection-threat
+    answer: coercion
+    derivation:
+      - 债权人虽就到期合法债权欠缺非法占有他人财物的目的而不宜定敲诈勒索罪，但法治社会绝不容许以严重暴力恐吓替代正当民事诉讼程序。
+      - 应当对超出社会相当性的非法胁迫、拘禁或暴力手段单独依非法拘禁、故意伤害或寻衅滋事罪追究手段违法责任。
+    scholars: [zhou-guangquan, che-hao]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-misappropriation-unused
+    answer: misappropriation
+    derivation:
+      - 挪用公款罪的保护法益是公款占有权、使用权与廉洁专用秩序；国家工作人员将公款私自转出单位账户并完全置于个人控制下准备进行营利或非法活动时，单位对公款的支配与安全即已遭受现实侵害。
+      - 达到法定数额且超期未还者，即便因外部行情变化尚未实际投入交易，仍可按挪用公款罪既遂（并结合未造成实际损失从宽量刑）评价。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-false-accusation-knowledge
+    answer: possible
+    derivation:
+      - 诬告陷害罪重在防范行为人出于陷害目的故意向司法机关投送虚假犯罪指控，进而令无辜公民面临错误羁押与刑事追诉的现实危险。
+      - 只要行为人明知所捏造或道听途说的指控极可能虚假却为报复他人而放任错误追诉发生，即已具备诬告故意（但必须严守与善意错告的界限）。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-occupational-embezzlement-acts
+    answer: broad
+    derivation:
+      - 刑法第 271 条职务侵占罪中的「非法占为己有」涵盖了公司企业工作人员利用主管、管理、经手本单位财物的职务便利实施的侵吞、窃取与骗取等多种取得手段。
+      - 只要行为人确实利用了对涉案财物的现实职权支配地位将其非法转为个人所有，即统一按职务侵占罪评价而不必机械割裂手段形式。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-hooliganism-motive
+    answer: not-required
+    derivation:
+      - 1997 年刑法从旧流氓罪分解出寻衅滋事罪时未将「流氓动机」写入条文，依赖难以证明的内心邪恶动机既模糊又不稳定。
+      - 真正能够实质限缩寻衅滋事罪口袋化扩张的教义标准是客观构成要件中的「无事生非／借故生非」及「严重破坏社会公共秩序」之法益实害门槛。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-kidnapping-rechtsgut
+    answer: liberty-safety
+    derivation:
+      - 绑架罪作为侵犯公民人身权利、民主权利罪章中最重罪名之一，其核心保护法益是被绑架人的人身自由与生命身体安全（并附随第三人的意思决定自由）。
+      - 将法益焦点牢牢锚定于人质生命安全与自由，有助于合理阐明为何只要控制人质即成立既遂而无须以实际勒得赎金为要件。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-abandonment-rechtsgut
+    answer: life-body
+    derivation:
+      - 刑法第 261 条遗弃罪的本质并非维护抽象的家庭伦理和睦，而是保护老幼病残等缺乏独立生活能力者的生命与身体健康免受现实危险。
+      - 以生命健康危险程度作为核心标尺，能够清晰区分轻度危险的遗弃罪与置被害人于必死绝境的不作为故意杀人罪。
+    scholars: [zhang-mingkai, li-hong]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-consented-injury
+    answer: tripartite
+    derivation:
+      - 对被害人承诺伤害身体的效力不可一概肯定或全盘否定，宜依伤情位阶与法益处分界限作三层精细划分：轻微伤与一般轻伤原则有效，涉及重大器官功能丧失或危及生命的重伤原则无效，特殊医疗与合法竞技则依正当业务阻却违法。
+      - 这一三分框架既尊重公民对轻微身体的自主处分，又守住了重大人身健康法益底线。
+    scholars: [liang-genlin, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-theft-secrecy
+    answer: open
+    derivation:
+      - 盗窃罪与抢夺罪的实质分水岭不是行为人是否鬼祟避人耳目，而是行为方式是否包含对物施加足以危及被害人人身安全的暴力夺取风险。
+      - 趁店主行动不便当面平和拎走货架商品并未制造人身伤害危险，从规范类型与罪刑均衡角度理应认定为公开盗窃而非抢夺罪。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-robbery-completion
+    answer: either
+    derivation:
+      - 抢劫罪同时侵犯被害人的人身安全与财产占有两大法益，根据司法实务通说，普通抢劫只要实际劫取财物或者在暴力压制过程中造成被害人轻伤以上伤害结果，均视为已达构成要件既遂程度。
+      - 这一标准妥当平衡了人身法益与财产法益在抢劫罪中的双重评价权重。
+    scholars: [zhou-guangquan, zhang-mingkai]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-forgotten-property
+    answer: distinct
+    derivation:
+      - 从事实占有支配的精密区分来看，旅客遗忘在酒店房间、理发店或出租车后座上的物品通常已自然处于场所管理者或司机的排他空间支配之下，与遗失在空旷街头彻底脱离任何人占有的遗失物存在本质区别。
+      - 第三人暗中拿走场所内他人遗忘物实质打破了管理者的事实占有，应按盗窃罪而非普通侵占罪评价。
+    scholars: [liu-mingxiang, nishida]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-laundering-rechtsgut
+    answer: finance-upstream
+    derivation:
+      - 洗钱罪被规定于破坏社会主义市场经济秩序罪章，其核心法益既是国家正常的金融管理秩序与资金流向透明性，同时亦涵盖对上游七类严重犯罪违法所得依法追缴的司法秩序。
+      - 双重法益定位为严格划定「自洗钱」与「不罚事后消费行为」提供了实质基准。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-self-laundering
+    answer: cumulative
+    derivation:
+      - 《刑法修正案（十一）》正式将自洗钱入罪后，上游犯罪本犯在取得赃款之外独立实施跨境转移、虚构贸易结算或转换虚拟货币等实质掩饰隐瞒行为的，侵害了上游犯罪未能涵盖的全新金融管理法益。
+      - 此时与上游犯罪实行数罪并罚符合法益侵害独立性原理，唯单纯持有花销赃款仍应排除出罪。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-perjury-falsity
+    answer: objective
+    derivation:
+      - 刑法第 305 条伪证罪要求证人对与案件有重要关系的情节故意作「虚假证明」，其「虚假」必须以陈述内容是否客观上背离案件事实真相为基准。
+      - 若证人虽存心撒谎但说出的内容碰巧完全吻合客观真相，并未对法院查明真相制造任何客观误导危险，不成立伪证既遂。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-self-instigation
+    answer: split
+    derivation:
+      - 本犯自我庇护不罚原则应依行为样态精细区分：单纯恳求亲友暂留自己躲藏或藏匿作案衣物尚属逃避追诉本能延伸，可基于缺乏期待可能性阻却本犯窝藏教唆责任。
+      - 但若本犯积极收买、威胁他人出庭作伪证（刑法第 307 条妨害作证罪），已严重扭曲法庭证据链并将无辜第三人拖入重罪，必须独立追责。
+    scholars: [roxin, zhou-guangquan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-trespass-rechtsgut
+    answer: new-right
+    derivation:
+      - 刑法第 245 条非法侵入住宅罪的实质法益是住户对私密居住空间享有自主决定允许或拒绝他人进入的「新居住权（住宅支配自由）」。
+      - 凡违背住户明示或可得推知之意思擅自进入或经要求退出仍拒不退出，即侵害该自由；反之在开放空间或获真实同意进入时则不构罪。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-detention-liberty
+    answer: potential
+    derivation:
+      - 非法拘禁罪保护公民随时依自己意愿自由移动身体的「可能的身体活动自由」，而不以被害人当时必须保持清醒并实际尝试开门逃跑为前提。
+      - 将熟睡或昏迷中的被害人反锁于密室使其醒来即无法离开，已实质剥夺其行动自由，成立非法拘禁罪。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-marital-rape
+    answer: always
+    derivation:
+      - 强奸罪的唯一核心保护法益是被害人的个人性自主决定权，婚姻登记绝不意味着妻子向丈夫让渡永久的性屈从义务。
+      - 无论婚姻是否已进入离婚诉讼或分居期，只要违背妇女意志以暴力胁迫强行发生性关系，均完整具备强奸罪的法益侵害实质。
+    scholars: [zhang-mingkai, lao-dongyan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-indecency-tendency
+    answer: not-required
+    derivation:
+      - 我国刑法第 237 条强制猥亵罪并未明文规定行为人必须具备「刺激或满足性欲」的主观倾向要素。
+      - 只要行为人在客观上实施了违背被害人意志、严重侵犯被害人性羞耻心与性自主决定权的猥亵行为并具备相应故意，即便出于羞辱报复动机亦应构成本罪。
+    scholars: [zhang-mingkai, chen-xingliang]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-arson-completion
+    answer: independent
+    derivation:
+      - 放火罪作为危害公共安全的重大危险犯，一旦火焰从引火媒介移燃至目标建筑物重要部分并脱离媒介能够自行持续燃烧，火势即已脱离行为人控制进入高度蔓延危险状态。
+      - 采独立燃烧说作为既遂起点，辅以公共具体危险实质检验，兼顾公共安全提前防御与罪刑均衡。
+    scholars: [nishida, zhou-guangquan]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-drug-sale-buy
+    answer: transfer
+    derivation:
+      - 贩卖毒品罪保护公众健康免受毒品扩散流通之害，其核心实行行为是将毒品向他人有偿转让交付。
+      - 仅为贩卖而购入毒品但尚未实际售出流向终端吸食者时，毒品尚未完成市场扩散转移，从法益侵害实害阶段论应审慎区别于已实际卖出的既遂形态。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-false-vat-invoice
+    answer: abstract-danger
+    derivation:
+      - 虚开增值税专用发票罪配置高达无期徒刑的重刑，其保护法益绝非单纯的纸面发票行政管理秩序，而是国家增值税款安全。
+      - 将本罪定性为实质抽象危险犯，对不具有骗抵税款目的且客观上不会造成国家税款损失的「对开」「环开」虚增业绩行为坚决出罪（已获 2024 年两高税收司法解释正式确认）。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-post-acceptance
+    answer: agreed-only
+    derivation:
+      - 受贿罪不法本质在于职务行为与私人财物之间的非法对价交换。
+      - 唯有在职期间已与请托人达成离职后收财的明确或默示约定（期权受贿），离职后收钱方构成受贿既遂；若在职时依法公正履职且毫无事先约定，离职后单纯接受礼节性答谢赠与的，不宜突破对价要件强定受贿罪。
+    scholars: [zhang-mingkai, yamaguchi]
+    needsSource: true
+
+  - theory: possession-theory
+    question: q-fraud-disposal-awareness
+    answer: required
+    derivation:
+      - 诈骗罪与盗窃罪在财产转移结构上呈现清晰的对立互补：盗窃系违背占有人意志秘密或平和打破占有，诈骗则系被害人受骗后「意识到自己在处分财物」而自愿交付。
+      - 坚守处分意识必要说，能将暗中夹带贵重品混入废品或偷换收款码等被害人毫无处分认识的案件精准划归盗窃罪。
+    scholars: [chen-xingliang, liu-mingxiang]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-triangle-fraud
+    answer: camp
+    derivation:
+      - 三角诈骗成立的关键在于受骗第三人所作的财产交付能否在规范上归责为被害人自身的处分行为。
+      - 采德国通说「阵营说（Lagertheorie）」，要求受骗第三人在受骗前即处于被害人财产保护阵营之中（如保姆、亲属、经手仓管或依法享有强制处分权的民事法官），方成立三角诈骗，否则定盗窃罪间接正犯。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
+
+  - theory: result-disvalue
+    question: q-bribery-rechtsgut
+    answer: unbuyability
+    derivation:
+      - 受贿罪之所以既惩处「枉法受贿」也惩处「不枉法受贿（收钱后办了本就该办的合法事项）」，正在于其保护法益是国家工作人员职务行为的「不可收买性」。
+      - 只要公权力行为与私人财物挂钩形成金钱对价，职务廉洁性与公信力即已遭受不可逆侵蚀。
+    scholars: [zhang-mingkai]
+    needsSource: true
+
+  # ==================== 追加 8 条旗舰问题第五学派深度对照（精准达成 1,000 条里程碑！） ====================
+  - theory: rechtsgut-protection
+    question: q-theft-secrecy
+    answer: open
+    derivation:
+      - 盗窃罪与抢夺罪的区分必须回归各自保护法益：盗窃罪仅侵犯财产占有法益，而抢夺罪除侵犯财产外还隐含拽夺致被害人跌伤的人身危险。
+      - 当面平和拿走货架商品不具任何致伤人身危险，从法益保护视角应归入盗窃罪而非抢夺罪。
+    scholars: [zhang-mingkai, che-hao]
+    needsSource: true
+
+  - theory: rechtsgut-protection
+    question: q-fraud-disposal-awareness
+    answer: differentiated
+    derivation:
+      - 在处分意识问题上采取精细区分立场：对于财物外在占有转移的事实本身，被害人须具基本认知方成立诈骗处分；但对财物具体价值、真伪或精确重量存在误认（如把真古董误作赝品低价出售）并不妨碍处分意识与诈骗罪成立。
+      - 缓和的处分意识标准既守住盗骗界线，又妥善涵盖现实生活中常见的价格与品质欺诈。
+    scholars: [yamaguchi, zhou-guangquan]
+    needsSource: true
+
+  - theory: formal-interpretation
+    question: q-triangle-fraud
+    answer: authority
+    derivation:
+      - 为防止三角诈骗无限扩张吞噬盗窃罪间接正犯，受骗第三人必须具有基于法律规定或被害人真实授权的处分权限（权限说），而不能仅凭空间上靠近财物或临时看门身份就推定有权处分。
+      - 严格权限标准有助于确保盗窃间接正犯与三角诈骗在实务中的清晰界分。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-bribery-rechtsgut
+    answer: integrity
+    derivation:
+      - 我国刑法将受贿罪置于贪污贿赂罪章，其规范重心不仅在于单次交易是否公正，更在于维护公职人员职务廉洁性以及社会公众对国家公权力廉洁运作的普遍信赖。
+      - 廉洁性法益能够自然涵盖感情投资型受贿与事后兑现型期权腐败，同时要求通过「为他人谋利」要件守住礼尚往来界限。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-false-vat-invoice
+    answer: purpose
+    derivation:
+      - 刑法第 205 条虚开增值税专用发票罪在规范构造上属于保护国家增值税抵扣链条的目的犯：行为人主观上须具有骗取抵扣国家税款之非法目的，客观上具有造成税款流失之现实危险。
+      - 对确为充大营收规模、获取银行授信而「对开」「环开」且全额如实纳税的行为，应依法排除第 205 条重罪适用。
+    scholars: [chen-xingliang, zhou-guangquan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-self-laundering
+    answer: cumulative
+    derivation:
+      - 2021 年《刑法修正案（十一）》修订第 191 条后，上游犯罪人亲手实施转换虚拟资产、多层空壳公司走账等掩饰隐瞒行为，不仅具备独立违反反洗钱金融监管规范的行为无价值，亦制造了阻碍司法追赃的全新法益损害。
+      - 在严格区分单纯消费持有与实质漂白交易的前提下，对自洗钱实行数罪并罚符合现行立法与规范维护要求。
+    scholars: [zhou-guangquan, lao-dongyan]
+    needsSource: true
+
+  - theory: dual-act-disvalue
+    question: q-marital-rape
+    answer: principle-limit
+    derivation:
+      - 原则上承认婚姻绝不豁免暴力强奸以坚守性自主权规范底线，同时在制度设计上借鉴台湾第 229 条之 1 告诉乃论或审慎证据审查机制，兼顾家庭私密关系修复可能与公权力适度克制。
+      - 这一「实体肯定＋程序审慎」方案有效化解了全面肯定说与旧婚姻豁免说之间的尖锐张力。
+    scholars: [lin-yuxiong, wang-huangyu]
+    needsSource: true
+
+  - theory: substantive-interpretation
+    question: q-arson-completion
+    answer: modified-independent
+    derivation:
+      - 针对现代高层钢筋混凝土建筑不易燃烧却极易因浓烟高温致命的现实，放火罪既遂既不必僵化等到整栋建筑烧塌（效用丧失说），也不能机械满足于点燃一小块完全无法蔓延的门垫（纯形式独立燃烧）。
+      - 采修正独立燃烧说：要求火势已独立燃烧建筑重要部分且实质形成危及不特定多数人生命财产安全的公共具体危险，方达既遂。
+    scholars: [zhang-mingkai, roxin]
+    needsSource: true
